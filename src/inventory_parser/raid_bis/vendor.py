@@ -173,10 +173,15 @@ def parse_raidvendor_html(html: str, *, url: str = "") -> RaidVendorCatalog:
     )
 
 
-def _is_t2(item: RaidGearCandidate) -> bool:
-    if (item.tier or "").strip().upper() == "T2":
+def is_t2_item(*, name: str | None = None, tier: str | None = None) -> bool:
+    """True for current-expansion T2 raid gear (tier flag or Resonant Fracture name)."""
+    if (tier or "").strip().upper() == "T2":
         return True
-    return "resonant fracture" in (item.name or "").casefold()
+    return "resonant fracture" in (name or "").casefold()
+
+
+def _is_t2(item: RaidGearCandidate) -> bool:
+    return is_t2_item(name=item.name, tier=item.tier)
 
 
 def _is_t1(item: RaidGearCandidate) -> bool:
@@ -270,12 +275,21 @@ def vendor_offer_for_item(
     return None
 
 
+def _buy_order(candidates: list[PurchaseCandidate]) -> list[PurchaseCandidate]:
+    """Higher score gain per coin, then higher gain, then lower cost."""
+    return sorted(
+        candidates,
+        key=lambda c: (-c.score_gain / c.cost, -c.score_gain, c.cost),
+    )
+
+
 def best_purchases(
     candidates: list[PurchaseCandidate],
     coins: int,
 ) -> list[PurchaseCandidate]:
     """0-1 knapsack: max score gain, then more items, then lower total cost.
 
+    The returned list is buy order (see ``_buy_order``).
     Keep in sync with ``raidBisBestPurchases`` in team_report.html.
     """
     try:
@@ -328,7 +342,8 @@ def best_purchases(
             best_count = count
             best_cost = cost
             best_mask = mask
-    return [affordable[i] for i in range(n) if best_mask & (1 << i)]
+    chosen = [affordable[i] for i in range(n) if best_mask & (1 << i)]
+    return _buy_order(chosen)
 
 
 def vendor_catalog_to_dict(vendor: RaidVendorCatalog | None) -> dict | None:
