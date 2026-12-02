@@ -1,4 +1,4 @@
-"""Score current-expansion raid gear against equipped items using aug weights."""
+"""Score Gear-up-to expansion raid gear against equipped items using aug weights."""
 
 from __future__ import annotations
 

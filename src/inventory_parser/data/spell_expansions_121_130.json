@@ -5,6 +5,42 @@
   "level_max": 130,
   "spells": {
     "BRD": {
+      "126|requiem for the lost iii": {
+        "level": 126,
+        "name": "Requiem for the Lost III Rk. III",
+        "expansion": "Favors of Fortune",
+        "spell_id": 74293
+      },
+      "126|troubadour's demeanor": {
+        "level": 126,
+        "name": "Troubadour's Demeanor Rk. III",
+        "expansion": "Favors of Fortune",
+        "spell_id": 74324
+      },
+      "127|dirge of the dryads ix": {
+        "level": 127,
+        "name": "Dirge of the Dryads IX Rk. III",
+        "expansion": "Favors of Fortune",
+        "spell_id": 74290
+      },
+      "128|cutting disdain x": {
+        "level": 128,
+        "name": "Cutting Disdain X Rk. III",
+        "expansion": "Favors of Fortune",
+        "spell_id": 74299
+      },
+      "129|amalithea's demand": {
+        "level": 129,
+        "name": "Amalithea's Demand Rk. III",
+        "expansion": "Favors of Fortune",
+        "spell_id": 74315
+      },
+      "130|pact of sticks and stones": {
+        "level": 130,
+        "name": "Pact of Sticks and Stones Rk. III",
+        "expansion": "Favors of Fortune",
+        "spell_id": 74318
+      },
       "121|aria of tenisbre": {
         "level": 121,
         "name": "Aria of Tenisbre Rk. III",
@@ -29,12 +65,6 @@
         "expansion": "Laurion's Song",
         "spell_id": 66965
       },
-      "121|reflexive rebuke": {
-        "level": 121,
-        "name": "Reflexive Rebuke Rk. III",
-        "expansion": "The Outer Brood",
-        "spell_id": 70335
-      },
       "121|resonating barrier": {
         "level": 121,
         "name": "Resonating Barrier Rk. III",
@@ -52,12 +82,6 @@
         "name": "Aura of Shalowain Rk. III",
         "expansion": "Laurion's Song",
         "spell_id": 66986
-      },
-      "122|dirge of imthak": {
-        "level": 122,
-        "name": "Dirge of Imthak Rk. III",
-        "expansion": "The Outer Brood",
-        "spell_id": 70329
       },
       "122|echo of shalowain": {
         "level": 122,
@@ -82,12 +106,6 @@
         "name": "Flariton's Aria Rk. III",
         "expansion": "Laurion's Song",
         "spell_id": 66926
-      },
-      "122|swarm of the piper": {
-        "level": 122,
-        "name": "Swarm of the Piper Rk. III",
-        "expansion": "The Outer Brood",
-        "spell_id": 70332
       },
       "122|swarn's chant of frost": {
         "level": 122,
@@ -137,12 +155,6 @@
         "expansion": "Laurion's Song",
         "spell_id": 66947
       },
-      "123|yaran's disdain": {
-        "level": 123,
-        "name": "Yaran's Disdain Rk. III",
-        "expansion": "The Outer Brood",
-        "spell_id": 70341
-      },
       "124|arcane rhythm": {
         "level": 124,
         "name": "Arcane Rhythm Rk. III",
@@ -185,12 +197,6 @@
         "expansion": "Laurion's Song",
         "spell_id": 66968
       },
-      "124|yaran's demand": {
-        "level": 124,
-        "name": "Yaran's Demand Rk. III",
-        "expansion": "The Outer Brood",
-        "spell_id": 70357
-      },
       "124|zinnia's melodic binding": {
         "level": 124,
         "name": "Zinnia's Melodic Binding Rk. III",
@@ -202,12 +208,6 @@
         "name": "Aura of Tenisbre Rk. III",
         "expansion": "Laurion's Song",
         "spell_id": 66980
-      },
-      "125|covariance of sticks and stones": {
-        "level": 125,
-        "name": "Covariance of Sticks and Stones Rk. III",
-        "expansion": "The Outer Brood",
-        "spell_id": 70360
       },
       "125|echo of tenisbre": {
         "level": 125,
@@ -424,9 +424,69 @@
         "name": "Wave of Slumber X Rk. III",
         "expansion": "Shattering of Ro",
         "spell_id": 71979
+      },
+      "121|reflexive rebuke": {
+        "level": 121,
+        "name": "Reflexive Rebuke Rk. III",
+        "expansion": "The Outer Brood",
+        "spell_id": 70335
+      },
+      "122|dirge of imthak": {
+        "level": 122,
+        "name": "Dirge of Imthak Rk. III",
+        "expansion": "The Outer Brood",
+        "spell_id": 70329
+      },
+      "122|swarm of the piper": {
+        "level": 122,
+        "name": "Swarm of the Piper Rk. III",
+        "expansion": "The Outer Brood",
+        "spell_id": 70332
+      },
+      "123|yaran's disdain": {
+        "level": 123,
+        "name": "Yaran's Disdain Rk. III",
+        "expansion": "The Outer Brood",
+        "spell_id": 70341
+      },
+      "124|yaran's demand": {
+        "level": 124,
+        "name": "Yaran's Demand Rk. III",
+        "expansion": "The Outer Brood",
+        "spell_id": 70357
+      },
+      "125|covariance of sticks and stones": {
+        "level": 125,
+        "name": "Covariance of Sticks and Stones Rk. III",
+        "expansion": "The Outer Brood",
+        "spell_id": 70360
       }
     },
     "BST": {
+      "127|auspice of shadows vii": {
+        "level": 127,
+        "name": "Auspice of Shadows VII Rk. III",
+        "expansion": "Favors of Fortune",
+        "spell_id": 74496
+      },
+      "128|venomous pact": {
+        "level": 128,
+        "name": "Venomous Pact Rk. III",
+        "expansion": "Favors of Fortune",
+        "spell_id": 74594
+      },
+      "129|apostetrios' demeanor": {
+        "level": 129,
+        "name": "Apostetrios' Demeanor Rk. III",
+        "expansion": "Favors of Fortune",
+        "spell_id": 74609
+      },
+      "130|al`ele's vindication vi": {
+        "level": 130,
+        "name": "Al`ele's Vindication VI Rk. III",
+        "expansion": "Favors of Fortune",
+        "spell_id": 74600
+      },
       "121|convalesce": {
         "level": 121,
         "name": "Convalesce Rk. III",
@@ -468,12 +528,6 @@
         "name": "Ankexfen Lance Rk. III",
         "expansion": "Laurion's Song",
         "spell_id": 68030
-      },
-      "122|auspice of usira": {
-        "level": 122,
-        "name": "Auspice of Usira Rk. III",
-        "expansion": "The Outer Brood",
-        "spell_id": 70510
       },
       "122|barrage of claws": {
         "level": 122,
@@ -535,12 +589,6 @@
         "expansion": "Laurion's Song",
         "spell_id": 68133
       },
-      "123|venomous covariance": {
-        "level": 123,
-        "name": "Venomous Covariance Rk. III",
-        "expansion": "The Outer Brood",
-        "spell_id": 70594
-      },
       "123|vitalizing warder": {
         "level": 123,
         "name": "Vitalizing Warder Rk. III",
@@ -570,12 +618,6 @@
         "name": "Lazam's Chill Rk. III",
         "expansion": "Laurion's Song",
         "spell_id": 68126
-      },
-      "124|reflexive slashing": {
-        "level": 124,
-        "name": "Reflexive Slashing Rk. III",
-        "expansion": "The Outer Brood",
-        "spell_id": 70581
       },
       "124|spirit of shoru": {
         "level": 124,
@@ -618,12 +660,6 @@
         "name": "Spellbreaker's Synergy Rk. III",
         "expansion": "Laurion's Song",
         "spell_id": 68040
-      },
-      "125|xanathan's vindication": {
-        "level": 125,
-        "name": "Xanathan's Vindication Rk. III",
-        "expansion": "The Outer Brood",
-        "spell_id": 70600
       },
       "126|bestial vivisection vi": {
         "level": 126,
@@ -780,9 +816,45 @@
         "name": "Tallongast's Maelstrom Rk. III",
         "expansion": "Shattering of Ro",
         "spell_id": 73014
+      },
+      "122|auspice of usira": {
+        "level": 122,
+        "name": "Auspice of Usira Rk. III",
+        "expansion": "The Outer Brood",
+        "spell_id": 70510
+      },
+      "123|venomous covariance": {
+        "level": 123,
+        "name": "Venomous Covariance Rk. III",
+        "expansion": "The Outer Brood",
+        "spell_id": 70594
+      },
+      "124|reflexive slashing": {
+        "level": 124,
+        "name": "Reflexive Slashing Rk. III",
+        "expansion": "The Outer Brood",
+        "spell_id": 70581
+      },
+      "125|xanathan's vindication": {
+        "level": 125,
+        "name": "Xanathan's Vindication Rk. III",
+        "expansion": "The Outer Brood",
+        "spell_id": 70600
       }
     },
     "BER": {
+      "129|arcblade vii": {
+        "level": 129,
+        "name": "Arcblade VII Rk. III",
+        "expansion": "Favors of Fortune",
+        "spell_id": 74615
+      },
+      "130|obliterator's pact": {
+        "level": 130,
+        "name": "Obliterator's Pact Rk. III",
+        "expansion": "Favors of Fortune",
+        "spell_id": 74631
+      },
       "121|convalesce": {
         "level": 121,
         "name": "Convalesce Rk. III",
@@ -825,12 +897,6 @@
         "expansion": "Laurion's Song",
         "spell_id": 68183
       },
-      "123|draining strikes": {
-        "level": 123,
-        "name": "Draining Strikes Rk. III",
-        "expansion": "The Outer Brood",
-        "spell_id": 70625
-      },
       "123|rending axe throw": {
         "level": 123,
         "name": "Rending Axe Throw Rk. III",
@@ -848,12 +914,6 @@
         "name": "Unthinking Retaliation Rk. III",
         "expansion": "Laurion's Song",
         "spell_id": 68201
-      },
-      "124|arcscale": {
-        "level": 124,
-        "name": "Arcscale Rk. III",
-        "expansion": "The Outer Brood",
-        "spell_id": 70609
       },
       "124|eviscerating volley": {
         "level": 124,
@@ -884,12 +944,6 @@
         "name": "Desperate Frenzy Rk. III",
         "expansion": "Laurion's Song",
         "spell_id": 68156
-      },
-      "125|eviscerator's covariance": {
-        "level": 125,
-        "name": "Eviscerator's Covariance Rk. III",
-        "expansion": "The Outer Brood",
-        "spell_id": 70631
       },
       "125|shared barbarism": {
         "level": 125,
@@ -986,9 +1040,45 @@
         "name": "Shared Bloodlust X Rk. III",
         "expansion": "Shattering of Ro",
         "spell_id": 73059
+      },
+      "123|draining strikes": {
+        "level": 123,
+        "name": "Draining Strikes Rk. III",
+        "expansion": "The Outer Brood",
+        "spell_id": 70625
+      },
+      "124|arcscale": {
+        "level": 124,
+        "name": "Arcscale Rk. III",
+        "expansion": "The Outer Brood",
+        "spell_id": 70609
+      },
+      "125|eviscerator's covariance": {
+        "level": 125,
+        "name": "Eviscerator's Covariance Rk. III",
+        "expansion": "The Outer Brood",
+        "spell_id": 70631
       }
     },
     "CLR": {
+      "128|anticipated interposition vii": {
+        "level": 128,
+        "name": "Anticipated Interposition VII Rk. III",
+        "expansion": "Favors of Fortune",
+        "spell_id": 74049
+      },
+      "129|divine response vi": {
+        "level": 129,
+        "name": "Divine Response VI Rk. III",
+        "expansion": "Favors of Fortune",
+        "spell_id": 74068
+      },
+      "130|erud's retort x": {
+        "level": 130,
+        "name": "Erud's Retort X Rk. III",
+        "expansion": "Favors of Fortune",
+        "spell_id": 74040
+      },
       "121|avowed remedy": {
         "level": 121,
         "name": "Avowed Remedy Rk. III",
@@ -1037,12 +1127,6 @@
         "expansion": "Laurion's Song",
         "spell_id": 66118
       },
-      "122|avowed covariance": {
-        "level": 122,
-        "name": "Avowed Covariance Rk. III",
-        "expansion": "The Outer Brood",
-        "spell_id": 70074
-      },
       "122|avowed elixir": {
         "level": 122,
         "name": "Avowed Elixir Rk. III",
@@ -1090,12 +1174,6 @@
         "name": "Ward of Repudiation Rk. III",
         "expansion": "Laurion's Song",
         "spell_id": 66121
-      },
-      "123|anticipated interstition": {
-        "level": 123,
-        "name": "Anticipated Interstition Rk. III",
-        "expansion": "The Outer Brood",
-        "spell_id": 70049
       },
       "123|avowed intervention": {
         "level": 123,
@@ -1156,12 +1234,6 @@
         "name": "Chromaruption Rk. III",
         "expansion": "Laurion's Song",
         "spell_id": 66160
-      },
-      "124|divine rejoinder": {
-        "level": 124,
-        "name": "Divine Rejoinder Rk. III",
-        "expansion": "The Outer Brood",
-        "spell_id": 70068
       },
       "124|hand of avowed infusion": {
         "level": 124,
@@ -1228,12 +1300,6 @@
         "name": "Elixir of Realization Rk. III",
         "expansion": "Laurion's Song",
         "spell_id": 66138
-      },
-      "125|hazuri's retort": {
-        "level": 125,
-        "name": "Hazuri's Retort Rk. III",
-        "expansion": "The Outer Brood",
-        "spell_id": 70040
       },
       "125|heroic renewal": {
         "level": 125,
@@ -1516,9 +1582,45 @@
         "name": "Tectonic Quake XVI Rk. III",
         "expansion": "Shattering of Ro",
         "spell_id": 71096
+      },
+      "122|avowed covariance": {
+        "level": 122,
+        "name": "Avowed Covariance Rk. III",
+        "expansion": "The Outer Brood",
+        "spell_id": 70074
+      },
+      "123|anticipated interstition": {
+        "level": 123,
+        "name": "Anticipated Interstition Rk. III",
+        "expansion": "The Outer Brood",
+        "spell_id": 70049
+      },
+      "124|divine rejoinder": {
+        "level": 124,
+        "name": "Divine Rejoinder Rk. III",
+        "expansion": "The Outer Brood",
+        "spell_id": 70068
+      },
+      "125|hazuri's retort": {
+        "level": 125,
+        "name": "Hazuri's Retort Rk. III",
+        "expansion": "The Outer Brood",
+        "spell_id": 70040
       }
     },
     "DRU": {
+      "128|mysterious ways vii": {
+        "level": 128,
+        "name": "Mysterious Ways VII Rk. III",
+        "expansion": "Favors of Fortune",
+        "spell_id": 74207
+      },
+      "130|arboreal absolution iii": {
+        "level": 130,
+        "name": "Arboreal Absolution III Rk. III",
+        "expansion": "Favors of Fortune",
+        "spell_id": 74200
+      },
       "121|beast's bestowing": {
         "level": 121,
         "name": "Beast's Bestowing Rk. III",
@@ -1591,12 +1693,6 @@
         "expansion": "Laurion's Song",
         "spell_id": 66835
       },
-      "122|nature's answer": {
-        "level": 122,
-        "name": "Nature's Answer Rk. III",
-        "expansion": "The Outer Brood",
-        "spell_id": 70247
-      },
       "122|overwhelming growth": {
         "level": 122,
         "name": "Overwhelming Growth Rk. III",
@@ -1638,12 +1734,6 @@
         "name": "Horde of Hotaria Rk. III",
         "expansion": "Laurion's Song",
         "spell_id": 66732
-      },
-      "123|otherworldly ways": {
-        "level": 123,
-        "name": "Otherworldly Ways Rk. III",
-        "expansion": "The Outer Brood",
-        "spell_id": 70228
       },
       "123|remote sunscorch": {
         "level": 123,
@@ -1687,12 +1777,6 @@
         "expansion": "Laurion's Song",
         "spell_id": 66781
       },
-      "124|mycelid assault": {
-        "level": 124,
-        "name": "Mycelid Assault Rk. III",
-        "expansion": "The Outer Brood",
-        "spell_id": 70219
-      },
       "124|mythic frost": {
         "level": 124,
         "name": "Mythic Frost Rk. III",
@@ -1734,12 +1818,6 @@
         "name": "Coldbite Crystals Rk. III",
         "expansion": "Laurion's Song",
         "spell_id": 66758
-      },
-      "125|ferntender's covariance": {
-        "level": 125,
-        "name": "Ferntender's Covariance Rk. III",
-        "expansion": "The Outer Brood",
-        "spell_id": 70256
       },
       "125|lunacea": {
         "level": 125,
@@ -1998,9 +2076,57 @@
         "name": "Tectonic Quake XVI Rk. III",
         "expansion": "Shattering of Ro",
         "spell_id": 71096
+      },
+      "122|nature's answer": {
+        "level": 122,
+        "name": "Nature's Answer Rk. III",
+        "expansion": "The Outer Brood",
+        "spell_id": 70247
+      },
+      "123|otherworldly ways": {
+        "level": 123,
+        "name": "Otherworldly Ways Rk. III",
+        "expansion": "The Outer Brood",
+        "spell_id": 70228
+      },
+      "124|mycelid assault": {
+        "level": 124,
+        "name": "Mycelid Assault Rk. III",
+        "expansion": "The Outer Brood",
+        "spell_id": 70219
+      },
+      "125|ferntender's covariance": {
+        "level": 125,
+        "name": "Ferntender's Covariance Rk. III",
+        "expansion": "The Outer Brood",
+        "spell_id": 70256
       }
     },
     "ENC": {
+      "127|enticer's auspice vi": {
+        "level": 127,
+        "name": "Enticer's Auspice VI Rk. III",
+        "expansion": "Favors of Fortune",
+        "spell_id": 74568
+      },
+      "128|chromatic pact": {
+        "level": 128,
+        "name": "Chromatic Pact Rk. III",
+        "expansion": "Favors of Fortune",
+        "spell_id": 74562
+      },
+      "129|enticer's demand vi": {
+        "level": 129,
+        "name": "Enticer's Demand VI Rk. III",
+        "expansion": "Favors of Fortune",
+        "spell_id": 74571
+      },
+      "130|gravity flux vi": {
+        "level": 130,
+        "name": "Gravity Flux VI Rk. III",
+        "expansion": "Favors of Fortune",
+        "spell_id": 74559
+      },
       "121|aegis of dhakka": {
         "level": 121,
         "name": "Aegis of Dhakka Rk. III",
@@ -2121,12 +2247,6 @@
         "expansion": "Laurion's Song",
         "spell_id": 67420
       },
-      "122|stupefier's auspice": {
-        "level": 122,
-        "name": "Stupefier's Auspice Rk. III",
-        "expansion": "The Outer Brood",
-        "spell_id": 70569
-      },
       "123|aegis of elmara": {
         "level": 123,
         "name": "Aegis of Elmara Rk. III",
@@ -2144,12 +2264,6 @@
         "name": "Chaotic Conundrum Rk. III",
         "expansion": "Laurion's Song",
         "spell_id": 67914
-      },
-      "123|chromatic covariance": {
-        "level": 123,
-        "name": "Chromatic Covariance Rk. III",
-        "expansion": "The Outer Brood",
-        "spell_id": 70563
       },
       "123|consoling issuance": {
         "level": 123,
@@ -2235,12 +2349,6 @@
         "expansion": "Laurion's Song",
         "spell_id": 67835
       },
-      "124|stupefier's demand": {
-        "level": 124,
-        "name": "Stupefier's Demand Rk. III",
-        "expansion": "The Outer Brood",
-        "spell_id": 70572
-      },
       "124|stupefying wave": {
         "level": 124,
         "name": "Stupefying Wave Rk. III",
@@ -2288,12 +2396,6 @@
         "name": "Mindrend Rk. III",
         "expansion": "Laurion's Song",
         "spell_id": 67939
-      },
-      "125|night's eternal terror": {
-        "level": 125,
-        "name": "Night's Eternal Terror Rk. III",
-        "expansion": "The Outer Brood",
-        "spell_id": 70557
       },
       "125|perilous confounding": {
         "level": 125,
@@ -2558,9 +2660,63 @@
         "name": "Ward of Bedazzlement XII Rk. III",
         "expansion": "Shattering of Ro",
         "spell_id": 72777
+      },
+      "122|stupefier's auspice": {
+        "level": 122,
+        "name": "Stupefier's Auspice Rk. III",
+        "expansion": "The Outer Brood",
+        "spell_id": 70569
+      },
+      "123|chromatic covariance": {
+        "level": 123,
+        "name": "Chromatic Covariance Rk. III",
+        "expansion": "The Outer Brood",
+        "spell_id": 70563
+      },
+      "124|stupefier's demand": {
+        "level": 124,
+        "name": "Stupefier's Demand Rk. III",
+        "expansion": "The Outer Brood",
+        "spell_id": 70572
+      },
+      "125|night's eternal terror": {
+        "level": 125,
+        "name": "Night's Eternal Terror Rk. III",
+        "expansion": "The Outer Brood",
+        "spell_id": 70557
       }
     },
     "MAG": {
+      "126|summon cauldron of xev": {
+        "level": 126,
+        "name": "Summon Cauldron of Xev Rk. III",
+        "expansion": "Favors of Fortune",
+        "spell_id": 74502
+      },
+      "127|auspice of shadows vii": {
+        "level": 127,
+        "name": "Auspice of Shadows VII Rk. III",
+        "expansion": "Favors of Fortune",
+        "spell_id": 74496
+      },
+      "128|fossilized kismet bolt": {
+        "level": 128,
+        "name": "Fossilized Kismet Bolt Rk. III",
+        "expansion": "Favors of Fortune",
+        "spell_id": 74499
+      },
+      "129|flame arc xi": {
+        "level": 129,
+        "name": "Flame Arc XI Rk. III",
+        "expansion": "Favors of Fortune",
+        "spell_id": 74493
+      },
+      "130|firebound pact": {
+        "level": 130,
+        "name": "Firebound Pact Rk. III",
+        "expansion": "Favors of Fortune",
+        "spell_id": 74538
+      },
       "121|bolt of molten dacite": {
         "level": 121,
         "name": "Bolt of Molten Dacite Rk. III",
@@ -2596,12 +2752,6 @@
         "name": "Valorforged Bodyguard Rk. III",
         "expansion": "Laurion's Song",
         "spell_id": 67700
-      },
-      "122|auspice of usira": {
-        "level": 122,
-        "name": "Auspice of Usira Rk. III",
-        "expansion": "The Outer Brood",
-        "spell_id": 70510
       },
       "122|beam of molten dacite": {
         "level": 122,
@@ -2681,23 +2831,11 @@
         "expansion": "Laurion's Song",
         "spell_id": 67724
       },
-      "123|voidstone bolt": {
-        "level": 123,
-        "name": "Voidstone Bolt Rk. III",
-        "expansion": "The Outer Brood",
-        "spell_id": 70513
-      },
       "124|aegis of valorforged": {
         "level": 124,
         "name": "Aegis of Valorforged Rk. III",
         "expansion": "Laurion's Song",
         "spell_id": 67330
-      },
-      "124|blazing blast": {
-        "level": 124,
-        "name": "Blazing Blast Rk. III",
-        "expansion": "The Outer Brood",
-        "spell_id": 70507
       },
       "124|chaotic magnanimity": {
         "level": 124,
@@ -2740,12 +2878,6 @@
         "name": "Chaotic Magma Rk. III",
         "expansion": "Laurion's Song",
         "spell_id": 67749
-      },
-      "125|firebound covariance": {
-        "level": 125,
-        "name": "Firebound Covariance Rk. III",
-        "expansion": "The Outer Brood",
-        "spell_id": 70531
       },
       "125|gather zeal": {
         "level": 125,
@@ -2950,9 +3082,51 @@
         "name": "Tellurian Bodyguard IX Rk. III",
         "expansion": "Shattering of Ro",
         "spell_id": 72653
+      },
+      "122|auspice of usira": {
+        "level": 122,
+        "name": "Auspice of Usira Rk. III",
+        "expansion": "The Outer Brood",
+        "spell_id": 70510
+      },
+      "123|voidstone bolt": {
+        "level": 123,
+        "name": "Voidstone Bolt Rk. III",
+        "expansion": "The Outer Brood",
+        "spell_id": 70513
+      },
+      "124|blazing blast": {
+        "level": 124,
+        "name": "Blazing Blast Rk. III",
+        "expansion": "The Outer Brood",
+        "spell_id": 70507
+      },
+      "125|firebound covariance": {
+        "level": 125,
+        "name": "Firebound Covariance Rk. III",
+        "expansion": "The Outer Brood",
+        "spell_id": 70531
       }
     },
     "MNK": {
+      "127|lifewalker's pact": {
+        "level": 127,
+        "name": "Lifewalker's Pact Rk. III",
+        "expansion": "Favors of Fortune",
+        "spell_id": 74266
+      },
+      "128|curse of eighteen desires": {
+        "level": 128,
+        "name": "Curse of Eighteen Desires Rk. III",
+        "expansion": "Favors of Fortune",
+        "spell_id": 74257
+      },
+      "129|lifewalker's precision strike": {
+        "level": 129,
+        "name": "Lifewalker's Precision Strike Rk. III",
+        "expansion": "Favors of Fortune",
+        "spell_id": 74284
+      },
       "121|convalesce": {
         "level": 121,
         "name": "Convalesce Rk. III",
@@ -2971,12 +3145,6 @@
         "expansion": "Laurion's Song",
         "spell_id": 66893
       },
-      "122|fatewalker's covariance": {
-        "level": 122,
-        "name": "Fatewalker's Covariance Rk. III",
-        "expansion": "The Outer Brood",
-        "spell_id": 70305
-      },
       "122|storied reflexes": {
         "level": 122,
         "name": "Storied Reflexes Rk. III",
@@ -2989,12 +3157,6 @@
         "expansion": "Laurion's Song",
         "spell_id": 66902
       },
-      "123|curse of seventeen facets": {
-        "level": 123,
-        "name": "Curse of Seventeen Facets Rk. III",
-        "expansion": "The Outer Brood",
-        "spell_id": 70296
-      },
       "123|echo of diversion": {
         "level": 123,
         "name": "Echo of Diversion Rk. III",
@@ -3006,12 +3168,6 @@
         "name": "Moment of Stillness Rk. III",
         "expansion": "Laurion's Song",
         "spell_id": 66896
-      },
-      "124|fatewalker's precision strike": {
-        "level": 124,
-        "name": "Fatewalker's Precision Strike Rk. III",
-        "expansion": "The Outer Brood",
-        "spell_id": 70323
       },
       "124|uncia's fang": {
         "level": 124,
@@ -3030,12 +3186,6 @@
         "name": "Flurry of Fists Rk. III",
         "expansion": "Laurion's Song",
         "spell_id": 66890
-      },
-      "125|phantom afterimage": {
-        "level": 125,
-        "name": "Phantom Afterimage Rk. III",
-        "expansion": "The Outer Brood",
-        "spell_id": 70277
       },
       "126|hiatus v": {
         "level": 126,
@@ -3102,9 +3252,51 @@
         "name": "Wheel of Fists XII Rk. III",
         "expansion": "Shattering of Ro",
         "spell_id": 71861
+      },
+      "122|fatewalker's covariance": {
+        "level": 122,
+        "name": "Fatewalker's Covariance Rk. III",
+        "expansion": "The Outer Brood",
+        "spell_id": 70305
+      },
+      "123|curse of seventeen facets": {
+        "level": 123,
+        "name": "Curse of Seventeen Facets Rk. III",
+        "expansion": "The Outer Brood",
+        "spell_id": 70296
+      },
+      "124|fatewalker's precision strike": {
+        "level": 124,
+        "name": "Fatewalker's Precision Strike Rk. III",
+        "expansion": "The Outer Brood",
+        "spell_id": 70323
+      },
+      "125|phantom afterimage": {
+        "level": 125,
+        "name": "Phantom Afterimage Rk. III",
+        "expansion": "The Outer Brood",
+        "spell_id": 70277
       }
     },
     "NEC": {
+      "127|malevolent pact": {
+        "level": 127,
+        "name": "Malevolent Pact Rk. III",
+        "expansion": "Favors of Fortune",
+        "spell_id": 74443
+      },
+      "128|remote sphere of decay x": {
+        "level": 128,
+        "name": "Remote Sphere of Decay X Rk. III",
+        "expansion": "Favors of Fortune",
+        "spell_id": 74423
+      },
+      "129|flesh to poison iv": {
+        "level": 129,
+        "name": "Flesh to Poison IV Rk. III",
+        "expansion": "Favors of Fortune",
+        "spell_id": 74429
+      },
       "121|dotal's swift venom": {
         "level": 121,
         "name": "Dotal's Swift Venom Rk. III",
@@ -3183,12 +3375,6 @@
         "expansion": "Laurion's Song",
         "spell_id": 67297
       },
-      "122|malevolent covariance": {
-        "level": 122,
-        "name": "Malevolent Covariance Rk. III",
-        "expansion": "The Outer Brood",
-        "spell_id": 70457
-      },
       "122|scent of the realm": {
         "level": 122,
         "name": "Scent of The Realm Rk. III",
@@ -3249,12 +3435,6 @@
         "expansion": "Laurion's Song",
         "spell_id": 67312
       },
-      "123|scourge of eternity": {
-        "level": 123,
-        "name": "Scourge of Eternity Rk. III",
-        "expansion": "The Outer Brood",
-        "spell_id": 70446
-      },
       "123|soullash": {
         "level": 123,
         "name": "Soullash Rk. III",
@@ -3302,12 +3482,6 @@
         "name": "Realmside Rk. III",
         "expansion": "Laurion's Song",
         "spell_id": 67324
-      },
-      "124|remote sphere of dissolution": {
-        "level": 124,
-        "name": "Remote Sphere of Dissolution Rk. III",
-        "expansion": "The Outer Brood",
-        "spell_id": 70440
       },
       "124|uncia's pallid haze": {
         "level": 124,
@@ -3602,9 +3776,45 @@
         "name": "Yirrit's Swift Lifedraw Rk. III",
         "expansion": "Shattering of Ro",
         "spell_id": 72373
+      },
+      "122|malevolent covariance": {
+        "level": 122,
+        "name": "Malevolent Covariance Rk. III",
+        "expansion": "The Outer Brood",
+        "spell_id": 70457
+      },
+      "123|scourge of eternity": {
+        "level": 123,
+        "name": "Scourge of Eternity Rk. III",
+        "expansion": "The Outer Brood",
+        "spell_id": 70446
+      },
+      "124|remote sphere of dissolution": {
+        "level": 124,
+        "name": "Remote Sphere of Dissolution Rk. III",
+        "expansion": "The Outer Brood",
+        "spell_id": 70440
       }
     },
     "PAL": {
+      "127|reverent penitence vii": {
+        "level": 127,
+        "name": "Reverent Penitence VII Rk. III",
+        "expansion": "Favors of Fortune",
+        "spell_id": 74092
+      },
+      "128|harmonious blessing vi": {
+        "level": 128,
+        "name": "Harmonious Blessing VI Rk. III",
+        "expansion": "Favors of Fortune",
+        "spell_id": 74114
+      },
+      "129|valiant deflection vii": {
+        "level": 129,
+        "name": "Valiant Deflection VII Rk. III",
+        "expansion": "Favors of Fortune",
+        "spell_id": 74086
+      },
       "121|assuring words": {
         "level": 121,
         "name": "Assuring Words Rk. III",
@@ -3641,12 +3851,6 @@
         "expansion": "Laurion's Song",
         "spell_id": 66352
       },
-      "121|reflexive resolution": {
-        "level": 121,
-        "name": "Reflexive Resolution Rk. III",
-        "expansion": "The Outer Brood",
-        "spell_id": 70089
-      },
       "121|revelation": {
         "level": 121,
         "name": "Revelation Rk. III",
@@ -3664,12 +3868,6 @@
         "name": "Avowed Light Rk. III",
         "expansion": "Laurion's Song",
         "spell_id": 66287
-      },
-      "122|avowed penitence": {
-        "level": 122,
-        "name": "Avowed Penitence Rk. III",
-        "expansion": "The Outer Brood",
-        "spell_id": 70101
       },
       "122|chastise": {
         "level": 122,
@@ -3743,12 +3941,6 @@
         "expansion": "Laurion's Song",
         "spell_id": 66358
       },
-      "123|paradoxical blessing": {
-        "level": 123,
-        "name": "Paradoxical Blessing Rk. III",
-        "expansion": "The Outer Brood",
-        "spell_id": 70123
-      },
       "123|splash of heroism": {
         "level": 123,
         "name": "Splash of Heroism Rk. III",
@@ -3791,23 +3983,11 @@
         "expansion": "Laurion's Song",
         "spell_id": 66343
       },
-      "124|valiant defiance": {
-        "level": 124,
-        "name": "Valiant Defiance Rk. III",
-        "expansion": "The Outer Brood",
-        "spell_id": 70095
-      },
       "124|wave of regret": {
         "level": 124,
         "name": "Wave of Regret Rk. III",
         "expansion": "Laurion's Song",
         "spell_id": 66299
-      },
-      "125|aureate covariance": {
-        "level": 125,
-        "name": "Aureate Covariance Rk. III",
-        "expansion": "The Outer Brood",
-        "spell_id": 70132
       },
       "125|aurora of realizing": {
         "level": 125,
@@ -4072,9 +4252,63 @@
         "name": "Protective Confession X Rk. III",
         "expansion": "Shattering of Ro",
         "spell_id": 71338
+      },
+      "121|reflexive resolution": {
+        "level": 121,
+        "name": "Reflexive Resolution Rk. III",
+        "expansion": "The Outer Brood",
+        "spell_id": 70089
+      },
+      "122|avowed penitence": {
+        "level": 122,
+        "name": "Avowed Penitence Rk. III",
+        "expansion": "The Outer Brood",
+        "spell_id": 70101
+      },
+      "123|paradoxical blessing": {
+        "level": 123,
+        "name": "Paradoxical Blessing Rk. III",
+        "expansion": "The Outer Brood",
+        "spell_id": 70123
+      },
+      "124|valiant defiance": {
+        "level": 124,
+        "name": "Valiant Defiance Rk. III",
+        "expansion": "The Outer Brood",
+        "spell_id": 70095
+      },
+      "125|aureate covariance": {
+        "level": 125,
+        "name": "Aureate Covariance Rk. III",
+        "expansion": "The Outer Brood",
+        "spell_id": 70132
       }
     },
     "RNG": {
+      "127|storm of arrows x": {
+        "level": 127,
+        "name": "Storm of Arrows X Rk. III",
+        "expansion": "Favors of Fortune",
+        "spell_id": 74123
+      },
+      "128|grovestalker's covariance": {
+        "level": 128,
+        "name": "Grovestalker's Covariance Rk. III",
+        "expansion": "Favors of Fortune",
+        "spell_id": 74136
+      },
+      "129|focused storm of blades vii": {
+        "level": 129,
+        "name": "Focused Storm of Blades VII Rk. III",
+        "expansion": "Favors of Fortune",
+        "spell_id": 74126
+      },
+      "130|grovestalker's demeanor": {
+        "level": 130,
+        "name": "Grovestalker's Demeanor Rk. III",
+        "expansion": "Favors of Fortune",
+        "spell_id": 74145
+      },
       "121|convalesce": {
         "level": 121,
         "name": "Convalesce Rk. III",
@@ -4110,18 +4344,6 @@
         "name": "Maelstrom of Blades Rk. III",
         "expansion": "Laurion's Song",
         "spell_id": 66441
-      },
-      "121|reflexive needlespikes": {
-        "level": 121,
-        "name": "Reflexive Needlespikes Rk. III",
-        "expansion": "The Outer Brood",
-        "spell_id": 70141
-      },
-      "122|arrowflight": {
-        "level": 122,
-        "name": "Arrowflight Rk. III",
-        "expansion": "The Outer Brood",
-        "spell_id": 70138
       },
       "122|enraging drop kicks": {
         "level": 122,
@@ -4164,12 +4386,6 @@
         "name": "Fernflash Boon Rk. III",
         "expansion": "Laurion's Song",
         "spell_id": 66494
-      },
-      "123|fernstalker's covariance": {
-        "level": 123,
-        "name": "Fernstalker's Covariance Rk. III",
-        "expansion": "The Outer Brood",
-        "spell_id": 70158
       },
       "123|laurion ash": {
         "level": 123,
@@ -4219,12 +4435,6 @@
         "expansion": "Laurion's Song",
         "spell_id": 66508
       },
-      "124|focused maelstrom of blades": {
-        "level": 124,
-        "name": "Focused Maelstrom of Blades Rk. III",
-        "expansion": "The Outer Brood",
-        "spell_id": 70147
-      },
       "124|frenzy of arrows": {
         "level": 124,
         "name": "Frenzy of Arrows Rk. III",
@@ -4242,12 +4452,6 @@
         "name": "Arcing Blades Rk. III",
         "expansion": "Laurion's Song",
         "spell_id": 66528
-      },
-      "125|concealed shot": {
-        "level": 125,
-        "name": "Concealed Shot Rk. III",
-        "expansion": "The Outer Brood",
-        "spell_id": 70167
       },
       "125|engulfed by the hunt": {
         "level": 125,
@@ -4416,9 +4620,69 @@
         "name": "Sparking Blades Rk. III",
         "expansion": "Shattering of Ro",
         "spell_id": 71435
+      },
+      "121|reflexive needlespikes": {
+        "level": 121,
+        "name": "Reflexive Needlespikes Rk. III",
+        "expansion": "The Outer Brood",
+        "spell_id": 70141
+      },
+      "122|arrowflight": {
+        "level": 122,
+        "name": "Arrowflight Rk. III",
+        "expansion": "The Outer Brood",
+        "spell_id": 70138
+      },
+      "123|fernstalker's covariance": {
+        "level": 123,
+        "name": "Fernstalker's Covariance Rk. III",
+        "expansion": "The Outer Brood",
+        "spell_id": 70158
+      },
+      "124|focused maelstrom of blades": {
+        "level": 124,
+        "name": "Focused Maelstrom of Blades Rk. III",
+        "expansion": "The Outer Brood",
+        "spell_id": 70147
+      },
+      "125|concealed shot": {
+        "level": 125,
+        "name": "Concealed Shot Rk. III",
+        "expansion": "The Outer Brood",
+        "spell_id": 70167
       }
     },
     "ROG": {
+      "126|twisted chance discipline ii": {
+        "level": 126,
+        "name": "Twisted Chance Discipline II Rk. III",
+        "expansion": "Favors of Fortune",
+        "spell_id": 74382
+      },
+      "127|poison spike trap v": {
+        "level": 127,
+        "name": "Poison Spike Trap V Rk. III",
+        "expansion": "Favors of Fortune",
+        "spell_id": 74345
+      },
+      "128|poisonous pact": {
+        "level": 128,
+        "name": "Poisonous Pact Rk. III",
+        "expansion": "Favors of Fortune",
+        "spell_id": 74370
+      },
+      "129|disassociative puncture vi": {
+        "level": 129,
+        "name": "Disassociative Puncture VI Rk. III",
+        "expansion": "Favors of Fortune",
+        "spell_id": 74379
+      },
+      "130|conditioned reflexes iii": {
+        "level": 130,
+        "name": "Conditioned Reflexes III Rk. III",
+        "expansion": "Favors of Fortune",
+        "spell_id": 74351
+      },
       "121|bamboozle": {
         "level": 121,
         "name": "Bamboozle Rk. III",
@@ -4455,12 +4719,6 @@
         "expansion": "Laurion's Song",
         "spell_id": 67070
       },
-      "122|queseris' dagger": {
-        "level": 122,
-        "name": "Queseris' Dagger Rk. III",
-        "expansion": "The Outer Brood",
-        "spell_id": 70385
-      },
       "122|shadowed speed discipline": {
         "level": 122,
         "name": "Shadowed Speed Discipline Rk. III",
@@ -4472,12 +4730,6 @@
         "name": "Carve Rk. III",
         "expansion": "Laurion's Song",
         "spell_id": 67061
-      },
-      "123|poisonous covariance": {
-        "level": 123,
-        "name": "Poisonous Covariance Rk. III",
-        "expansion": "The Outer Brood",
-        "spell_id": 70388
       },
       "123|tenacious dagger-throw": {
         "level": 123,
@@ -4496,12 +4748,6 @@
         "name": "Crinotoxin Discipline Rk. III",
         "expansion": "Laurion's Song",
         "spell_id": 67112
-      },
-      "124|invidious puncture": {
-        "level": 124,
-        "name": "Invidious Puncture Rk. III",
-        "expansion": "The Outer Brood",
-        "spell_id": 70397
       },
       "124|pinpoint fault": {
         "level": 124,
@@ -4634,9 +4880,45 @@
         "name": "Smokescreen XI Rk. III",
         "expansion": "Shattering of Ro",
         "spell_id": 72048
+      },
+      "122|queseris' dagger": {
+        "level": 122,
+        "name": "Queseris' Dagger Rk. III",
+        "expansion": "The Outer Brood",
+        "spell_id": 70385
+      },
+      "123|poisonous covariance": {
+        "level": 123,
+        "name": "Poisonous Covariance Rk. III",
+        "expansion": "The Outer Brood",
+        "spell_id": 70388
+      },
+      "124|invidious puncture": {
+        "level": 124,
+        "name": "Invidious Puncture Rk. III",
+        "expansion": "The Outer Brood",
+        "spell_id": 70397
       }
     },
     "SHD": {
+      "127|insolent influence vii": {
+        "level": 127,
+        "name": "Insolent Influence VII Rk. III",
+        "expansion": "Favors of Fortune",
+        "spell_id": 74163
+      },
+      "128|harmonious disruption vi": {
+        "level": 128,
+        "name": "Harmonious Disruption VI Rk. III",
+        "expansion": "Favors of Fortune",
+        "spell_id": 74182
+      },
+      "129|bloodletting pact": {
+        "level": 129,
+        "name": "Bloodletting Pact Rk. III",
+        "expansion": "Favors of Fortune",
+        "spell_id": 74194
+      },
       "121|bond of tatalros": {
         "level": 121,
         "name": "Bond of Tatalros Rk. III",
@@ -4690,12 +4972,6 @@
         "name": "Incapacitating Blade Rk. III",
         "expansion": "Laurion's Song",
         "spell_id": 66663
-      },
-      "122|incensive influence": {
-        "level": 122,
-        "name": "Incensive Influence Rk. III",
-        "expansion": "The Outer Brood",
-        "spell_id": 70182
       },
       "122|oppressor's audacity": {
         "level": 122,
@@ -4769,23 +5045,11 @@
         "expansion": "Laurion's Song",
         "spell_id": 66591
       },
-      "123|paradoxical disruption": {
-        "level": 123,
-        "name": "Paradoxical Disruption Rk. III",
-        "expansion": "The Outer Brood",
-        "spell_id": 70201
-      },
       "124|animus": {
         "level": 124,
         "name": "Animus Rk. III",
         "expansion": "Laurion's Song",
         "spell_id": 66603
-      },
-      "124|bloodletting covariance": {
-        "level": 124,
-        "name": "Bloodletting Covariance Rk. III",
-        "expansion": "The Outer Brood",
-        "spell_id": 70213
       },
       "124|call of blight": {
         "level": 124,
@@ -4852,12 +5116,6 @@
         "name": "Krizad's Skin Rk. III",
         "expansion": "Laurion's Song",
         "spell_id": 66627
-      },
-      "125|reflexive retribution": {
-        "level": 125,
-        "name": "Reflexive Retribution Rk. III",
-        "expansion": "The Outer Brood",
-        "spell_id": 70176
       },
       "125|torrent of desolation": {
         "level": 125,
@@ -5104,9 +5362,51 @@
         "name": "Touch of Bonesplinter Rk. III",
         "expansion": "Shattering of Ro",
         "spell_id": 71564
+      },
+      "122|incensive influence": {
+        "level": 122,
+        "name": "Incensive Influence Rk. III",
+        "expansion": "The Outer Brood",
+        "spell_id": 70182
+      },
+      "123|paradoxical disruption": {
+        "level": 123,
+        "name": "Paradoxical Disruption Rk. III",
+        "expansion": "The Outer Brood",
+        "spell_id": 70201
+      },
+      "124|bloodletting covariance": {
+        "level": 124,
+        "name": "Bloodletting Covariance Rk. III",
+        "expansion": "The Outer Brood",
+        "spell_id": 70213
+      },
+      "125|reflexive retribution": {
+        "level": 125,
+        "name": "Reflexive Retribution Rk. III",
+        "expansion": "The Outer Brood",
+        "spell_id": 70176
       }
     },
     "SHM": {
+      "127|responsive spirit v": {
+        "level": 127,
+        "name": "Responsive Spirit V Rk. III",
+        "expansion": "Favors of Fortune",
+        "spell_id": 74402
+      },
+      "128|spiritual surge v": {
+        "level": 128,
+        "name": "Spiritual Surge V Rk. III",
+        "expansion": "Favors of Fortune",
+        "spell_id": 74385
+      },
+      "130|chaotic venom vi": {
+        "level": 130,
+        "name": "Chaotic Venom VI Rk. III",
+        "expansion": "Favors of Fortune",
+        "spell_id": 74408
+      },
       "121|breath of the hotariton": {
         "level": 121,
         "name": "Breath of the Hotariton Rk. III",
@@ -5161,12 +5461,6 @@
         "expansion": "Laurion's Song",
         "spell_id": 67631
       },
-      "122|mindful spirit": {
-        "level": 122,
-        "name": "Mindful Spirit Rk. III",
-        "expansion": "The Outer Brood",
-        "spell_id": 70414
-      },
       "122|moroseness": {
         "level": 122,
         "name": "Moroseness Rk. III",
@@ -5184,12 +5478,6 @@
         "name": "Uncia's Malady Rk. III",
         "expansion": "Laurion's Song",
         "spell_id": 67219
-      },
-      "123|ancient covariance": {
-        "level": 123,
-        "name": "Ancient Covariance Rk. III",
-        "expansion": "The Outer Brood",
-        "spell_id": 70425
       },
       "123|halcyon gale": {
         "level": 123,
@@ -5268,12 +5556,6 @@
         "name": "Traumatic Exchange Rk. III",
         "expansion": "Laurion's Song",
         "spell_id": 67148
-      },
-      "125|chaotic bloodcurse": {
-        "level": 125,
-        "name": "Chaotic Bloodcurse Rk. III",
-        "expansion": "The Outer Brood",
-        "spell_id": 70420
       },
       "125|fandrel's curse": {
         "level": 125,
@@ -5496,9 +5778,45 @@
         "name": "Ward of Resurgence XI Rk. III",
         "expansion": "Shattering of Ro",
         "spell_id": 72170
+      },
+      "122|mindful spirit": {
+        "level": 122,
+        "name": "Mindful Spirit Rk. III",
+        "expansion": "The Outer Brood",
+        "spell_id": 70414
+      },
+      "123|ancient covariance": {
+        "level": 123,
+        "name": "Ancient Covariance Rk. III",
+        "expansion": "The Outer Brood",
+        "spell_id": 70425
+      },
+      "125|chaotic bloodcurse": {
+        "level": 125,
+        "name": "Chaotic Bloodcurse Rk. III",
+        "expansion": "The Outer Brood",
+        "spell_id": 70420
       }
     },
     "WAR": {
+      "127|enigmatic expanse": {
+        "level": 127,
+        "name": "Enigmatic Expanse Rk. III",
+        "expansion": "Favors of Fortune",
+        "spell_id": 74019
+      },
+      "128|enigmatic precision": {
+        "level": 128,
+        "name": "Enigmatic Precision Rk. III",
+        "expansion": "Favors of Fortune",
+        "spell_id": 74028
+      },
+      "130|shield topple ix": {
+        "level": 130,
+        "name": "Shield Topple IX Rk. III",
+        "expansion": "Favors of Fortune",
+        "spell_id": 74002
+      },
       "121|armor of rallosian runes": {
         "level": 121,
         "name": "Armor of Rallosian Runes Rk. III",
@@ -5522,12 +5840,6 @@
         "name": "End of the Line Rk. III",
         "expansion": "Laurion's Song",
         "spell_id": 66062
-      },
-      "122|paradoxical expanse": {
-        "level": 122,
-        "name": "Paradoxical Expanse Rk. III",
-        "expansion": "The Outer Brood",
-        "spell_id": 70019
       },
       "122|razor tongue discipline": {
         "level": 122,
@@ -5559,12 +5871,6 @@
         "expansion": "Laurion's Song",
         "spell_id": 66020
       },
-      "123|paradoxical precision": {
-        "level": 123,
-        "name": "Paradoxical Precision Rk. III",
-        "expansion": "The Outer Brood",
-        "spell_id": 70028
-      },
       "124|decisive strike": {
         "level": 124,
         "name": "Decisive Strike Rk. III",
@@ -5588,12 +5894,6 @@
         "name": "Field Bulwark Rk. III",
         "expansion": "Laurion's Song",
         "spell_id": 66032
-      },
-      "125|shield split": {
-        "level": 125,
-        "name": "Shield Split Rk. III",
-        "expansion": "The Outer Brood",
-        "spell_id": 70002
       },
       "125|vigorous defense": {
         "level": 125,
@@ -5666,9 +5966,45 @@
         "name": "Field Armorer X Rk. III",
         "expansion": "Shattering of Ro",
         "spell_id": 71026
+      },
+      "122|paradoxical expanse": {
+        "level": 122,
+        "name": "Paradoxical Expanse Rk. III",
+        "expansion": "The Outer Brood",
+        "spell_id": 70019
+      },
+      "123|paradoxical precision": {
+        "level": 123,
+        "name": "Paradoxical Precision Rk. III",
+        "expansion": "The Outer Brood",
+        "spell_id": 70028
+      },
+      "125|shield split": {
+        "level": 125,
+        "name": "Shield Split Rk. III",
+        "expansion": "The Outer Brood",
+        "spell_id": 70002
       }
     },
     "WIZ": {
+      "127|frostbound pact": {
+        "level": 127,
+        "name": "Frostbound Pact Rk. III",
+        "expansion": "Favors of Fortune",
+        "spell_id": 74469
+      },
+      "128|mana vortex ix": {
+        "level": 128,
+        "name": "Mana Vortex IX Rk. III",
+        "expansion": "Favors of Fortune",
+        "spell_id": 74449
+      },
+      "130|bucolic gambit vii": {
+        "level": 130,
+        "name": "Bucolic Gambit VII Rk. III",
+        "expansion": "Favors of Fortune",
+        "spell_id": 74453
+      },
       "121|aegis of remembrance": {
         "level": 121,
         "name": "Aegis of Remembrance Rk. III",
@@ -5692,12 +6028,6 @@
         "name": "Cremating Beam Rk. III",
         "expansion": "Laurion's Song",
         "spell_id": 67540
-      },
-      "121|glacial ice block": {
-        "level": 121,
-        "name": "Glacial Ice Block Rk. III",
-        "expansion": "The Outer Brood",
-        "spell_id": 70473
       },
       "121|katelamaka": {
         "level": 121,
@@ -5741,12 +6071,6 @@
         "expansion": "Laurion's Song",
         "spell_id": 67578
       },
-      "122|frostbound covariance": {
-        "level": 122,
-        "name": "Frostbound Covariance Rk. III",
-        "expansion": "The Outer Brood",
-        "spell_id": 70492
-      },
       "122|gyre of flame": {
         "level": 122,
         "name": "Gyre of Flame Rk. III",
@@ -5782,12 +6106,6 @@
         "name": "Chaos Flare Rk. III",
         "expansion": "Laurion's Song",
         "spell_id": 67537
-      },
-      "123|chromospheric vortex": {
-        "level": 123,
-        "name": "Chromospheric Vortex Rk. III",
-        "expansion": "The Outer Brood",
-        "spell_id": 70469
       },
       "123|claw of ingot": {
         "level": 123,
@@ -5873,12 +6191,6 @@
         "expansion": "Laurion's Song",
         "spell_id": 67489
       },
-      "124|self-ignition": {
-        "level": 124,
-        "name": "Self-Ignition Rk. III",
-        "expansion": "The Outer Brood",
-        "spell_id": 70463
-      },
       "124|volcanic burst": {
         "level": 124,
         "name": "Volcanic Burst Rk. III",
@@ -5890,12 +6202,6 @@
         "name": "Claw of Ankexfen Rk. III",
         "expansion": "Laurion's Song",
         "spell_id": 67510
-      },
-      "125|contemplative gambit": {
-        "level": 125,
-        "name": "Contemplative Gambit Rk. III",
-        "expansion": "The Outer Brood",
-        "spell_id": 70476
       },
       "125|ethereal immolation": {
         "level": 125,
@@ -6130,6 +6436,36 @@
         "name": "Telaka XIX Rk. III",
         "expansion": "Shattering of Ro",
         "spell_id": 72472
+      },
+      "121|glacial ice block": {
+        "level": 121,
+        "name": "Glacial Ice Block Rk. III",
+        "expansion": "The Outer Brood",
+        "spell_id": 70473
+      },
+      "122|frostbound covariance": {
+        "level": 122,
+        "name": "Frostbound Covariance Rk. III",
+        "expansion": "The Outer Brood",
+        "spell_id": 70492
+      },
+      "123|chromospheric vortex": {
+        "level": 123,
+        "name": "Chromospheric Vortex Rk. III",
+        "expansion": "The Outer Brood",
+        "spell_id": 70469
+      },
+      "124|self-ignition": {
+        "level": 124,
+        "name": "Self-Ignition Rk. III",
+        "expansion": "The Outer Brood",
+        "spell_id": 70463
+      },
+      "125|contemplative gambit": {
+        "level": 125,
+        "name": "Contemplative Gambit Rk. III",
+        "expansion": "The Outer Brood",
+        "spell_id": 70476
       }
     }
   }

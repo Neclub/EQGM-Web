@@ -7,11 +7,15 @@ import urllib.parse
 import urllib.request
 from urllib.parse import urlparse
 
+# Explicit allowlist kept for callers that pass allowed_hosts=; host checks also
+# accept any *.eqresource.com subdomain via _host_allowed().
 ALLOWED_HOSTS = frozenset(
     {
         "eqresource.com",
         "www.eqresource.com",
         "items.eqresource.com",
+        "spells.eqresource.com",
+        "achievements.eqresource.com",
         "sor.eqresource.com",
         "tob.eqresource.com",
         "ls.eqresource.com",
@@ -20,15 +24,29 @@ ALLOWED_HOSTS = frozenset(
         "www.tol.eqresource.com",
         "cov.eqresource.com",
         "tov.eqresource.com",
+        "fof.eqresource.com",
         "raidloot.com",
         "www.raidloot.com",
     }
 )
 
+_RAIDLOOT_HOSTS = frozenset({"raidloot.com", "www.raidloot.com"})
+
 _MAX_HTML_BYTES = 5_000_000
 MAX_ICON_BYTES = 256_000
 PNG_MAGIC = b"\x89PNG\r\n\x1a\n"
 JPEG_MAGIC = b"\xff\xd8\xff"
+
+
+def _host_allowed(host: str, allowed_hosts: frozenset[str]) -> bool:
+    """True for raidloot hosts or any eqresource.com / *.eqresource.com host."""
+    if not host:
+        return False
+    if host in allowed_hosts or host in _RAIDLOOT_HOSTS:
+        return True
+    if host == "eqresource.com" or host.endswith(".eqresource.com"):
+        return True
+    return False
 
 
 class _AllowedHostRedirectHandler(urllib.request.HTTPRedirectHandler):
@@ -48,7 +66,7 @@ def _require_allowed_url(url: str, *, allowed_hosts: frozenset[str] = ALLOWED_HO
         raise urllib.error.URLError("Refusing URL with userinfo.")
     if parsed.port not in (None, 443):
         raise urllib.error.URLError("Refusing unexpected HTTPS port.")
-    if host not in allowed_hosts:
+    if not _host_allowed(host, allowed_hosts):
         raise urllib.error.URLError(f"Refusing request to {host or parsed.netloc}.")
 
 

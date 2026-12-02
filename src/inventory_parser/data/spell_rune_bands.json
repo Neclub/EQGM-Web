@@ -30,8 +30,8 @@
       "level_start": 126,
       "level_end": 130,
       "label": "126-130",
-      "expansions": ["Shattering of Ro (SoR)"],
-      "turn_in_theme": "Mirrorshard of Relic",
+      "expansions": ["Favors of Fortune (FoF)", "Shattering of Ro (SoR)"],
+      "turn_in_theme": "Artful Strategem (FoF); Mirrorshard of Relic (SoR)",
       "count_runes": true
     }
   ]

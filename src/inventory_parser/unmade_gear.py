@@ -32,6 +32,17 @@ _OBSCURED_BOUND_CONTAINER = re.compile(
     re.IGNORECASE,
 )
 
+_FORLORN_VEILED_CONTAINER = re.compile(
+    r"^Forlorn\s+(Arms|Chest|Feet|Hands|Head|Legs|Wrist)\s+Armor\s+of\s+Veiled\s+Whispers$",
+    re.IGNORECASE,
+)
+_GILDED_WEAPON_ESSENCES = frozenset(
+    {
+        "Gilded Essence of Finesse",
+        "Gilded Essence of Power",
+    }
+)
+
 _MATERIAL_SLOT_PATTERNS: tuple[tuple[re.Pattern[str], str], ...] = (
     (re.compile(r"\bHead\b", re.I), "Head"),
     (re.compile(r"\bChest\b", re.I), "Chest"),
@@ -121,6 +132,18 @@ def parse_unmade_material(item_name: str) -> UnmadeMaterial | None:
     name = " ".join(item_name.split()).strip()
     if not name or _is_ore_name(name):
         return None
+
+    # Favors of Fortune raid containers / mats (group Sworn Devotion bags are not tracked).
+    veiled_match = _FORLORN_VEILED_CONTAINER.match(name)
+    if veiled_match is not None:
+        slot = _BOUND_CONTAINER_SLOTS[veiled_match.group(1).capitalize()]
+        return UnmadeMaterial("FoF", "T1", "FOF-R1", slot)
+
+    if name.startswith("Gilded") and _is_tradeskill_item(name):
+        slot = _parse_material_slot(name)
+        if name in _GILDED_WEAPON_ESSENCES:
+            slot = "Primary"
+        return UnmadeMaterial("FoF", "T2", "FOF-R2", slot)
 
     if name.startswith("Diminished Shattered"):
         slot = _parse_material_slot(name)

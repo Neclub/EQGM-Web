@@ -147,6 +147,22 @@ JEWELRY_TYPE_SLOTS: tuple[tuple[str, str], ...] = (
     ("waist", "Waist"),
 )
 
+# EQ Resource raidgear.php weapon/shield type dropdown → paperdoll slot.
+WEAPON_TYPE_SLOTS: tuple[tuple[str, str], ...] = (
+    ("shield", "Secondary"),
+    ("bow", "Range"),
+    ("hth", "Primary"),
+    ("1hs", "Primary"),
+    ("1hb", "Primary"),
+    ("1hp", "Primary"),
+    ("2hs", "Primary"),
+    ("2hb", "Primary"),
+    ("2hp", "Primary"),
+)
+
+# Tiers to query on raidgear.php (4 ≈ "All" on recent hosts; older need 1–3).
+RAIDGEAR_TIER_QUERIES: tuple[str, ...] = ("1", "2", "3", "4")
+
 
 def slot_base(gear_slot: str) -> str:
     """Map report keys like Ear-1 to the item Slot: base name."""

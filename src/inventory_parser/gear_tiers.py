@@ -27,6 +27,8 @@ TRADESKILL_SUFFIXES = (
 
 
 def _is_tradeskill_item(item_name: str) -> bool:
+    if item_name.startswith("Gilded") and any(suffix in item_name for suffix in TRADESKILL_SUFFIXES):
+        return True
     if item_name.startswith("Fractured") and any(suffix in item_name for suffix in TRADESKILL_SUFFIXES):
         return True
     if " of Rebellion" in item_name and any(suffix in item_name for suffix in TRADESKILL_SUFFIXES):
@@ -39,6 +41,7 @@ def _is_tradeskill_item(item_name: str) -> bool:
 
 
 VENDOR_JSON_FILES = (
+    "fof_r1_vendor_items.json",
     "sor_r1_vendor_items.json",
     "tob_r1_vendor_items.json",
     "ls_r1_vendor_items.json",
@@ -66,6 +69,21 @@ def _p(pattern: str) -> re.Pattern[str]:
 
 
 _GEAR_TIERS: tuple[GearTier, ...] = (
+    GearTier(
+        "FOF-R2",
+        "Favors of Fortune — Raid Tier 2 (Gilded Thorns)",
+        (_p(r"Gilded Thorns"),),
+    ),
+    # Exact vendor names (Band of Fortune, Shoulders of Fortune, ...) also map to FOF-R1.
+    GearTier("FOF-R1", "Favors of Fortune — Raid Tier 1 (Veiled Whispers)", (_p(r"Veiled Whispers"),)),
+    GearTier(
+        "FOF-G3",
+        "Favors of Fortune — Group Tier 3 (Mirrored Coins)",
+        (_p(r"Mirrored Coins"),),
+    ),
+    # Not bare "Unraveling": Shattering of Ro has "Unraveling Order".
+    GearTier("FOF-G2", "Favors of Fortune — Group Tier 2 (the Unraveling Mind)", (_p(r"Unraveling Mind"),)),
+    GearTier("FOF-G1", "Favors of Fortune — Group Tier 1 (Sworn Devotion)", (_p(r"Sworn Devotion"),)),
     GearTier(
         SOR_CURRENT_TIER_CODE,
         "Shattering of Ro — Raid Tier 2 (Resonant Fracture)",

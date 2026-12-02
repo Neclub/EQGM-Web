@@ -24,6 +24,12 @@
       "label": "SoR",
       "suffix": "Mirrorshard of Relic",
       "prefix": ""
+    },
+    {
+      "id": "fof",
+      "label": "FoF",
+      "suffix": "Artful Strategem",
+      "prefix": ""
     }
   ]
 }

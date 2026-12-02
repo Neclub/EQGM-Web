@@ -2,8 +2,9 @@
 
 from __future__ import annotations
 
+import urllib.error
 from collections.abc import Callable
-from dataclasses import dataclass, field
+from dataclasses import dataclass, field, replace
 
 from inventory_parser.missing_spells import persona_key
 from inventory_parser.output_paths import default_export_prefix_from_report
@@ -22,11 +23,16 @@ from inventory_parser.slot2_augs.item_sockets import resolve_type5_slots
 from inventory_parser.slot2_augs.profiles import ProfileId, profile_for_class
 from inventory_parser.slots import TEAM_GEAR_SLOTS
 from inventory_parser.team_report import TeamGearReport
+from inventory_parser.type5_augs.recommend import (
+    TYPE5_CATALOG_URL,
+    Type5CatalogAug,
+    fetch_type5_catalog,
+    lore_home_slot_for_catalog_aug,
+    recommend_type5_slots,
+)
 from inventory_parser.type5_augs.vanquisher import vanquisher_label
 
 ProgressFn = Callable[[dict], None]
-
-TYPE5_CATALOG_URL = "https://items.eqresource.com/itemsearch.php?searchid=481762"
 
 HEROIC_STAT_KEYS: tuple[str, ...] = (
     "hstr",
@@ -64,6 +70,9 @@ class Type5SlotRow:
     expansion_url: str | None = None
     expansion_title: str | None = None
     stats: dict[str, int] = field(default_factory=dict)
+    recommended_name: str | None = None
+    recommended_id: int | None = None
+    recommended_stats: dict[str, int] = field(default_factory=dict)
 
 
 @dataclass
@@ -90,6 +99,50 @@ def _slot_sort_key(gear_slot: str) -> tuple[int, str]:
         return (TEAM_GEAR_SLOTS.index(gear_slot), gear_slot)
     except ValueError:
         return (len(TEAM_GEAR_SLOTS), gear_slot)
+
+
+def _slot_key(row: Type5SlotRow) -> str:
+    """Unique key for one hole (a gear slot can have more than one Type 5 hole)."""
+    return f"{row.gear_slot}#{row.dump_slot}"
+
+
+def _apply_recommendations(
+    slot_rows: list[Type5SlotRow],
+    catalog: list[Type5CatalogAug],
+    class_abbr: str | None,
+) -> list[Type5SlotRow]:
+    """Rows with ``recommended_*`` filled (Lore best aug in one slot, rest non-Lore)."""
+    if not slot_rows or not catalog:
+        return slot_rows
+    keys = [_slot_key(r) for r in slot_rows]
+    vanquisher_keys = frozenset(
+        _slot_key(r)
+        for r in slot_rows
+        if r.expansion_url and r.expansion_title  # Vanquisher augs stay separate
+    )
+    current = {_slot_key(r): r.item_id for r in slot_rows}
+    picks = recommend_type5_slots(
+        keys,
+        catalog,
+        class_abbr,
+        lore_home_slot=lore_home_slot_for_catalog_aug(current, catalog, class_abbr),
+        skip_slots=vanquisher_keys,
+    )
+    updated: list[Type5SlotRow] = []
+    for row, key in zip(slot_rows, keys):
+        pick = picks.get(key)
+        if pick is None:
+            updated.append(row)
+            continue
+        updated.append(
+            replace(
+                row,
+                recommended_name=pick.name,
+                recommended_id=pick.item_id,
+                recommended_stats=_heroic_from_aug_stats(pick.stats),
+            )
+        )
+    return updated
 
 
 def _heroic_from_aug_stats(stats: dict[str, int] | None) -> dict[str, int]:
@@ -130,9 +183,18 @@ def build_type5_export(
     eqr_aug_html_by_id: dict[int, str] | None = None,
     fetch_eqr_augs: bool = True,
     fetch_expansions: bool = True,
+    catalog: list[Type5CatalogAug] | None = None,
+    catalog_html_by_page: dict[int, str] | None = None,
+    catalog_item_html_by_id: dict[int, str] | None = None,
+    fetch_catalog: bool | None = None,
     on_progress: ProgressFn | None = None,
 ) -> Type5Export:
-    """Collect equipped type 5 augs (and Empty holes) for the HTML/Excel report."""
+    """Collect equipped type 5 augs (and Empty holes) for the HTML/Excel report.
+
+    Each hole also gets a recommended aug from the Type 5 saved search
+    (see ``type5_augs.recommend``). Pass ``catalog`` to skip fetching it, or
+    ``fetch_catalog=False`` to turn recommendations off.
+    """
     warnings: list[str] = []
     inventories: list[InventoryData] = []
     roster: list[Type5RosterEntry] = []
@@ -214,6 +276,21 @@ def build_type5_export(
     )
     report_progress(on_progress, "Fetching expansions from EQ Resource…", e0, e1, 1, 1)
 
+    want_catalog = fetch_eqr_augs if fetch_catalog is None else bool(fetch_catalog)
+    if catalog is None and (want_catalog or catalog_html_by_page is not None):
+        report_progress(on_progress, "Fetching Type 5 list from EQ Resource…", 0.95, 0.99, 0, 1)
+        try:
+            catalog = fetch_type5_catalog(
+                html_by_page=catalog_html_by_page,
+                item_html_by_id=catalog_item_html_by_id,
+                allow_network=want_catalog and catalog_html_by_page is None,
+            )
+        except (urllib.error.URLError, TimeoutError, OSError, ValueError) as exc:
+            catalog = []
+            warnings.append(f"Type 5 recommendations unavailable ({exc}).")
+        report_progress(on_progress, "Fetching Type 5 list from EQ Resource…", 0.95, 0.99, 1, 1)
+    catalog = catalog or []
+
     characters: list[CharacterType5Report] = []
     servers: list[str] = []
     for i, data in enumerate(inventories):
@@ -247,6 +324,7 @@ def build_type5_export(
                     stats=stats,
                 )
             )
+        slot_rows = _apply_recommendations(slot_rows, catalog, class_abbr)
         characters.append(
             CharacterType5Report(
                 character=data.character,

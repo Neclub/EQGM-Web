@@ -1,0 +1,585 @@
+/* Alternate window themes. Default (id: current) is the :root block in shared.css. */
+
+[data-theme="classic"] {
+  --bg: #0a0908;
+  --panel: #16120e;
+  --panel-hover: #241c14;
+  --input: #1c1610;
+  --header: #1a140e;
+  --text: #f3e6c4;
+  --muted: #a89878;
+  --link: #e8c56a;
+  --border: rgba(184, 148, 74, 0.45);
+  --accent: #c9a24a;
+  --accent-soft: rgba(201, 162, 74, 0.18);
+  --accent-files: #e6d7a8;
+  --accent-slots: #d4b46a;
+  --accent-tiers: #c4a574;
+  --accent-output: #f0d78c;
+  --empty: #0e0c0a;
+  --recessed: #080706;
+  --panel-border: rgba(184, 148, 74, 0.5);
+  --input-border: rgba(184, 148, 74, 0.28);
+  --title: #e8c56a;
+  --bg-glow-a: rgba(120, 80, 20, 0.28);
+  --bg-glow-b: rgba(60, 40, 10, 0.2);
+  --bg-top: #1a140c;
+  --logo-glow: rgba(180, 130, 40, 0.4);
+  --logo-shadow: rgba(200, 150, 50, 0.4);
+  --header-rule: rgba(184, 148, 74, 0.28);
+  --drop-border: rgba(201, 162, 74, 0.65);
+  --drop-fill: rgba(201, 162, 74, 0.12);
+  --selected-bg: rgba(201, 162, 74, 0.16);
+  --selected-border: rgba(224, 184, 90, 0.55);
+  --selected-ring: rgba(201, 162, 74, 0.22);
+  --btn-border: rgba(184, 148, 74, 0.35);
+  --btn-top: #2a2118;
+  --btn-bottom: #16120e;
+  --btn-hover-top: #3a2c1c;
+  --btn-hover-bottom: #241c14;
+  --btn-primary-from: #a8843a;
+  --btn-primary-to: #c9a24a;
+  --btn-primary-border: rgba(240, 210, 140, 0.45);
+  --btn-primary-text: #1a140c;
+  --btn-primary-glow: rgba(201, 162, 74, 0.35);
+  --btn-primary-hover-from: #c4a04a;
+  --btn-primary-hover-to: #e0c070;
+  --placeholder: #8a7860;
+  --focus-border: rgba(224, 184, 90, 0.6);
+  --focus-ring: rgba(201, 162, 74, 0.28);
+  --focus-glow: rgba(160, 110, 30, 0.25);
+  --chip-border: rgba(184, 148, 74, 0.35);
+  --chip-hover-border: rgba(224, 184, 90, 0.5);
+  --chip-on-border: rgba(224, 184, 90, 0.7);
+  --chip-on-top: rgba(160, 110, 30, 0.45);
+  --chip-on-bottom: rgba(90, 60, 16, 0.55);
+  --chip-on-glow: rgba(201, 162, 74, 0.28);
+  --chip-on-highlight: rgba(255, 230, 170, 0.16);
+  --progress-track: rgba(120, 80, 20, 0.35);
+  --bubble-bg: #1a140e;
+  --menu-sep: rgba(184, 148, 74, 0.28);
+  --frame-shadow:
+    0 0 0 1px rgba(90, 60, 20, 0.55),
+    0 0 18px rgba(80, 50, 10, 0.28),
+    inset 0 1px 0 rgba(240, 210, 140, 0.12),
+    inset 0 -12px 24px rgba(0, 0, 0, 0.35);
+}
+
+[data-theme="velious"] {
+  --bg: #071018;
+  --panel: #10202c;
+  --panel-hover: #183044;
+  --input: #0e1c28;
+  --header: #132838;
+  --text: #e8f4fb;
+  --muted: #8aa8bc;
+  --link: #b9e4ff;
+  --border: rgba(140, 190, 220, 0.32);
+  --accent: #7ec8e8;
+  --accent-soft: rgba(126, 200, 232, 0.18);
+  --accent-files: #c5e4f5;
+  --accent-slots: #9fd4ea;
+  --accent-tiers: #7ee0d0;
+  --accent-output: #d4e8f2;
+  --empty: #0a141c;
+  --recessed: #081018;
+  --panel-border: rgba(140, 190, 220, 0.38);
+  --input-border: rgba(150, 190, 210, 0.24);
+  --title: #d6eef8;
+  --bg-glow-a: rgba(80, 160, 200, 0.28);
+  --bg-glow-b: rgba(40, 90, 140, 0.22);
+  --bg-top: #102838;
+  --logo-glow: rgba(120, 190, 230, 0.4);
+  --logo-shadow: rgba(140, 200, 240, 0.4);
+  --header-rule: rgba(140, 190, 220, 0.24);
+  --drop-border: rgba(126, 200, 232, 0.6);
+  --drop-fill: rgba(126, 200, 232, 0.12);
+  --selected-bg: rgba(126, 200, 232, 0.16);
+  --selected-border: rgba(185, 228, 255, 0.5);
+  --selected-ring: rgba(126, 200, 232, 0.2);
+  --btn-border: rgba(150, 190, 210, 0.28);
+  --btn-top: #1a3448;
+  --btn-bottom: #10202c;
+  --btn-hover-top: #224458;
+  --btn-hover-bottom: #183044;
+  --btn-primary-from: #3d8cb8;
+  --btn-primary-to: #7ec8e8;
+  --btn-primary-border: rgba(200, 230, 245, 0.45);
+  --btn-primary-text: #071018;
+  --btn-primary-glow: rgba(126, 200, 232, 0.35);
+  --btn-primary-hover-from: #5aa4cc;
+  --btn-primary-hover-to: #a8def4;
+  --placeholder: #6a8aa0;
+  --focus-border: rgba(185, 228, 255, 0.55);
+  --focus-ring: rgba(126, 200, 232, 0.28);
+  --focus-glow: rgba(60, 140, 180, 0.22);
+  --chip-border: rgba(150, 190, 210, 0.28);
+  --chip-hover-border: rgba(185, 228, 255, 0.45);
+  --chip-on-border: rgba(185, 228, 255, 0.65);
+  --chip-on-top: rgba(60, 140, 180, 0.45);
+  --chip-on-bottom: rgba(20, 70, 100, 0.55);
+  --chip-on-glow: rgba(126, 200, 232, 0.28);
+  --chip-on-highlight: rgba(220, 245, 255, 0.16);
+  --progress-track: rgba(60, 120, 160, 0.35);
+  --bubble-bg: #10202c;
+  --menu-sep: rgba(140, 190, 220, 0.28);
+  --frame-shadow:
+    0 0 0 1px rgba(40, 90, 120, 0.5),
+    0 0 18px rgba(60, 140, 180, 0.28),
+    inset 0 1px 0 rgba(200, 230, 245, 0.12),
+    inset 0 -12px 24px rgba(0, 0, 0, 0.32);
+}
+
+[data-theme="luclin"] {
+  --bg: #0c0814;
+  --panel: #1a1028;
+  --panel-hover: #2a1840;
+  --input: #140c20;
+  --header: #1c1230;
+  --text: #f2eaff;
+  --muted: #a898c0;
+  --link: #d4c4f8;
+  --border: rgba(180, 150, 220, 0.34);
+  --accent: #b794f6;
+  --accent-soft: rgba(183, 148, 246, 0.2);
+  --accent-files: #ddd0f4;
+  --accent-slots: #c4b0ee;
+  --accent-tiers: #b8a4dc;
+  --accent-output: #e4d8ff;
+  --empty: #100c18;
+  --recessed: #0a0612;
+  --panel-border: rgba(180, 150, 220, 0.4);
+  --input-border: rgba(180, 160, 210, 0.24);
+  --title: #e4d8ff;
+  --bg-glow-a: rgba(90, 40, 140, 0.32);
+  --bg-glow-b: rgba(40, 20, 80, 0.24);
+  --bg-top: #1a1028;
+  --logo-glow: rgba(150, 100, 210, 0.42);
+  --logo-shadow: rgba(180, 140, 230, 0.4);
+  --header-rule: rgba(180, 150, 220, 0.24);
+  --drop-border: rgba(183, 148, 246, 0.6);
+  --drop-fill: rgba(183, 148, 246, 0.12);
+  --selected-bg: rgba(183, 148, 246, 0.16);
+  --selected-border: rgba(212, 196, 248, 0.5);
+  --selected-ring: rgba(183, 148, 246, 0.2);
+  --btn-border: rgba(180, 160, 210, 0.28);
+  --btn-top: #2a1840;
+  --btn-bottom: #1a1028;
+  --btn-hover-top: #3a2460;
+  --btn-hover-bottom: #241434;
+  --btn-primary-from: #6d4cae;
+  --btn-primary-to: #b794f6;
+  --btn-primary-border: rgba(220, 200, 255, 0.45);
+  --btn-primary-text: #140c20;
+  --btn-primary-glow: rgba(183, 148, 246, 0.35);
+  --btn-primary-hover-from: #8668c4;
+  --btn-primary-hover-to: #d4c4f8;
+  --placeholder: #8a78a8;
+  --focus-border: rgba(212, 196, 248, 0.55);
+  --focus-ring: rgba(183, 148, 246, 0.28);
+  --focus-glow: rgba(100, 60, 160, 0.24);
+  --chip-border: rgba(180, 160, 210, 0.28);
+  --chip-hover-border: rgba(212, 196, 248, 0.45);
+  --chip-on-border: rgba(212, 196, 248, 0.65);
+  --chip-on-top: rgba(90, 50, 150, 0.48);
+  --chip-on-bottom: rgba(40, 20, 80, 0.58);
+  --chip-on-glow: rgba(183, 148, 246, 0.28);
+  --chip-on-highlight: rgba(230, 220, 255, 0.16);
+  --progress-track: rgba(80, 40, 130, 0.35);
+  --bubble-bg: #1a1028;
+  --menu-sep: rgba(180, 150, 220, 0.28);
+  --frame-shadow:
+    0 0 0 1px rgba(70, 40, 110, 0.5),
+    0 0 18px rgba(110, 60, 170, 0.3),
+    inset 0 1px 0 rgba(220, 200, 255, 0.12),
+    inset 0 -12px 24px rgba(0, 0, 0, 0.35);
+}
+
+[data-theme="planes"] {
+  --bg: #100c0a;
+  --panel: #1c1614;
+  --panel-hover: #2c221c;
+  --input: #181210;
+  --header: #221814;
+  --text: #f8ece4;
+  --muted: #b09888;
+  --link: #ffb080;
+  --border: rgba(220, 120, 60, 0.34);
+  --accent: #f0732a;
+  --accent-soft: rgba(240, 115, 42, 0.18);
+  --accent-files: #f0c8a8;
+  --accent-slots: #e8a070;
+  --accent-tiers: #e88848;
+  --accent-output: #ffc49a;
+  --empty: #140e0c;
+  --recessed: #0c0908;
+  --panel-border: rgba(220, 120, 60, 0.4);
+  --input-border: rgba(200, 140, 90, 0.24);
+  --title: #ffb080;
+  --bg-glow-a: rgba(180, 70, 20, 0.3);
+  --bg-glow-b: rgba(80, 30, 10, 0.22);
+  --bg-top: #241610;
+  --logo-glow: rgba(220, 90, 30, 0.4);
+  --logo-shadow: rgba(240, 120, 40, 0.4);
+  --header-rule: rgba(220, 120, 60, 0.26);
+  --drop-border: rgba(240, 115, 42, 0.6);
+  --drop-fill: rgba(240, 115, 42, 0.12);
+  --selected-bg: rgba(240, 115, 42, 0.16);
+  --selected-border: rgba(255, 176, 128, 0.5);
+  --selected-ring: rgba(240, 115, 42, 0.22);
+  --btn-border: rgba(200, 140, 90, 0.3);
+  --btn-top: #3a2418;
+  --btn-bottom: #1c1614;
+  --btn-hover-top: #4a2e1c;
+  --btn-hover-bottom: #2c221c;
+  --btn-primary-from: #c45418;
+  --btn-primary-to: #f0732a;
+  --btn-primary-border: rgba(255, 190, 140, 0.45);
+  --btn-primary-text: #1a0e08;
+  --btn-primary-glow: rgba(240, 115, 42, 0.35);
+  --btn-primary-hover-from: #e06820;
+  --btn-primary-hover-to: #ffb080;
+  --placeholder: #907060;
+  --focus-border: rgba(255, 176, 128, 0.55);
+  --focus-ring: rgba(240, 115, 42, 0.28);
+  --focus-glow: rgba(180, 70, 20, 0.24);
+  --chip-border: rgba(200, 140, 90, 0.3);
+  --chip-hover-border: rgba(255, 176, 128, 0.48);
+  --chip-on-border: rgba(255, 176, 128, 0.65);
+  --chip-on-top: rgba(180, 70, 20, 0.48);
+  --chip-on-bottom: rgba(80, 30, 10, 0.58);
+  --chip-on-glow: rgba(240, 115, 42, 0.28);
+  --chip-on-highlight: rgba(255, 210, 170, 0.16);
+  --progress-track: rgba(160, 60, 16, 0.35);
+  --bubble-bg: #1c1614;
+  --menu-sep: rgba(220, 120, 60, 0.28);
+  --frame-shadow:
+    0 0 0 1px rgba(120, 50, 16, 0.5),
+    0 0 18px rgba(180, 70, 20, 0.28),
+    inset 0 1px 0 rgba(255, 190, 140, 0.1),
+    inset 0 -12px 24px rgba(0, 0, 0, 0.35);
+}
+
+[data-theme="leather"] {
+  --bg: #16120e;
+  --panel: #221c16;
+  --panel-hover: #2e261e;
+  --input: #1a1612;
+  --header: #261f18;
+  --text: #e6d7c3;
+  --muted: #a09078;
+  --link: #c9aa82;
+  --border: rgba(160, 120, 70, 0.32);
+  --accent: #a67c52;
+  --accent-soft: rgba(166, 124, 82, 0.18);
+  --accent-files: #d4c4a8;
+  --accent-slots: #c4a882;
+  --accent-tiers: #b89a78;
+  --accent-output: #d4b896;
+  --empty: #12100c;
+  --recessed: #100e0c;
+  --panel-border: rgba(160, 120, 70, 0.36);
+  --input-border: rgba(160, 120, 70, 0.22);
+  --title: #d4b896;
+  --bg-glow-a: rgba(90, 60, 30, 0.18);
+  --bg-glow-b: rgba(40, 28, 16, 0.14);
+  --bg-top: #1c1814;
+  --logo-glow: rgba(140, 100, 50, 0.22);
+  --logo-shadow: rgba(140, 100, 50, 0.2);
+  --header-rule: rgba(160, 120, 70, 0.22);
+  --drop-border: rgba(166, 124, 82, 0.5);
+  --drop-fill: rgba(166, 124, 82, 0.1);
+  --selected-bg: rgba(166, 124, 82, 0.14);
+  --selected-border: rgba(196, 160, 110, 0.45);
+  --selected-ring: rgba(166, 124, 82, 0.18);
+  --btn-border: rgba(160, 120, 70, 0.3);
+  --btn-top: #32281e;
+  --btn-bottom: #221c16;
+  --btn-hover-top: #3e3226;
+  --btn-hover-bottom: #2e261e;
+  --btn-primary-from: #7a5a38;
+  --btn-primary-to: #a67c52;
+  --btn-primary-border: rgba(210, 180, 140, 0.35);
+  --btn-primary-text: #1a140e;
+  --btn-primary-glow: rgba(166, 124, 82, 0.22);
+  --btn-primary-hover-from: #8c6a44;
+  --btn-primary-hover-to: #c4a072;
+  --placeholder: #8a7a68;
+  --focus-border: rgba(196, 160, 110, 0.5);
+  --focus-ring: rgba(166, 124, 82, 0.22);
+  --focus-glow: rgba(90, 60, 30, 0.18);
+  --chip-border: rgba(160, 120, 70, 0.3);
+  --chip-hover-border: rgba(196, 160, 110, 0.42);
+  --chip-on-border: rgba(196, 160, 110, 0.55);
+  --chip-on-top: rgba(120, 80, 40, 0.42);
+  --chip-on-bottom: rgba(50, 32, 18, 0.55);
+  --chip-on-glow: rgba(166, 124, 82, 0.18);
+  --chip-on-highlight: rgba(230, 210, 170, 0.1);
+  --progress-track: rgba(90, 60, 30, 0.35);
+  --bubble-bg: #221c16;
+  --menu-sep: rgba(160, 120, 70, 0.24);
+  --frame-shadow:
+    0 0 0 1px rgba(70, 48, 24, 0.45),
+    0 0 12px rgba(60, 40, 16, 0.16),
+    inset 0 1px 0 rgba(220, 190, 140, 0.06),
+    inset 0 -12px 24px rgba(0, 0, 0, 0.35);
+}
+
+[data-theme="stone"] {
+  --bg: #121416;
+  --panel: #1c2024;
+  --panel-hover: #262c32;
+  --input: #181c20;
+  --header: #20262c;
+  --text: #e8ecef;
+  --muted: #9aa3ad;
+  --link: #c5d0da;
+  --border: rgba(160, 170, 180, 0.28);
+  --accent: #9aa3ad;
+  --accent-soft: rgba(154, 163, 173, 0.16);
+  --accent-files: #d5dee6;
+  --accent-slots: #c5ced6;
+  --accent-tiers: #b7c4ce;
+  --accent-output: #e6eaee;
+  --empty: #16191c;
+  --recessed: #101214;
+  --panel-border: rgba(160, 170, 180, 0.28);
+  --input-border: rgba(160, 170, 180, 0.2);
+  --title: #e6eaee;
+  --bg-glow-a: rgba(140, 150, 160, 0.08);
+  --bg-glow-b: rgba(80, 90, 100, 0.06);
+  --bg-top: #1a1e22;
+  --logo-glow: rgba(180, 190, 200, 0.16);
+  --logo-shadow: rgba(180, 190, 200, 0.16);
+  --header-rule: rgba(160, 170, 180, 0.16);
+  --drop-border: rgba(180, 190, 200, 0.4);
+  --drop-fill: rgba(180, 190, 200, 0.06);
+  --selected-bg: rgba(180, 190, 200, 0.1);
+  --selected-border: rgba(200, 210, 220, 0.35);
+  --selected-ring: rgba(180, 190, 200, 0.12);
+  --btn-border: rgba(160, 170, 180, 0.24);
+  --btn-top: #2a3036;
+  --btn-bottom: #1c2024;
+  --btn-hover-top: #343c44;
+  --btn-hover-bottom: #262c32;
+  --btn-primary-from: #5c6770;
+  --btn-primary-to: #8b969e;
+  --btn-primary-border: rgba(220, 226, 230, 0.35);
+  --btn-primary-text: #f4f7fa;
+  --btn-primary-glow: rgba(160, 170, 180, 0.12);
+  --btn-primary-hover-from: #6e7a84;
+  --btn-primary-hover-to: #a8b2ba;
+  --placeholder: #7a868f;
+  --focus-border: rgba(200, 210, 220, 0.45);
+  --focus-ring: rgba(180, 190, 200, 0.2);
+  --focus-glow: rgba(140, 150, 160, 0.1);
+  --chip-border: rgba(160, 170, 180, 0.24);
+  --chip-hover-border: rgba(200, 210, 220, 0.4);
+  --chip-on-border: rgba(200, 210, 220, 0.5);
+  --chip-on-top: rgba(90, 100, 110, 0.45);
+  --chip-on-bottom: rgba(40, 48, 56, 0.55);
+  --chip-on-glow: rgba(160, 170, 180, 0.12);
+  --chip-on-highlight: rgba(255, 255, 255, 0.08);
+  --progress-track: rgba(120, 130, 140, 0.28);
+  --bubble-bg: #1c2024;
+  --menu-sep: rgba(160, 170, 180, 0.2);
+  --frame-shadow:
+    0 0 0 1px rgba(80, 90, 100, 0.35),
+    inset 0 1px 0 rgba(255, 255, 255, 0.04),
+    inset 0 -8px 16px rgba(0, 0, 0, 0.25);
+}
+
+[data-theme="emerald"] {
+  --bg: #07110c;
+  --panel: #102018;
+  --panel-hover: #183428;
+  --input: #0c1a14;
+  --header: #12281c;
+  --text: #e7f6ec;
+  --muted: #8aab96;
+  --link: #8ee0b0;
+  --border: rgba(80, 180, 120, 0.32);
+  --accent: #3dba7a;
+  --accent-soft: rgba(61, 186, 122, 0.18);
+  --accent-files: #c8ecd4;
+  --accent-slots: #8ee0b0;
+  --accent-tiers: #7ec8a0;
+  --accent-output: #d4c07a;
+  --empty: #0a1610;
+  --recessed: #06110c;
+  --panel-border: rgba(80, 180, 120, 0.36);
+  --input-border: rgba(120, 180, 140, 0.22);
+  --title: #d4c07a;
+  --bg-glow-a: rgba(30, 120, 70, 0.28);
+  --bg-glow-b: rgba(20, 60, 30, 0.2);
+  --bg-top: #10281c;
+  --logo-glow: rgba(60, 180, 100, 0.36);
+  --logo-shadow: rgba(80, 200, 120, 0.35);
+  --header-rule: rgba(80, 180, 120, 0.24);
+  --drop-border: rgba(61, 186, 122, 0.6);
+  --drop-fill: rgba(61, 186, 122, 0.12);
+  --selected-bg: rgba(61, 186, 122, 0.16);
+  --selected-border: rgba(142, 224, 176, 0.5);
+  --selected-ring: rgba(61, 186, 122, 0.2);
+  --btn-border: rgba(120, 180, 140, 0.28);
+  --btn-top: #1a3a28;
+  --btn-bottom: #102018;
+  --btn-hover-top: #245038;
+  --btn-hover-bottom: #183428;
+  --btn-primary-from: #1f8a4c;
+  --btn-primary-to: #3dba7a;
+  --btn-primary-border: rgba(180, 240, 200, 0.4);
+  --btn-primary-text: #04140c;
+  --btn-primary-glow: rgba(61, 186, 122, 0.32);
+  --btn-primary-hover-from: #27a85c;
+  --btn-primary-hover-to: #8ee0b0;
+  --placeholder: #6a9078;
+  --focus-border: rgba(142, 224, 176, 0.55);
+  --focus-ring: rgba(61, 186, 122, 0.28);
+  --focus-glow: rgba(30, 120, 70, 0.22);
+  --chip-border: rgba(120, 180, 140, 0.28);
+  --chip-hover-border: rgba(142, 224, 176, 0.45);
+  --chip-on-border: rgba(142, 224, 176, 0.6);
+  --chip-on-top: rgba(30, 120, 70, 0.45);
+  --chip-on-bottom: rgba(10, 50, 28, 0.55);
+  --chip-on-glow: rgba(61, 186, 122, 0.26);
+  --chip-on-highlight: rgba(200, 255, 220, 0.14);
+  --progress-track: rgba(30, 100, 60, 0.35);
+  --bubble-bg: #102018;
+  --menu-sep: rgba(80, 180, 120, 0.26);
+  --frame-shadow:
+    0 0 0 1px rgba(20, 80, 40, 0.5),
+    0 0 18px rgba(30, 120, 70, 0.26),
+    inset 0 1px 0 rgba(180, 240, 200, 0.1),
+    inset 0 -12px 24px rgba(0, 0, 0, 0.32);
+}
+
+[data-theme="crimson"] {
+  --bg: #10080a;
+  --panel: #1c1014;
+  --panel-hover: #301820;
+  --input: #160c10;
+  --header: #241016;
+  --text: #f8e8ea;
+  --muted: #b09098;
+  --link: #ffb4bc;
+  --border: rgba(220, 80, 96, 0.34);
+  --accent: #e04555;
+  --accent-soft: rgba(224, 69, 85, 0.18);
+  --accent-files: #f0c8cc;
+  --accent-slots: #e89098;
+  --accent-tiers: #e07080;
+  --accent-output: #f0c0c4;
+  --empty: #140a0c;
+  --recessed: #0c0608;
+  --panel-border: rgba(220, 80, 96, 0.4);
+  --input-border: rgba(200, 120, 130, 0.24);
+  --title: #f0c0c4;
+  --bg-glow-a: rgba(160, 30, 46, 0.3);
+  --bg-glow-b: rgba(70, 10, 20, 0.22);
+  --bg-top: #241016;
+  --logo-glow: rgba(200, 40, 60, 0.4);
+  --logo-shadow: rgba(224, 69, 85, 0.4);
+  --header-rule: rgba(220, 80, 96, 0.26);
+  --drop-border: rgba(224, 69, 85, 0.6);
+  --drop-fill: rgba(224, 69, 85, 0.12);
+  --selected-bg: rgba(224, 69, 85, 0.16);
+  --selected-border: rgba(255, 180, 188, 0.5);
+  --selected-ring: rgba(224, 69, 85, 0.22);
+  --btn-border: rgba(200, 120, 130, 0.3);
+  --btn-top: #3a1820;
+  --btn-bottom: #1c1014;
+  --btn-hover-top: #4a2028;
+  --btn-hover-bottom: #301820;
+  --btn-primary-from: #a82838;
+  --btn-primary-to: #e04555;
+  --btn-primary-border: rgba(255, 180, 188, 0.4);
+  --btn-primary-text: #1a080a;
+  --btn-primary-glow: rgba(224, 69, 85, 0.35);
+  --btn-primary-hover-from: #c43444;
+  --btn-primary-hover-to: #ff8a96;
+  --placeholder: #906870;
+  --focus-border: rgba(255, 180, 188, 0.55);
+  --focus-ring: rgba(224, 69, 85, 0.28);
+  --focus-glow: rgba(160, 30, 46, 0.24);
+  --chip-border: rgba(200, 120, 130, 0.3);
+  --chip-hover-border: rgba(255, 180, 188, 0.48);
+  --chip-on-border: rgba(255, 180, 188, 0.62);
+  --chip-on-top: rgba(160, 30, 46, 0.48);
+  --chip-on-bottom: rgba(70, 10, 20, 0.58);
+  --chip-on-glow: rgba(224, 69, 85, 0.28);
+  --chip-on-highlight: rgba(255, 200, 206, 0.14);
+  --progress-track: rgba(140, 24, 40, 0.35);
+  --bubble-bg: #1c1014;
+  --menu-sep: rgba(220, 80, 96, 0.28);
+  --frame-shadow:
+    0 0 0 1px rgba(120, 24, 36, 0.5),
+    0 0 18px rgba(160, 30, 46, 0.28),
+    inset 0 1px 0 rgba(255, 180, 188, 0.1),
+    inset 0 -12px 24px rgba(0, 0, 0, 0.35);
+}
+
+[data-theme="brass"] {
+  --bg: #0c1218;
+  --panel: #15202c;
+  --panel-hover: #1e2c3c;
+  --input: #101820;
+  --header: #182432;
+  --text: #eef3f8;
+  --muted: #93a4b8;
+  --link: #f0d7a0;
+  --border: rgba(212, 166, 86, 0.32);
+  --accent: #d4a656;
+  --accent-soft: rgba(212, 166, 86, 0.16);
+  --accent-files: #d5e4f2;
+  --accent-slots: #e0c48a;
+  --accent-tiers: #c5d4e4;
+  --accent-output: #f0d7a0;
+  --empty: #101820;
+  --recessed: #0a1016;
+  --panel-border: rgba(212, 166, 86, 0.36);
+  --input-border: rgba(160, 180, 200, 0.22);
+  --title: #e8c98a;
+  --bg-glow-a: rgba(40, 70, 110, 0.28);
+  --bg-glow-b: rgba(160, 110, 40, 0.16);
+  --bg-top: #152433;
+  --logo-glow: rgba(212, 166, 86, 0.32);
+  --logo-shadow: rgba(212, 166, 86, 0.35);
+  --header-rule: rgba(212, 166, 86, 0.22);
+  --drop-border: rgba(212, 166, 86, 0.55);
+  --drop-fill: rgba(212, 166, 86, 0.1);
+  --selected-bg: rgba(212, 166, 86, 0.14);
+  --selected-border: rgba(240, 215, 160, 0.48);
+  --selected-ring: rgba(212, 166, 86, 0.18);
+  --btn-border: rgba(160, 180, 200, 0.24);
+  --btn-top: #1e3044;
+  --btn-bottom: #15202c;
+  --btn-hover-top: #284058;
+  --btn-hover-bottom: #1e2c3c;
+  --btn-primary-from: #a8843a;
+  --btn-primary-to: #d4a656;
+  --btn-primary-border: rgba(240, 215, 160, 0.45);
+  --btn-primary-text: #1a140c;
+  --btn-primary-glow: rgba(212, 166, 86, 0.32);
+  --btn-primary-hover-from: #c4a04a;
+  --btn-primary-hover-to: #f0d7a0;
+  --placeholder: #7a8c9e;
+  --focus-border: rgba(240, 215, 160, 0.5);
+  --focus-ring: rgba(212, 166, 86, 0.24);
+  --focus-glow: rgba(160, 110, 40, 0.2);
+  --chip-border: rgba(160, 180, 200, 0.24);
+  --chip-hover-border: rgba(240, 215, 160, 0.4);
+  --chip-on-border: rgba(240, 215, 160, 0.6);
+  --chip-on-top: rgba(140, 100, 30, 0.42);
+  --chip-on-bottom: rgba(30, 50, 80, 0.55);
+  --chip-on-glow: rgba(212, 166, 86, 0.24);
+  --chip-on-highlight: rgba(255, 230, 180, 0.14);
+  --progress-track: rgba(40, 70, 110, 0.4);
+  --bubble-bg: #15202c;
+  --menu-sep: rgba(212, 166, 86, 0.24);
+  --frame-shadow:
+    0 0 0 1px rgba(30, 50, 80, 0.5),
+    0 0 18px rgba(212, 166, 86, 0.18),
+    inset 0 1px 0 rgba(240, 215, 160, 0.1),
+    inset 0 -12px 24px rgba(0, 0, 0, 0.32);
+}

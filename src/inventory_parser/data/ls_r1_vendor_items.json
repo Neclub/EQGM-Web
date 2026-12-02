@@ -162,6 +162,11 @@
       "item_id": 171752
     },
     {
+      "name": "Laurion Inn Hope Chest",
+      "tier_code": "LS-R1",
+      "item_id": 171975
+    },
+    {
       "name": "Limb of the Wardbreaker",
       "tier_code": "LS-R1",
       "item_id": 171766
@@ -295,6 +300,106 @@
       "name": "Unrelenting Bijou of Hope",
       "tier_code": "LS-R1",
       "item_id": 171715
+    },
+    {
+      "name": "Valiant Amice Fastener",
+      "tier_code": "LS-R1",
+      "item_id": 151969
+    },
+    {
+      "name": "Valiant Arm Armor Lining",
+      "tier_code": "LS-R1",
+      "item_id": 151954
+    },
+    {
+      "name": "Valiant Belt Buckle",
+      "tier_code": "LS-R1",
+      "item_id": 151973
+    },
+    {
+      "name": "Valiant Charm Polishing Cloth",
+      "tier_code": "LS-R1",
+      "item_id": 151974
+    },
+    {
+      "name": "Valiant Chest Armor Lining",
+      "tier_code": "LS-R1",
+      "item_id": 151956
+    },
+    {
+      "name": "Valiant Cloak Fastener",
+      "tier_code": "LS-R1",
+      "item_id": 151970
+    },
+    {
+      "name": "Valiant Earring Clasp",
+      "tier_code": "LS-R1",
+      "item_id": 151966
+    },
+    {
+      "name": "Valiant Essence of Finesse",
+      "tier_code": "LS-R1",
+      "item_id": 151980
+    },
+    {
+      "name": "Valiant Essence of Power",
+      "tier_code": "LS-R1",
+      "item_id": 151981
+    },
+    {
+      "name": "Valiant Feet Armor Lining",
+      "tier_code": "LS-R1",
+      "item_id": 151952
+    },
+    {
+      "name": "Valiant Hand Armor Lining",
+      "tier_code": "LS-R1",
+      "item_id": 151951
+    },
+    {
+      "name": "Valiant Head Armor Lining",
+      "tier_code": "LS-R1",
+      "item_id": 151953
+    },
+    {
+      "name": "Valiant Idol Polishing Cloth",
+      "tier_code": "LS-R1",
+      "item_id": 151971
+    },
+    {
+      "name": "Valiant Leg Armor Lining",
+      "tier_code": "LS-R1",
+      "item_id": 151955
+    },
+    {
+      "name": "Valiant Mask Fastener",
+      "tier_code": "LS-R1",
+      "item_id": 151967
+    },
+    {
+      "name": "Valiant Necklace Clasp",
+      "tier_code": "LS-R1",
+      "item_id": 151968
+    },
+    {
+      "name": "Valiant Ring Polishing Cloth",
+      "tier_code": "LS-R1",
+      "item_id": 151972
+    },
+    {
+      "name": "Valiant Shield Enarmes",
+      "tier_code": "LS-R1",
+      "item_id": 151979
+    },
+    {
+      "name": "Valiant String Serving",
+      "tier_code": "LS-R1",
+      "item_id": 151982
+    },
+    {
+      "name": "Valiant Wrist Armor Lining",
+      "tier_code": "LS-R1",
+      "item_id": 151950
     },
     {
       "name": "Volto of Burning Fronds",

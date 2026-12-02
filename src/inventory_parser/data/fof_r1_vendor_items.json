@@ -1,0 +1,280 @@
+{
+  "tier_code": "FOF-R1",
+  "items": [
+    {
+      "name": "A Twist of Fate",
+      "tier_code": "FOF-R1",
+      "item_id": 178722
+    },
+    {
+      "name": "Agape, Greataxe of Clemency",
+      "tier_code": "FOF-R1",
+      "item_id": 178759
+    },
+    {
+      "name": "Ardent Crush of Eros",
+      "tier_code": "FOF-R1",
+      "item_id": 178746
+    },
+    {
+      "name": "Band of Fortune",
+      "tier_code": "FOF-R1",
+      "item_id": 178733
+    },
+    {
+      "name": "Barrier of Reconciliation",
+      "tier_code": "FOF-R1",
+      "item_id": 178742
+    },
+    {
+      "name": "Baton of Mending Fractures",
+      "tier_code": "FOF-R1",
+      "item_id": 178753
+    },
+    {
+      "name": "Chrol's Bo Staff of Retribution",
+      "tier_code": "FOF-R1",
+      "item_id": 178763
+    },
+    {
+      "name": "Cloak of Divine Burden",
+      "tier_code": "FOF-R1",
+      "item_id": 178726
+    },
+    {
+      "name": "Cloak of Scorn's Echo",
+      "tier_code": "FOF-R1",
+      "item_id": 178727
+    },
+    {
+      "name": "Coin of the Miser",
+      "tier_code": "FOF-R1",
+      "item_id": 178739
+    },
+    {
+      "name": "Crippling Grasp of Obsession",
+      "tier_code": "FOF-R1",
+      "item_id": 178735
+    },
+    {
+      "name": "Cudgel of the Unrequited",
+      "tier_code": "FOF-R1",
+      "item_id": 178747
+    },
+    {
+      "name": "Dagger of the False Heartbeat",
+      "tier_code": "FOF-R1",
+      "item_id": 178757
+    },
+    {
+      "name": "Drape of Looming Shadow",
+      "tier_code": "FOF-R1",
+      "item_id": 178728
+    },
+    {
+      "name": "Fate's Temptation",
+      "tier_code": "FOF-R1",
+      "item_id": 178743
+    },
+    {
+      "name": "Fate-Bent Pike Spear",
+      "tier_code": "FOF-R1",
+      "item_id": 178761
+    },
+    {
+      "name": "Favor of the Bold",
+      "tier_code": "FOF-R1",
+      "item_id": 178764
+    },
+    {
+      "name": "Fractured Blossom Warbow",
+      "tier_code": "FOF-R1",
+      "item_id": 178767
+    },
+    {
+      "name": "Gaudy Necklace of Avarice",
+      "tier_code": "FOF-R1",
+      "item_id": 178721
+    },
+    {
+      "name": "Gilded Claymore of the Covetous",
+      "tier_code": "FOF-R1",
+      "item_id": 178762
+    },
+    {
+      "name": "Heart's Gambit",
+      "tier_code": "FOF-R1",
+      "item_id": 178758
+    },
+    {
+      "name": "Heartbreaker, Fury of Scorn",
+      "tier_code": "FOF-R1",
+      "item_id": 178760
+    },
+    {
+      "name": "Heavenly Humming Heartstring",
+      "tier_code": "FOF-R1",
+      "item_id": 178766
+    },
+    {
+      "name": "Lover's Rift Folio",
+      "tier_code": "FOF-R1",
+      "item_id": 178731
+    },
+    {
+      "name": "Lucky Porkchop",
+      "tier_code": "FOF-R1",
+      "item_id": 178729
+    },
+    {
+      "name": "Mace of the Bleeding Heart",
+      "tier_code": "FOF-R1",
+      "item_id": 178756
+    },
+    {
+      "name": "Malevolent Spaulders",
+      "tier_code": "FOF-R1",
+      "item_id": 178725
+    },
+    {
+      "name": "Mask of Ironclad Odds",
+      "tier_code": "FOF-R1",
+      "item_id": 178717
+    },
+    {
+      "name": "Mercy of the Warlord",
+      "tier_code": "FOF-R1",
+      "item_id": 178750
+    },
+    {
+      "name": "Mirror of Indulgent Reflection",
+      "tier_code": "FOF-R1",
+      "item_id": 178738
+    },
+    {
+      "name": "Molten Cup of the Blacksmith",
+      "tier_code": "FOF-R1",
+      "item_id": 178730
+    },
+    {
+      "name": "Mother Abbess's Locket",
+      "tier_code": "FOF-R1",
+      "item_id": 178740
+    },
+    {
+      "name": "Patterned Cloth Shawl",
+      "tier_code": "FOF-R1",
+      "item_id": 178723
+    },
+    {
+      "name": "Persuasive Cestus of the Tithe",
+      "tier_code": "FOF-R1",
+      "item_id": 178752
+    },
+    {
+      "name": "Poker of Petals",
+      "tier_code": "FOF-R1",
+      "item_id": 178748
+    },
+    {
+      "name": "Quiet Verdict",
+      "tier_code": "FOF-R1",
+      "item_id": 178754
+    },
+    {
+      "name": "Ring of Divine Burden",
+      "tier_code": "FOF-R1",
+      "item_id": 178732
+    },
+    {
+      "name": "Sacred Affection",
+      "tier_code": "FOF-R1",
+      "item_id": 178755
+    },
+    {
+      "name": "Scornful Broadsword of Marr",
+      "tier_code": "FOF-R1",
+      "item_id": 178751
+    },
+    {
+      "name": "Self-Sealing Steel Belt",
+      "tier_code": "FOF-R1",
+      "item_id": 178736
+    },
+    {
+      "name": "Shadowed Cleaver of Torvonnilous",
+      "tier_code": "FOF-R1",
+      "item_id": 178745
+    },
+    {
+      "name": "Shield of Solfege",
+      "tier_code": "FOF-R1",
+      "item_id": 178741
+    },
+    {
+      "name": "Shoulders of Fortune",
+      "tier_code": "FOF-R1",
+      "item_id": 178724
+    },
+    {
+      "name": "Signet of Unseen Betrayal",
+      "tier_code": "FOF-R1",
+      "item_id": 178734
+    },
+    {
+      "name": "Silent Shadow Cowl",
+      "tier_code": "FOF-R1",
+      "item_id": 178719
+    },
+    {
+      "name": "Snakebitten",
+      "tier_code": "FOF-R1",
+      "item_id": 178716
+    },
+    {
+      "name": "Sorshkah's Watchful Eye",
+      "tier_code": "FOF-R1",
+      "item_id": 178715
+    },
+    {
+      "name": "Spear of the Rightful Heir",
+      "tier_code": "FOF-R1",
+      "item_id": 178749
+    },
+    {
+      "name": "Summoner's Golden Bangle",
+      "tier_code": "FOF-R1",
+      "item_id": 178713
+    },
+    {
+      "name": "Taurlton's Filigreed Pendant",
+      "tier_code": "FOF-R1",
+      "item_id": 178720
+    },
+    {
+      "name": "Twice-Forged Earring of the Sly",
+      "tier_code": "FOF-R1",
+      "item_id": 178714
+    },
+    {
+      "name": "Vazaelle's Staff of Datura",
+      "tier_code": "FOF-R1",
+      "item_id": 178765
+    },
+    {
+      "name": "Veil of the Brittle Truce",
+      "tier_code": "FOF-R1",
+      "item_id": 178718
+    },
+    {
+      "name": "Vekziz's Voracious Belt",
+      "tier_code": "FOF-R1",
+      "item_id": 178737
+    },
+    {
+      "name": "Xenia, Scorn's Fire",
+      "tier_code": "FOF-R1",
+      "item_id": 178744
+    }
+  ]
+}

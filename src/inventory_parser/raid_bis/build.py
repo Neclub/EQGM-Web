@@ -28,6 +28,7 @@ class RaidBisExport:
     warnings: list[str] = field(default_factory=list)
     export_prefix: str = "Team"
     icon_data_uris: dict[str, str] = field(default_factory=dict)
+    expansion: str = ""
 
 
 def build_raid_bis_export(
@@ -39,14 +40,24 @@ def build_raid_bis_export(
     item_html_by_id: dict[int, str] | None = None,
     hydrate: bool = True,
     embed_icons: bool = True,
+    expansion: str | None = None,
 ) -> RaidBisExport:
     """Fetch the raid catalog and compare each character's equipped gear."""
+    from inventory_parser.target_expansion import (
+        default_target_expansion,
+        normalize_target_expansion,
+        raid_bis_abbrev,
+    )
+
+    expansion_name = normalize_target_expansion(expansion or default_target_expansion())
+    abbrev = raid_bis_abbrev(expansion_name)
     warnings: list[str] = []
-    last_catalog_msg = ["Fetching from EQ Resource…"]
+    last_catalog_msg = [f"Raid BiS ({abbrev}): Fetching from EQ Resource…"]
 
     def _catalog_status(message: str, done: int = 0, total: int = 1) -> None:
-        last_catalog_msg[0] = message
-        report_progress(on_progress, message, 0.0, 0.35, done, max(total, 1))
+        labeled = message if message.startswith("Raid BiS") else f"Raid BiS ({abbrev}): {message}"
+        last_catalog_msg[0] = labeled
+        report_progress(on_progress, labeled, 0.0, 0.35, done, max(total, 1))
 
     catalog = fetch_catalog(
         allow_network=allow_network,
@@ -54,6 +65,7 @@ def build_raid_bis_export(
         item_html_by_id=item_html_by_id,
         hydrate=hydrate,
         on_status=_catalog_status if on_progress else None,
+        expansion=expansion_name,
     )
     report_progress(on_progress, last_catalog_msg[0], 0.0, 0.35, 1, 1)
     if catalog.warning:
@@ -79,7 +91,7 @@ def build_raid_bis_export(
         )
         report_progress(
             on_progress,
-            f"Comparing equipped gear to Raid BiS… ({i}/{len(team.characters)})",
+            f"Raid BiS ({abbrev}): Comparing equipped gear… ({i}/{len(team.characters)})",
             0.42,
             0.82,
             i,
@@ -120,4 +132,5 @@ def build_raid_bis_export(
         warnings=warnings,
         export_prefix=prefix,
         icon_data_uris=icon_data_uris,
+        expansion=expansion_name,
     )

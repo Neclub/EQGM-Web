@@ -38,6 +38,11 @@ class MissingRuneExpansionGroup:
 
 MISSING_RUNE_EXPANSION_GROUPS: tuple[MissingRuneExpansionGroup, ...] = (
     MissingRuneExpansionGroup(
+        "fof",
+        "Favors of Fortune (2026)",
+        "{Tier} Artful Strategem",
+    ),
+    MissingRuneExpansionGroup(
         "sor",
         "Shattering of Ro (2025)",
         "{Tier} Mirrorshard of Relic",

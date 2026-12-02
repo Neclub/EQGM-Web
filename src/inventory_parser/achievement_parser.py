@@ -7,6 +7,7 @@ from dataclasses import dataclass, field, replace
 from pathlib import Path
 
 EXPANSIONS_NEWEST_FIRST: tuple[tuple[str, int], ...] = (
+    ("Favors of Fortune", 2026),
     ("Shattering of Ro", 2025),
     ("The Outer Brood", 2024),
     ("Laurion's Song", 2023),
@@ -84,6 +85,7 @@ _EXPANSION_ABBREVS: dict[str, str] = {
     "ls": "Laurion's Song",
     "tob": "The Outer Brood",
     "sor": "Shattering of Ro",
+    "fof": "Favors of Fortune",
 }
 
 _YEAR_SUFFIX_RE = re.compile(r"\s+\(\d{4}\)\s*$")

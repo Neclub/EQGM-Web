@@ -1,4 +1,4 @@
-"""Fetch and parse current-expansion raid armor/jewelry from EQ Resource."""
+"""Fetch and parse Gear-up-to expansion raid armor/jewelry from EQ Resource."""
 
 from __future__ import annotations
 
@@ -17,6 +17,8 @@ from inventory_parser.raid_bis.models import (
     ALL_CLASS_ABBRS,
     ARMOR_SLOT_HEADERS,
     JEWELRY_TYPE_SLOTS,
+    RAIDGEAR_TIER_QUERIES,
+    WEAPON_TYPE_SLOTS,
     RaidBisCatalog,
     RaidGearCandidate,
     RaidVendorCatalog,
@@ -45,11 +47,12 @@ ITEM_CACHE_FILENAME = "raid_bis_item_cache.json"
 ITEM_CACHE_VERSION = 8
 _CLASS_ALL_TOKEN = "ALL"
 _CATALOG_FETCH_WORKERS = 6
+# Defaults keep older call sites / tests on Shattering of Ro.
 # Prefer www path — sor.eqresource.com often fails local DNS while this works.
 RAIDARMOR_URL = "https://www.eqresource.com/sor/raidarmor.php"
 RAIDGEAR_URL = "https://www.eqresource.com/sor/raidgear.php"
 RAIDVENDOR_URL = "https://www.eqresource.com/sor/raidvendorgood.php"
-RAIDLOOT_SEARCH_URL = "https://www.raidloot.com/items"
+_DEFAULT_EXPANSION = "Shattering of Ro"
 
 StatusFn = Callable[[str, int, int], None]
 
@@ -102,8 +105,39 @@ _HEADER_TO_STAT = {
 }
 
 
-def cache_path() -> Path:
-    return appdata_dir() / CACHE_FILENAME
+def cache_path(expansion: str | None = None) -> Path:
+    from inventory_parser.target_expansion import normalize_target_expansion, raid_bis_config
+
+    cfg = raid_bis_config(normalize_target_expansion(expansion or _DEFAULT_EXPANSION))
+    slug = (cfg or {}).get("slug") or "sor"
+    if slug == "sor":
+        return appdata_dir() / CACHE_FILENAME
+    return appdata_dir() / f"raid_bis_catalog_{slug}.json"
+
+
+def raid_urls_for_expansion(expansion: str | None = None) -> dict[str, str]:
+    from inventory_parser.target_expansion import normalize_target_expansion, raid_bis_config
+
+    cfg = raid_bis_config(normalize_target_expansion(expansion or _DEFAULT_EXPANSION))
+    if cfg is None:
+        cfg = raid_bis_config(_DEFAULT_EXPANSION) or {}
+    # Prefer explicit empty raidvendor over SoR fallback when the expansion
+    # has no vendor page (e.g. House of Thule).
+    if "raidvendor" in cfg:
+        vendor = cfg.get("raidvendor") or ""
+    else:
+        vendor = RAIDVENDOR_URL if cfg.get("slug", "sor") == "sor" else ""
+    return {
+        "raidarmor": cfg.get("raidarmor", RAIDARMOR_URL),
+        "raidgear": cfg.get("raidgear", RAIDGEAR_URL),
+        "raidvendor": vendor,
+        "raidloot_source": cfg.get("raidloot_source", _DEFAULT_EXPANSION),
+        "host": cfg.get("host", "sor.eqresource.com"),
+        "currency_fallback": cfg.get("currency_fallback", ""),
+        "slug": cfg.get("slug", "sor"),
+        "spell_expac": cfg.get("spell_expac", cfg.get("slug", "sor")),
+        "evolver": cfg.get("evolver", ""),
+    }
 
 
 def item_cache_path() -> Path:
@@ -170,7 +204,8 @@ def parse_raidarmor_html(html: str) -> list[RaidGearCandidate]:
     """Parse class × slot matrices on sor.eqresource.com/raidarmor.php."""
     if not html:
         return []
-    parts = re.split(r'<a\s+name="tier(\d+)"></a>', html, flags=re.IGNORECASE)
+    # Older hosts: <a name="tier1"></a>. Newer hosts (FoF): <a id="tier1"></a>.
+    parts = re.split(r'<a\s+(?:name|id)="tier(\d+)"></a>', html, flags=re.IGNORECASE)
     items: list[RaidGearCandidate] = []
     seen: set[int] = set()
     # split keeps delimiters: [pre, '1', block1, '2', block2, ...]
@@ -193,6 +228,11 @@ def _parse_raidarmor_block(
     header_slots: list[str] = []
     for row_m in re.finditer(r"<tr\b[^>]*>(.*?)</tr>", html, re.IGNORECASE | re.DOTALL):
         row = row_m.group(1)
+        # Newer layout: every cell link has aria-label="WAR Wrist".
+        labeled = _parse_labeled_armor_row(row, tier, seen)
+        if labeled is not None:
+            out.extend(labeled)
+            continue
         cells = re.findall(r"<td\b[^>]*>(.*?)</td>", row, re.IGNORECASE | re.DOTALL)
         if not cells:
             continue
@@ -237,6 +277,45 @@ def _parse_raidarmor_block(
     return out
 
 
+_ARIA_LABEL_RE = re.compile(r'aria-label="([A-Za-z]{3})\s+([A-Za-z]+)"')
+
+
+def _parse_labeled_armor_row(
+    row: str, tier: str, seen: set[int]
+) -> list[RaidGearCandidate] | None:
+    """Parse a raidarmor row whose item links carry ``aria-label="WAR Wrist"``.
+
+    Returns None when the row has no such links (old layout / header rows).
+    """
+    found = False
+    out: list[RaidGearCandidate] = []
+    for tag in re.findall(r"<a\b[^>]*>", row, re.IGNORECASE):
+        label_m = _ARIA_LABEL_RE.search(tag)
+        href_m = _ITEM_HREF_RE.search(tag)
+        if not label_m or not href_m:
+            continue
+        slot = ARMOR_SLOT_HEADERS.get(label_m.group(2).casefold())
+        if not slot:
+            continue
+        found = True
+        item_id = int(href_m.group(1))
+        if item_id in seen:
+            continue
+        seen.add(item_id)
+        class_abbr = label_m.group(1).upper()
+        out.append(
+            RaidGearCandidate(
+                item_id=item_id,
+                name=f"{class_abbr} {slot}",
+                classes=frozenset({class_abbr}),
+                slots=frozenset({slot}),
+                tier=tier,
+                source="EQ Resource raidarmor",
+            )
+        )
+    return out if found else None
+
+
 def _cell_text(html: str) -> str:
     text = re.sub(r"<[^>]+>", " ", html)
     return re.sub(r"\s+", " ", text).strip()
@@ -259,7 +338,7 @@ class _GearTableParser(HTMLParser):
         ad = dict(attrs)
         if tag == "tr":
             self._row = []
-        elif tag == "td":
+        elif tag in ("td", "th"):
             self._in_td = True
             self._td_parts = []
             self._td_href = ""
@@ -275,7 +354,7 @@ class _GearTableParser(HTMLParser):
                 self._td_icon = m.group(1)
 
     def handle_endtag(self, tag: str) -> None:
-        if tag == "td" and self._in_td:
+        if tag in ("td", "th") and self._in_td:
             self._in_td = False
             text = re.sub(r"\s+", " ", " ".join(self._td_parts)).strip()
             self._row.append((self._td_href, text, self._td_icon))
@@ -293,7 +372,12 @@ class _GearTableParser(HTMLParser):
             return
         texts = [t for _h, t, _i in cells]
         joined = " ".join(texts).casefold()
+        lowered = {t.strip().casefold() for t in texts}
         if "item name" in joined and "ac" in joined:
+            self.header = [t.strip() for t in texts]
+            return
+        # Newer layout (FoF): <th>Item</th><th>AC</th>...
+        if "item" in lowered and "ac" in lowered:
             self.header = [t.strip() for t in texts]
             return
         item_id = 0
@@ -356,6 +440,49 @@ def parse_raidgear_html(
             )
         )
     return out
+
+
+def _lore_group_from_url(url: str) -> str:
+    """``loregroup=`` query value, with ``+`` and ``%27`` decoded."""
+    if not url:
+        return ""
+    query = urllib.parse.parse_qs(urllib.parse.urlparse(url).query)
+    raw = (query.get("loregroup") or [""])[0]
+    return urllib.parse.unquote_plus(raw).strip()
+
+
+def parse_evolver_search_html(
+    html: str,
+    *,
+    url: str = "",
+    slot: str = "Back",
+) -> list[RaidGearCandidate]:
+    """Parse an evolver lore-group search into Back (or other) catalog rows.
+
+    EQ Resource lists these on ``itemsearch.php?loregroup=`` rather than
+    ``raidgear.php``. The search table has stats and icons; class comes from
+    item-page hydrate.
+    """
+    lore = _lore_group_from_url(url)
+    parsed = parse_raidgear_html(html, default_slot=slot, default_tier="")
+    stamped: list[RaidGearCandidate] = []
+    for item in parsed:
+        stamped.append(
+            RaidGearCandidate(
+                item_id=item.item_id,
+                name=item.name,
+                stats=item.stats,
+                classes=item.classes,
+                slots=item.slots or (frozenset({slot}) if slot else frozenset()),
+                tier=item.tier,
+                lore_group=item.lore_group or lore or None,
+                icon_id=item.icon_id,
+                focus=item.focus,
+                effect=item.effect,
+                source="EQ Resource evolver",
+            )
+        )
+    return stamped
 
 
 def _slot_from_caption(html: str) -> str:
@@ -434,10 +561,9 @@ def parse_item_page(html: str, item_id: int, *, name_hint: str = "") -> RaidGear
     effect = _labeled_spell_names(html, _EFFECT_RE)
     icon_m = _ICON_RE.search(html)
     tier = ""
-    if re.search(r"Raid\s*[-–]\s*Tier\s*2", html, re.IGNORECASE):
-        tier = "T2"
-    elif re.search(r"Raid\s*[-–]\s*Tier\s*1", html, re.IGNORECASE):
-        tier = "T1"
+    tier_m = re.search(r"Raid\s*[-–]\s*Tier\s*(\d+)", html, re.IGNORECASE)
+    if tier_m:
+        tier = f"T{tier_m.group(1)}"
     return RaidGearCandidate(
         item_id=item_id,
         name=name,
@@ -461,6 +587,20 @@ def _better_name(base: RaidGearCandidate, extra: RaidGearCandidate) -> str:
     return extra_name or base_name
 
 
+def _prefer_source(base: str, extra: str) -> str:
+    """Keep catalog origin tags; do not let generic item-page source wipe them."""
+    base_s = (base or "").strip()
+    extra_s = (extra or "").strip()
+    if not base_s:
+        return extra_s
+    if not extra_s:
+        return base_s
+    # Item-page hydrate uses plain "EQ Resource"; keep raidarmor/raidgear tags.
+    if extra_s.casefold() == "eq resource" and base_s.casefold() != "eq resource":
+        return base_s
+    return extra_s or base_s
+
+
 def merge_hydrated(base: RaidGearCandidate, extra: RaidGearCandidate) -> RaidGearCandidate:
     # Prefer the longer effect/focus string (hydrated pages list click + worn).
     focus = extra.focus if len(extra.focus or "") >= len(base.focus or "") else base.focus
@@ -476,15 +616,76 @@ def merge_hydrated(base: RaidGearCandidate, extra: RaidGearCandidate) -> RaidGea
         icon_id=extra.icon_id or base.icon_id,
         focus=focus or "",
         effect=effect or "",
-        source=extra.source or base.source,
+        source=_prefer_source(base.source, extra.source),
     )
 
 
-def raidgear_url(slot_type: str, *, tier: str = "4") -> str:
-    q = urllib.parse.urlencode(
-        {"class": "", "type": slot_type, "stat": "ac", "tier": tier, "Submit": "Submit"}
-    )
-    return f"{RAIDGEAR_URL}?{q}"
+def raidgear_url(
+    slot_type: str,
+    *,
+    tier: str = "4",
+    expansion: str | None = None,
+    stat: str = "ac",
+) -> str:
+    base = raid_urls_for_expansion(expansion)["raidgear"]
+    params: dict[str, str] = {
+        "class": "",
+        "type": slot_type,
+        "stat": stat,
+        "Submit": "Submit",
+    }
+    if tier:
+        params["tier"] = tier
+    q = urllib.parse.urlencode(params)
+    return f"{base}?{q}"
+
+
+def _merge_raidgear_candidates(
+    rows: list[RaidGearCandidate],
+) -> list[RaidGearCandidate]:
+    """Dedupe by item_id, preferring richer name/stats/tier/icon."""
+    by_id: dict[int, RaidGearCandidate] = {}
+    for item in rows:
+        if item.item_id <= 0:
+            continue
+        prior = by_id.get(item.item_id)
+        if prior is None:
+            by_id[item.item_id] = item
+            continue
+        by_id[item.item_id] = merge_hydrated(prior, item)
+    return list(by_id.values())
+
+
+def fetch_raidgear_slot(
+    slot_type: str,
+    slot_name: str,
+    *,
+    expansion: str | None = None,
+    html_overrides: dict[str, str] | None = None,
+    allow_network: bool = True,
+    tiers: tuple[str, ...] = RAIDGEAR_TIER_QUERIES,
+    stat: str = "ac",
+) -> tuple[list[str], list[RaidGearCandidate]]:
+    """Fetch one raidgear type across multiple tier queries and merge."""
+    html_overrides = html_overrides or {}
+    urls: list[str] = []
+    collected: list[RaidGearCandidate] = []
+    for tier in tiers:
+        key = f"raidgear:{slot_type}:t{tier or 'all'}"
+        legacy_key = f"raidgear:{slot_type}"
+        url = raidgear_url(slot_type, tier=tier, expansion=expansion, stat=stat)
+        gear_html = html_overrides.get(key)
+        if gear_html is None and tier == "4":
+            gear_html = html_overrides.get(legacy_key)
+        if gear_html is None:
+            if not allow_network:
+                continue
+            gear_html = _http_get(url)
+        urls.append(url)
+        collected.extend(
+            parse_raidgear_html(gear_html, default_slot=slot_name, default_tier="")
+        )
+    return urls, _merge_raidgear_candidates(collected)
 
 
 def _classes_to_stored(classes: frozenset[str] | None) -> list[str] | None:
@@ -612,14 +813,20 @@ def fetch_catalog(
     polite_delay_s: float = 0.05,
     hydrate: bool = True,
     on_status: StatusFn | None = None,
+    expansion: str | None = None,
 ) -> RaidBisCatalog:
-    """Build the current-expansion raid armor + jewelry catalog."""
+    """Build the raid armor + jewelry catalog for the target expansion."""
     now = datetime.now(timezone.utc).isoformat()
     html_overrides = html_overrides or {}
     item_html_by_id = item_html_by_id or {}
-    cache = _load_json(cache_path())
+    urls_cfg = raid_urls_for_expansion(expansion)
+    armor_url = urls_cfg["raidarmor"]
+    vendor_url = urls_cfg.get("raidvendor") or ""
+    cache = _load_json(cache_path(expansion))
     warning: str | None = None
-    urls: list[str] = [RAIDARMOR_URL, RAIDVENDOR_URL]
+    urls: list[str] = [armor_url]
+    if vendor_url:
+        urls.append(vendor_url)
     items: list[RaidGearCandidate] = []
     from_cache = False
     vendor: RaidVendorCatalog | None = None
@@ -644,36 +851,79 @@ def fetch_catalog(
             if armor_html is None:
                 if not allow_network:
                     raise RuntimeError("network disabled")
-                armor_html = _http_get(RAIDARMOR_URL)
+                armor_html = _http_get(armor_url)
             items.extend(parse_raidarmor_html(armor_html))
 
-            def _jewelry_job(
-                slot_type: str, slot_name: str
-            ) -> tuple[str, list[RaidGearCandidate]]:
-                key = f"raidgear:{slot_type}"
-                url = raidgear_url(slot_type)
-                gear_html = html_overrides.get(key)
-                if gear_html is None:
-                    if not allow_network:
-                        return url, []
-                    gear_html = _http_get(url)
-                return url, parse_raidgear_html(gear_html, default_slot=slot_name)
+            gear_jobs: list[tuple[str, str, str, str]] = [
+                *((t, n, "ac", "EQ Resource raidgear") for t, n in JEWELRY_TYPE_SLOTS),
+                *(
+                    (t, n, "damage", "EQ Resource raidgear weapon")
+                    for t, n in WEAPON_TYPE_SLOTS
+                ),
+            ]
+
+            def _gear_job(
+                slot_type: str, slot_name: str, stat: str, source: str
+            ) -> tuple[list[str], list[RaidGearCandidate]]:
+                job_urls, parsed = fetch_raidgear_slot(
+                    slot_type,
+                    slot_name,
+                    expansion=expansion,
+                    html_overrides=html_overrides,
+                    allow_network=allow_network,
+                    stat=stat,
+                )
+                tagged = [
+                    RaidGearCandidate(
+                        item_id=p.item_id,
+                        name=p.name,
+                        stats=p.stats,
+                        classes=p.classes,
+                        slots=p.slots,
+                        tier=p.tier,
+                        lore_group=p.lore_group,
+                        icon_id=p.icon_id,
+                        focus=p.focus,
+                        effect=p.effect,
+                        source=source,
+                    )
+                    for p in parsed
+                ]
+                return job_urls, tagged
 
             if use_overrides or _CATALOG_FETCH_WORKERS <= 1:
-                for slot_type, slot_name in JEWELRY_TYPE_SLOTS:
-                    url, parsed = _jewelry_job(slot_type, slot_name)
-                    urls.append(url)
+                for slot_type, slot_name, stat, source in gear_jobs:
+                    job_urls, parsed = _gear_job(slot_type, slot_name, stat, source)
+                    urls.extend(job_urls)
                     items.extend(parsed)
             else:
                 with ThreadPoolExecutor(max_workers=_CATALOG_FETCH_WORKERS) as pool:
                     futures = [
-                        pool.submit(_jewelry_job, slot_type, slot_name)
-                        for slot_type, slot_name in JEWELRY_TYPE_SLOTS
+                        pool.submit(_gear_job, slot_type, slot_name, stat, source)
+                        for slot_type, slot_name, stat, source in gear_jobs
                     ]
                     for fut in as_completed(futures):
-                        url, parsed = fut.result()
-                        urls.append(url)
+                        job_urls, parsed = fut.result()
+                        urls.extend(job_urls)
                         items.extend(parsed)
+            evolver_url = (urls_cfg.get("evolver") or "").strip()
+            if evolver_url:
+                urls.append(evolver_url)
+                evolver_html = html_overrides.get("evolver")
+                if evolver_html is None and allow_network and not use_overrides:
+                    try:
+                        evolver_html = _http_get(evolver_url)
+                    except (urllib.error.URLError, TimeoutError, OSError) as exc:
+                        warning = f"Evolver search failed ({exc})."
+                        evolver_html = None
+                if evolver_html:
+                    evolver_items = parse_evolver_search_html(
+                        evolver_html, url=evolver_url
+                    )
+                    if evolver_items:
+                        items.extend(evolver_items)
+                    else:
+                        warning = "Evolver search returned no items."
             if not items:
                 raise ValueError("EQ Resource raid catalog returned no items")
             vendor = _load_vendor(
@@ -683,18 +933,20 @@ def fetch_catalog(
                 cache=cache,
                 now=now,
                 force_refresh=force_refresh,
+                expansion=expansion,
             )
             if html_overrides or allow_network:
                 cache["catalog"] = {
                     "fetched_at": now,
                     "urls": urls,
                     "items": [_candidate_to_dict(i) for i in items],
+                    "expansion": urls_cfg.get("slug", "sor"),
                 }
                 if vendor is not None:
                     cache["vendor"] = vendor_catalog_to_dict(vendor)
                     cache["vendor"]["fetched_at"] = now
                 if not html_overrides:
-                    _save_json(cache_path(), cache)
+                    _save_json(cache_path(expansion), cache)
         except (
             urllib.error.URLError,
             TimeoutError,
@@ -712,41 +964,23 @@ def fetch_catalog(
                 vendor = vendor_catalog_from_dict(cache.get("vendor"))
                 _emit_status(on_status, "Using cached Raid BiS catalog…")
             else:
-                _emit_status(on_status, "Fetching from raidloot.com…")
-                fallback = _raidloot_fallback(
-                    allow_network=allow_network and not html_overrides,
-                    html_overrides=html_overrides,
-                )
-                if fallback:
-                    items = fallback
-                    warning = (
-                        f"EQ Resource raid catalog failed ({exc}); "
-                        "using raidloot fallback."
-                    )
-                    vendor = _load_vendor(
+                # EQ Resource is the only Raid BiS source: report the failure.
+                return RaidBisCatalog(
+                    items=[],
+                    fetched_at=now,
+                    from_cache=False,
+                    warning=f"Raid BiS catalog failed ({exc}).",
+                    urls=urls,
+                    vendor=_load_vendor(
                         html_overrides=html_overrides,
-                        allow_network=allow_network,
-                        polite_delay_s=polite_delay_s,
+                        allow_network=False,
+                        polite_delay_s=0,
                         cache=cache,
                         now=now,
                         force_refresh=force_refresh,
-                    )
-                else:
-                    return RaidBisCatalog(
-                        items=[],
-                        fetched_at=now,
-                        from_cache=False,
-                        warning=f"Raid BiS catalog failed ({exc}).",
-                        urls=urls,
-                        vendor=_load_vendor(
-                            html_overrides=html_overrides,
-                            allow_network=False,
-                            polite_delay_s=0,
-                            cache=cache,
-                            now=now,
-                            force_refresh=force_refresh,
-                        ),
-                    )
+                        expansion=expansion,
+                    ),
+                )
 
     by_id: dict[int, RaidGearCandidate] = {}
     for item in items:
@@ -777,7 +1011,7 @@ def fetch_catalog(
             if vendor is not None:
                 cache["vendor"] = vendor_catalog_to_dict(vendor)
                 cache["vendor"]["fetched_at"] = now
-            _save_json(cache_path(), cache)
+            _save_json(cache_path(expansion), cache)
             if allow_network:
                 _backfill_item_cache_classes(list(by_id.values()))
 
@@ -790,6 +1024,7 @@ def fetch_catalog(
             cache=cache,
             now=now,
             force_refresh=force_refresh,
+            expansion=expansion,
         )
     return RaidBisCatalog(
         items=ready,
@@ -809,17 +1044,19 @@ def _load_vendor(
     cache: dict,
     now: str,
     force_refresh: bool,
+    expansion: str | None = None,
 ) -> RaidVendorCatalog | None:
+    vendor_url = (raid_urls_for_expansion(expansion).get("raidvendor") or "").strip()
     html = html_overrides.get("raidvendor")
-    if html is None and allow_network:
+    if html is None and allow_network and vendor_url:
         if polite_delay_s > 0:
             time.sleep(polite_delay_s)
         try:
-            html = _http_get(RAIDVENDOR_URL)
+            html = _http_get(vendor_url)
         except (urllib.error.URLError, TimeoutError, OSError):
             html = None
     if html:
-        vendor = parse_raidvendor_html(html, url=RAIDVENDOR_URL)
+        vendor = parse_raidvendor_html(html, url=vendor_url or "")
         vendor.fetched_at = now
         if vendor.items or vendor.currency_name:
             return vendor
@@ -861,8 +1098,6 @@ def _hydrate_items(
     skip_hydrated: bool = False,
     on_status: StatusFn | None = None,
 ) -> dict[int, RaidGearCandidate]:
-    from inventory_parser.item_inspect import parse_item_inspect
-
     item_cache = _load_item_cache()
     out: dict[int, RaidGearCandidate] = {}
     fetched = 0
@@ -899,7 +1134,6 @@ def _hydrate_items(
         elif items:
             _emit_status(on_status, "Using cached item details…", 1, 1)
 
-    # Prefetch missing pages in parallel (same worker count as catalog fetch).
     live_html: dict[int, str | None] = {}
     if network_ids and allow_network:
 
@@ -914,8 +1148,8 @@ def _hydrate_items(
             for item_id in network_ids:
                 if fetched > 0 and polite_delay_s > 0:
                     time.sleep(polite_delay_s)
-                iid, html = _fetch_one(item_id)
-                live_html[iid] = html
+                iid, page_html = _fetch_one(item_id)
+                live_html[iid] = page_html
                 fetched += 1
                 _emit_status(
                     on_status,
@@ -927,8 +1161,8 @@ def _hydrate_items(
             with ThreadPoolExecutor(max_workers=workers) as pool:
                 futures = {pool.submit(_fetch_one, iid): iid for iid in network_ids}
                 for fut in as_completed(futures):
-                    iid, html = fut.result()
-                    live_html[iid] = html
+                    iid, page_html = fut.result()
+                    live_html[iid] = page_html
                     fetched += 1
                     _emit_status(
                         on_status,
@@ -936,6 +1170,7 @@ def _hydrate_items(
                         fetched,
                         max(network_total, 1),
                     )
+
 
     for item in items:
         key = str(item.item_id)
@@ -946,6 +1181,8 @@ def _hydrate_items(
         inspect = None
         fetched_live = item.item_id in live_html
         if html is not None:
+            from inventory_parser.item_inspect import parse_item_inspect
+
             parsed = parse_item_page(html, item.item_id, name_hint=item.name)
             inspect = parse_item_inspect(html, item.item_id, name_hint=item.name)
         if parsed is None and key in item_cache and item_cache[key].get("ok"):
@@ -1010,63 +1247,3 @@ def hydrate_item_ids(
         polite_delay_s=polite_delay_s,
         on_status=on_status,
     )
-
-
-def _raidloot_fallback(
-    *,
-    allow_network: bool,
-    html_overrides: dict[str, str],
-) -> list[RaidGearCandidate]:
-    html = html_overrides.get("raidloot")
-    if html is None:
-        if not allow_network:
-            return []
-        try:
-            q = urllib.parse.urlencode(
-                {"type": "Armor", "source": "Shattering of Ro", "order": "AC"}
-            )
-            html = _http_get(f"{RAIDLOOT_SEARCH_URL}?{q}")
-        except (urllib.error.URLError, TimeoutError, OSError):
-            return []
-    return parse_raidloot_armor_html(html)
-
-
-def parse_raidloot_armor_html(html: str) -> list[RaidGearCandidate]:
-    """Minimal raidloot item-table parser used only as a catalog fallback."""
-    if not html:
-        return []
-    out: list[RaidGearCandidate] = []
-    seen: set[int] = set()
-    for m in re.finditer(
-        r'href="[^"]*[?&]id=(\d+)[^"]*"[^>]*>([^<]+)',
-        html,
-        re.IGNORECASE,
-    ):
-        item_id = int(m.group(1))
-        name = re.sub(r"\s+", " ", m.group(2)).strip()
-        if item_id in seen or not name or should_skip_name(name):
-            continue
-        seen.add(item_id)
-        out.append(
-            RaidGearCandidate(
-                item_id=item_id,
-                name=name,
-                source="raidloot",
-            )
-        )
-    if out:
-        return out
-    for m in re.finditer(
-        r"items\.php\?id=(\d+)[^<]*>([^<]+)",
-        html,
-        re.IGNORECASE,
-    ):
-        item_id = int(m.group(1))
-        name = re.sub(r"\s+", " ", m.group(2)).strip()
-        if item_id in seen or should_skip_name(name):
-            continue
-        seen.add(item_id)
-        out.append(
-            RaidGearCandidate(item_id=item_id, name=name, source="raidloot")
-        )
-    return out

@@ -67,9 +67,20 @@ VANQUISHER_AUGS: tuple[VanquisherAug, ...] = (
         abbreviation="SoR",
         achievement_id=33010009,
     ),
+    # Item id is not published on the achievement page yet (item_id 0 = unknown),
+    # so Lucky Deck is matched by name only. Fill in the id once EQ Resource lists it.
+    VanquisherAug(
+        name="Lucky Deck",
+        item_id=0,
+        expansion="Favors of Fortune",
+        abbreviation="FoF",
+        achievement_id=34010009,
+    ),
 )
 
-_BY_ITEM_ID: dict[int, VanquisherAug] = {a.item_id: a for a in VANQUISHER_AUGS}
+_BY_ITEM_ID: dict[int, VanquisherAug] = {
+    a.item_id: a for a in VANQUISHER_AUGS if a.item_id > 0
+}
 _BY_NAME: dict[str, VanquisherAug] = {a.name.casefold(): a for a in VANQUISHER_AUGS}
 
 

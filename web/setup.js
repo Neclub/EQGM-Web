@@ -16,11 +16,27 @@ const state = {
   weightDefaults: null,
   weightEdits: null,
   weightsClassKey: null,
+  guiTheme: "current",
+  targetExpansion: "Favors of Fortune",
+  expansionChoices: [],
   generating: false,
   sessionId: null,
   lastJobId: null,
   tierColorOverrides: null,
 };
+
+const THEME_OPTIONS = [
+  ["current", "Default"],
+  ["classic", "Classic EQ"],
+  ["velious", "Velious"],
+  ["luclin", "Luclin"],
+  ["planes", "Planes"],
+  ["leather", "Leather"],
+  ["stone", "Stone"],
+  ["emerald", "Emerald"],
+  ["crimson", "Crimson"],
+  ["brass", "Brass"],
+];
 
 const DEFAULT_WINDOW_WIDTH = 982;
 const DEFAULT_WINDOW_HEIGHT = 765;
@@ -89,9 +105,14 @@ async function webApi(method, ...args) {
   switch (method) {
     case "get_version":
       return apiFetch("/api/version");
-    case "get_gui_prefs": {
-      return { lastEqFolder: null };
-    }
+    case "get_gui_prefs":
+      return apiFetch("/api/prefs");
+    case "set_gui_theme":
+      saveLocalPrefs({ guiTheme: args[0] });
+      return { guiTheme: args[0] };
+    case "set_target_expansion":
+      saveLocalPrefs({ targetExpansion: args[0] });
+      return { targetExpansion: args[0] };
     case "get_class_weight_defaults":
       return apiFetch(
         `/api/class-weights?${new URLSearchParams({
@@ -126,12 +147,20 @@ async function webApi(method, ...args) {
         method: "POST",
         json: { paths: args[0] },
       });
-    case "tier_legend":
-      return apiFetch("/api/tier-legend");
+    case "tier_legend": {
+      const params = new URLSearchParams();
+      if (args[0]) params.set("target_expansion", args[0]);
+      const query = params.toString();
+      return apiFetch(`/api/tier-legend${query ? `?${query}` : ""}`);
+    }
     case "set_tier_color": {
       const result = await apiFetch("/api/tier-color", {
         method: "POST",
-        json: { key: args[0], value: args[1] },
+        json: {
+          key: args[0],
+          value: args[1],
+          targetExpansion: args[2] || state.targetExpansion || null,
+        },
       });
       if (result && result.colors) {
         state.tierColorOverrides = result.colors;
@@ -140,7 +169,10 @@ async function webApi(method, ...args) {
       return result;
     }
     case "reset_tier_colors": {
-      const result = await apiFetch("/api/tier-colors/reset", { method: "POST", json: {} });
+      const result = await apiFetch("/api/tier-colors/reset", {
+        method: "POST",
+        json: { targetExpansion: args[0] || state.targetExpansion || null },
+      });
       state.tierColorOverrides = null;
       saveLocalPrefs({ tierColors: null });
       return result;
@@ -184,6 +216,7 @@ async function startGenerateJob(config) {
     sessionWeights: config.sessionWeights || null,
     characterColumnOrder: config.characterColumnOrder || null,
     tierColors: prefs.tierColors || state.tierColorOverrides || null,
+    targetExpansion: config.targetExpansion || state.targetExpansion || null,
   };
   const started = await apiFetch("/api/generate", { method: "POST", json: body });
   if (!started || !started.jobId) {
@@ -452,11 +485,99 @@ function buildingStatusText() {
   return "Building HTML…";
 }
 
+function themeId(value) {
+  return THEME_OPTIONS.some(([id]) => id === value) ? value : "current";
+}
+
+function fillThemeSelect(select, value) {
+  if (!select) return;
+  select.innerHTML = THEME_OPTIONS.map(([id, label]) =>
+    `<option value="${id}">${label}</option>`
+  ).join("");
+  select.value = themeId(value);
+}
+
+function applyGuiTheme(id) {
+  const theme = themeId(id);
+  state.guiTheme = theme;
+  document.documentElement.dataset.theme = theme;
+  const select = $("guiTheme");
+  if (select && select.value !== theme) select.value = theme;
+}
+
+async function setGuiTheme(id, { persist = true } = {}) {
+  applyGuiTheme(id);
+  if (!persist) return;
+  try {
+    const result = await api("set_gui_theme", state.guiTheme);
+    if (result && result.guiTheme) applyGuiTheme(result.guiTheme);
+  } catch (_) {
+    /* preference save is best-effort */
+  }
+}
+
+function fillExpansionSelect() {
+  const sel = $("targetExpansion");
+  if (!sel) return;
+  const choices = state.expansionChoices.length
+    ? state.expansionChoices
+    : [{ name: "Favors of Fortune", label: "Favors of Fortune (2026)", wip: false, augOptions: true }];
+  sel.innerHTML = "";
+  choices.forEach((entry) => {
+    const opt = document.createElement("option");
+    opt.value = entry.name;
+    opt.textContent = entry.label;
+    sel.appendChild(opt);
+  });
+  const names = new Set(choices.map((c) => c.name));
+  if (!names.has(state.targetExpansion)) {
+    state.targetExpansion = choices.find((c) => !c.wip)?.name || choices[0].name;
+  }
+  sel.value = state.targetExpansion;
+}
+
+function targetAllowsAugOptions(name) {
+  const choices = state.expansionChoices || [];
+  const entry = choices.find((c) => c.name === name);
+  if (entry && typeof entry.augOptions === "boolean") return entry.augOptions;
+  const names = choices.map((c) => c.name);
+  const ti = names.indexOf(name);
+  const mi = names.indexOf("Laurion's Song");
+  if (ti < 0 || mi < 0) return true;
+  return ti <= mi;
+}
+
+async function setTargetExpansion(name, { persist = true } = {}) {
+  if (!name) return;
+  state.targetExpansion = name;
+  const sel = $("targetExpansion");
+  if (sel && sel.value !== name) sel.value = name;
+  if (persist) {
+    try {
+      const result = await api("set_target_expansion", name);
+      if (result && result.targetExpansion) {
+        state.targetExpansion = result.targetExpansion;
+        if (sel) sel.value = result.targetExpansion;
+      }
+    } catch (_) {
+      /* preference save is best-effort */
+    }
+  }
+  await loadTierColorPanel();
+  syncSlot2Options();
+}
+
 let eventsBound = false;
 let startupUpdateChecked = false;
 
 async function initApp() {
   resetUI();
+  const local = loadLocalPrefs();
+  if (local.guiTheme) state.guiTheme = themeId(local.guiTheme);
+  if (local.targetExpansion) state.targetExpansion = local.targetExpansion;
+  fillThemeSelect($("guiTheme"), state.guiTheme);
+  applyGuiTheme(state.guiTheme);
+  fillExpansionSelect();
   bindEvents();
   refreshUI();
 
@@ -472,8 +593,20 @@ async function initApp() {
     $("versionBadge").textContent = "Web";
   }
 
+  try {
+    const prefs = await api("get_gui_prefs");
+    if (prefs && prefs.expansions && prefs.expansions.length) {
+      state.expansionChoices = prefs.expansions;
+    }
+    if (!local.targetExpansion && prefs && prefs.defaultTargetExpansion) {
+      state.targetExpansion = prefs.defaultTargetExpansion;
+    }
+    fillExpansionSelect();
+  } catch (_) {
+    fillExpansionSelect();
+  }
+
   // Restore tier colors from localStorage onto the server session settings
-  const local = loadLocalPrefs();
   if (local.tierColors && typeof local.tierColors === "object") {
     for (const [key, value] of Object.entries(local.tierColors)) {
       try {
@@ -548,44 +681,14 @@ function bindEvents() {
   $("btnClear").addEventListener("click", clearAll);
   $("btnGenerate").addEventListener("click", generateReport);
   $("btnResetTierColors").addEventListener("click", resetTierColorsFromPanel);
-
-  $("chipSpells").addEventListener("click", () => {
-    if ($("chipSpells").disabled) return;
-    state.includeSpells = !state.includeSpells;
-    toggleChip($("chipSpells"), state.includeSpells);
-    updateStatus();
-  });
-  $("chipAchievements").addEventListener("click", () => {
-    if ($("chipAchievements").disabled) return;
-    state.includeAchievements = !state.includeAchievements;
-    toggleChip($("chipAchievements"), state.includeAchievements);
-    updateStatus();
-  });
-  $("chipSlot2Augs").addEventListener("click", () => {
-    if ($("chipSlot2Augs").disabled) return;
-    state.includeSlot2 = !state.includeSlot2;
-    toggleChip($("chipSlot2Augs"), state.includeSlot2);
-    syncSlot2Options();
-    updateStatus();
-  });
-  $("chipType5Augs").addEventListener("click", () => {
-    if ($("chipType5Augs").disabled) return;
-    state.includeType5 = !state.includeType5;
-    toggleChip($("chipType5Augs"), state.includeType5);
-    updateStatus();
-  });
-  $("chipType18Augs").addEventListener("click", () => {
-    if ($("chipType18Augs").disabled) return;
-    state.includeType18 = !state.includeType18;
-    toggleChip($("chipType18Augs"), state.includeType18);
-    updateStatus();
-  });
-  $("chipRaidBis").addEventListener("click", () => {
-    if ($("chipRaidBis").disabled) return;
-    state.includeRaidBis = !state.includeRaidBis;
-    toggleChip($("chipRaidBis"), state.includeRaidBis);
-    updateStatus();
-  });
+  const themeSel = $("guiTheme");
+  if (themeSel) themeSel.addEventListener("change", () => setGuiTheme(themeSel.value));
+  const expansionSel = $("targetExpansion");
+  if (expansionSel) {
+    expansionSel.addEventListener("change", () => {
+      void setTargetExpansion(expansionSel.value);
+    });
+  }
   $("includeAnniversary").addEventListener("change", () => {
     state.includeAnniversary = $("includeAnniversary").checked;
   });
@@ -766,8 +869,6 @@ async function rebuildRoster() {
 }
 
 async function refreshToggles() {
-  const spellsBtn = $("chipSpells");
-  const achBtn = $("chipAchievements");
   if (!state.filePaths.length) {
     state.includeSpells = false;
     state.includeAchievements = false;
@@ -775,49 +876,17 @@ async function refreshToggles() {
     state.includeType5 = false;
     state.includeType18 = false;
     state.includeRaidBis = false;
-    spellsBtn.disabled = true;
-    achBtn.disabled = true;
-    const slot2Btn = $("chipSlot2Augs");
-    slot2Btn.disabled = true;
-    const type5Btn = $("chipType5Augs");
-    type5Btn.disabled = true;
-    const type18Btn = $("chipType18Augs");
-    type18Btn.disabled = true;
-    const raidBisBtn = $("chipRaidBis");
-    raidBisBtn.disabled = true;
-    toggleChip(spellsBtn, false);
-    toggleChip(achBtn, false);
-    toggleChip(slot2Btn, false);
-    toggleChip(type5Btn, false);
-    toggleChip(type18Btn, false);
-    toggleChip(raidBisBtn, false);
     syncSlot2Options();
     return;
   }
   const spellInfo = await api("spell_bindings", state.filePaths);
   const achInfo = await api("achievement_info", state.filePaths);
-  spellsBtn.disabled = false;
-  achBtn.disabled = false;
-  const slot2Btn = $("chipSlot2Augs");
-  slot2Btn.disabled = false;
-  const type5Btn = $("chipType5Augs");
-  type5Btn.disabled = false;
-  const type18Btn = $("chipType18Augs");
-  type18Btn.disabled = false;
-  const raidBisBtn = $("chipRaidBis");
-  raidBisBtn.disabled = false;
   state.includeSpells = spellInfo.hasSpells;
   state.includeAchievements = achInfo.hasAchievements;
   state.includeSlot2 = true;
   state.includeType5 = true;
   state.includeType18 = true;
   state.includeRaidBis = true;
-  toggleChip(spellsBtn, state.includeSpells);
-  toggleChip(achBtn, state.includeAchievements);
-  toggleChip(slot2Btn, state.includeSlot2);
-  toggleChip(type5Btn, state.includeType5);
-  toggleChip(type18Btn, state.includeType18);
-  toggleChip(raidBisBtn, state.includeRaidBis);
   syncSlot2Options();
 }
 
@@ -1073,7 +1142,17 @@ async function generateReport() {
   else if (state.includeType18) showGenProgress(0, "Fetching from EQ Resource…");
   else if (state.includeRaidBis) showGenProgress(0, "Fetching from EQ Resource…");
 
+  const expansionSel = $("targetExpansion");
+  if (expansionSel && expansionSel.value) state.targetExpansion = expansionSel.value;
+  const allowAugOptions = targetAllowsAugOptions(state.targetExpansion);
+  if (!allowAugOptions) {
+    state.includeAnniversary = false;
+    const anniversary = $("includeAnniversary");
+    if (anniversary) anniversary.checked = false;
+  }
+
   const useAdvanced =
+    allowAugOptions &&
     state.includeSlot2 &&
     state.roster.length === 1 &&
     state.useWeightOverrides &&
@@ -1090,6 +1169,7 @@ async function generateReport() {
     includeType18: state.includeType18,
     includeRaidBis: state.includeRaidBis,
     includeAnniversary: state.includeAnniversary,
+    targetExpansion: state.targetExpansion,
     advancedWeights: !!useAdvanced,
     sessionWeights: useAdvanced ? { ...(state.weightEdits || {}) } : null,
     characterColumnOrder: state.roster.map((e) => e.personaKey),
@@ -1242,6 +1322,10 @@ function setGenerating(on) {
   $("btnDown").disabled = on;
   $("btnRemove").disabled = on;
   $("btnClear").disabled = on;
+  const expansionSel = $("targetExpansion");
+  if (expansionSel) expansionSel.disabled = on;
+  const themeSel = $("guiTheme");
+  if (themeSel) themeSel.disabled = on;
   renderRoster();
   syncSlot2Options();
 }
@@ -1276,7 +1360,21 @@ function bindAdvancedWeightsTip() {
 function syncSlot2Options() {
   const wrap = $("slot2Options");
   if (!wrap) return;
-  wrap.classList.toggle("hidden", !state.includeSlot2 || !state.filePaths.length);
+  const allowAugOptions = targetAllowsAugOptions(state.targetExpansion);
+  const show = !!state.includeSlot2 && !!state.filePaths.length && allowAugOptions;
+  wrap.classList.toggle("hidden", !show);
+  if (!allowAugOptions) {
+    state.includeAnniversary = false;
+    const anniversary = $("includeAnniversary");
+    if (anniversary) anniversary.checked = false;
+    if (state.optionsTab === "advanced") {
+      state.optionsTab = "options";
+      state.useWeightOverrides = false;
+      state.weightDefaults = null;
+      state.weightEdits = null;
+      state.weightsClassKey = null;
+    }
+  }
   syncOptionsTabs(state.roster.length === 1);
 }
 
@@ -1593,7 +1691,8 @@ function showHowToUse() {
             <li><span class="howto-num" aria-hidden="true">3</span><span>Paste <code class="howto-k">*_*-*.txt</code> into the Search field</span></li>
             <li><span class="howto-num" aria-hidden="true">4</span><span>Select all and click Open</span></li>
             <li><span class="howto-num" aria-hidden="true">5</span><span>Choose the characters you want parsed</span></li>
-            <li><span class="howto-num" aria-hidden="true">6</span><span>Click <strong>Generate Report</strong></span></li>
+            <li><span class="howto-num" aria-hidden="true">6</span><span>Set <strong>Gear up to</strong> to the expansion you are gearing for</span></li>
+            <li><span class="howto-num" aria-hidden="true">7</span><span>Click <strong>Generate Report</strong></span></li>
           </ol>
           <p class="howto-foot">When it finishes, the HTML file downloads to your Downloads folder.</p>
         </section>
@@ -1632,7 +1731,7 @@ async function showAbout() {
 }
 
 async function showHelpTiers() {
-  const data = await api("tier_legend");
+  const data = await api("tier_legend", state.targetExpansion);
   const rows = (data.rows || []).map((r) => `
     <div class="legend-row">
       <div class="legend-swatch" style="background:#${escapeHtml(String(r.color || ""))}"></div>
@@ -1643,7 +1742,7 @@ async function showHelpTiers() {
     <div class="modal wide">
       <div class="modal-header"><h2>Gear tier colors</h2></div>
       <div class="modal-body">
-        <p style="color:var(--muted);font-size:12px;margin-top:0">Semantic tier buckets. Team Gear and Gear T-Level use the same cell colors.${data.isCustom ? " Showing your custom palette." : ""}</p>
+        <p style="color:var(--muted);font-size:12px;margin-top:0">Semantic tier buckets for <strong>${escapeHtml(state.targetExpansion)}</strong> as current. Team Gear and Gear T-Level use the same cell colors.${data.isCustom ? " Showing your custom palette." : ""}</p>
         ${rows}
         <p style="margin-top:12px;font-size:12px;color:var(--muted)">
           Evolver: equipped items whose inventory file includes the final augment row. Tier is resolved first;
@@ -1665,7 +1764,7 @@ async function loadTierColorPanel() {
   if (!grid) return;
   let data;
   try {
-    data = await api("tier_legend");
+    data = await api("tier_legend", state.targetExpansion);
   } catch (_) {
     return;
   }
@@ -1694,7 +1793,7 @@ function renderTierColorPanel(data) {
       const key = input.getAttribute("data-tier-key");
       if (!key) return;
       try {
-        const result = await api("set_tier_color", key, input.value);
+        const result = await api("set_tier_color", key, input.value, state.targetExpansion);
         applyTierColorPanelResult(result);
       } catch (err) {
         showToast(err && err.message ? err.message : String(err), true);
@@ -1718,7 +1817,7 @@ function applyTierColorPanelResult(result) {
 
 async function resetTierColorsFromPanel() {
   try {
-    const result = await api("reset_tier_colors");
+    const result = await api("reset_tier_colors", state.targetExpansion);
     applyTierColorPanelResult(result);
   } catch (err) {
     showToast(err && err.message ? err.message : String(err), true);

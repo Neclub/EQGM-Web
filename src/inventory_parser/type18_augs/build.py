@@ -67,6 +67,8 @@ def build_type18_export(
     catalog: Type18CatalogResult | None = None,
     class_abbrs: Iterable[str] | None = None,
     characters: Iterable[Type18Character] | None = None,
+    target_expansion: str | None = None,
+    fetch_expansions: bool = True,
     on_progress: ProgressFn | None = None,
 ) -> Type18Export:
     """Fetch the Type 18/19 catalog and build per-class suggestions."""
@@ -113,6 +115,28 @@ def build_type18_export(
     if catalog.warning:
         warnings.append(catalog.warning)
 
+    entries = list(catalog.entries)
+    if target_expansion:
+        from inventory_parser.expansion_cap import keep_expansion
+        from inventory_parser.slot2_augs.eqresource_augs import resolve_item_expansions
+        from inventory_parser.target_expansion import normalize_target_expansion
+
+        target = normalize_target_expansion(target_expansion)
+        report_progress(
+            on_progress, "Filtering Type 18/19 by expansion…", 0.88, 0.92, 0, 1
+        )
+        expansions = resolve_item_expansions(
+            [e.item_id for e in entries],
+            html_overrides=item_html_by_id,
+            allow_network=fetch_expansions,
+        )
+        entries = [
+            e for e in entries if keep_expansion(expansions.get(e.item_id), target)
+        ]
+        report_progress(
+            on_progress, "Filtering Type 18/19 by expansion…", 0.88, 0.92, 1, 1
+        )
+
     char_list = list(characters or ())
     team_abbrs = [
         str(a).strip().upper() for a in (class_abbrs or []) if str(a).strip()
@@ -124,16 +148,16 @@ def build_type18_export(
     g0, g1 = _PROGRESS_SUGGEST
     report_progress(on_progress, "Building Type 18/19 class suggestions…", g0, g1, 0, 1)
     # Owned is applied per selected character in HTML/Excel, not baked into class rows.
-    suggestions = build_class_suggestions(catalog.entries, class_abbrs=team_abbrs)
+    suggestions = build_class_suggestions(entries, class_abbrs=team_abbrs)
     report_progress(on_progress, "Building Type 18/19 class suggestions…", g0, g1, 1, 1)
 
     categories = sorted(
-        {e.category for e in catalog.entries},
+        {e.category for e in entries},
         key=lambda c: c.casefold(),
     )
 
     return Type18Export(
-        entries=list(catalog.entries),
+        entries=entries,
         suggestions=suggestions,
         characters=char_list,
         warnings=warnings,

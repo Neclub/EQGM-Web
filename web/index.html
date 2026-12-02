@@ -6,6 +6,7 @@
 <title>EQ Gear Management</title>
 <link rel="icon" id="favicon" href="">
 <link rel="stylesheet" href="shared.css">
+<link rel="stylesheet" href="themes.css">
 </head>
 <body>
 <svg xmlns="http://www.w3.org/2000/svg" style="display:none" aria-hidden="true" id="class-icon-sprite">
@@ -71,7 +72,12 @@
         <h1>EQ Gear Management <span class="badge" id="versionBadge"></span></h1>
       </div>
     </div>
-    <button type="button" class="help-link" id="helpBtn">Help ▾</button>
+    <div class="header-tools">
+      <label class="theme-field">Theme
+        <select id="guiTheme" aria-label="Theme"></select>
+      </label>
+      <button type="button" class="help-link" id="helpBtn">Help ▾</button>
+    </div>
   </header>
 
   <div id="helpMenu" class="help-menu hidden" role="menu">
@@ -101,16 +107,20 @@
 
     <div class="settings-column">
       <section class="panel">
-        <div class="panel-header options">Export options</div>
+        <div class="panel-header options">Expansion</div>
         <div class="panel-body">
-          <div class="field-label">Include</div>
-          <div class="chip-row">
-            <button type="button" class="chip" id="chipSpells" disabled>Spells</button>
-            <button type="button" class="chip" id="chipAchievements" disabled>Achievements</button>
-            <button type="button" class="chip on" id="chipSlot2Augs" disabled>Type 7/8 Augs</button>
-            <button type="button" class="chip on" id="chipType5Augs" disabled>Type 5 Augs</button>
-            <button type="button" class="chip on" id="chipType18Augs" disabled>Type 18/19 Augs</button>
-            <button type="button" class="chip on" id="chipRaidBis" disabled>Raid BiS</button>
+          <label class="field-label" for="targetExpansion">Gear up to</label>
+          <select id="targetExpansion" class="text-input expansion-select" aria-label="Gear up to expansion"></select>
+        </div>
+      </section>
+
+      <section class="panel">
+        <div class="panel-header tiers">Gear tier colors</div>
+        <div class="panel-body">
+          <div class="hint" style="margin-top:0">Click a swatch to change Team Gear and Gear T-Level colors. Saved in this browser.</div>
+          <div class="tier-color-grid" id="tierColorGrid"></div>
+          <div class="tier-color-actions">
+            <button type="button" class="btn btn-secondary" id="btnResetTierColors" disabled>Reset to default</button>
           </div>
           <div id="slot2Options" class="slot2-options hidden">
             <div class="options-tabs" role="tablist" aria-label="Type 7/8 Augs settings">
@@ -143,17 +153,6 @@
                 <div class="weight-grid" id="weightGrid"></div>
               </div>
             </div>
-          </div>
-        </div>
-      </section>
-
-      <section class="panel">
-        <div class="panel-header tiers">Gear tier colors</div>
-        <div class="panel-body">
-          <div class="hint" style="margin-top:0">Click a swatch to change Team Gear and Gear T-Level colors. Saved in this browser.</div>
-          <div class="tier-color-grid" id="tierColorGrid"></div>
-          <div class="tier-color-actions">
-            <button type="button" class="btn btn-secondary" id="btnResetTierColors" disabled>Reset to default</button>
           </div>
         </div>
       </section>

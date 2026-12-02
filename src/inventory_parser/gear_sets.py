@@ -23,6 +23,18 @@ class GearSet:
 # Newest first — first match wins.
 _GEAR_SETS: tuple[GearSet, ...] = (
     GearSet(
+        "gilded_thorns",
+        "FOF — Raid Tier 2 (Gilded Thorns)",
+        gear_set_fill("gilded_thorns"),
+        (re.compile(r"Gilded Thorns", re.I),),
+    ),
+    GearSet(
+        "veiled_whispers",
+        "FOF — Raid Tier 1 (Veiled Whispers)",
+        gear_set_fill("veiled_whispers"),
+        (re.compile(r"Veiled Whispers", re.I),),
+    ),
+    GearSet(
         "fracture",
         "SOR — Raid Tier 2 (Fracture)",
         gear_set_fill("fracture"),

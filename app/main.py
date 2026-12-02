@@ -39,7 +39,14 @@ from inventory_parser.character_column_order import (
     tier_colors_are_custom,
 )
 from inventory_parser.eq_servers import server_display_name
-from inventory_parser.excel_theme import tier_legend_entries
+from inventory_parser.appearance import theme_choices
+from inventory_parser.excel_theme import set_active_target_expansion, tier_legend_entries
+from inventory_parser.target_expansion import (
+    default_target_expansion,
+    dropdown_payload,
+    normalize_target_expansion,
+    shows_aug_options,
+)
 from inventory_parser.export_bundle import build_export_bundle, release_export_memory
 from inventory_parser.html_export import write_team_html
 from inventory_parser.missing_spells import (
@@ -187,7 +194,12 @@ def get_version() -> dict:
 
 @app.get("/api/prefs")
 def get_prefs() -> dict:
-    return {"lastEqFolder": None}
+    return {
+        "lastEqFolder": None,
+        "expansions": dropdown_payload(),
+        "defaultTargetExpansion": default_target_expansion(),
+        "themes": theme_choices(),
+    }
 
 
 @app.get("/api/class-weights")
@@ -351,39 +363,59 @@ def achievement_info_api(body: PathsBody) -> dict:
     return {"hasAchievements": bool(count), "achievementCount": count}
 
 
+def _legend_expansion(target_expansion: str | None) -> str:
+    if target_expansion and str(target_expansion).strip():
+        return normalize_target_expansion(target_expansion)
+    return default_target_expansion()
+
+
 @app.get("/api/tier-legend")
-def tier_legend_api() -> dict:
-    rows = tier_legend_entries()
+def tier_legend_api(target_expansion: str | None = None) -> dict:
+    resolved = _legend_expansion(target_expansion)
+    set_active_target_expansion(resolved)
+    rows = tier_legend_entries(target_expansion=resolved)
     return {
         "rows": rows,
         "isCustom": tier_colors_are_custom(),
         "visibleSlots": list(VISIBLE_SLOTS),
         "nonVisibleSlots": list(NON_VISIBLE_SLOTS),
+        "targetExpansion": resolved,
     }
 
 
 class TierColorBody(BaseModel):
     key: str
     value: str
+    targetExpansion: str | None = None
 
 
 @app.post("/api/tier-color")
 def set_tier_color_api(body: TierColorBody) -> dict:
+    resolved = _legend_expansion(body.targetExpansion)
+    set_active_target_expansion(resolved)
     colors = save_tier_color(body.key, body.value)
     return {
         "colors": colors,
         "isCustom": tier_colors_are_custom(colors),
-        "rows": tier_legend_entries(),
+        "rows": tier_legend_entries(target_expansion=resolved),
+        "targetExpansion": resolved,
     }
 
 
+class ResetTierColorsBody(BaseModel):
+    targetExpansion: str | None = None
+
+
 @app.post("/api/tier-colors/reset")
-def reset_tier_colors_api() -> dict:
+def reset_tier_colors_api(body: ResetTierColorsBody | None = None) -> dict:
+    resolved = _legend_expansion(None if body is None else body.targetExpansion)
+    set_active_target_expansion(resolved)
     colors = reset_tier_colors()
     return {
         "colors": colors,
         "isCustom": False,
-        "rows": tier_legend_entries(),
+        "rows": tier_legend_entries(target_expansion=resolved),
+        "targetExpansion": resolved,
     }
 
 
@@ -401,6 +433,7 @@ class GenerateBody(BaseModel):
     sessionWeights: dict | None = None
     characterColumnOrder: list[str] | None = None
     tierColors: dict[str, str] | None = None
+    targetExpansion: str | None = None
 
 
 @app.post("/api/generate")
@@ -503,8 +536,17 @@ def _generate_impl(
     include_type5 = bool(config.get("includeType5"))
     include_type18 = bool(config.get("includeType18"))
     include_raid_bis = bool(config.get("includeRaidBis"))
+    include_anniversary = bool(config.get("includeAnniversary"))
+    target_expansion = normalize_target_expansion(config.get("targetExpansion"))
+    if not shows_aug_options(target_expansion):
+        include_anniversary = False
     session_weights = None
-    if include_slot2 and config.get("advancedWeights") and config.get("sessionWeights"):
+    if (
+        include_slot2
+        and shows_aug_options(target_expansion)
+        and config.get("advancedWeights")
+        and config.get("sessionWeights")
+    ):
         session_weights = sanitize_weight_map(config.get("sessionWeights") or {})
 
     prefix = default_export_prefix_from_input_paths(paths)
@@ -522,7 +564,8 @@ def _generate_impl(
             include_type5=include_type5,
             include_type18=include_type18,
             include_raid_bis=include_raid_bis,
-            include_anniversary=bool(config.get("includeAnniversary")),
+            include_anniversary=include_anniversary,
+            target_expansion=target_expansion,
             session_weights=session_weights,
             on_progress=on_progress,
             character_column_order=config.get("characterColumnOrder") or None,

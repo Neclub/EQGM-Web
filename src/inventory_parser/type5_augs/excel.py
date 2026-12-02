@@ -31,8 +31,12 @@ _HEADERS = (
     "HAgi",
     "HDex",
     "HCha",
+    "Recommended",
 )
 
+_REC_COL = 12
+_REC_WIDTH_MIN = 12.0
+_REC_WIDTH_MAX = 36.0
 _AUG_COL = 4
 _EXPANSION_COL = 3
 _AUG_WIDTH_MIN = 12.0
@@ -77,6 +81,7 @@ def append_type5_sheet(wb, bundle: Type5Export) -> None:
     show_server = bundle.show_server_in_columns
     aug_names: list[str] = []
     expansion_names: list[str] = []
+    rec_names: list[str] = []
     row_idx = 2
     for i, ch in enumerate(bundle.characters):
         server = ch.server
@@ -122,6 +127,12 @@ def append_type5_sheet(wb, bundle: Type5Export) -> None:
                 cell = ws.cell(row_idx, col, val)
                 if empty:
                     cell.fill = STATUS_FILL_EMPTY
+            rec_label = slot.recommended_name or ""
+            rec_names.append(rec_label)
+            rec_cell = ws.cell(row_idx, _REC_COL, rec_label)
+            if rec_label and slot.recommended_id and slot.recommended_id > 0:
+                rec_cell.hyperlink = EQRESOURCE_ITEM_URL.format(item_id=slot.recommended_id)
+                rec_cell.font = FONT_LINK
             row_idx += 1
 
     if row_idx == 2:
@@ -140,4 +151,9 @@ def append_type5_sheet(wb, bundle: Type5Export) -> None:
         _expansion_column_width(expansion_names)
     )
     ws.column_dimensions[get_column_letter(_AUG_COL)].width = _aug_column_width(aug_names)
+    rec_longest = max((len(n) for n in rec_names), default=0)
+    rec_longest = max(rec_longest, len("Recommended"))
+    ws.column_dimensions[get_column_letter(_REC_COL)].width = max(
+        _REC_WIDTH_MIN, min(_REC_WIDTH_MAX, rec_longest + 2.0)
+    )
     ws.row_dimensions[1].height = 20

@@ -22,11 +22,12 @@ from inventory_parser.slot2_augs.paths import appdata_dir
 CACHE_FILENAME = "eqresource_gear_tier_cache.json"
 # Bump when EXPAC_CODE_TO_TIER_PREFIX gains expansions so old tier:null
 # negatives are retried once (ToV/CoV/ToL were previously unparseable).
-CACHE_VERSION = 2
+CACHE_VERSION = 3
 _HTTP_WORKERS = 6
 
 # EQ Resource expacimages stem → our T-code prefix.
 EXPAC_CODE_TO_TIER_PREFIX: dict[str, str] = {
+    "fof": "FOF",
     "sor": "SOR",
     "tob": "TOB",
     "ls": "LS",

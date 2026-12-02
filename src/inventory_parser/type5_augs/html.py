@@ -60,6 +60,8 @@ def serialize_type5_section(bundle: Type5Export) -> dict:
                     "hagi": int(stats.get("hagi", 0)),
                     "hdex": int(stats.get("hdex", 0)),
                     "hcha": int(stats.get("hcha", 0)),
+                    "recommendedName": slot.recommended_name,
+                    "recommendedId": slot.recommended_id,
                 }
             )
 

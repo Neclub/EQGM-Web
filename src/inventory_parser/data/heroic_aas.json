@@ -23,9 +23,9 @@
     }
   ],
   "totals": {
-    "fortitude": 114,
-    "resolution": 57,
-    "vitality": 114
+    "fortitude": 122,
+    "resolution": 61,
+    "vitality": 122
   },
   "achievements": [
     {
@@ -1251,6 +1251,82 @@
       "resolution": 1,
       "vitality": 1,
       "eqresource_id": 33050410
+    },
+    {
+      "expansion": "Favors of Fortune",
+      "name": "Hero of Plane of Love: Queen of Thorns",
+      "fortitude": 1,
+      "resolution": 0,
+      "vitality": 1,
+      "eqresource_id": 34050100
+    },
+    {
+      "expansion": "Favors of Fortune",
+      "name": "Savior of Plane of Love: Queen of Thorns",
+      "fortitude": 1,
+      "resolution": 1,
+      "vitality": 1,
+      "eqresource_id": 34050110
+    },
+    {
+      "expansion": "Favors of Fortune",
+      "name": "Hero of Plane of Greed: Hostile Acquisition",
+      "fortitude": 1,
+      "resolution": 0,
+      "vitality": 1,
+      "aliases": [
+        "Hero of Plane of Greed: The Doorman"
+      ],
+      "eqresource_id": 34050200
+    },
+    {
+      "expansion": "Favors of Fortune",
+      "name": "Savior of Plane of Greed: Hostile Acquisition",
+      "fortitude": 1,
+      "resolution": 1,
+      "vitality": 1,
+      "aliases": [
+        "Savior of Plane of Greed: The Doorman"
+      ],
+      "eqresource_id": 34050210
+    },
+    {
+      "expansion": "Favors of Fortune",
+      "name": "Hero of Plane of Luck: Test of Fate",
+      "fortitude": 1,
+      "resolution": 0,
+      "vitality": 1,
+      "aliases": [
+        "Hero of Plane of Luck: Xev Tests Fate"
+      ],
+      "eqresource_id": 34050300
+    },
+    {
+      "expansion": "Favors of Fortune",
+      "name": "Savior of Plane of Luck: Test of Fate",
+      "fortitude": 1,
+      "resolution": 1,
+      "vitality": 1,
+      "aliases": [
+        "Savior of Plane of Luck: Xev Tests Fate"
+      ],
+      "eqresource_id": 34050310
+    },
+    {
+      "expansion": "Favors of Fortune",
+      "name": "Hero of Averness, Plane of Guile: Affirmation of Zek",
+      "fortitude": 1,
+      "resolution": 0,
+      "vitality": 1,
+      "eqresource_id": 34050400
+    },
+    {
+      "expansion": "Favors of Fortune",
+      "name": "Savior of Averness, Plane of Guile: Affirmation of Zek",
+      "fortitude": 1,
+      "resolution": 1,
+      "vitality": 1,
+      "eqresource_id": 34050410
     }
   ]
 }

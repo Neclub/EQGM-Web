@@ -391,13 +391,20 @@ def _choose_freezing_gem_slot(
     class_abbr: str | None,
     shield_secondary: bool,
     current_slot: str | None,
+    pinned_base: dict[str, AugCandidate] | None = None,
 ) -> str | None:
-    """Pick the legal hole that maximizes remaining loadout score with the gem pinned."""
+    """Pick the legal hole that maximizes remaining loadout score with the gem pinned.
+
+    Also used for the Favors of Fortune Type 7 pick. ``pinned_base`` holds augs that
+    are already placed (their slots are not offered).
+    """
     order = _slot_order(gear_slots, class_abbr)
+    taken = set(pinned_base or ())
     eligible = [
         slot
         for slot in order
-        if gem.fits_gear_slot(slot)
+        if slot not in taken
+        and gem.fits_gear_slot(slot)
         and not (
             _weapon_slot_skip_note(slot, None) is not None
             and not (slot == "Secondary" and shield_secondary)
@@ -417,7 +424,7 @@ def _choose_freezing_gem_slot(
             artisans_prize_owned=artisans_prize_owned,
             class_abbr=class_abbr,
             shield_secondary=shield_secondary,
-            pinned={slot: gem},
+            pinned={**(pinned_base or {}), slot: gem},
         )
         score = _loadout_score(
             pinned, class_abbr, shield_secondary=shield_secondary
@@ -429,6 +436,39 @@ def _choose_freezing_gem_slot(
             if slot == current_slot:
                 best_slot = slot
     return best_slot
+
+
+def pick_best_fof_aug(
+    fof_augs: list[AugCandidate],
+    gear_slots: list[str],
+    *,
+    class_abbr: str | None,
+    shield_secondary: bool = False,
+) -> AugCandidate | None:
+    """Best Favors of Fortune Type 7 aug for this class that fits at least one hole."""
+    order = _slot_order(gear_slots, class_abbr)
+    best: AugCandidate | None = None
+    best_key: tuple | None = None
+    for aug in fof_augs:
+        if not is_type78_aug(aug, require_known=True):
+            continue
+        for slot in order:
+            if not aug.fits_gear_slot(slot):
+                continue
+            skip = _weapon_slot_skip_note(slot, None)
+            if skip is not None and not (slot == "Secondary" and shield_secondary):
+                continue
+            key = rank_key(
+                aug,
+                class_abbr,
+                slot,
+                secondary_is_shield=shield_secondary and slot == "Secondary",
+                profile=aug.profile,
+            )
+            if best_key is None or key < best_key:
+                best_key = key
+                best = aug
+    return best
 
 
 def _prize_candidate(catalog: list[AugCandidate]) -> AugCandidate:
@@ -664,9 +704,13 @@ def assign_slot_recommendations(
     class_abbr: str | None = None,
     shield_secondary: bool = False,
     current_by_slot: dict[str, Slot2Aug] | None = None,
+    fof_pin: AugCandidate | None = None,
 ) -> dict[str, AugCandidate | None]:
     """
     Recommend only ideal BiS augs the character is missing.
+
+    ``fof_pin`` is the best Favors of Fortune Type 7 aug. It is placed in its best
+    legal slot first; claiming it also blocks every aug in its Lore Equipped Group.
 
     1. Build the ideal unique loadout (Range/Charm/Feet-when-needed first).
        An equipped Velium Empowered Gem of Freezing is pinned first to the
@@ -706,6 +750,30 @@ def assign_slot_recommendations(
                 priority_slots = (pin,) + priority_slots
             elif pin != priority_slots[0]:
                 priority_slots = (pin,) + tuple(s for s in priority_slots if s != pin)
+    if fof_pin is not None:
+        fof_current = next(
+            (
+                s
+                for s, cur in current_by_slot.items()
+                if cur is not None and cur.item_id == fof_pin.item_id
+            ),
+            None,
+        )
+        fof_slot = _choose_freezing_gem_slot(
+            fof_pin,
+            gear_slots,
+            catalog,
+            artisans_prize_owned=artisans_prize_owned,
+            class_abbr=class_abbr,
+            shield_secondary=shield_secondary,
+            current_slot=fof_current,
+            pinned_base=pinned,
+        )
+        if fof_slot is not None:
+            gem_first = 1 if pinned else 0
+            pinned = {**(pinned or {}), fof_slot: fof_pin}
+            rest = tuple(s for s in priority_slots if s != fof_slot)
+            priority_slots = rest[:gem_first] + (fof_slot,) + rest[gem_first:]
     priority = set(priority_slots)
 
     ideal = build_ideal_loadout(
@@ -1154,8 +1222,13 @@ def compare_character(
     type78_slot_by_parent_id: dict[int, int | None] | None = None,
     eqr_aug_html_by_id: dict[int, str] | None = None,
     fetch_eqr_augs: bool = True,
+    fof_augs: list[AugCandidate] | None = None,
 ) -> CharacterSlot2Report:
-    """Build per-slot comparisons for one character (missing-BiS loadout)."""
+    """Build per-slot comparisons for one character (missing-BiS loadout).
+
+    ``fof_augs`` is the Favors of Fortune Type 7 list (target = Favors of Fortune).
+    The best of them is placed first; the other slots come from the older catalog.
+    """
     used_profile = profile or catalog_result.profile
     used_class = class_abbr if class_abbr is not None else data.class_abbr
     slot_map: dict[int, int] | None = None
@@ -1218,6 +1291,23 @@ def compare_character(
             _freezing_gem_candidate(working_catalog, profile=used_profile)
         )
 
+    fof_pin: AugCandidate | None = None
+    if fof_augs:
+        fof_ids = {a.item_id for a in fof_augs}
+        # FoF rows are skipped in the older catalog; only the one best pick is used.
+        working_catalog = [a for a in working_catalog if a.item_id not in fof_ids]
+        fof_pin = pick_best_fof_aug(
+            fof_augs,
+            gear_slots,
+            class_abbr=used_class,
+            shield_secondary=shield_secondary,
+        )
+        if fof_pin is not None:
+            # Keep the pick in the catalog so its Lore Equipped Group siblings are blocked.
+            working_catalog.append(fof_pin)
+        # Equipped FoF augs still need stats for the current-vs-recommended compare.
+        external_augs = {**external_augs, **{a.item_id: a for a in fof_augs}}
+
     assigned = assign_slot_recommendations(
         gear_slots,
         working_catalog,
@@ -1225,6 +1315,7 @@ def compare_character(
         class_abbr=used_class,
         shield_secondary=shield_secondary,
         current_by_slot=by_slot,
+        fof_pin=fof_pin,
     )
     move_from, moved_to = _move_maps(assigned, by_slot)
 

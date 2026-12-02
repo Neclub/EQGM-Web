@@ -2,6 +2,11 @@
   "tier_code": "TOB-R1",
   "items": [
     {
+      "name": "Arm Armor Lining of Rebellion",
+      "tier_code": "TOB-R1",
+      "item_id": 170429
+    },
+    {
       "name": "Aureate Guiding Orb",
       "tier_code": "TOB-R1",
       "item_id": 173730
@@ -32,6 +37,11 @@
       "item_id": 173721
     },
     {
+      "name": "Belt Buckle of Rebellion",
+      "tier_code": "TOB-R1",
+      "item_id": 170448
+    },
+    {
       "name": "Bone Saw",
       "tier_code": "TOB-R1",
       "item_id": 173750
@@ -57,6 +67,21 @@
       "item_id": 173736
     },
     {
+      "name": "Charm Polishing Cloth of Rebellion",
+      "tier_code": "TOB-R1",
+      "item_id": 170449
+    },
+    {
+      "name": "Chest Armor Lining of Rebellion",
+      "tier_code": "TOB-R1",
+      "item_id": 170431
+    },
+    {
+      "name": "Cloak Fastener of Rebellion",
+      "tier_code": "TOB-R1",
+      "item_id": 170445
+    },
+    {
       "name": "Crush of the Aureate",
       "tier_code": "TOB-R1",
       "item_id": 173756
@@ -77,9 +102,39 @@
       "item_id": 173722
     },
     {
+      "name": "Earring Clasp of Rebellion",
+      "tier_code": "TOB-R1",
+      "item_id": 170441
+    },
+    {
       "name": "Emblem of Aurelian Valor",
       "tier_code": "TOB-R1",
       "item_id": 173739
+    },
+    {
+      "name": "Energized Glowing Engram",
+      "tier_code": "TOB-R1",
+      "item_id": 170299
+    },
+    {
+      "name": "Energized Greater Engram",
+      "tier_code": "TOB-R1",
+      "item_id": 170298
+    },
+    {
+      "name": "Energized Lesser Engram",
+      "tier_code": "TOB-R1",
+      "item_id": 170296
+    },
+    {
+      "name": "Energized Median Engram",
+      "tier_code": "TOB-R1",
+      "item_id": 170297
+    },
+    {
+      "name": "Energized Minor Engram",
+      "tier_code": "TOB-R1",
+      "item_id": 170295
     },
     {
       "name": "Favor of the Chosen",
@@ -87,9 +142,24 @@
       "item_id": 173731
     },
     {
+      "name": "Feet Armor Lining of Rebellion",
+      "tier_code": "TOB-R1",
+      "item_id": 170427
+    },
+    {
+      "name": "Finesse Core of Rebellion",
+      "tier_code": "TOB-R1",
+      "item_id": 170455
+    },
+    {
       "name": "Gavel of Veeshan's Will",
       "tier_code": "TOB-R1",
       "item_id": 173764
+    },
+    {
+      "name": "Hand Armor Lining of Rebellion",
+      "tier_code": "TOB-R1",
+      "item_id": 170426
     },
     {
       "name": "Harbinger Bone Ring",
@@ -102,9 +172,19 @@
       "item_id": 173741
     },
     {
+      "name": "Head Armor Lining of Rebellion",
+      "tier_code": "TOB-R1",
+      "item_id": 170428
+    },
+    {
       "name": "Herald's Dauntless Waistguard",
       "tier_code": "TOB-R1",
       "item_id": 173735
+    },
+    {
+      "name": "Idol Polishing Cloth of Rebellion",
+      "tier_code": "TOB-R1",
+      "item_id": 170446
     },
     {
       "name": "Intricate Aureate War Bow",
@@ -117,6 +197,11 @@
       "item_id": 173724
     },
     {
+      "name": "Leg Armor Lining of Rebellion",
+      "tier_code": "TOB-R1",
+      "item_id": 170430
+    },
+    {
       "name": "Leviathan Heartstealer",
       "tier_code": "TOB-R1",
       "item_id": 173754
@@ -127,6 +212,11 @@
       "item_id": 173732
     },
     {
+      "name": "Mask Fastener of Rebellion",
+      "tier_code": "TOB-R1",
+      "item_id": 170442
+    },
+    {
       "name": "Mask of the Anointed Chief",
       "tier_code": "TOB-R1",
       "item_id": 173717
@@ -135,6 +225,11 @@
       "name": "Mask of the Scalewrought Herald",
       "tier_code": "TOB-R1",
       "item_id": 173719
+    },
+    {
+      "name": "Necklace Clasp of Rebellion",
+      "tier_code": "TOB-R1",
+      "item_id": 170443
     },
     {
       "name": "Obscured Arms Armor of the Bound",
@@ -177,9 +272,24 @@
       "item_id": 173743
     },
     {
+      "name": "Power Core of Rebellion",
+      "tier_code": "TOB-R1",
+      "item_id": 170456
+    },
+    {
+      "name": "Reinforced Scalewrought Footlocker",
+      "tier_code": "TOB-R1",
+      "item_id": 174037
+    },
+    {
       "name": "Reverent Scalewrought Cleaver",
       "tier_code": "TOB-R1",
       "item_id": 173745
+    },
+    {
+      "name": "Ring Polishing Cloth of Rebellion",
+      "tier_code": "TOB-R1",
+      "item_id": 170447
     },
     {
       "name": "Ritual Cloak of Dire Portents",
@@ -247,6 +357,16 @@
       "item_id": 173738
     },
     {
+      "name": "Shield Enarmes of Rebellion",
+      "tier_code": "TOB-R1",
+      "item_id": 170454
+    },
+    {
+      "name": "Shoulder Fastener of Rebellion",
+      "tier_code": "TOB-R1",
+      "item_id": 170444
+    },
+    {
       "name": "Skyguard Summoner's Earring",
       "tier_code": "TOB-R1",
       "item_id": 173713
@@ -260,6 +380,11 @@
       "name": "Stirring Bardiche of the Bound",
       "tier_code": "TOB-R1",
       "item_id": 173759
+    },
+    {
+      "name": "String Serving of Rebellion",
+      "tier_code": "TOB-R1",
+      "item_id": 170457
     },
     {
       "name": "Striped Copper Ring",
@@ -310,6 +435,11 @@
       "name": "War Trainer Scales",
       "tier_code": "TOB-R1",
       "item_id": 173752
+    },
+    {
+      "name": "Wrist Armor Lining of Rebellion",
+      "tier_code": "TOB-R1",
+      "item_id": 170425
     },
     {
       "name": "Yaran's Ear Spike",

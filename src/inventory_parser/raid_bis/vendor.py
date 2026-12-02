@@ -4,6 +4,7 @@ from __future__ import annotations
 
 import re
 from dataclasses import dataclass
+from html import unescape
 
 from inventory_parser.raid_bis.models import (
     RaidGearCandidate,
@@ -12,15 +13,22 @@ from inventory_parser.raid_bis.models import (
     slot_base,
 )
 
-# Current-expansion fallback when the vendor page does not parse a currency name.
+# Expansion fallback when the vendor page does not parse a currency name.
 _CURRENCY_BY_HOST = {
     "sor.eqresource.com": "Forgotten Ruined Coin",
-    "www.eqresource.com": "Forgotten Ruined Coin",
-    "eqresource.com": "Forgotten Ruined Coin",
+    "tob.eqresource.com": "Brood Coin",
+    "ls.eqresource.com": "Laurion Coin",
+    "fof.eqresource.com": "Duplicitous Mark",
 }
 
 _CURRENCY_RE = re.compile(
     r"Alternate Currency:.*?<a\s+href=[^>]*items\.php\?id=(\d+)[^>]*>([^<]+)</a>",
+    re.IGNORECASE | re.DOTALL,
+)
+# Newer vendor layout (FoF): <a class="vend-currency" href=...items.php?id=N> ... <span>Name</span>
+_CURRENCY_CARD_RE = re.compile(
+    r"<a\s+[^>]*class=\"vend-currency\"[^>]*href=\"[^\"]*items\.php\?id=(\d+)\"[^>]*>"
+    r"(.*?)</a>",
     re.IGNORECASE | re.DOTALL,
 )
 _CURRENCY_ICON_RE = re.compile(
@@ -28,7 +36,7 @@ _CURRENCY_ICON_RE = re.compile(
     re.IGNORECASE | re.DOTALL,
 )
 _ITEM_LINK_RE = re.compile(
-    r"<a\s+href=(?:\"|')?(?:https?://items\.eqresource\.com/)?items\.php\?id=(\d+)(?:\"|')?>([^<]+)</a>",
+    r"<a\s+(?:[^>]*?\s)?href=(?:\"|')?(?:https?://items\.eqresource\.com/)?items\.php\?id=(\d+)(?:\"|')?[^>]*>([^<]+)</a>",
     re.IGNORECASE,
 )
 _ORE_HINT_RE = re.compile(
@@ -41,7 +49,8 @@ _SKIP_VENDOR_RE = re.compile(
     r"crate of|mirrorshard of relic|emblem of|riven arcana",
     re.IGNORECASE,
 )
-_DIMINISHED_RE = re.compile(r"\bdiminished\b", re.IGNORECASE)
+# T1 armor containers: SoR "Diminished Shattered ... Armor", FoF "Forlorn ... Armor of Veiled Whispers".
+_DIMINISHED_RE = re.compile(r"\b(?:diminished|forlorn)\b", re.IGNORECASE)
 
 _ORE_SLOT_PATTERNS: dict[str, tuple[re.Pattern[str], ...]] = {
     "Head": (re.compile(r"head armor lining", re.I), re.compile(r"\bhead\b.*\bore\b", re.I)),
@@ -116,11 +125,39 @@ def parse_currency(html: str, *, url: str = "") -> tuple[str, int | None, str | 
         name = re.sub(r"\s+", " ", match.group(2)).strip()
         if name:
             return name, currency_id, icon_id
+    card = _CURRENCY_CARD_RE.search(html or "")
+    if card:
+        inner = card.group(2)
+        span = re.search(r"<span[^>]*>([^<]+)</span>", inner, re.IGNORECASE)
+        card_icon = re.search(r"itemimages/(\d+)\.", inner, re.IGNORECASE)
+        name = re.sub(r"\s+", " ", unescape(span.group(1))).strip() if span else ""
+        if name:
+            return (
+                name,
+                int(card.group(1)),
+                card_icon.group(1) if card_icon else icon_id,
+            )
     host = ""
+    path_slug = ""
     if url:
         host_m = re.search(r"https?://([^/]+)", url, re.I)
         host = (host_m.group(1).casefold() if host_m else "").removeprefix("www.")
-    return _CURRENCY_BY_HOST.get(host, "Raid coins"), None, icon_id
+        path_m = re.search(r"https?://[^/]+/([a-z0-9]+)/", url, re.I)
+        if path_m:
+            path_slug = path_m.group(1).casefold()
+    if host in _CURRENCY_BY_HOST:
+        return _CURRENCY_BY_HOST[host], None, icon_id
+    # www.eqresource.com/{slug}/... does not carry the expansion in the host.
+    slug = path_slug or (host.split(".")[0] if host else "")
+    by_slug = {
+        "sor": "Forgotten Ruined Coin",
+        "tob": "Brood Coin",
+        "ls": "Laurion Coin",
+        "fof": "Duplicitous Mark",
+    }
+    if host in {"eqresource.com", "www.eqresource.com"} and not path_slug:
+        return "Forgotten Ruined Coin", None, icon_id
+    return by_slug.get(slug, "Raid coins"), None, icon_id
 
 
 def parse_raidvendor_html(html: str, *, url: str = "") -> RaidVendorCatalog:
@@ -146,7 +183,7 @@ def parse_raidvendor_html(html: str, *, url: str = "") -> RaidVendorCatalog:
         item_id = int(link.group(1))
         if currency_id is not None and item_id == currency_id:
             continue
-        name = re.sub(r"\s+", " ", link.group(2)).strip()
+        name = re.sub(r"\s+", " ", unescape(link.group(2))).strip()
         if not name or item_id in seen or _SKIP_VENDOR_RE.search(name):
             continue
         cost_m = re.search(r"(\d+)", cells[2])
@@ -174,10 +211,11 @@ def parse_raidvendor_html(html: str, *, url: str = "") -> RaidVendorCatalog:
 
 
 def is_t2_item(*, name: str | None = None, tier: str | None = None) -> bool:
-    """True for current-expansion T2 raid gear (tier flag or Resonant Fracture name)."""
+    """True for current-expansion T2 raid gear (tier flag, else a T2 armor-set name)."""
     if (tier or "").strip().upper() == "T2":
         return True
-    return "resonant fracture" in (name or "").casefold()
+    text = (name or "").casefold()
+    return "resonant fracture" in text or "gilded thorns" in text
 
 
 def _is_t2(item: RaidGearCandidate) -> bool:
@@ -187,7 +225,8 @@ def _is_t2(item: RaidGearCandidate) -> bool:
 def _is_t1(item: RaidGearCandidate) -> bool:
     if (item.tier or "").strip().upper() == "T1":
         return True
-    return "shattered dominion" in (item.name or "").casefold()
+    text = (item.name or "").casefold()
+    return "shattered dominion" in text or "veiled whispers" in text
 
 
 def _match_slot_item(

@@ -78,6 +78,7 @@ EXPAC_CODE_TO_NAME: dict[str, str] = {
     "ls": "Laurion's Song",
     "tob": "The Outer Brood",
     "sor": "Shattering of Ro",
+    "fof": "Favors of Fortune",
 }
 
 _ATTR_NAMES = (
@@ -421,7 +422,7 @@ def parse_eqresource_lore_group(html: str) -> str | None:
     if not html:
         return None
     m = re.search(
-        r"itemsearch\.php\?loregroup=([^\"'<&]+)",
+        r"itemsearch\.php\?loregroup=([^\"<&>]+)",
         html,
         re.IGNORECASE,
     )
@@ -430,8 +431,9 @@ def parse_eqresource_lore_group(html: str) -> str | None:
         name = re.sub(r"\s+", " ", name).strip()
         if name:
             return name
+    # "Lore Group:" and "Lore Equipped Group:" both limit how many can be worn.
     m = re.search(
-        r"Lore Group:\s*(?:<a[^>]*>)?\s*([^<]+)",
+        r"Lore(?:\s+Equipped)?\s+Group:\s*(?:<a[^>]*>)?\s*([^<]+)",
         html,
         re.IGNORECASE,
     )
@@ -440,6 +442,35 @@ def parse_eqresource_lore_group(html: str) -> str | None:
         if name:
             return name
     return None
+
+
+_FLAG_WORDS = frozenset(
+    {"magic", "lore", "lore equipped", "no trade", "no drop", "augmentation", "prestige"}
+)
+
+
+def parse_eqresource_item_flags(html: str) -> frozenset[str]:
+    """Casefolded flag names from the item flag line (``Magic, Lore, No Trade``).
+
+    The ``Item Lore:`` flavor text is not a flag, so only the comma list counts.
+    """
+    if not html:
+        return frozenset()
+    for segment in re.split(r"<br\s*/?>", html, flags=re.IGNORECASE):
+        text = re.sub(r"<[^>]+>", " ", segment)
+        line = text.strip().splitlines()[-1].strip() if text.strip() else ""
+        if not line or len(line) > 160:
+            continue
+        tokens = [t.strip().casefold() for t in line.split(",") if t.strip()]
+        if tokens and all(len(t) <= 24 for t in tokens) and _FLAG_WORDS.intersection(tokens):
+            return frozenset(tokens)
+    return frozenset()
+
+
+def parse_eqresource_lore_flag(html: str) -> bool:
+    """True when the item is Lore or Lore Equipped (only one may be carried / worn)."""
+    flags = parse_eqresource_item_flags(html)
+    return "lore" in flags or "lore equipped" in flags
 
 
 def parse_eqresource_aug_html(
@@ -491,7 +522,7 @@ def parse_eqresource_aug_html(
         excluded_bases=excluded,
         allowed_bases=allowed,
         ear_only=ear_only,
-        lore=bool(re.search(r"\bLore\b", html)),
+        lore=parse_eqresource_lore_flag(html),
         lore_group=parse_eqresource_lore_group(html),
         shield_only=shield_only,
         source="EQ Resource",

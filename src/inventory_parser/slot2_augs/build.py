@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import urllib.error
 from collections import Counter
 from collections.abc import Callable
 from dataclasses import dataclass, field, replace
@@ -18,6 +19,7 @@ from inventory_parser.slot2_augs.compare import (
     owns_artisans_prize,
 )
 from inventory_parser.slot2_augs.eqresource_augs import resolve_item_expansions
+from inventory_parser.slot2_augs.fof_type7 import fetch_fof_type7_augs, is_fof_target
 from inventory_parser.slot2_augs.item_sockets import resolve_type78_slots
 from inventory_parser.parser import InventoryData, collect_equipped_parent_ids
 from inventory_parser.slot2_augs.profiles import PROFILE_LABELS, ProfileId, normalize_profile
@@ -190,6 +192,21 @@ def apply_expansions_to_characters(
     return out
 
 
+def filter_catalog_augs_for_target(
+    augs: list[AugCandidate],
+    expansions: dict[int, str],
+    target: str | None,
+) -> list[AugCandidate]:
+    """Keep augs at/before Gear-up-to; unknown expansion stays."""
+    if not target:
+        return list(augs)
+    from inventory_parser.expansion_cap import keep_expansion
+
+    return [
+        a for a in augs if keep_expansion(expansions.get(a.item_id), target)
+    ]
+
+
 def build_slot2_export(
     team: TeamGearReport,
     *,
@@ -205,6 +222,10 @@ def build_slot2_export(
     catalog_html: str | None = None,
     shield_catalog_html: str | None = None,
     session_weights: dict[str, float] | None = None,
+    target_expansion: str | None = None,
+    fof_type7_html_by_page: dict[int, str] | None = None,
+    fof_type7_item_html_by_id: dict[int, str] | None = None,
+    fof_type7_augs: list[AugCandidate] | None = None,
     on_progress: ProgressFn | None = None,
 ) -> Slot2Export:
     """Grade equipped type 7/8 augs using already-parsed CharacterGear.inventory_data."""
@@ -283,6 +304,9 @@ def build_slot2_export(
         primary_profile = fallback_profile
 
     catalogs: dict[ProfileId, CatalogResult] = {}
+    from inventory_parser.target_expansion import normalize_target_expansion
+
+    target = normalize_target_expansion(target_expansion) if target_expansion else None
 
     def catalog_for(pid: ProfileId) -> CatalogResult:
         if pid not in catalogs:
@@ -324,7 +348,65 @@ def build_slot2_export(
             n_profiles,
         )
 
+    # Cap catalog to Gear-up-to before BiS compare / ranked list.
+    if target:
+        catalog_ids: list[int] = []
+        for pid in profiles_needed:
+            for aug in catalogs[pid].augs:
+                catalog_ids.append(aug.item_id)
+        e0, e1 = _PROGRESS_EXPANSIONS
+        report_progress(
+            on_progress, "Filtering catalog by expansion…", e0, e1, 0, 1
+        )
+        catalog_expansions = resolve_item_expansions(
+            catalog_ids,
+            html_overrides=eqr_aug_html_by_id,
+            allow_network=fetch_expansions,
+            on_progress=_range_item_progress(
+                on_progress, "Filtering catalog by expansion…", e0, e1
+            ),
+        )
+        for pid in list(catalogs):
+            cat = catalogs[pid]
+            capped = filter_catalog_augs_for_target(
+                cat.augs, catalog_expansions, target
+            )
+            catalogs[pid] = CatalogResult(
+                profile=cat.profile,
+                augs=capped,
+                fetched_at=cat.fetched_at,
+                from_cache=cat.from_cache,
+                url=cat.url,
+                warning=cat.warning,
+            )
+        report_progress(
+            on_progress, "Filtering catalog by expansion…", e0, e1, 1, 1
+        )
+
     primary_catalog = catalog_for(primary_profile)
+
+    # Favors of Fortune target: the best aug from the FoF Type 7 list goes in first.
+    fof_by_profile: dict[ProfileId, list[AugCandidate]] = {}
+
+    def fof_augs_for(pid: ProfileId) -> list[AugCandidate] | None:
+        if not is_fof_target(target):
+            return None
+        if fof_type7_augs is not None:
+            return fof_type7_augs
+        if pid not in fof_by_profile and not fetch_eqr_augs and fof_type7_html_by_page is None:
+            fof_by_profile[pid] = []  # offline run: no FoF list available
+        if pid not in fof_by_profile:
+            try:
+                fof_by_profile[pid] = fetch_fof_type7_augs(
+                    pid,
+                    html_by_page=fof_type7_html_by_page,
+                    item_html_by_id=fof_type7_item_html_by_id,
+                    allow_network=fetch_eqr_augs and fof_type7_html_by_page is None,
+                )
+            except (urllib.error.URLError, TimeoutError, OSError, ValueError) as exc:
+                fof_by_profile[pid] = []
+                warnings.append(f"Favors of Fortune Type 7 list unavailable ({exc}).")
+        return fof_by_profile[pid]
 
     characters: list[CharacterSlot2Report] = []
     servers: list[str] = []
@@ -351,6 +433,7 @@ def build_slot2_export(
                 type78_slot_by_parent_id=type78_slot_by_parent_id,
                 eqr_aug_html_by_id=eqr_aug_html_by_id,
                 fetch_eqr_augs=fetch_eqr_augs,
+                fof_augs=fof_augs_for(char_profile),
             )
             characters.append(report)
             if data.server:

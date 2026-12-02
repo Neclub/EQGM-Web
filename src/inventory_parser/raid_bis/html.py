@@ -110,10 +110,18 @@ def serialize_raid_bis_section(bundle: RaidBisExport) -> dict:
     currency_name = (vendor.currency_name if vendor else "") or ""
     if not currency_name:
         joined = " ".join(bundle.catalog.urls or [])
-        if "sor.eqresource.com" in joined:
+        if "fof.eqresource.com" in joined:
+            currency_name = "Duplicitous Mark"
+        elif "sor.eqresource.com" in joined:
             currency_name = "Forgotten Ruined Coin"
+        elif "tob.eqresource.com" in joined:
+            currency_name = "Brood Coin"
+        elif "ls.eqresource.com" in joined:
+            currency_name = "Laurion Coin"
+
     return {
         "reportTitle": f"{title_name} Raid BiS",
+        "expansion": bundle.expansion,
         "appVersion": __version__,
         "warnings": bundle.warnings,
         "catalogFetchedAt": format_catalog_fetched_at(bundle.catalog.fetched_at),

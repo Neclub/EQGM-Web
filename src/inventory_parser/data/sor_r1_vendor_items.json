@@ -122,14 +122,124 @@
       "item_id": 174164
     },
     {
+      "name": "Fractured Amice Fastener",
+      "tier_code": "SOR-R1",
+      "item_id": 170804
+    },
+    {
+      "name": "Fractured Arm Armor Lining",
+      "tier_code": "SOR-R1",
+      "item_id": 170789
+    },
+    {
+      "name": "Fractured Belt Buckle",
+      "tier_code": "SOR-R1",
+      "item_id": 170808
+    },
+    {
+      "name": "Fractured Charm Polishing Cloth",
+      "tier_code": "SOR-R1",
+      "item_id": 170809
+    },
+    {
+      "name": "Fractured Chest Armor Lining",
+      "tier_code": "SOR-R1",
+      "item_id": 170791
+    },
+    {
+      "name": "Fractured Cloak Fastener",
+      "tier_code": "SOR-R1",
+      "item_id": 170805
+    },
+    {
+      "name": "Fractured Earring Clasp",
+      "tier_code": "SOR-R1",
+      "item_id": 170801
+    },
+    {
+      "name": "Fractured Essence of Finesse",
+      "tier_code": "SOR-R1",
+      "item_id": 170815
+    },
+    {
+      "name": "Fractured Essence of Power",
+      "tier_code": "SOR-R1",
+      "item_id": 170816
+    },
+    {
+      "name": "Fractured Feet Armor Lining",
+      "tier_code": "SOR-R1",
+      "item_id": 170787
+    },
+    {
+      "name": "Fractured Hand Armor Lining",
+      "tier_code": "SOR-R1",
+      "item_id": 170786
+    },
+    {
+      "name": "Fractured Head Armor Lining",
+      "tier_code": "SOR-R1",
+      "item_id": 170788
+    },
+    {
+      "name": "Fractured Idol Polishing Cloth",
+      "tier_code": "SOR-R1",
+      "item_id": 170806
+    },
+    {
+      "name": "Fractured Leg Armor Lining",
+      "tier_code": "SOR-R1",
+      "item_id": 170790
+    },
+    {
+      "name": "Fractured Mask Fastener",
+      "tier_code": "SOR-R1",
+      "item_id": 170802
+    },
+    {
+      "name": "Fractured Necklace Clasp",
+      "tier_code": "SOR-R1",
+      "item_id": 170803
+    },
+    {
+      "name": "Fractured Ring Polishing Cloth",
+      "tier_code": "SOR-R1",
+      "item_id": 170807
+    },
+    {
+      "name": "Fractured Shield Enarmes",
+      "tier_code": "SOR-R1",
+      "item_id": 170814
+    },
+    {
+      "name": "Fractured String Serving",
+      "tier_code": "SOR-R1",
+      "item_id": 170817
+    },
+    {
       "name": "Fractured Tourmaline Earring",
       "tier_code": "SOR-R1",
       "item_id": 175715
     },
     {
+      "name": "Fractured Wrist Armor Lining",
+      "tier_code": "SOR-R1",
+      "item_id": 170785
+    },
+    {
+      "name": "Glowing Mirrorshard of Relic",
+      "tier_code": "SOR-R1",
+      "item_id": 177659
+    },
+    {
       "name": "Golden Drop of Amber",
       "tier_code": "SOR-R1",
       "item_id": 175714
+    },
+    {
+      "name": "Greater Mirrorshard of Relic",
+      "tier_code": "SOR-R1",
+      "item_id": 177658
     },
     {
       "name": "Green Pulse",
@@ -157,9 +267,24 @@
       "item_id": 175739
     },
     {
+      "name": "Lesser Mirrorshard of Relic",
+      "tier_code": "SOR-R1",
+      "item_id": 177656
+    },
+    {
       "name": "Maniacal Boar Sword",
       "tier_code": "SOR-R1",
       "item_id": 175744
+    },
+    {
+      "name": "Median Mirrorshard of Relic",
+      "tier_code": "SOR-R1",
+      "item_id": 177657
+    },
+    {
+      "name": "Minor Mirrorshard of Relic",
+      "tier_code": "SOR-R1",
+      "item_id": 177655
     },
     {
       "name": "Opalcrest Necklace",

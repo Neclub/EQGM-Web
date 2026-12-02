@@ -8,12 +8,14 @@ from datetime import datetime, timezone
 from pathlib import Path
 
 from inventory_parser import APP_NAME, APP_NAME_SHORT, __version__
+from inventory_parser.appearance import DEFAULT_THEME
 from inventory_parser.achievement_parser import (
     EVERQUEST_BASE_LABEL,
     EXPANSIONS_NEWEST_FIRST,
     expansion_sort_key,
     format_expansion_label,
 )
+from inventory_parser.collection_drops import collection_drop_location
 from inventory_parser.team_report import CharacterGear, TeamGearReport
 from inventory_parser.excel_export import (
     ACHIEVEMENT_SUMMARY_SHEET_NAME,
@@ -47,6 +49,7 @@ from inventory_parser.useful_spells import (
 )
 
 _REPORT_JSON_MARKER = "/*__REPORT_JSON__*/"
+_HTML_THEME_MARKER = "__HTML_THEME__"
 
 # Sidebar groups in the HTML report. Section ids are included only when present.
 HTML_NAV_GROUPS: list[dict[str, object]] = [
@@ -138,6 +141,14 @@ def _item_url(item_id: int) -> str | None:
     return None
 
 
+def _collection_name_cell(name: str) -> str | dict[str, str]:
+    """Collection label, plus a hover chip when a drop location is known."""
+    drop = collection_drop_location(name)
+    if not drop:
+        return name
+    return {"text": name, "drop": drop}
+
+
 def _spell_name_cell(
     name: str,
     url: str,
@@ -200,10 +211,26 @@ def _gear_matrix(report: TeamGearReport, slots: tuple[str, ...], *, tier_mode: b
     return {"characters": characters, "rows": rows}
 
 
-def _expansion_filter_order() -> list[str]:
-    labels = [format_expansion_label(name) for name, _year in EXPANSIONS_NEWEST_FIRST]
+def _expansion_filter_order(bundle: ExportBundle | None = None) -> list[str]:
+    from inventory_parser.target_expansion import (
+        expansions_at_or_before,
+        format_target_expansion_label,
+        normalize_target_expansion,
+    )
+
+    if bundle is not None:
+        target = normalize_target_expansion(bundle.target_expansion)
+        labels = [format_target_expansion_label(name) for name in expansions_at_or_before(target)]
+    else:
+        labels = [format_expansion_label(name) for name, _year in EXPANSIONS_NEWEST_FIRST]
     labels.append(EVERQUEST_BASE_LABEL)
     return labels
+
+
+def _current_expansion_label(bundle: ExportBundle) -> str:
+    from inventory_parser.target_expansion import format_target_expansion_label
+
+    return format_target_expansion_label(bundle.target_expansion)
 
 
 def _serialize_spell_list(spell_report: SpellRuneReport, characters: list[CharacterGear]) -> dict:
@@ -237,14 +264,14 @@ def _serialize_spell_list(spell_report: SpellRuneReport, characters: list[Charac
 
 
 def _serialize_missing_useful(report: MissingUsefulSpellsReport) -> dict:
-    columns = ["Character", "Level", "Expansion", "Spell", "Highest RK", "Comments"]
+    columns = ["Character", "Level", "Expansion", "Spell", "Current Rank", "Comments"]
     rows = [
         [
             entry.display_name,
             entry.level,
             format_expansion_label(entry.expansion),
             _spell_name_cell(entry.spell_name, entry.eqresource_url),
-            entry.highest_rk,
+            entry.current_rank,
             entry.comments,
         ]
         for entry in report.entries
@@ -608,7 +635,7 @@ def serialize_report(bundle: ExportBundle) -> dict:
                                 row.character,
                                 format_expansion_label(row.expansion),
                                 row.zone,
-                                row.collection,
+                                _collection_name_cell(row.collection),
                                 row.missing_item,
                                 row.progress,
                                 row.char_has,
@@ -847,7 +874,11 @@ def serialize_report(bundle: ExportBundle) -> dict:
             }
         )
 
-    gear_legend = build_gear_legend()
+    from inventory_parser.excel_theme import set_active_target_expansion
+
+    target = bundle.target_expansion
+    set_active_target_expansion(target)
+    gear_legend = build_gear_legend(target_expansion=target)
 
     prefix = default_export_prefix_from_report(report)
 
@@ -869,15 +900,15 @@ def serialize_report(bundle: ExportBundle) -> dict:
                 for character in report.characters
             ],
             "logoDataUri": _eq_logo_data_uri(),
-            "currentExpansion": format_expansion_label(EXPANSIONS_NEWEST_FIRST[0][0]),
+            "currentExpansion": _current_expansion_label(bundle),
         },
         "theme": {
             "gearSets": GEAR_SET_FILLS,
-            "tierCodes": build_tier_code_colors(),
+            "tierCodes": build_tier_code_colors(target_expansion=target),
             "spellTiers": SPELL_TIER_COLORS,
         },
         "gearLegend": gear_legend,
-        "expansionOrder": _expansion_filter_order(),
+        "expansionOrder": _expansion_filter_order(bundle),
         "navGroups": HTML_NAV_GROUPS,
         "sections": sections,
         "itemCards": (bundle.item_inspect.cards if bundle.item_inspect else {}) or {},
@@ -897,9 +928,12 @@ def write_team_html(bundle: ExportBundle, output_path: Path) -> Path:
     template = read_data_text("team_report.html")
     if _REPORT_JSON_MARKER not in template:
         raise ValueError("HTML template is missing the report JSON marker.")
+    if _HTML_THEME_MARKER not in template:
+        raise ValueError("HTML template is missing the theme marker.")
 
     payload = json_for_html_script(serialize_report(bundle))
-    html = template.replace(_REPORT_JSON_MARKER, payload, 1)
+    html = template.replace(_HTML_THEME_MARKER, DEFAULT_THEME, 1)
+    html = html.replace(_REPORT_JSON_MARKER, payload, 1)
     del payload, template, bundle
     output_path.write_text(html, encoding="utf-8")
     del html

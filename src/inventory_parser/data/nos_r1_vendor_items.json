@@ -12,6 +12,106 @@
       "item_id": 169761
     },
     {
+      "name": "Apparitional Amice Fastener",
+      "tier_code": "NoS-R1",
+      "item_id": 159870
+    },
+    {
+      "name": "Apparitional Arm Armor Lining",
+      "tier_code": "NoS-R1",
+      "item_id": 159855
+    },
+    {
+      "name": "Apparitional Belt Buckle",
+      "tier_code": "NoS-R1",
+      "item_id": 159874
+    },
+    {
+      "name": "Apparitional Charm Polishing Cloth",
+      "tier_code": "NoS-R1",
+      "item_id": 159875
+    },
+    {
+      "name": "Apparitional Chest Armor Lining",
+      "tier_code": "NoS-R1",
+      "item_id": 159857
+    },
+    {
+      "name": "Apparitional Cloak Fastener",
+      "tier_code": "NoS-R1",
+      "item_id": 159871
+    },
+    {
+      "name": "Apparitional Earring Clasp",
+      "tier_code": "NoS-R1",
+      "item_id": 159867
+    },
+    {
+      "name": "Apparitional Essence of Finesse",
+      "tier_code": "NoS-R1",
+      "item_id": 159881
+    },
+    {
+      "name": "Apparitional Essence of Power",
+      "tier_code": "NoS-R1",
+      "item_id": 159882
+    },
+    {
+      "name": "Apparitional Feet Armor Lining",
+      "tier_code": "NoS-R1",
+      "item_id": 159853
+    },
+    {
+      "name": "Apparitional Hand Armor Lining",
+      "tier_code": "NoS-R1",
+      "item_id": 159852
+    },
+    {
+      "name": "Apparitional Head Armor Lining",
+      "tier_code": "NoS-R1",
+      "item_id": 159854
+    },
+    {
+      "name": "Apparitional Idol Polishing Cloth",
+      "tier_code": "NoS-R1",
+      "item_id": 159872
+    },
+    {
+      "name": "Apparitional Leg Armor Lining",
+      "tier_code": "NoS-R1",
+      "item_id": 159856
+    },
+    {
+      "name": "Apparitional Mask Fastener",
+      "tier_code": "NoS-R1",
+      "item_id": 159868
+    },
+    {
+      "name": "Apparitional Necklace Clasp",
+      "tier_code": "NoS-R1",
+      "item_id": 159869
+    },
+    {
+      "name": "Apparitional Ring Polishing Cloth",
+      "tier_code": "NoS-R1",
+      "item_id": 159873
+    },
+    {
+      "name": "Apparitional Shield Enarmes",
+      "tier_code": "NoS-R1",
+      "item_id": 159880
+    },
+    {
+      "name": "Apparitional String Serving",
+      "tier_code": "NoS-R1",
+      "item_id": 159883
+    },
+    {
+      "name": "Apparitional Wrist Armor Lining",
+      "tier_code": "NoS-R1",
+      "item_id": 159851
+    },
+    {
       "name": "Atraeth Centien xi Vius",
       "tier_code": "NoS-R1",
       "item_id": 169716
@@ -162,6 +262,11 @@
       "item_id": 169758
     },
     {
+      "name": "Glowing Symbol of Shar Vahl",
+      "tier_code": "NoS-R1",
+      "item_id": 164561
+    },
+    {
       "name": "Golyeck's Walking Stick",
       "tier_code": "NoS-R1",
       "item_id": 169765
@@ -175,6 +280,11 @@
       "name": "Graffitied Stele of Deepshade",
       "tier_code": "NoS-R1",
       "item_id": 169740
+    },
+    {
+      "name": "Greater Symbol of Shar Vahl",
+      "tier_code": "NoS-R1",
+      "item_id": 164560
     },
     {
       "name": "Herachuel's Carapace",
@@ -207,6 +317,11 @@
       "item_id": 169736
     },
     {
+      "name": "Lesser Symbol of Shar Vahl",
+      "tier_code": "NoS-R1",
+      "item_id": 164558
+    },
+    {
       "name": "Maera Kerrath's Aid",
       "tier_code": "NoS-R1",
       "item_id": 169755
@@ -217,9 +332,19 @@
       "item_id": 169757
     },
     {
+      "name": "Median Symbol of Shar Vahl",
+      "tier_code": "NoS-R1",
+      "item_id": 164559
+    },
+    {
       "name": "Meeko's Malachite Masterpiece",
       "tier_code": "NoS-R1",
       "item_id": 169713
+    },
+    {
+      "name": "Minor Symbol of Shar Vahl",
+      "tier_code": "NoS-R1",
+      "item_id": 164557
     },
     {
       "name": "Misericorde of the Taruun",
@@ -255,6 +380,11 @@
       "name": "Ring of Dramaturgy",
       "tier_code": "NoS-R1",
       "item_id": 169733
+    },
+    {
+      "name": "Shik'Nar Carapace Crate",
+      "tier_code": "NoS-R1",
+      "item_id": 169971
     },
     {
       "name": "Shortbow of the Khala Dun Garrison",
