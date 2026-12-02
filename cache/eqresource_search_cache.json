@@ -1,6 +1,6 @@
 {
   "dex": {
-    "fetched_at": "2026-11-20T07:23:47.729184+00:00",
+    "fetched_at": "2026-12-01T23:58:10.747060+00:00",
     "url": "https://items.eqresource.com/dosearch.php",
     "rows": [
       {
@@ -15,6 +15,42 @@
           "spell_damage": 200,
           "hint": 150,
           "hwis": 150
+        }
+      },
+      {
+        "item_id": 178572,
+        "name": "Acrobat's Gem of Mirrored Coins",
+        "stats": {
+          "ac": 125,
+          "hp": 1950,
+          "mana": 1950,
+          "endurance": 1950,
+          "hdex": 67,
+          "spell_damage": 129
+        }
+      },
+      {
+        "item_id": 178369,
+        "name": "Visage of Dishonor",
+        "stats": {
+          "ac": 123,
+          "hp": 1900,
+          "mana": 1900,
+          "endurance": 1900,
+          "hdex": 65,
+          "spell_damage": 116
+        }
+      },
+      {
+        "item_id": 178167,
+        "name": "Tideswept Virtue Stone",
+        "stats": {
+          "ac": 123,
+          "hp": 1850,
+          "mana": 1850,
+          "endurance": 1850,
+          "hdex": 63,
+          "spell_damage": 114
         }
       },
       {
@@ -116,6 +152,18 @@
         }
       },
       {
+        "item_id": 178574,
+        "name": "Protector's Gem of Mirrored Coins",
+        "stats": {
+          "ac": 155,
+          "hp": 1165,
+          "mana": 1165,
+          "endurance": 1165,
+          "hdex": 47,
+          "spell_damage": 109
+        }
+      },
+      {
         "item_id": 171369,
         "name": "Violet Edged Rose",
         "stats": {
@@ -125,6 +173,30 @@
           "endurance": 1300,
           "hdex": 47,
           "spell_damage": 94
+        }
+      },
+      {
+        "item_id": 178371,
+        "name": "Gluttonous Gemstone of Might",
+        "stats": {
+          "ac": 155,
+          "hp": 1135,
+          "mana": 1135,
+          "endurance": 1135,
+          "hdex": 46,
+          "spell_damage": 116
+        }
+      },
+      {
+        "item_id": 178169,
+        "name": "Rocky Bauble of the Glutton",
+        "stats": {
+          "ac": 153,
+          "hp": 1105,
+          "mana": 1105,
+          "endurance": 1105,
+          "hdex": 45,
+          "spell_damage": 114
         }
       },
       {
@@ -197,6 +269,17 @@
           "endurance": 1150,
           "hdex": 41,
           "spell_damage": 86
+        }
+      },
+      {
+        "item_id": 160680,
+        "name": "Fortuitous Andradite Gemstone",
+        "stats": {
+          "ac": 60,
+          "hp": 1400,
+          "mana": 850,
+          "endurance": 850,
+          "hdex": 40
         }
       },
       {
@@ -322,7 +405,7 @@
     ]
   },
   "wis": {
-    "fetched_at": "2026-11-20T07:24:01.384054+00:00",
+    "fetched_at": "2026-12-01T23:58:24.657921+00:00",
     "url": "https://items.eqresource.com/dosearch.php",
     "rows": [
       {
@@ -337,6 +420,45 @@
           "spell_damage": 200,
           "hint": 150,
           "hdex": 150
+        }
+      },
+      {
+        "item_id": 178573,
+        "name": "Mystic's Gem of Mirrored Coins",
+        "stats": {
+          "ac": 125,
+          "hp": 1640,
+          "mana": 2275,
+          "endurance": 2275,
+          "hwis": 67,
+          "spell_damage": 119,
+          "hint": 67
+        }
+      },
+      {
+        "item_id": 178370,
+        "name": "Adornment of Love",
+        "stats": {
+          "ac": 123,
+          "hp": 1600,
+          "mana": 2215,
+          "endurance": 2215,
+          "hwis": 65,
+          "spell_damage": 116,
+          "hint": 65
+        }
+      },
+      {
+        "item_id": 178168,
+        "name": "Faded Rose of the Dancer",
+        "stats": {
+          "ac": 123,
+          "hp": 1555,
+          "mana": 2160,
+          "endurance": 2160,
+          "hwis": 63,
+          "spell_damage": 114,
+          "hint": 63
         }
       },
       {
@@ -415,6 +537,17 @@
           "hwis": 51,
           "spell_damage": 99,
           "hint": 51
+        }
+      },
+      {
+        "item_id": 160678,
+        "name": "Fortuitous Staurolite Gemstone",
+        "stats": {
+          "ac": 90,
+          "mana": 1000,
+          "endurance": 1000,
+          "hwis": 50,
+          "hint": 50
         }
       },
       {
@@ -537,7 +670,7 @@
     ]
   },
   "int": {
-    "fetched_at": "2026-11-20T07:23:55.161801+00:00",
+    "fetched_at": "2026-12-01T23:58:18.163670+00:00",
     "url": "https://items.eqresource.com/dosearch.php",
     "rows": [
       {
@@ -555,6 +688,18 @@
         }
       },
       {
+        "item_id": 178572,
+        "name": "Acrobat's Gem of Mirrored Coins",
+        "stats": {
+          "ac": 125,
+          "hp": 1950,
+          "mana": 1950,
+          "endurance": 1950,
+          "spell_damage": 129,
+          "hdex": 67
+        }
+      },
+      {
         "item_id": 175371,
         "name": "Medallion of Loathing",
         "stats": {
@@ -564,6 +709,30 @@
           "endurance": 960,
           "spell_damage": 125,
           "hdex": 42
+        }
+      },
+      {
+        "item_id": 178573,
+        "name": "Mystic's Gem of Mirrored Coins",
+        "stats": {
+          "ac": 125,
+          "hp": 1640,
+          "mana": 2275,
+          "endurance": 2275,
+          "spell_damage": 119,
+          "hint": 67,
+          "hwis": 67
+        }
+      },
+      {
+        "item_id": 178571,
+        "name": "Defender's Gem of Mirrored Coins",
+        "stats": {
+          "ac": 125,
+          "hp": 2275,
+          "mana": 1640,
+          "endurance": 1640,
+          "spell_damage": 119
         }
       },
       {
@@ -580,6 +749,79 @@
         }
       },
       {
+        "item_id": 178370,
+        "name": "Adornment of Love",
+        "stats": {
+          "ac": 123,
+          "hp": 1600,
+          "mana": 2215,
+          "endurance": 2215,
+          "spell_damage": 116,
+          "hint": 65,
+          "hwis": 65
+        }
+      },
+      {
+        "item_id": 178369,
+        "name": "Visage of Dishonor",
+        "stats": {
+          "ac": 123,
+          "hp": 1900,
+          "mana": 1900,
+          "endurance": 1900,
+          "spell_damage": 116,
+          "hdex": 65
+        }
+      },
+      {
+        "item_id": 178371,
+        "name": "Gluttonous Gemstone of Might",
+        "stats": {
+          "ac": 155,
+          "hp": 1135,
+          "mana": 1135,
+          "endurance": 1135,
+          "spell_damage": 116,
+          "hdex": 46
+        }
+      },
+      {
+        "item_id": 178368,
+        "name": "Dented Lucky Stein",
+        "stats": {
+          "ac": 123,
+          "hp": 2215,
+          "mana": 1600,
+          "endurance": 1600,
+          "spell_damage": 116
+        }
+      },
+      {
+        "item_id": 178168,
+        "name": "Faded Rose of the Dancer",
+        "stats": {
+          "ac": 123,
+          "hp": 1555,
+          "mana": 2160,
+          "endurance": 2160,
+          "spell_damage": 114,
+          "hint": 63,
+          "hwis": 63
+        }
+      },
+      {
+        "item_id": 178167,
+        "name": "Tideswept Virtue Stone",
+        "stats": {
+          "ac": 123,
+          "hp": 1850,
+          "mana": 1850,
+          "endurance": 1850,
+          "spell_damage": 114,
+          "hdex": 63
+        }
+      },
+      {
         "item_id": 175572,
         "name": "Acrobat's Gem of Unraveling Order",
         "stats": {
@@ -589,6 +831,29 @@
           "endurance": 1750,
           "spell_damage": 114,
           "hdex": 61
+        }
+      },
+      {
+        "item_id": 178169,
+        "name": "Rocky Bauble of the Glutton",
+        "stats": {
+          "ac": 153,
+          "hp": 1105,
+          "mana": 1105,
+          "endurance": 1105,
+          "spell_damage": 114,
+          "hdex": 45
+        }
+      },
+      {
+        "item_id": 178166,
+        "name": "Chime of Alaryn",
+        "stats": {
+          "ac": 123,
+          "hp": 2160,
+          "mana": 1555,
+          "endurance": 1555,
+          "spell_damage": 114
         }
       },
       {
@@ -624,6 +889,18 @@
           "spell_damage": 109,
           "hint": 59,
           "hwis": 59
+        }
+      },
+      {
+        "item_id": 178574,
+        "name": "Protector's Gem of Mirrored Coins",
+        "stats": {
+          "ac": 155,
+          "hp": 1165,
+          "mana": 1165,
+          "endurance": 1165,
+          "spell_damage": 109,
+          "hdex": 47
         }
       },
       {
@@ -1000,161 +1277,6 @@
           "endurance": 1250,
           "spell_damage": 89,
           "hdex": 43
-        }
-      },
-      {
-        "item_id": 169573,
-        "name": "Phantasmal Luclinite Gem of Security",
-        "stats": {
-          "ac": 115,
-          "hp": 750,
-          "mana": 750,
-          "endurance": 750,
-          "spell_damage": 89,
-          "hdex": 29
-        }
-      },
-      {
-        "item_id": 169570,
-        "name": "Phantasmal Luclinite Gem of Vigor",
-        "stats": {
-          "ac": 85,
-          "hp": 1460,
-          "mana": 1050,
-          "endurance": 1050,
-          "spell_damage": 89
-        }
-      },
-      {
-        "item_id": 166898,
-        "name": "Unparalleled Finesse Gem of Distant Echoes",
-        "stats": {
-          "ac": 95,
-          "hp": 1417,
-          "mana": 1249,
-          "endurance": 1135,
-          "spell_damage": 88,
-          "hint": 16,
-          "hdex": 49,
-          "hwis": 16
-        }
-      },
-      {
-        "item_id": 132849,
-        "name": "Unparalleled Charismatic Gem of Distant Echoes",
-        "stats": {
-          "ac": 95,
-          "hp": 1418,
-          "mana": 1249,
-          "endurance": 1135,
-          "spell_damage": 88,
-          "hint": 16,
-          "hdex": 16,
-          "hwis": 16
-        }
-      },
-      {
-        "item_id": 162961,
-        "name": "Unparalleled Staminic Gem of Distant Echoes",
-        "stats": {
-          "ac": 95,
-          "hp": 1418,
-          "mana": 1249,
-          "endurance": 1135,
-          "spell_damage": 88,
-          "hint": 16,
-          "hdex": 16,
-          "hwis": 16
-        }
-      },
-      {
-        "item_id": 166685,
-        "name": "Unparalleled Nimble Gem of Distant Echoes",
-        "stats": {
-          "ac": 95,
-          "hp": 1418,
-          "mana": 1249,
-          "endurance": 1135,
-          "spell_damage": 88,
-          "hint": 16,
-          "hdex": 16,
-          "hwis": 16
-        }
-      },
-      {
-        "item_id": 171571,
-        "name": "Adroit Gem of Perpetual Reverie",
-        "stats": {
-          "ac": 95,
-          "hp": 1350,
-          "mana": 1350,
-          "endurance": 1350,
-          "spell_damage": 88,
-          "hdex": 49
-        }
-      },
-      {
-        "item_id": 111863,
-        "name": "Unparalleled Intellect Gem of Distant Echoes",
-        "stats": {
-          "ac": 95,
-          "hp": 1418,
-          "mana": 1249,
-          "endurance": 1135,
-          "spell_damage": 86,
-          "hint": 49,
-          "hdex": 16,
-          "hwis": 16
-        }
-      },
-      {
-        "item_id": 171572,
-        "name": "Brilliant Gem of Perpetual Reverie",
-        "stats": {
-          "ac": 65,
-          "hp": 1135,
-          "mana": 1575,
-          "endurance": 1575,
-          "spell_damage": 86,
-          "hint": 49,
-          "hwis": 49
-        }
-      },
-      {
-        "item_id": 169370,
-        "name": "Spittle Pocked Yttrium Coin",
-        "stats": {
-          "ac": 58,
-          "hp": 965,
-          "mana": 1340,
-          "endurance": 1340,
-          "spell_damage": 86,
-          "hint": 41,
-          "hwis": 41
-        }
-      },
-      {
-        "item_id": 169369,
-        "name": "Humongous Corrupted Pincer",
-        "stats": {
-          "ac": 83,
-          "hp": 1150,
-          "mana": 1150,
-          "endurance": 1150,
-          "spell_damage": 86,
-          "hdex": 41
-        }
-      },
-      {
-        "item_id": 167369,
-        "name": "Tormented Lere",
-        "stats": {
-          "ac": 73,
-          "hp": 1000,
-          "mana": 1000,
-          "endurance": 1050,
-          "spell_damage": 86,
-          "hdex": 35
         }
       }
     ]

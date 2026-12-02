@@ -40843,5 +40843,6440 @@
     "ok": true,
     "fetched_at": "2026-11-19T23:12:34.470255+00:00",
     "expansion": "Shattering of Ro"
+  },
+  "173974": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:22:49.752855+00:00",
+    "expansion": null
+  },
+  "174000": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:22:49.812069+00:00",
+    "expansion": null
+  },
+  "9979": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:26:47.706368+00:00",
+    "expansion": null
+  },
+  "9999": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:26:47.885067+00:00",
+    "expansion": null
+  },
+  "122080": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:26:48.069189+00:00",
+    "expansion": "House of Thule"
+  },
+  "122081": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:26:48.246013+00:00",
+    "expansion": "House of Thule"
+  },
+  "122082": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:26:48.435495+00:00",
+    "expansion": "House of Thule"
+  },
+  "122083": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:26:48.613528+00:00",
+    "expansion": "House of Thule"
+  },
+  "122084": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:26:48.791372+00:00",
+    "expansion": "House of Thule"
+  },
+  "122085": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:26:48.965897+00:00",
+    "expansion": "House of Thule"
+  },
+  "122086": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:26:49.140652+00:00",
+    "expansion": "House of Thule"
+  },
+  "122087": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:26:49.319957+00:00",
+    "expansion": "House of Thule"
+  },
+  "122088": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:26:49.495776+00:00",
+    "expansion": "House of Thule"
+  },
+  "122089": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:26:49.667989+00:00",
+    "expansion": "House of Thule"
+  },
+  "122090": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:26:49.851637+00:00",
+    "expansion": "House of Thule"
+  },
+  "122091": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:26:50.033149+00:00",
+    "expansion": "House of Thule"
+  },
+  "122092": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:26:50.226311+00:00",
+    "expansion": "House of Thule"
+  },
+  "122093": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:26:50.409525+00:00",
+    "expansion": "House of Thule"
+  },
+  "122094": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:26:50.589698+00:00",
+    "expansion": "House of Thule"
+  },
+  "122095": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:26:50.756702+00:00",
+    "expansion": "House of Thule"
+  },
+  "122096": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:26:50.936216+00:00",
+    "expansion": "House of Thule"
+  },
+  "122097": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:26:51.122002+00:00",
+    "expansion": "House of Thule"
+  },
+  "122098": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:26:51.292334+00:00",
+    "expansion": "House of Thule"
+  },
+  "122099": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:26:51.460787+00:00",
+    "expansion": "House of Thule"
+  },
+  "122100": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:26:51.630932+00:00",
+    "expansion": "House of Thule"
+  },
+  "122101": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:26:51.796972+00:00",
+    "expansion": "House of Thule"
+  },
+  "122102": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:26:51.975080+00:00",
+    "expansion": "House of Thule"
+  },
+  "122103": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:26:52.141807+00:00",
+    "expansion": "House of Thule"
+  },
+  "122104": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:26:52.315816+00:00",
+    "expansion": "House of Thule"
+  },
+  "122105": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:26:52.486073+00:00",
+    "expansion": "House of Thule"
+  },
+  "122106": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:26:52.662501+00:00",
+    "expansion": "House of Thule"
+  },
+  "122107": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:26:52.832509+00:00",
+    "expansion": "House of Thule"
+  },
+  "122108": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:26:53.019354+00:00",
+    "expansion": "House of Thule"
+  },
+  "122109": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:26:53.200739+00:00",
+    "expansion": "House of Thule"
+  },
+  "122110": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:26:53.393925+00:00",
+    "expansion": "House of Thule"
+  },
+  "122111": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:26:53.558774+00:00",
+    "expansion": "House of Thule"
+  },
+  "122112": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:26:53.727342+00:00",
+    "expansion": "House of Thule"
+  },
+  "122113": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:26:53.897055+00:00",
+    "expansion": "House of Thule"
+  },
+  "122114": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:26:54.070539+00:00",
+    "expansion": "House of Thule"
+  },
+  "122115": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:26:54.239450+00:00",
+    "expansion": "House of Thule"
+  },
+  "122116": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:26:54.411863+00:00",
+    "expansion": "House of Thule"
+  },
+  "122117": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:26:54.582106+00:00",
+    "expansion": "House of Thule"
+  },
+  "122118": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:26:54.747291+00:00",
+    "expansion": "House of Thule"
+  },
+  "122119": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:26:54.916706+00:00",
+    "expansion": "House of Thule"
+  },
+  "122120": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:26:55.086542+00:00",
+    "expansion": "House of Thule"
+  },
+  "122121": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:26:55.257899+00:00",
+    "expansion": "House of Thule"
+  },
+  "122122": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:26:55.437991+00:00",
+    "expansion": "House of Thule"
+  },
+  "122123": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:26:55.608995+00:00",
+    "expansion": "House of Thule"
+  },
+  "122124": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:26:55.668135+00:00",
+    "expansion": null
+  },
+  "122125": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:26:55.858500+00:00",
+    "expansion": "House of Thule"
+  },
+  "122126": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:26:56.030409+00:00",
+    "expansion": "House of Thule"
+  },
+  "122127": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:26:56.214225+00:00",
+    "expansion": "House of Thule"
+  },
+  "122128": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:26:56.388778+00:00",
+    "expansion": "House of Thule"
+  },
+  "122129": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:26:56.451317+00:00",
+    "expansion": null
+  },
+  "122130": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:26:56.617057+00:00",
+    "expansion": "House of Thule"
+  },
+  "122131": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:26:56.676266+00:00",
+    "expansion": null
+  },
+  "122132": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:26:56.856285+00:00",
+    "expansion": "House of Thule"
+  },
+  "122133": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:26:57.114663+00:00",
+    "expansion": "House of Thule"
+  },
+  "122134": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:26:57.281763+00:00",
+    "expansion": "House of Thule"
+  },
+  "122135": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:26:57.465140+00:00",
+    "expansion": "House of Thule"
+  },
+  "122136": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:26:57.640732+00:00",
+    "expansion": "House of Thule"
+  },
+  "122137": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:26:57.703086+00:00",
+    "expansion": null
+  },
+  "122138": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:26:57.885913+00:00",
+    "expansion": "House of Thule"
+  },
+  "122139": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:26:58.060775+00:00",
+    "expansion": "House of Thule"
+  },
+  "122140": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:26:58.244333+00:00",
+    "expansion": "House of Thule"
+  },
+  "122141": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:26:58.417290+00:00",
+    "expansion": "House of Thule"
+  },
+  "122142": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:26:58.598664+00:00",
+    "expansion": "House of Thule"
+  },
+  "122143": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:26:58.769102+00:00",
+    "expansion": "House of Thule"
+  },
+  "122144": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:26:58.939829+00:00",
+    "expansion": "House of Thule"
+  },
+  "122145": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:26:59.112270+00:00",
+    "expansion": "House of Thule"
+  },
+  "122146": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:26:59.290701+00:00",
+    "expansion": "House of Thule"
+  },
+  "122147": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:26:59.479678+00:00",
+    "expansion": "House of Thule"
+  },
+  "122148": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:26:59.660041+00:00",
+    "expansion": "House of Thule"
+  },
+  "122149": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:26:59.829312+00:00",
+    "expansion": "House of Thule"
+  },
+  "122150": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:27:00.021154+00:00",
+    "expansion": "House of Thule"
+  },
+  "122151": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:27:00.203138+00:00",
+    "expansion": "House of Thule"
+  },
+  "122152": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:27:00.397499+00:00",
+    "expansion": "House of Thule"
+  },
+  "122153": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:27:00.581365+00:00",
+    "expansion": "House of Thule"
+  },
+  "122154": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:27:00.751515+00:00",
+    "expansion": "House of Thule"
+  },
+  "122155": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:27:00.922077+00:00",
+    "expansion": "House of Thule"
+  },
+  "122156": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:27:01.102139+00:00",
+    "expansion": "House of Thule"
+  },
+  "122157": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:27:01.270534+00:00",
+    "expansion": "House of Thule"
+  },
+  "122158": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:27:01.441970+00:00",
+    "expansion": "House of Thule"
+  },
+  "122159": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:27:01.622643+00:00",
+    "expansion": "House of Thule"
+  },
+  "122160": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:27:01.797090+00:00",
+    "expansion": "House of Thule"
+  },
+  "122161": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:27:01.970644+00:00",
+    "expansion": "House of Thule"
+  },
+  "122162": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:27:02.144732+00:00",
+    "expansion": "House of Thule"
+  },
+  "122163": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:27:02.313090+00:00",
+    "expansion": "House of Thule"
+  },
+  "122164": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:27:02.372146+00:00",
+    "expansion": null
+  },
+  "122165": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:27:02.431490+00:00",
+    "expansion": null
+  },
+  "122166": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:27:02.602144+00:00",
+    "expansion": "House of Thule"
+  },
+  "122167": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:27:02.773790+00:00",
+    "expansion": "House of Thule"
+  },
+  "122168": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:27:02.948338+00:00",
+    "expansion": "House of Thule"
+  },
+  "122169": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:27:03.115259+00:00",
+    "expansion": "House of Thule"
+  },
+  "122170": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:27:03.296100+00:00",
+    "expansion": "House of Thule"
+  },
+  "122171": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:27:03.470929+00:00",
+    "expansion": "House of Thule"
+  },
+  "122172": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:27:03.646049+00:00",
+    "expansion": "House of Thule"
+  },
+  "122173": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:27:03.820079+00:00",
+    "expansion": "House of Thule"
+  },
+  "122174": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:27:03.879100+00:00",
+    "expansion": null
+  },
+  "122175": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:27:04.052834+00:00",
+    "expansion": "House of Thule"
+  },
+  "122176": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:27:04.226877+00:00",
+    "expansion": "House of Thule"
+  },
+  "122177": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:27:04.395803+00:00",
+    "expansion": "House of Thule"
+  },
+  "122178": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:27:04.564950+00:00",
+    "expansion": "House of Thule"
+  },
+  "122179": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:27:04.623945+00:00",
+    "expansion": null
+  },
+  "122180": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:27:04.683100+00:00",
+    "expansion": null
+  },
+  "122181": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:27:04.852332+00:00",
+    "expansion": "House of Thule"
+  },
+  "122182": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:27:05.024148+00:00",
+    "expansion": "House of Thule"
+  },
+  "122183": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:27:05.205144+00:00",
+    "expansion": "House of Thule"
+  },
+  "122184": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:27:05.384772+00:00",
+    "expansion": "House of Thule"
+  },
+  "122185": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:27:05.444304+00:00",
+    "expansion": null
+  },
+  "122186": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:27:05.626236+00:00",
+    "expansion": "House of Thule"
+  },
+  "122187": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:27:05.793776+00:00",
+    "expansion": "House of Thule"
+  },
+  "122188": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:27:05.974740+00:00",
+    "expansion": "House of Thule"
+  },
+  "122189": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:27:06.145436+00:00",
+    "expansion": "House of Thule"
+  },
+  "122190": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:27:06.324099+00:00",
+    "expansion": "House of Thule"
+  },
+  "122191": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:27:06.506213+00:00",
+    "expansion": "House of Thule"
+  },
+  "122280": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:27:06.679992+00:00",
+    "expansion": "House of Thule"
+  },
+  "122281": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:27:06.858800+00:00",
+    "expansion": "House of Thule"
+  },
+  "122282": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:27:07.040557+00:00",
+    "expansion": "House of Thule"
+  },
+  "122283": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:27:07.219880+00:00",
+    "expansion": "House of Thule"
+  },
+  "122284": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:27:07.392106+00:00",
+    "expansion": "House of Thule"
+  },
+  "122285": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:27:07.559841+00:00",
+    "expansion": "House of Thule"
+  },
+  "122286": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:27:07.729819+00:00",
+    "expansion": "House of Thule"
+  },
+  "122287": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:27:07.905828+00:00",
+    "expansion": "House of Thule"
+  },
+  "122288": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:27:08.076919+00:00",
+    "expansion": "House of Thule"
+  },
+  "122289": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:27:08.250887+00:00",
+    "expansion": "House of Thule"
+  },
+  "122290": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:27:08.418651+00:00",
+    "expansion": "House of Thule"
+  },
+  "122291": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:27:08.592310+00:00",
+    "expansion": "House of Thule"
+  },
+  "122292": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:27:08.776683+00:00",
+    "expansion": "House of Thule"
+  },
+  "122293": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:27:08.962105+00:00",
+    "expansion": "House of Thule"
+  },
+  "122294": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:27:09.132274+00:00",
+    "expansion": "House of Thule"
+  },
+  "122295": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:27:09.302756+00:00",
+    "expansion": "House of Thule"
+  },
+  "122296": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:27:09.487129+00:00",
+    "expansion": "House of Thule"
+  },
+  "122297": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:27:09.652656+00:00",
+    "expansion": "House of Thule"
+  },
+  "122298": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:27:09.831791+00:00",
+    "expansion": "House of Thule"
+  },
+  "122299": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:27:10.001121+00:00",
+    "expansion": "House of Thule"
+  },
+  "122300": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:27:10.177541+00:00",
+    "expansion": "House of Thule"
+  },
+  "122301": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:27:10.351705+00:00",
+    "expansion": "House of Thule"
+  },
+  "122302": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:27:10.533989+00:00",
+    "expansion": "House of Thule"
+  },
+  "122303": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:27:10.716880+00:00",
+    "expansion": "House of Thule"
+  },
+  "122304": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:27:10.895417+00:00",
+    "expansion": "House of Thule"
+  },
+  "122305": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:27:11.074387+00:00",
+    "expansion": "House of Thule"
+  },
+  "122306": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:27:11.241791+00:00",
+    "expansion": "House of Thule"
+  },
+  "122307": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:27:11.422999+00:00",
+    "expansion": "House of Thule"
+  },
+  "122308": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:27:11.589618+00:00",
+    "expansion": "House of Thule"
+  },
+  "122309": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:27:11.760211+00:00",
+    "expansion": "House of Thule"
+  },
+  "122310": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:27:11.930051+00:00",
+    "expansion": "House of Thule"
+  },
+  "122311": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:27:12.109253+00:00",
+    "expansion": "House of Thule"
+  },
+  "122312": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:27:12.301462+00:00",
+    "expansion": "House of Thule"
+  },
+  "122313": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:27:12.470128+00:00",
+    "expansion": "House of Thule"
+  },
+  "122314": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:27:12.642195+00:00",
+    "expansion": "House of Thule"
+  },
+  "122315": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:27:12.814793+00:00",
+    "expansion": "House of Thule"
+  },
+  "122316": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:27:12.987338+00:00",
+    "expansion": "House of Thule"
+  },
+  "122317": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:27:13.166951+00:00",
+    "expansion": "House of Thule"
+  },
+  "122318": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:27:13.334374+00:00",
+    "expansion": "House of Thule"
+  },
+  "122319": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:27:13.505895+00:00",
+    "expansion": "House of Thule"
+  },
+  "122320": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:27:13.678645+00:00",
+    "expansion": "House of Thule"
+  },
+  "122321": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:27:13.851513+00:00",
+    "expansion": "House of Thule"
+  },
+  "122322": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:27:14.024450+00:00",
+    "expansion": "House of Thule"
+  },
+  "122323": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:27:14.194569+00:00",
+    "expansion": "House of Thule"
+  },
+  "122324": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:27:14.361735+00:00",
+    "expansion": "House of Thule"
+  },
+  "122325": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:27:14.534836+00:00",
+    "expansion": "House of Thule"
+  },
+  "122326": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:27:14.719843+00:00",
+    "expansion": "House of Thule"
+  },
+  "122327": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:27:14.892287+00:00",
+    "expansion": "House of Thule"
+  },
+  "122328": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:27:15.075264+00:00",
+    "expansion": "House of Thule"
+  },
+  "122329": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:27:15.248507+00:00",
+    "expansion": "House of Thule"
+  },
+  "122330": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:27:15.420716+00:00",
+    "expansion": "House of Thule"
+  },
+  "122331": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:27:15.596331+00:00",
+    "expansion": "House of Thule"
+  },
+  "122332": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:27:15.778736+00:00",
+    "expansion": "House of Thule"
+  },
+  "122333": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:27:15.958101+00:00",
+    "expansion": "House of Thule"
+  },
+  "122334": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:27:16.139430+00:00",
+    "expansion": "House of Thule"
+  },
+  "122335": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:27:16.320821+00:00",
+    "expansion": "House of Thule"
+  },
+  "122336": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:27:16.490599+00:00",
+    "expansion": "House of Thule"
+  },
+  "122337": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:27:16.659604+00:00",
+    "expansion": "House of Thule"
+  },
+  "122338": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:27:16.834912+00:00",
+    "expansion": "House of Thule"
+  },
+  "122339": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:27:17.008073+00:00",
+    "expansion": "House of Thule"
+  },
+  "122340": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:27:17.181108+00:00",
+    "expansion": "House of Thule"
+  },
+  "122341": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:27:17.364331+00:00",
+    "expansion": "House of Thule"
+  },
+  "122342": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:27:17.533523+00:00",
+    "expansion": "House of Thule"
+  },
+  "122343": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:27:17.703399+00:00",
+    "expansion": "House of Thule"
+  },
+  "122344": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:27:17.873563+00:00",
+    "expansion": "House of Thule"
+  },
+  "122345": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:27:18.055935+00:00",
+    "expansion": "House of Thule"
+  },
+  "122346": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:27:18.230130+00:00",
+    "expansion": "House of Thule"
+  },
+  "122347": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:27:18.400946+00:00",
+    "expansion": "House of Thule"
+  },
+  "122348": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:27:18.580406+00:00",
+    "expansion": "House of Thule"
+  },
+  "122349": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:27:18.756974+00:00",
+    "expansion": "House of Thule"
+  },
+  "122350": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:27:18.928239+00:00",
+    "expansion": "House of Thule"
+  },
+  "122351": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:27:19.099120+00:00",
+    "expansion": "House of Thule"
+  },
+  "122352": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:27:19.273877+00:00",
+    "expansion": "House of Thule"
+  },
+  "122353": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:27:19.447363+00:00",
+    "expansion": "House of Thule"
+  },
+  "122354": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:27:19.714582+00:00",
+    "expansion": "House of Thule"
+  },
+  "122355": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:27:19.892546+00:00",
+    "expansion": "House of Thule"
+  },
+  "122356": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:27:20.067599+00:00",
+    "expansion": "House of Thule"
+  },
+  "122357": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:27:20.258669+00:00",
+    "expansion": "House of Thule"
+  },
+  "122358": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:27:20.438566+00:00",
+    "expansion": "House of Thule"
+  },
+  "122359": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:27:20.605333+00:00",
+    "expansion": "House of Thule"
+  },
+  "122360": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:27:20.776759+00:00",
+    "expansion": "House of Thule"
+  },
+  "122361": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:27:20.953050+00:00",
+    "expansion": "House of Thule"
+  },
+  "122362": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:27:21.135856+00:00",
+    "expansion": "House of Thule"
+  },
+  "122363": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:27:21.314810+00:00",
+    "expansion": "House of Thule"
+  },
+  "122364": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:27:21.501178+00:00",
+    "expansion": "House of Thule"
+  },
+  "122365": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:27:21.673527+00:00",
+    "expansion": "House of Thule"
+  },
+  "122366": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:27:21.854709+00:00",
+    "expansion": "House of Thule"
+  },
+  "122367": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:27:22.025401+00:00",
+    "expansion": "House of Thule"
+  },
+  "122368": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:27:22.197028+00:00",
+    "expansion": "House of Thule"
+  },
+  "122369": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:27:22.377980+00:00",
+    "expansion": "House of Thule"
+  },
+  "122370": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:27:22.548197+00:00",
+    "expansion": "House of Thule"
+  },
+  "122371": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:27:22.731507+00:00",
+    "expansion": "House of Thule"
+  },
+  "122372": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:27:22.903554+00:00",
+    "expansion": "House of Thule"
+  },
+  "122373": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:27:23.075337+00:00",
+    "expansion": "House of Thule"
+  },
+  "122374": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:27:23.256109+00:00",
+    "expansion": "House of Thule"
+  },
+  "122375": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:27:23.429357+00:00",
+    "expansion": "House of Thule"
+  },
+  "122376": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:27:23.611091+00:00",
+    "expansion": "House of Thule"
+  },
+  "122377": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:27:23.779531+00:00",
+    "expansion": "House of Thule"
+  },
+  "122378": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:27:23.959571+00:00",
+    "expansion": "House of Thule"
+  },
+  "122379": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:27:24.127573+00:00",
+    "expansion": "House of Thule"
+  },
+  "122380": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:27:24.308886+00:00",
+    "expansion": "House of Thule"
+  },
+  "122381": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:27:24.479194+00:00",
+    "expansion": "House of Thule"
+  },
+  "122382": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:27:24.655302+00:00",
+    "expansion": "House of Thule"
+  },
+  "122383": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:27:24.830581+00:00",
+    "expansion": "House of Thule"
+  },
+  "122384": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:27:25.000257+00:00",
+    "expansion": "House of Thule"
+  },
+  "122385": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:27:25.174286+00:00",
+    "expansion": "House of Thule"
+  },
+  "122386": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:27:25.348604+00:00",
+    "expansion": "House of Thule"
+  },
+  "122387": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:27:25.519394+00:00",
+    "expansion": "House of Thule"
+  },
+  "122388": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:27:25.698581+00:00",
+    "expansion": "House of Thule"
+  },
+  "122389": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:27:25.867498+00:00",
+    "expansion": "House of Thule"
+  },
+  "122390": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:27:26.043754+00:00",
+    "expansion": "House of Thule"
+  },
+  "122391": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:27:26.221345+00:00",
+    "expansion": "House of Thule"
+  },
+  "122480": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:27:26.395494+00:00",
+    "expansion": "House of Thule"
+  },
+  "122481": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:27:26.566381+00:00",
+    "expansion": "House of Thule"
+  },
+  "122482": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:27:26.736839+00:00",
+    "expansion": "House of Thule"
+  },
+  "122483": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:27:26.907641+00:00",
+    "expansion": "House of Thule"
+  },
+  "122484": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:27:27.073492+00:00",
+    "expansion": "House of Thule"
+  },
+  "122485": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:27:27.247221+00:00",
+    "expansion": "House of Thule"
+  },
+  "122486": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:27:27.418112+00:00",
+    "expansion": "House of Thule"
+  },
+  "122487": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:27:27.591151+00:00",
+    "expansion": "House of Thule"
+  },
+  "122488": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:27:27.764939+00:00",
+    "expansion": "House of Thule"
+  },
+  "122489": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:27:27.934809+00:00",
+    "expansion": "House of Thule"
+  },
+  "122490": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:27:28.105683+00:00",
+    "expansion": "House of Thule"
+  },
+  "122491": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:27:28.277359+00:00",
+    "expansion": "House of Thule"
+  },
+  "122492": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:27:28.446264+00:00",
+    "expansion": "House of Thule"
+  },
+  "122493": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:27:28.627060+00:00",
+    "expansion": "House of Thule"
+  },
+  "122494": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:27:28.800144+00:00",
+    "expansion": "House of Thule"
+  },
+  "122495": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:27:28.969451+00:00",
+    "expansion": "House of Thule"
+  },
+  "122496": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:27:29.154084+00:00",
+    "expansion": "House of Thule"
+  },
+  "122497": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:27:29.326504+00:00",
+    "expansion": "House of Thule"
+  },
+  "122498": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:27:29.500763+00:00",
+    "expansion": "House of Thule"
+  },
+  "122499": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:27:29.679283+00:00",
+    "expansion": "House of Thule"
+  },
+  "122500": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:27:29.859191+00:00",
+    "expansion": "House of Thule"
+  },
+  "122501": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:27:30.030402+00:00",
+    "expansion": "House of Thule"
+  },
+  "122502": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:27:30.201498+00:00",
+    "expansion": "House of Thule"
+  },
+  "122503": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:27:30.376722+00:00",
+    "expansion": "House of Thule"
+  },
+  "122504": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:27:30.560383+00:00",
+    "expansion": "House of Thule"
+  },
+  "122505": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:27:30.730176+00:00",
+    "expansion": "House of Thule"
+  },
+  "122506": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:27:30.899693+00:00",
+    "expansion": "House of Thule"
+  },
+  "122507": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:27:31.070636+00:00",
+    "expansion": "House of Thule"
+  },
+  "122508": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:27:31.240717+00:00",
+    "expansion": "House of Thule"
+  },
+  "122509": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:27:31.420491+00:00",
+    "expansion": "House of Thule"
+  },
+  "122510": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:27:31.597259+00:00",
+    "expansion": "House of Thule"
+  },
+  "122511": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:27:31.790448+00:00",
+    "expansion": "House of Thule"
+  },
+  "122512": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:27:31.968949+00:00",
+    "expansion": "House of Thule"
+  },
+  "122513": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:27:32.143882+00:00",
+    "expansion": "House of Thule"
+  },
+  "122514": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:27:32.315845+00:00",
+    "expansion": "House of Thule"
+  },
+  "122515": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:27:32.486215+00:00",
+    "expansion": "House of Thule"
+  },
+  "122516": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:27:32.658259+00:00",
+    "expansion": "House of Thule"
+  },
+  "122517": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:27:32.830955+00:00",
+    "expansion": "House of Thule"
+  },
+  "122518": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:27:33.003529+00:00",
+    "expansion": "House of Thule"
+  },
+  "122519": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:27:33.177636+00:00",
+    "expansion": "House of Thule"
+  },
+  "122520": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:27:33.350739+00:00",
+    "expansion": "House of Thule"
+  },
+  "122521": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:27:33.521468+00:00",
+    "expansion": "House of Thule"
+  },
+  "122522": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:27:33.697834+00:00",
+    "expansion": "House of Thule"
+  },
+  "122523": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:27:33.867933+00:00",
+    "expansion": "House of Thule"
+  },
+  "122524": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:27:34.035819+00:00",
+    "expansion": "House of Thule"
+  },
+  "122525": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:27:34.218928+00:00",
+    "expansion": "House of Thule"
+  },
+  "122526": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:27:34.390677+00:00",
+    "expansion": "House of Thule"
+  },
+  "122527": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:27:34.563595+00:00",
+    "expansion": "House of Thule"
+  },
+  "122528": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:27:34.732415+00:00",
+    "expansion": "House of Thule"
+  },
+  "122529": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:27:34.900994+00:00",
+    "expansion": "House of Thule"
+  },
+  "122530": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:27:35.072612+00:00",
+    "expansion": "House of Thule"
+  },
+  "122531": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:27:35.240592+00:00",
+    "expansion": "House of Thule"
+  },
+  "122532": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:27:35.414597+00:00",
+    "expansion": "House of Thule"
+  },
+  "122533": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:27:35.591420+00:00",
+    "expansion": "House of Thule"
+  },
+  "122534": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:27:35.758902+00:00",
+    "expansion": "House of Thule"
+  },
+  "122535": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:27:35.926872+00:00",
+    "expansion": "House of Thule"
+  },
+  "122536": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:27:36.106106+00:00",
+    "expansion": "House of Thule"
+  },
+  "122537": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:27:36.273956+00:00",
+    "expansion": "House of Thule"
+  },
+  "122538": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:27:36.446539+00:00",
+    "expansion": "House of Thule"
+  },
+  "122539": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:27:36.623625+00:00",
+    "expansion": "House of Thule"
+  },
+  "122540": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:27:36.793756+00:00",
+    "expansion": "House of Thule"
+  },
+  "122541": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:27:36.972961+00:00",
+    "expansion": "House of Thule"
+  },
+  "122542": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:27:37.155728+00:00",
+    "expansion": "House of Thule"
+  },
+  "122543": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:27:37.328489+00:00",
+    "expansion": "House of Thule"
+  },
+  "122544": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:27:37.504756+00:00",
+    "expansion": "House of Thule"
+  },
+  "122545": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:27:37.679277+00:00",
+    "expansion": "House of Thule"
+  },
+  "122546": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:27:37.848422+00:00",
+    "expansion": "House of Thule"
+  },
+  "122547": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:27:38.033973+00:00",
+    "expansion": "House of Thule"
+  },
+  "122548": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:27:38.210540+00:00",
+    "expansion": "House of Thule"
+  },
+  "122549": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:27:38.384365+00:00",
+    "expansion": "House of Thule"
+  },
+  "122550": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:27:38.568111+00:00",
+    "expansion": "House of Thule"
+  },
+  "122551": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:27:38.741200+00:00",
+    "expansion": "House of Thule"
+  },
+  "122552": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:27:38.911574+00:00",
+    "expansion": "House of Thule"
+  },
+  "122553": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:27:39.083838+00:00",
+    "expansion": "House of Thule"
+  },
+  "122554": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:27:39.255021+00:00",
+    "expansion": "House of Thule"
+  },
+  "122555": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:27:39.429848+00:00",
+    "expansion": "House of Thule"
+  },
+  "122556": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:27:39.612897+00:00",
+    "expansion": "House of Thule"
+  },
+  "122557": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:27:39.784441+00:00",
+    "expansion": "House of Thule"
+  },
+  "122558": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:27:39.962276+00:00",
+    "expansion": "House of Thule"
+  },
+  "122559": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:27:40.145435+00:00",
+    "expansion": "House of Thule"
+  },
+  "122560": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:27:40.315193+00:00",
+    "expansion": "House of Thule"
+  },
+  "122561": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:27:40.485163+00:00",
+    "expansion": "House of Thule"
+  },
+  "122562": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:27:40.655771+00:00",
+    "expansion": "House of Thule"
+  },
+  "122563": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:27:40.827825+00:00",
+    "expansion": "House of Thule"
+  },
+  "122564": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:27:41.001214+00:00",
+    "expansion": "House of Thule"
+  },
+  "122565": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:27:41.174725+00:00",
+    "expansion": "House of Thule"
+  },
+  "122566": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:27:41.364957+00:00",
+    "expansion": "House of Thule"
+  },
+  "122567": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:27:41.535683+00:00",
+    "expansion": "House of Thule"
+  },
+  "122568": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:27:41.724251+00:00",
+    "expansion": "House of Thule"
+  },
+  "122569": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:27:41.905582+00:00",
+    "expansion": "House of Thule"
+  },
+  "122570": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:27:42.093609+00:00",
+    "expansion": "House of Thule"
+  },
+  "122571": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:27:42.266218+00:00",
+    "expansion": "House of Thule"
+  },
+  "122572": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:27:42.438099+00:00",
+    "expansion": "House of Thule"
+  },
+  "122573": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:27:42.631853+00:00",
+    "expansion": "House of Thule"
+  },
+  "122574": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:27:42.823330+00:00",
+    "expansion": "House of Thule"
+  },
+  "122575": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:27:43.074979+00:00",
+    "expansion": "House of Thule"
+  },
+  "122576": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:27:43.244388+00:00",
+    "expansion": "House of Thule"
+  },
+  "122577": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:27:43.410821+00:00",
+    "expansion": "House of Thule"
+  },
+  "122578": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:27:43.586889+00:00",
+    "expansion": "House of Thule"
+  },
+  "122579": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:27:43.769416+00:00",
+    "expansion": "House of Thule"
+  },
+  "122580": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:27:43.952853+00:00",
+    "expansion": "House of Thule"
+  },
+  "122581": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:27:44.123303+00:00",
+    "expansion": "House of Thule"
+  },
+  "122582": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:27:44.295493+00:00",
+    "expansion": "House of Thule"
+  },
+  "122583": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:27:44.467404+00:00",
+    "expansion": "House of Thule"
+  },
+  "122584": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:27:44.637772+00:00",
+    "expansion": "House of Thule"
+  },
+  "122585": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:27:44.814126+00:00",
+    "expansion": "House of Thule"
+  },
+  "122586": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:27:44.987477+00:00",
+    "expansion": "House of Thule"
+  },
+  "122587": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:27:45.161626+00:00",
+    "expansion": "House of Thule"
+  },
+  "122588": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:27:45.334974+00:00",
+    "expansion": "House of Thule"
+  },
+  "122589": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:27:45.509789+00:00",
+    "expansion": "House of Thule"
+  },
+  "122590": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:27:45.683515+00:00",
+    "expansion": "House of Thule"
+  },
+  "122591": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:27:45.857923+00:00",
+    "expansion": "House of Thule"
+  },
+  "122680": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:27:46.036143+00:00",
+    "expansion": "House of Thule"
+  },
+  "122681": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:27:46.211208+00:00",
+    "expansion": "House of Thule"
+  },
+  "122682": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:27:46.398723+00:00",
+    "expansion": "House of Thule"
+  },
+  "122683": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:27:46.575345+00:00",
+    "expansion": "House of Thule"
+  },
+  "122684": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:27:46.752334+00:00",
+    "expansion": "House of Thule"
+  },
+  "122685": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:27:46.944735+00:00",
+    "expansion": "House of Thule"
+  },
+  "122686": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:27:47.143235+00:00",
+    "expansion": "House of Thule"
+  },
+  "122687": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:27:47.317018+00:00",
+    "expansion": "House of Thule"
+  },
+  "122688": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:27:47.495585+00:00",
+    "expansion": "House of Thule"
+  },
+  "122689": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:27:47.669163+00:00",
+    "expansion": "House of Thule"
+  },
+  "122690": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:27:47.849422+00:00",
+    "expansion": "House of Thule"
+  },
+  "122691": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:27:48.030436+00:00",
+    "expansion": "House of Thule"
+  },
+  "122692": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:27:48.206690+00:00",
+    "expansion": "House of Thule"
+  },
+  "122693": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:27:48.376786+00:00",
+    "expansion": "House of Thule"
+  },
+  "122694": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:27:48.561379+00:00",
+    "expansion": "House of Thule"
+  },
+  "122695": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:27:48.737863+00:00",
+    "expansion": "House of Thule"
+  },
+  "122696": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:27:48.910654+00:00",
+    "expansion": "House of Thule"
+  },
+  "122697": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:27:49.091039+00:00",
+    "expansion": "House of Thule"
+  },
+  "122698": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:27:49.266746+00:00",
+    "expansion": "House of Thule"
+  },
+  "122699": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:27:49.448418+00:00",
+    "expansion": "House of Thule"
+  },
+  "122700": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:27:49.624045+00:00",
+    "expansion": "House of Thule"
+  },
+  "122701": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:27:49.794878+00:00",
+    "expansion": "House of Thule"
+  },
+  "122702": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:27:49.968960+00:00",
+    "expansion": "House of Thule"
+  },
+  "122703": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:27:50.145544+00:00",
+    "expansion": "House of Thule"
+  },
+  "122704": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:27:50.318534+00:00",
+    "expansion": "House of Thule"
+  },
+  "122705": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:27:50.491254+00:00",
+    "expansion": "House of Thule"
+  },
+  "122706": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:27:50.664043+00:00",
+    "expansion": "House of Thule"
+  },
+  "122707": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:27:50.839473+00:00",
+    "expansion": "House of Thule"
+  },
+  "122708": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:27:51.012349+00:00",
+    "expansion": "House of Thule"
+  },
+  "122709": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:27:51.180577+00:00",
+    "expansion": "House of Thule"
+  },
+  "122710": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:27:51.349801+00:00",
+    "expansion": "House of Thule"
+  },
+  "122711": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:27:51.521387+00:00",
+    "expansion": "House of Thule"
+  },
+  "122712": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:27:51.695104+00:00",
+    "expansion": "House of Thule"
+  },
+  "122713": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:27:51.880271+00:00",
+    "expansion": "House of Thule"
+  },
+  "122714": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:27:52.069030+00:00",
+    "expansion": "House of Thule"
+  },
+  "122715": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:27:52.257715+00:00",
+    "expansion": "House of Thule"
+  },
+  "122716": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:27:52.433139+00:00",
+    "expansion": "House of Thule"
+  },
+  "122717": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:27:52.602286+00:00",
+    "expansion": "House of Thule"
+  },
+  "122718": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:27:52.774617+00:00",
+    "expansion": "House of Thule"
+  },
+  "122719": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:27:52.948356+00:00",
+    "expansion": "House of Thule"
+  },
+  "122720": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:27:53.126901+00:00",
+    "expansion": "House of Thule"
+  },
+  "122721": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:27:53.306917+00:00",
+    "expansion": "House of Thule"
+  },
+  "122722": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:27:53.481438+00:00",
+    "expansion": "House of Thule"
+  },
+  "122723": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:27:53.656236+00:00",
+    "expansion": "House of Thule"
+  },
+  "122724": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:27:53.832578+00:00",
+    "expansion": "House of Thule"
+  },
+  "122725": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:27:54.017548+00:00",
+    "expansion": "House of Thule"
+  },
+  "122726": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:27:54.195413+00:00",
+    "expansion": "House of Thule"
+  },
+  "122727": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:27:54.376719+00:00",
+    "expansion": "House of Thule"
+  },
+  "122728": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:27:54.551705+00:00",
+    "expansion": "House of Thule"
+  },
+  "122729": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:27:54.731257+00:00",
+    "expansion": "House of Thule"
+  },
+  "122730": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:27:54.903028+00:00",
+    "expansion": "House of Thule"
+  },
+  "122731": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:27:55.076501+00:00",
+    "expansion": "House of Thule"
+  },
+  "122732": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:27:55.247346+00:00",
+    "expansion": "House of Thule"
+  },
+  "122733": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:27:55.416021+00:00",
+    "expansion": "House of Thule"
+  },
+  "122734": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:27:55.588629+00:00",
+    "expansion": "House of Thule"
+  },
+  "122735": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:27:55.760364+00:00",
+    "expansion": "House of Thule"
+  },
+  "122736": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:27:55.935278+00:00",
+    "expansion": "House of Thule"
+  },
+  "122737": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:27:56.120348+00:00",
+    "expansion": "House of Thule"
+  },
+  "122738": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:27:56.308578+00:00",
+    "expansion": "House of Thule"
+  },
+  "122739": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:27:56.494603+00:00",
+    "expansion": "House of Thule"
+  },
+  "122740": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:27:56.682297+00:00",
+    "expansion": "House of Thule"
+  },
+  "122741": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:27:56.855121+00:00",
+    "expansion": "House of Thule"
+  },
+  "122742": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:27:57.032375+00:00",
+    "expansion": "House of Thule"
+  },
+  "122743": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:27:57.208336+00:00",
+    "expansion": "House of Thule"
+  },
+  "122744": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:27:57.394895+00:00",
+    "expansion": "House of Thule"
+  },
+  "122745": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:27:57.577311+00:00",
+    "expansion": "House of Thule"
+  },
+  "122746": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:27:57.759657+00:00",
+    "expansion": "House of Thule"
+  },
+  "122747": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:27:57.935477+00:00",
+    "expansion": "House of Thule"
+  },
+  "122748": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:27:58.129067+00:00",
+    "expansion": "House of Thule"
+  },
+  "122749": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:27:58.318069+00:00",
+    "expansion": "House of Thule"
+  },
+  "122750": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:27:58.495893+00:00",
+    "expansion": "House of Thule"
+  },
+  "122751": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:27:58.671578+00:00",
+    "expansion": "House of Thule"
+  },
+  "122752": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:27:58.846685+00:00",
+    "expansion": "House of Thule"
+  },
+  "122753": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:27:59.021340+00:00",
+    "expansion": "House of Thule"
+  },
+  "122754": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:27:59.212852+00:00",
+    "expansion": "House of Thule"
+  },
+  "122755": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:27:59.390690+00:00",
+    "expansion": "House of Thule"
+  },
+  "122756": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:27:59.575422+00:00",
+    "expansion": "House of Thule"
+  },
+  "122757": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:27:59.751618+00:00",
+    "expansion": "House of Thule"
+  },
+  "122758": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:27:59.932689+00:00",
+    "expansion": "House of Thule"
+  },
+  "122759": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:28:00.121907+00:00",
+    "expansion": "House of Thule"
+  },
+  "122760": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:28:00.305312+00:00",
+    "expansion": "House of Thule"
+  },
+  "122761": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:28:00.485717+00:00",
+    "expansion": "House of Thule"
+  },
+  "122762": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:28:00.665937+00:00",
+    "expansion": "House of Thule"
+  },
+  "122763": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:28:00.847971+00:00",
+    "expansion": "House of Thule"
+  },
+  "122764": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:28:01.028036+00:00",
+    "expansion": "House of Thule"
+  },
+  "122765": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:28:01.207559+00:00",
+    "expansion": "House of Thule"
+  },
+  "122766": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:28:01.386258+00:00",
+    "expansion": "House of Thule"
+  },
+  "122767": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:28:01.573332+00:00",
+    "expansion": "House of Thule"
+  },
+  "122768": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:28:01.746076+00:00",
+    "expansion": "House of Thule"
+  },
+  "122769": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:28:01.925800+00:00",
+    "expansion": "House of Thule"
+  },
+  "122770": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:28:02.102715+00:00",
+    "expansion": "House of Thule"
+  },
+  "122771": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:28:02.294134+00:00",
+    "expansion": "House of Thule"
+  },
+  "122772": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:28:02.475506+00:00",
+    "expansion": "House of Thule"
+  },
+  "122773": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:28:02.651321+00:00",
+    "expansion": "House of Thule"
+  },
+  "122774": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:28:02.829900+00:00",
+    "expansion": "House of Thule"
+  },
+  "122775": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:28:03.003927+00:00",
+    "expansion": "House of Thule"
+  },
+  "122776": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:28:03.184077+00:00",
+    "expansion": "House of Thule"
+  },
+  "122777": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:28:03.359560+00:00",
+    "expansion": "House of Thule"
+  },
+  "122778": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:28:03.538747+00:00",
+    "expansion": "House of Thule"
+  },
+  "122779": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:28:03.720702+00:00",
+    "expansion": "House of Thule"
+  },
+  "122780": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:28:03.893640+00:00",
+    "expansion": "House of Thule"
+  },
+  "122781": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:28:04.074449+00:00",
+    "expansion": "House of Thule"
+  },
+  "122782": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:28:04.264453+00:00",
+    "expansion": "House of Thule"
+  },
+  "122783": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:28:04.449319+00:00",
+    "expansion": "House of Thule"
+  },
+  "122784": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:28:04.637860+00:00",
+    "expansion": "House of Thule"
+  },
+  "122785": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:28:04.816461+00:00",
+    "expansion": "House of Thule"
+  },
+  "122786": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:28:05.001702+00:00",
+    "expansion": "House of Thule"
+  },
+  "122787": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:28:05.177993+00:00",
+    "expansion": "House of Thule"
+  },
+  "122788": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:28:05.355419+00:00",
+    "expansion": "House of Thule"
+  },
+  "122789": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:28:05.534132+00:00",
+    "expansion": "House of Thule"
+  },
+  "122790": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:28:05.707036+00:00",
+    "expansion": "House of Thule"
+  },
+  "122791": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:28:05.880946+00:00",
+    "expansion": "House of Thule"
+  },
+  "128880": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:28:06.056612+00:00",
+    "expansion": null
+  },
+  "128881": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:28:06.234268+00:00",
+    "expansion": null
+  },
+  "128882": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:28:06.414290+00:00",
+    "expansion": null
+  },
+  "128883": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:28:06.601022+00:00",
+    "expansion": null
+  },
+  "128884": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:28:06.862379+00:00",
+    "expansion": null
+  },
+  "128885": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:28:07.050384+00:00",
+    "expansion": null
+  },
+  "128886": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:28:07.228396+00:00",
+    "expansion": null
+  },
+  "128887": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:28:07.406331+00:00",
+    "expansion": null
+  },
+  "128888": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:28:07.594031+00:00",
+    "expansion": null
+  },
+  "128889": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:28:07.771612+00:00",
+    "expansion": null
+  },
+  "128890": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:28:07.950200+00:00",
+    "expansion": null
+  },
+  "128891": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:28:08.126507+00:00",
+    "expansion": null
+  },
+  "128892": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:28:08.305285+00:00",
+    "expansion": null
+  },
+  "128893": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:28:08.489866+00:00",
+    "expansion": null
+  },
+  "128894": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:28:08.670852+00:00",
+    "expansion": null
+  },
+  "128895": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:28:08.849524+00:00",
+    "expansion": null
+  },
+  "128896": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:28:09.024442+00:00",
+    "expansion": null
+  },
+  "128897": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:28:09.204122+00:00",
+    "expansion": null
+  },
+  "128898": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:28:09.381144+00:00",
+    "expansion": null
+  },
+  "128899": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:28:09.555498+00:00",
+    "expansion": null
+  },
+  "128900": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:28:09.743836+00:00",
+    "expansion": null
+  },
+  "128901": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:28:09.919944+00:00",
+    "expansion": null
+  },
+  "128902": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:28:10.108915+00:00",
+    "expansion": null
+  },
+  "128903": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:28:10.296963+00:00",
+    "expansion": null
+  },
+  "128904": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:28:10.477793+00:00",
+    "expansion": null
+  },
+  "128905": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:28:10.657812+00:00",
+    "expansion": null
+  },
+  "128906": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:28:10.844848+00:00",
+    "expansion": null
+  },
+  "128907": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:28:11.023772+00:00",
+    "expansion": null
+  },
+  "128908": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:28:11.197530+00:00",
+    "expansion": null
+  },
+  "128909": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:28:11.378284+00:00",
+    "expansion": null
+  },
+  "128910": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:28:11.551809+00:00",
+    "expansion": null
+  },
+  "128911": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:28:11.737801+00:00",
+    "expansion": null
+  },
+  "128912": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:28:11.917300+00:00",
+    "expansion": null
+  },
+  "128913": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:28:12.094154+00:00",
+    "expansion": null
+  },
+  "128914": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:28:12.276539+00:00",
+    "expansion": null
+  },
+  "128915": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:28:12.453649+00:00",
+    "expansion": null
+  },
+  "128916": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:28:12.628173+00:00",
+    "expansion": null
+  },
+  "128917": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:28:12.816462+00:00",
+    "expansion": null
+  },
+  "128918": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:28:12.995548+00:00",
+    "expansion": null
+  },
+  "128919": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:28:13.185984+00:00",
+    "expansion": null
+  },
+  "128920": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:28:13.364336+00:00",
+    "expansion": null
+  },
+  "128921": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:28:13.540027+00:00",
+    "expansion": null
+  },
+  "128922": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:28:13.714794+00:00",
+    "expansion": null
+  },
+  "128923": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:28:13.889220+00:00",
+    "expansion": null
+  },
+  "128924": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:28:14.060746+00:00",
+    "expansion": null
+  },
+  "128925": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:28:14.241328+00:00",
+    "expansion": null
+  },
+  "128926": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:28:14.421298+00:00",
+    "expansion": null
+  },
+  "128927": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:28:14.593023+00:00",
+    "expansion": null
+  },
+  "128928": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:28:14.775422+00:00",
+    "expansion": null
+  },
+  "128929": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:28:14.961638+00:00",
+    "expansion": null
+  },
+  "128930": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:28:15.147339+00:00",
+    "expansion": null
+  },
+  "128931": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:28:15.326722+00:00",
+    "expansion": null
+  },
+  "128932": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:28:15.512421+00:00",
+    "expansion": null
+  },
+  "128933": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:28:15.684412+00:00",
+    "expansion": null
+  },
+  "128934": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:28:15.857545+00:00",
+    "expansion": null
+  },
+  "128935": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:28:16.031503+00:00",
+    "expansion": null
+  },
+  "128936": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:28:16.212115+00:00",
+    "expansion": null
+  },
+  "128937": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:28:16.386194+00:00",
+    "expansion": null
+  },
+  "128938": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:28:16.555986+00:00",
+    "expansion": null
+  },
+  "128939": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:28:16.725009+00:00",
+    "expansion": null
+  },
+  "128940": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:28:16.906864+00:00",
+    "expansion": null
+  },
+  "128941": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:28:17.085826+00:00",
+    "expansion": null
+  },
+  "128942": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:28:17.251655+00:00",
+    "expansion": null
+  },
+  "128943": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:28:17.434738+00:00",
+    "expansion": null
+  },
+  "128944": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:28:17.605840+00:00",
+    "expansion": null
+  },
+  "128945": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:28:17.778180+00:00",
+    "expansion": null
+  },
+  "128946": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:28:17.946307+00:00",
+    "expansion": null
+  },
+  "128947": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:28:18.118806+00:00",
+    "expansion": null
+  },
+  "128948": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:28:18.291584+00:00",
+    "expansion": null
+  },
+  "128949": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:28:18.460396+00:00",
+    "expansion": null
+  },
+  "128950": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:28:18.629702+00:00",
+    "expansion": null
+  },
+  "128951": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:28:18.802359+00:00",
+    "expansion": null
+  },
+  "128952": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:28:18.974284+00:00",
+    "expansion": null
+  },
+  "128953": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:28:19.142242+00:00",
+    "expansion": null
+  },
+  "128954": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:28:19.306606+00:00",
+    "expansion": null
+  },
+  "128955": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:28:19.479488+00:00",
+    "expansion": null
+  },
+  "128956": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:28:19.651137+00:00",
+    "expansion": null
+  },
+  "128957": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:28:19.833620+00:00",
+    "expansion": null
+  },
+  "128958": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:28:20.000745+00:00",
+    "expansion": null
+  },
+  "128959": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:28:20.185074+00:00",
+    "expansion": null
+  },
+  "128960": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:28:20.353850+00:00",
+    "expansion": null
+  },
+  "128961": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:28:20.535251+00:00",
+    "expansion": null
+  },
+  "128962": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:28:20.714093+00:00",
+    "expansion": null
+  },
+  "128963": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:28:20.883477+00:00",
+    "expansion": null
+  },
+  "128964": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:28:21.066541+00:00",
+    "expansion": null
+  },
+  "128965": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:28:21.235858+00:00",
+    "expansion": null
+  },
+  "128966": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:28:21.404648+00:00",
+    "expansion": null
+  },
+  "128967": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:28:21.580048+00:00",
+    "expansion": null
+  },
+  "128968": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:28:21.760964+00:00",
+    "expansion": null
+  },
+  "128969": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:28:21.941363+00:00",
+    "expansion": null
+  },
+  "128970": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:28:22.111242+00:00",
+    "expansion": null
+  },
+  "128971": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:28:22.279572+00:00",
+    "expansion": null
+  },
+  "128972": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:28:22.449779+00:00",
+    "expansion": null
+  },
+  "128973": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:28:22.628367+00:00",
+    "expansion": null
+  },
+  "128974": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:28:22.807244+00:00",
+    "expansion": null
+  },
+  "128975": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:28:22.979865+00:00",
+    "expansion": null
+  },
+  "128976": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:28:23.161830+00:00",
+    "expansion": null
+  },
+  "128977": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:28:23.341363+00:00",
+    "expansion": null
+  },
+  "128978": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:28:23.515837+00:00",
+    "expansion": null
+  },
+  "128979": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:28:23.684794+00:00",
+    "expansion": null
+  },
+  "128980": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:28:23.865378+00:00",
+    "expansion": null
+  },
+  "128981": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:28:24.035044+00:00",
+    "expansion": null
+  },
+  "128982": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:28:24.217331+00:00",
+    "expansion": null
+  },
+  "128983": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:28:24.384438+00:00",
+    "expansion": null
+  },
+  "128984": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:28:24.553916+00:00",
+    "expansion": null
+  },
+  "128985": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:28:24.727221+00:00",
+    "expansion": null
+  },
+  "128986": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:28:24.902292+00:00",
+    "expansion": null
+  },
+  "128987": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:28:25.086323+00:00",
+    "expansion": null
+  },
+  "128988": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:28:25.258086+00:00",
+    "expansion": null
+  },
+  "128989": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:28:25.423814+00:00",
+    "expansion": null
+  },
+  "128990": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:28:25.592058+00:00",
+    "expansion": null
+  },
+  "128991": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:28:25.762668+00:00",
+    "expansion": null
+  },
+  "129080": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:28:25.932109+00:00",
+    "expansion": null
+  },
+  "129081": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:28:26.093378+00:00",
+    "expansion": null
+  },
+  "129082": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:28:26.264580+00:00",
+    "expansion": null
+  },
+  "129083": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:28:26.429012+00:00",
+    "expansion": null
+  },
+  "129084": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:28:26.596256+00:00",
+    "expansion": null
+  },
+  "129085": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:28:26.774079+00:00",
+    "expansion": null
+  },
+  "129086": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:28:26.943682+00:00",
+    "expansion": null
+  },
+  "129087": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:28:27.121594+00:00",
+    "expansion": null
+  },
+  "129088": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:28:27.301697+00:00",
+    "expansion": null
+  },
+  "129089": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:28:27.469910+00:00",
+    "expansion": null
+  },
+  "129090": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:28:27.635435+00:00",
+    "expansion": null
+  },
+  "129091": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:28:27.814803+00:00",
+    "expansion": null
+  },
+  "129092": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:28:27.983527+00:00",
+    "expansion": null
+  },
+  "129093": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:28:28.148670+00:00",
+    "expansion": null
+  },
+  "129094": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:28:28.311547+00:00",
+    "expansion": null
+  },
+  "129095": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:28:28.475504+00:00",
+    "expansion": null
+  },
+  "129096": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:28:28.639817+00:00",
+    "expansion": null
+  },
+  "129097": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:28:28.805918+00:00",
+    "expansion": null
+  },
+  "129098": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:28:28.976469+00:00",
+    "expansion": null
+  },
+  "129099": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:28:29.150363+00:00",
+    "expansion": null
+  },
+  "129100": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:28:29.317429+00:00",
+    "expansion": null
+  },
+  "129101": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:28:29.483945+00:00",
+    "expansion": null
+  },
+  "129102": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:28:29.664449+00:00",
+    "expansion": null
+  },
+  "129103": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:28:29.839923+00:00",
+    "expansion": null
+  },
+  "129104": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:28:30.009640+00:00",
+    "expansion": null
+  },
+  "129105": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:28:30.251772+00:00",
+    "expansion": null
+  },
+  "129106": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:28:30.417062+00:00",
+    "expansion": null
+  },
+  "129107": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:28:30.583641+00:00",
+    "expansion": null
+  },
+  "129108": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:28:30.752131+00:00",
+    "expansion": null
+  },
+  "129109": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:28:30.919914+00:00",
+    "expansion": null
+  },
+  "129110": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:28:31.087030+00:00",
+    "expansion": null
+  },
+  "129111": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:28:31.252145+00:00",
+    "expansion": null
+  },
+  "129112": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:28:31.417746+00:00",
+    "expansion": null
+  },
+  "129113": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:28:31.585341+00:00",
+    "expansion": null
+  },
+  "129114": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:28:31.768773+00:00",
+    "expansion": null
+  },
+  "129115": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:28:31.943283+00:00",
+    "expansion": null
+  },
+  "129116": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:28:32.107749+00:00",
+    "expansion": null
+  },
+  "129117": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:28:32.290234+00:00",
+    "expansion": null
+  },
+  "129118": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:28:32.461868+00:00",
+    "expansion": null
+  },
+  "129119": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:28:32.635027+00:00",
+    "expansion": null
+  },
+  "129120": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:28:32.800577+00:00",
+    "expansion": null
+  },
+  "129121": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:28:32.966863+00:00",
+    "expansion": null
+  },
+  "129122": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:28:33.129969+00:00",
+    "expansion": null
+  },
+  "129123": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:28:33.298904+00:00",
+    "expansion": null
+  },
+  "129124": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:28:33.478193+00:00",
+    "expansion": null
+  },
+  "129125": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:28:33.650387+00:00",
+    "expansion": null
+  },
+  "129126": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:28:33.819476+00:00",
+    "expansion": null
+  },
+  "129127": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:28:33.995860+00:00",
+    "expansion": null
+  },
+  "129128": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:28:34.162699+00:00",
+    "expansion": null
+  },
+  "129129": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:28:34.328735+00:00",
+    "expansion": null
+  },
+  "129130": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:28:34.494700+00:00",
+    "expansion": null
+  },
+  "129131": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:28:34.661192+00:00",
+    "expansion": null
+  },
+  "129132": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:28:34.836246+00:00",
+    "expansion": null
+  },
+  "129133": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:28:35.011974+00:00",
+    "expansion": null
+  },
+  "129134": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:28:35.177735+00:00",
+    "expansion": null
+  },
+  "129135": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:28:35.343708+00:00",
+    "expansion": null
+  },
+  "129136": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:28:35.509295+00:00",
+    "expansion": null
+  },
+  "129137": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:28:35.682571+00:00",
+    "expansion": null
+  },
+  "129138": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:28:35.848753+00:00",
+    "expansion": null
+  },
+  "129139": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:28:36.027555+00:00",
+    "expansion": null
+  },
+  "129140": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:28:36.194158+00:00",
+    "expansion": null
+  },
+  "129141": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:28:36.373585+00:00",
+    "expansion": null
+  },
+  "129142": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:28:36.538665+00:00",
+    "expansion": null
+  },
+  "129143": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:28:36.709735+00:00",
+    "expansion": null
+  },
+  "129144": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:28:36.893029+00:00",
+    "expansion": null
+  },
+  "129145": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:28:37.060361+00:00",
+    "expansion": null
+  },
+  "129146": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:28:37.227250+00:00",
+    "expansion": null
+  },
+  "129147": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:28:37.393362+00:00",
+    "expansion": null
+  },
+  "129148": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:28:37.558589+00:00",
+    "expansion": null
+  },
+  "129149": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:28:37.727376+00:00",
+    "expansion": null
+  },
+  "129150": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:28:37.892723+00:00",
+    "expansion": null
+  },
+  "129151": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:28:38.058509+00:00",
+    "expansion": null
+  },
+  "129152": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:28:38.236559+00:00",
+    "expansion": null
+  },
+  "129153": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:28:38.416710+00:00",
+    "expansion": null
+  },
+  "129154": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:28:38.597073+00:00",
+    "expansion": null
+  },
+  "129155": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:28:38.763734+00:00",
+    "expansion": null
+  },
+  "129156": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:28:38.946033+00:00",
+    "expansion": null
+  },
+  "129157": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:28:39.116006+00:00",
+    "expansion": null
+  },
+  "129158": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:28:39.294636+00:00",
+    "expansion": null
+  },
+  "129159": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:28:39.459117+00:00",
+    "expansion": null
+  },
+  "129160": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:28:39.626382+00:00",
+    "expansion": null
+  },
+  "129161": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:28:39.796576+00:00",
+    "expansion": null
+  },
+  "129162": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:28:39.959507+00:00",
+    "expansion": null
+  },
+  "129163": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:28:40.126396+00:00",
+    "expansion": null
+  },
+  "129164": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:28:40.296799+00:00",
+    "expansion": null
+  },
+  "129165": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:28:40.465727+00:00",
+    "expansion": null
+  },
+  "129166": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:28:40.634422+00:00",
+    "expansion": null
+  },
+  "129167": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:28:40.800525+00:00",
+    "expansion": null
+  },
+  "129168": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:28:40.975834+00:00",
+    "expansion": null
+  },
+  "129169": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:28:41.152620+00:00",
+    "expansion": null
+  },
+  "129170": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:28:41.321759+00:00",
+    "expansion": null
+  },
+  "129171": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:28:41.497818+00:00",
+    "expansion": null
+  },
+  "129172": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:28:41.666881+00:00",
+    "expansion": null
+  },
+  "129173": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:28:41.838687+00:00",
+    "expansion": null
+  },
+  "129174": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:28:42.004678+00:00",
+    "expansion": null
+  },
+  "129175": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:28:42.170672+00:00",
+    "expansion": null
+  },
+  "129176": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:28:42.339597+00:00",
+    "expansion": null
+  },
+  "129177": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:28:42.506276+00:00",
+    "expansion": null
+  },
+  "129178": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:28:42.680832+00:00",
+    "expansion": null
+  },
+  "129179": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:28:42.849428+00:00",
+    "expansion": null
+  },
+  "129180": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:28:43.017630+00:00",
+    "expansion": null
+  },
+  "129181": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:28:43.184908+00:00",
+    "expansion": null
+  },
+  "129182": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:28:43.349312+00:00",
+    "expansion": null
+  },
+  "129183": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:28:43.515293+00:00",
+    "expansion": null
+  },
+  "129184": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:28:43.689045+00:00",
+    "expansion": null
+  },
+  "129185": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:28:43.868480+00:00",
+    "expansion": null
+  },
+  "129186": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:28:44.036866+00:00",
+    "expansion": null
+  },
+  "129187": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:28:44.206706+00:00",
+    "expansion": null
+  },
+  "129188": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:28:44.388268+00:00",
+    "expansion": null
+  },
+  "129189": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:28:44.568068+00:00",
+    "expansion": null
+  },
+  "129190": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:28:44.737643+00:00",
+    "expansion": null
+  },
+  "129191": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:28:44.912626+00:00",
+    "expansion": null
+  },
+  "129280": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:28:45.080250+00:00",
+    "expansion": null
+  },
+  "129281": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:28:45.249938+00:00",
+    "expansion": null
+  },
+  "129282": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:28:45.414456+00:00",
+    "expansion": null
+  },
+  "129283": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:28:45.586765+00:00",
+    "expansion": null
+  },
+  "129284": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:28:45.754422+00:00",
+    "expansion": null
+  },
+  "129285": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:28:45.929235+00:00",
+    "expansion": null
+  },
+  "129286": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:28:46.096903+00:00",
+    "expansion": null
+  },
+  "129287": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:28:46.261332+00:00",
+    "expansion": null
+  },
+  "129288": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:28:46.426755+00:00",
+    "expansion": null
+  },
+  "129289": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:28:46.593432+00:00",
+    "expansion": null
+  },
+  "129290": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:28:46.768347+00:00",
+    "expansion": null
+  },
+  "129291": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:28:46.941900+00:00",
+    "expansion": null
+  },
+  "129292": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:28:47.110365+00:00",
+    "expansion": null
+  },
+  "129293": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:28:47.276360+00:00",
+    "expansion": null
+  },
+  "129294": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:28:47.445749+00:00",
+    "expansion": null
+  },
+  "129295": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:28:47.609235+00:00",
+    "expansion": null
+  },
+  "129296": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:28:47.781630+00:00",
+    "expansion": null
+  },
+  "129297": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:28:47.954093+00:00",
+    "expansion": null
+  },
+  "129298": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:28:48.123400+00:00",
+    "expansion": null
+  },
+  "129299": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:28:48.287660+00:00",
+    "expansion": null
+  },
+  "129300": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:28:48.468753+00:00",
+    "expansion": null
+  },
+  "129301": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:28:48.642924+00:00",
+    "expansion": null
+  },
+  "129302": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:28:48.813830+00:00",
+    "expansion": null
+  },
+  "129303": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:28:48.984174+00:00",
+    "expansion": null
+  },
+  "129304": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:28:49.152826+00:00",
+    "expansion": null
+  },
+  "129305": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:28:49.323835+00:00",
+    "expansion": null
+  },
+  "129306": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:28:49.488937+00:00",
+    "expansion": null
+  },
+  "129307": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:28:49.656600+00:00",
+    "expansion": null
+  },
+  "129308": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:28:49.833010+00:00",
+    "expansion": null
+  },
+  "129309": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:28:50.004840+00:00",
+    "expansion": null
+  },
+  "129310": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:28:50.173303+00:00",
+    "expansion": null
+  },
+  "129311": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:28:50.350226+00:00",
+    "expansion": null
+  },
+  "129312": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:28:50.520129+00:00",
+    "expansion": null
+  },
+  "129313": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:28:50.694952+00:00",
+    "expansion": null
+  },
+  "129314": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:28:50.861670+00:00",
+    "expansion": null
+  },
+  "129315": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:28:51.028028+00:00",
+    "expansion": null
+  },
+  "129316": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:28:51.200241+00:00",
+    "expansion": null
+  },
+  "129317": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:28:51.367696+00:00",
+    "expansion": null
+  },
+  "129318": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:28:51.535007+00:00",
+    "expansion": null
+  },
+  "129319": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:28:51.705760+00:00",
+    "expansion": null
+  },
+  "129320": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:28:51.873314+00:00",
+    "expansion": null
+  },
+  "129321": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:28:52.046350+00:00",
+    "expansion": null
+  },
+  "129322": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:28:52.218385+00:00",
+    "expansion": null
+  },
+  "129323": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:28:52.386849+00:00",
+    "expansion": null
+  },
+  "129324": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:28:52.554599+00:00",
+    "expansion": null
+  },
+  "129325": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:28:52.721337+00:00",
+    "expansion": null
+  },
+  "129326": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:28:52.981400+00:00",
+    "expansion": null
+  },
+  "129327": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:28:53.150598+00:00",
+    "expansion": null
+  },
+  "129328": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:28:53.318844+00:00",
+    "expansion": null
+  },
+  "129329": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:28:53.488209+00:00",
+    "expansion": null
+  },
+  "129330": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:28:53.652916+00:00",
+    "expansion": null
+  },
+  "129331": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:28:53.833191+00:00",
+    "expansion": null
+  },
+  "129332": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:28:54.010201+00:00",
+    "expansion": null
+  },
+  "129333": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:28:54.188732+00:00",
+    "expansion": null
+  },
+  "129334": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:28:54.360583+00:00",
+    "expansion": null
+  },
+  "129335": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:28:54.539249+00:00",
+    "expansion": null
+  },
+  "129336": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:28:54.708238+00:00",
+    "expansion": null
+  },
+  "129337": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:28:54.878459+00:00",
+    "expansion": null
+  },
+  "129338": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:28:55.051551+00:00",
+    "expansion": null
+  },
+  "129339": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:28:55.218564+00:00",
+    "expansion": null
+  },
+  "129340": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:28:55.383538+00:00",
+    "expansion": null
+  },
+  "129341": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:28:55.552390+00:00",
+    "expansion": null
+  },
+  "129342": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:28:55.722752+00:00",
+    "expansion": null
+  },
+  "129343": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:28:55.902587+00:00",
+    "expansion": null
+  },
+  "129344": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:28:56.068018+00:00",
+    "expansion": null
+  },
+  "129345": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:28:56.237574+00:00",
+    "expansion": null
+  },
+  "129346": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:28:56.416526+00:00",
+    "expansion": null
+  },
+  "129347": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:28:56.605433+00:00",
+    "expansion": null
+  },
+  "129348": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:28:56.774220+00:00",
+    "expansion": null
+  },
+  "129349": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:28:56.944658+00:00",
+    "expansion": null
+  },
+  "129350": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:28:57.113220+00:00",
+    "expansion": null
+  },
+  "129351": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:28:57.278942+00:00",
+    "expansion": null
+  },
+  "129352": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:28:57.446197+00:00",
+    "expansion": null
+  },
+  "129353": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:28:57.615496+00:00",
+    "expansion": null
+  },
+  "129354": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:28:57.784694+00:00",
+    "expansion": null
+  },
+  "129355": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:28:57.956050+00:00",
+    "expansion": null
+  },
+  "129356": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:28:58.125264+00:00",
+    "expansion": null
+  },
+  "129357": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:28:58.302989+00:00",
+    "expansion": null
+  },
+  "129358": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:28:58.489860+00:00",
+    "expansion": null
+  },
+  "129359": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:28:58.663153+00:00",
+    "expansion": null
+  },
+  "129360": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:28:58.829253+00:00",
+    "expansion": null
+  },
+  "129361": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:28:59.005154+00:00",
+    "expansion": null
+  },
+  "129362": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:28:59.175903+00:00",
+    "expansion": null
+  },
+  "129363": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:28:59.355928+00:00",
+    "expansion": null
+  },
+  "129364": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:28:59.531014+00:00",
+    "expansion": null
+  },
+  "129365": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:28:59.695809+00:00",
+    "expansion": null
+  },
+  "129366": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:28:59.862159+00:00",
+    "expansion": null
+  },
+  "129367": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:29:00.029029+00:00",
+    "expansion": null
+  },
+  "129368": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:29:00.207725+00:00",
+    "expansion": null
+  },
+  "129369": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:29:00.382162+00:00",
+    "expansion": null
+  },
+  "129370": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:29:00.550586+00:00",
+    "expansion": null
+  },
+  "129371": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:29:00.714545+00:00",
+    "expansion": null
+  },
+  "129372": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:29:00.880958+00:00",
+    "expansion": null
+  },
+  "129373": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:29:01.048822+00:00",
+    "expansion": null
+  },
+  "129374": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:29:01.217418+00:00",
+    "expansion": null
+  },
+  "129375": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:29:01.384816+00:00",
+    "expansion": null
+  },
+  "129376": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:29:01.551589+00:00",
+    "expansion": null
+  },
+  "129377": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:29:01.719234+00:00",
+    "expansion": null
+  },
+  "129378": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:29:01.899084+00:00",
+    "expansion": null
+  },
+  "129379": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:29:02.061374+00:00",
+    "expansion": null
+  },
+  "129380": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:29:02.227986+00:00",
+    "expansion": null
+  },
+  "129381": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:29:02.402008+00:00",
+    "expansion": null
+  },
+  "129382": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:29:02.570025+00:00",
+    "expansion": null
+  },
+  "129383": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:29:02.734990+00:00",
+    "expansion": null
+  },
+  "129384": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:29:02.912063+00:00",
+    "expansion": null
+  },
+  "129385": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:29:03.079750+00:00",
+    "expansion": null
+  },
+  "129386": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:29:03.245569+00:00",
+    "expansion": null
+  },
+  "129387": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:29:03.421902+00:00",
+    "expansion": null
+  },
+  "129388": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:29:03.592122+00:00",
+    "expansion": null
+  },
+  "129389": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:29:03.760193+00:00",
+    "expansion": null
+  },
+  "129390": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:29:03.930209+00:00",
+    "expansion": null
+  },
+  "129391": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:29:04.102515+00:00",
+    "expansion": null
+  },
+  "129480": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:29:04.296701+00:00",
+    "expansion": null
+  },
+  "129481": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:29:04.475308+00:00",
+    "expansion": null
+  },
+  "129482": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:29:04.652491+00:00",
+    "expansion": null
+  },
+  "129483": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:29:04.836611+00:00",
+    "expansion": null
+  },
+  "129484": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:29:05.014798+00:00",
+    "expansion": null
+  },
+  "129485": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:29:05.193697+00:00",
+    "expansion": null
+  },
+  "129486": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:29:05.372545+00:00",
+    "expansion": null
+  },
+  "129487": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:29:05.549105+00:00",
+    "expansion": null
+  },
+  "129488": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:29:05.733091+00:00",
+    "expansion": null
+  },
+  "129489": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:29:05.897896+00:00",
+    "expansion": null
+  },
+  "129490": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:29:06.066343+00:00",
+    "expansion": null
+  },
+  "129491": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:29:06.238356+00:00",
+    "expansion": null
+  },
+  "129492": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:29:06.404462+00:00",
+    "expansion": null
+  },
+  "129493": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:29:06.578083+00:00",
+    "expansion": null
+  },
+  "129494": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:29:06.745852+00:00",
+    "expansion": null
+  },
+  "129495": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:29:06.914560+00:00",
+    "expansion": null
+  },
+  "129496": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:29:07.084438+00:00",
+    "expansion": null
+  },
+  "129497": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:29:07.253536+00:00",
+    "expansion": null
+  },
+  "129498": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:29:07.422323+00:00",
+    "expansion": null
+  },
+  "129499": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:29:07.588446+00:00",
+    "expansion": null
+  },
+  "129500": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:29:07.755836+00:00",
+    "expansion": null
+  },
+  "129501": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:29:07.925685+00:00",
+    "expansion": null
+  },
+  "129502": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:29:08.096951+00:00",
+    "expansion": null
+  },
+  "129503": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:29:08.262696+00:00",
+    "expansion": null
+  },
+  "129504": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:29:08.431445+00:00",
+    "expansion": null
+  },
+  "129505": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:29:08.606950+00:00",
+    "expansion": null
+  },
+  "129506": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:29:08.783307+00:00",
+    "expansion": null
+  },
+  "129507": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:29:08.952932+00:00",
+    "expansion": null
+  },
+  "129508": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:29:09.118450+00:00",
+    "expansion": null
+  },
+  "129509": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:29:09.287205+00:00",
+    "expansion": null
+  },
+  "129510": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:29:09.454853+00:00",
+    "expansion": null
+  },
+  "129511": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:29:09.619908+00:00",
+    "expansion": null
+  },
+  "129512": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:29:09.784637+00:00",
+    "expansion": null
+  },
+  "129513": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:29:09.952989+00:00",
+    "expansion": null
+  },
+  "129514": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:29:10.135298+00:00",
+    "expansion": null
+  },
+  "129515": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:29:10.304765+00:00",
+    "expansion": null
+  },
+  "129516": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:29:10.471672+00:00",
+    "expansion": null
+  },
+  "129517": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:29:10.651761+00:00",
+    "expansion": null
+  },
+  "129518": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:29:10.819928+00:00",
+    "expansion": null
+  },
+  "129519": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:29:10.989447+00:00",
+    "expansion": null
+  },
+  "129520": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:29:11.166756+00:00",
+    "expansion": null
+  },
+  "129521": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:29:11.338922+00:00",
+    "expansion": null
+  },
+  "129522": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:29:11.508008+00:00",
+    "expansion": null
+  },
+  "129523": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:29:11.686735+00:00",
+    "expansion": null
+  },
+  "129524": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:29:11.863821+00:00",
+    "expansion": null
+  },
+  "129525": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:29:12.032411+00:00",
+    "expansion": null
+  },
+  "129526": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:29:12.198783+00:00",
+    "expansion": null
+  },
+  "129527": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:29:12.371589+00:00",
+    "expansion": null
+  },
+  "129528": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:29:12.540557+00:00",
+    "expansion": null
+  },
+  "129529": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:29:12.708329+00:00",
+    "expansion": null
+  },
+  "129530": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:29:12.879104+00:00",
+    "expansion": null
+  },
+  "129531": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:29:13.061701+00:00",
+    "expansion": null
+  },
+  "129532": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:29:13.231578+00:00",
+    "expansion": null
+  },
+  "129533": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:29:13.409972+00:00",
+    "expansion": null
+  },
+  "129534": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:29:13.577939+00:00",
+    "expansion": null
+  },
+  "129535": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:29:13.742508+00:00",
+    "expansion": null
+  },
+  "129536": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:29:13.911438+00:00",
+    "expansion": null
+  },
+  "129537": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:29:14.085626+00:00",
+    "expansion": null
+  },
+  "129538": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:29:14.264846+00:00",
+    "expansion": null
+  },
+  "129539": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:29:14.447161+00:00",
+    "expansion": null
+  },
+  "129540": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:29:14.616320+00:00",
+    "expansion": null
+  },
+  "129541": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:29:14.788736+00:00",
+    "expansion": null
+  },
+  "129542": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:29:14.974780+00:00",
+    "expansion": null
+  },
+  "129543": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:29:15.141121+00:00",
+    "expansion": null
+  },
+  "129544": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:29:15.308548+00:00",
+    "expansion": null
+  },
+  "129545": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:29:15.479664+00:00",
+    "expansion": null
+  },
+  "129546": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:29:15.648164+00:00",
+    "expansion": null
+  },
+  "129547": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:29:15.887179+00:00",
+    "expansion": null
+  },
+  "129548": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:29:16.055776+00:00",
+    "expansion": null
+  },
+  "129549": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:29:16.224680+00:00",
+    "expansion": null
+  },
+  "129550": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:29:16.394311+00:00",
+    "expansion": null
+  },
+  "129551": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:29:16.560748+00:00",
+    "expansion": null
+  },
+  "129552": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:29:16.728254+00:00",
+    "expansion": null
+  },
+  "129553": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:29:16.895117+00:00",
+    "expansion": null
+  },
+  "129554": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:29:17.063112+00:00",
+    "expansion": null
+  },
+  "129555": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:29:17.239960+00:00",
+    "expansion": null
+  },
+  "129556": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:29:17.409768+00:00",
+    "expansion": null
+  },
+  "129557": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:29:17.597962+00:00",
+    "expansion": null
+  },
+  "129558": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:29:17.766413+00:00",
+    "expansion": null
+  },
+  "129559": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:29:17.935641+00:00",
+    "expansion": null
+  },
+  "129560": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:29:18.105040+00:00",
+    "expansion": null
+  },
+  "129561": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:29:18.275848+00:00",
+    "expansion": null
+  },
+  "129562": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:29:18.442369+00:00",
+    "expansion": null
+  },
+  "129563": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:29:18.613401+00:00",
+    "expansion": null
+  },
+  "129564": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:29:18.779633+00:00",
+    "expansion": null
+  },
+  "129565": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:29:18.951037+00:00",
+    "expansion": null
+  },
+  "129566": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:29:19.118593+00:00",
+    "expansion": null
+  },
+  "129567": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:29:19.285517+00:00",
+    "expansion": null
+  },
+  "129568": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:29:19.455874+00:00",
+    "expansion": null
+  },
+  "129569": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:29:19.621508+00:00",
+    "expansion": null
+  },
+  "129570": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:29:19.786971+00:00",
+    "expansion": null
+  },
+  "129571": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:29:19.963781+00:00",
+    "expansion": null
+  },
+  "129572": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:29:20.131430+00:00",
+    "expansion": null
+  },
+  "129573": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:29:20.307945+00:00",
+    "expansion": null
+  },
+  "129574": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:29:20.479046+00:00",
+    "expansion": null
+  },
+  "129575": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:29:20.644200+00:00",
+    "expansion": null
+  },
+  "129576": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:29:20.808944+00:00",
+    "expansion": null
+  },
+  "129577": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:29:20.979128+00:00",
+    "expansion": null
+  },
+  "129578": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:29:21.144088+00:00",
+    "expansion": null
+  },
+  "129579": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:29:21.310623+00:00",
+    "expansion": null
+  },
+  "129580": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:29:21.480309+00:00",
+    "expansion": null
+  },
+  "129581": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:29:21.648769+00:00",
+    "expansion": null
+  },
+  "129582": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:29:21.819426+00:00",
+    "expansion": null
+  },
+  "129583": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:29:22.001231+00:00",
+    "expansion": null
+  },
+  "129584": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:29:22.181681+00:00",
+    "expansion": null
+  },
+  "129585": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:29:22.349168+00:00",
+    "expansion": null
+  },
+  "129586": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:29:22.511556+00:00",
+    "expansion": null
+  },
+  "129587": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:29:22.682254+00:00",
+    "expansion": null
+  },
+  "129588": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:29:22.860054+00:00",
+    "expansion": null
+  },
+  "129589": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:29:23.029354+00:00",
+    "expansion": null
+  },
+  "129590": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:29:23.193929+00:00",
+    "expansion": null
+  },
+  "129591": {
+    "ok": false,
+    "fetched_at": "2026-12-01T23:29:23.360764+00:00",
+    "expansion": null
+  },
+  "160678": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:29:23.430544+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "160680": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:29:23.491778+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178166": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:29:23.570512+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178167": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:29:23.630120+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178168": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:29:23.688767+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178169": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:29:23.745591+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178368": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:29:23.806921+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178369": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:29:23.865243+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178370": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:29:23.925541+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178371": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:29:23.985214+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178571": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:29:24.045041+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178572": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:29:24.104704+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178573": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:29:24.164559+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178574": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:29:24.226070+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178601": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:29:24.284486+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178602": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:29:24.344564+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178603": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:29:24.406798+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178604": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:29:24.464512+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178605": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:29:24.524645+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178606": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:29:24.584271+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178607": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:29:24.641840+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178608": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:29:24.701119+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178609": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:29:24.761354+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178610": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:29:24.821201+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178611": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:29:24.883159+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178612": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:29:24.944057+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178613": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:29:25.004203+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178614": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:29:25.066206+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178615": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:29:25.128300+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178616": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:29:25.190175+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178617": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:29:25.252684+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178618": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:29:25.314994+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178619": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:29:25.374558+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178620": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:29:25.434150+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178621": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:29:25.496180+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178622": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:29:25.557866+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178623": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:29:25.617971+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178624": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:29:25.677404+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178625": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:29:25.737453+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178626": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:29:25.800576+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178627": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:29:25.862868+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178628": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:29:25.926156+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178629": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:29:25.984778+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178630": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:29:26.047847+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178631": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:29:26.108702+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178632": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:29:26.168809+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178633": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:29:26.227470+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178634": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:29:26.290190+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178635": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:29:26.350691+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178636": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:29:26.410820+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178637": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:29:26.475234+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178638": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:29:26.536638+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178639": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:29:26.597377+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178640": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:29:26.656129+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178641": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:29:26.717949+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178642": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:29:26.781067+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178643": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:29:26.842824+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178644": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:29:26.903998+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178645": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:29:26.965290+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178646": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:29:27.026339+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178647": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:29:27.087135+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178648": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:29:27.149735+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178649": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:29:27.211569+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178650": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:29:27.272128+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178651": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:29:27.332862+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178652": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:29:27.391975+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178653": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:29:27.453171+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178654": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:29:27.511762+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178655": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:29:27.571246+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178656": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:29:27.629627+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178657": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:29:27.689390+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178658": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:29:27.751323+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178659": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:29:27.811122+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178660": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:29:27.870095+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178661": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:29:27.930419+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178662": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:29:27.989449+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178663": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:29:28.050246+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178664": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:29:28.108029+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178665": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:29:28.167185+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178666": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:29:28.225601+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178667": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:29:28.285250+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178668": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:29:28.347350+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178669": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:29:28.406666+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178670": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:29:28.466085+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178671": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:29:28.526321+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178672": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:29:28.586560+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178673": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:29:28.644821+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178674": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:29:28.704502+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178675": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:29:28.841000+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178676": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:29:28.899841+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178677": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:29:28.959475+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178678": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:29:29.021058+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178679": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:29:29.080903+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178680": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:29:29.140892+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178681": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:29:29.201196+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178682": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:29:29.261285+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178683": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:29:29.323232+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178684": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:29:29.384159+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178685": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:29:29.443879+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178686": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:29:29.504107+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178687": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:29:29.562512+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178688": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:29:29.622806+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178689": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:29:29.682000+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178690": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:29:29.741629+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178691": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:29:29.803322+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178692": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:29:29.861678+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178693": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:29:29.921286+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178694": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:29:29.983459+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178695": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:29:30.042399+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178696": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:29:30.102926+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178697": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:29:30.161800+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178698": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:29:30.221800+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178699": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:29:30.281051+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178700": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:29:30.343499+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178701": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:29:30.405611+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178702": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:29:30.464762+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178703": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:29:30.523916+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178704": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:29:30.582570+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178705": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:29:30.641394+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178706": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:29:30.701762+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178707": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:29:30.762398+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178708": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:29:30.824277+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178709": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:29:30.886163+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178710": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:29:30.945923+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178711": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:29:31.004868+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178712": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:29:31.064751+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178713": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:29:31.124159+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178714": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:29:31.184917+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178715": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:29:31.245614+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178716": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:29:31.303231+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178717": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:29:31.363186+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178718": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:29:31.421770+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178719": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:29:31.482245+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178720": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:29:31.542256+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178721": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:29:31.600796+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178722": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:29:31.661848+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178723": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:29:31.720923+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178724": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:29:31.779253+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178725": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:29:31.838334+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178726": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:29:31.897799+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178727": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:29:31.956481+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178728": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:29:32.017336+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178729": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:29:32.078514+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178730": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:29:32.137959+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178731": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:29:32.195735+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178732": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:29:32.254960+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178733": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:29:32.313629+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178734": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:29:32.379051+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178735": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:29:32.438993+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178736": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:29:32.499923+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178737": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:29:32.560581+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178738": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:29:32.619602+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178739": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:29:32.680557+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178740": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:29:32.740417+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178741": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:29:32.800101+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178742": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:29:32.858886+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178743": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:29:32.918726+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178744": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:29:32.977013+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178745": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:29:33.037928+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178746": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:29:33.097305+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178747": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:29:33.156102+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178748": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:29:33.219577+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178749": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:29:33.277934+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178750": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:29:33.339826+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178751": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:29:33.402046+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178752": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:29:33.461626+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178753": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:29:33.523071+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178754": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:29:33.581753+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178755": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:29:33.640360+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178756": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:29:33.700334+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178757": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:29:33.761932+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178758": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:29:33.823180+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178759": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:29:33.885570+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178760": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:29:33.947136+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178761": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:29:34.008747+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178762": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:29:34.070917+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178763": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:29:34.131319+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178764": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:29:34.190650+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178765": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:29:34.247900+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178766": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:29:34.306681+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178767": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:29:34.367381+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178801": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:29:34.427148+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178802": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:29:34.488428+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178803": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:29:34.546146+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178804": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:29:34.607593+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178805": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:29:34.668886+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178806": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:29:34.729997+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178807": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:29:34.792183+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178808": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:29:34.853442+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178809": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:29:34.914421+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178810": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:29:34.976569+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178811": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:29:35.038123+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178812": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:29:35.099393+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178813": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:29:35.158098+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178814": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:29:35.218761+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178815": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:29:35.279256+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178816": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:29:35.339104+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178817": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:29:35.400578+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178818": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:29:35.463456+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178819": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:29:35.525634+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178820": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:29:35.589990+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178821": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:29:35.653593+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178822": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:29:35.715364+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178823": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:29:35.775038+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178824": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:29:35.835064+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178825": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:29:35.899270+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178826": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:29:35.958332+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178827": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:29:36.018003+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178828": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:29:36.077482+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178829": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:29:36.137764+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178830": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:29:36.197035+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178831": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:29:36.255898+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178832": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:29:36.315055+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178833": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:29:36.373326+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178834": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:29:36.433106+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178835": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:29:36.492608+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178836": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:29:36.553115+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178837": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:29:36.611985+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178838": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:29:36.676639+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178839": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:29:36.737369+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178840": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:29:36.797781+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178841": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:29:36.928461+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178842": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:29:36.990209+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178843": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:29:37.051664+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178844": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:29:37.111684+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178845": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:29:37.171685+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178846": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:29:37.230586+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178847": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:29:37.289705+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178848": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:29:37.348228+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178849": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:29:37.406961+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178850": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:29:37.469584+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178851": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:29:37.532024+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178852": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:29:37.592570+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178853": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:29:37.653222+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178854": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:29:37.712028+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178855": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:29:37.772066+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178856": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:29:37.834877+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178857": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:29:37.895606+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178858": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:29:37.957079+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178859": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:29:38.015152+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178860": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:29:38.073789+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178861": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:29:38.132202+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178862": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:29:38.191360+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178863": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:29:38.253514+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178864": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:29:38.315112+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178865": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:29:38.374991+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178866": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:29:38.444350+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178867": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:29:38.505753+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178868": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:29:38.564363+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178869": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:29:38.623388+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178870": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:29:38.682868+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178871": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:29:38.742014+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178872": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:29:38.803561+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178873": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:29:38.862451+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178874": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:29:38.924899+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178875": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:29:38.986657+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178876": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:29:39.045584+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178877": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:29:39.106744+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178878": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:29:39.164899+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178879": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:29:39.222986+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178880": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:29:39.283669+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178881": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:29:39.345820+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178882": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:29:39.405572+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178883": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:29:39.463409+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178884": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:29:39.525756+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178885": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:29:39.585006+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178886": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:29:39.643523+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178887": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:29:39.702513+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178888": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:29:39.759359+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178889": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:29:39.820257+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178890": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:29:39.880093+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178891": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:29:39.938770+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178892": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:29:39.999585+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178893": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:29:40.060663+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178894": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:29:40.124433+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178895": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:29:40.182841+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178896": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:29:40.242116+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178897": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:29:40.302377+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178898": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:29:40.362632+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178899": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:29:40.421585+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178900": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:29:40.485248+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178901": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:29:40.542143+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178902": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:29:40.602305+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178903": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:29:40.661592+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178904": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:29:40.719870+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178905": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:29:40.778932+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178906": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:29:40.838158+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178907": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:29:40.897435+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178908": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:29:40.956664+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178909": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:29:41.015262+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178910": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:29:41.076740+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178911": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:29:41.138957+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178912": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:29:41.200240+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178913": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:29:41.260392+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178914": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:29:41.321492+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178915": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:29:41.382862+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178916": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:29:41.441851+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178917": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:29:41.503117+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178918": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:29:41.565190+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178919": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:29:41.625177+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178920": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:29:41.683910+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178921": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:29:41.743215+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178922": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:29:41.800954+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178923": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:29:41.859287+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178924": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:29:41.917631+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178925": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:29:41.979904+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178926": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:29:42.039102+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178927": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:29:42.095740+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178928": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:29:42.154820+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178929": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:29:42.214194+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178930": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:29:42.272935+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178931": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:29:42.330714+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178932": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:29:42.390096+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178933": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:29:42.448769+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178934": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:29:42.507136+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178935": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:29:42.565612+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178936": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:29:42.624926+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178937": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:29:42.683596+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178938": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:29:42.744046+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178939": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:29:42.802561+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178940": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:29:42.860299+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178941": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:29:42.920062+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178942": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:29:42.978385+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178943": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:29:43.039981+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178944": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:29:43.100984+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178945": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:29:43.161615+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178946": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:29:43.220253+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178947": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:29:43.278314+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178948": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:29:43.335583+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178949": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:29:43.394787+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178950": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:29:43.457782+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178951": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:29:43.516756+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178952": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:29:43.575303+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178953": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:29:43.635362+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178954": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:29:43.697113+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178955": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:29:43.758582+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178956": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:29:43.819413+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178957": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:29:43.879406+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178958": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:29:43.938172+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178959": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:29:43.996162+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178960": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:29:44.054322+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178961": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:29:44.114456+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178962": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:29:44.175293+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178963": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:29:44.233481+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178964": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:29:44.292641+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178965": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:29:44.354497+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178966": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:29:44.413428+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178967": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:29:44.474337+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178968": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:29:44.532899+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178969": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:29:44.591880+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178970": {
+    "ok": true,
+    "fetched_at": "2026-12-01T23:29:44.650560+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "174816": {
+    "ok": true,
+    "fetched_at": "2026-12-02T00:00:37.158536+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "174817": {
+    "ok": true,
+    "fetched_at": "2026-12-02T00:00:37.219998+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "174818": {
+    "ok": true,
+    "fetched_at": "2026-12-02T00:00:37.281091+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "174819": {
+    "ok": true,
+    "fetched_at": "2026-12-02T00:00:37.346635+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "174820": {
+    "ok": true,
+    "fetched_at": "2026-12-02T00:00:37.407065+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "174821": {
+    "ok": true,
+    "fetched_at": "2026-12-02T00:00:37.469864+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "174822": {
+    "ok": true,
+    "fetched_at": "2026-12-02T00:00:37.532407+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "174823": {
+    "ok": true,
+    "fetched_at": "2026-12-02T00:00:37.593763+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "174824": {
+    "ok": true,
+    "fetched_at": "2026-12-02T00:00:37.656420+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "174825": {
+    "ok": true,
+    "fetched_at": "2026-12-02T00:00:37.718939+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "174826": {
+    "ok": true,
+    "fetched_at": "2026-12-02T00:00:37.782092+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "174827": {
+    "ok": true,
+    "fetched_at": "2026-12-02T00:00:37.846030+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "174828": {
+    "ok": true,
+    "fetched_at": "2026-12-02T00:00:37.906739+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "174829": {
+    "ok": true,
+    "fetched_at": "2026-12-02T00:00:37.969369+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "174830": {
+    "ok": true,
+    "fetched_at": "2026-12-02T00:00:38.029569+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178172": {
+    "ok": true,
+    "fetched_at": "2026-12-02T00:00:38.089579+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178173": {
+    "ok": true,
+    "fetched_at": "2026-12-02T00:00:38.150653+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178174": {
+    "ok": true,
+    "fetched_at": "2026-12-02T00:00:38.209073+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178175": {
+    "ok": true,
+    "fetched_at": "2026-12-02T00:00:38.270095+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178176": {
+    "ok": true,
+    "fetched_at": "2026-12-02T00:00:38.331706+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178177": {
+    "ok": true,
+    "fetched_at": "2026-12-02T00:00:38.393565+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178178": {
+    "ok": true,
+    "fetched_at": "2026-12-02T00:00:38.455703+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178374": {
+    "ok": true,
+    "fetched_at": "2026-12-02T00:00:38.517857+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178375": {
+    "ok": true,
+    "fetched_at": "2026-12-02T00:00:38.578055+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178376": {
+    "ok": true,
+    "fetched_at": "2026-12-02T00:00:38.639321+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178377": {
+    "ok": true,
+    "fetched_at": "2026-12-02T00:00:38.698895+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178378": {
+    "ok": true,
+    "fetched_at": "2026-12-02T00:00:38.758587+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178379": {
+    "ok": true,
+    "fetched_at": "2026-12-02T00:00:38.819855+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178380": {
+    "ok": true,
+    "fetched_at": "2026-12-02T00:00:38.879411+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178577": {
+    "ok": true,
+    "fetched_at": "2026-12-02T00:00:38.941269+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178578": {
+    "ok": true,
+    "fetched_at": "2026-12-02T00:00:38.999754+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178579": {
+    "ok": true,
+    "fetched_at": "2026-12-02T00:00:39.062879+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178580": {
+    "ok": true,
+    "fetched_at": "2026-12-02T00:00:39.122569+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178581": {
+    "ok": true,
+    "fetched_at": "2026-12-02T00:00:39.185466+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178582": {
+    "ok": true,
+    "fetched_at": "2026-12-02T00:00:39.246781+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178583": {
+    "ok": true,
+    "fetched_at": "2026-12-02T00:00:39.307615+00:00",
+    "expansion": "Favors of Fortune"
   }
 }
