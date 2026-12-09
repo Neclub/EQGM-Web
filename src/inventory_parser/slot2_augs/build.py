@@ -385,7 +385,7 @@ def build_slot2_export(
 
     primary_catalog = catalog_for(primary_profile)
 
-    # Favors of Fortune target: the best aug from the FoF Type 7 list goes in first.
+    # Favors of Fortune target: merge the FoF Type 7 list into each compare.
     fof_by_profile: dict[ProfileId, list[AugCandidate]] = {}
 
     def fof_augs_for(pid: ProfileId) -> list[AugCandidate] | None:
@@ -393,10 +393,9 @@ def build_slot2_export(
             return None
         if fof_type7_augs is not None:
             return fof_type7_augs
-        if pid not in fof_by_profile and not fetch_eqr_augs and fof_type7_html_by_page is None:
-            fof_by_profile[pid] = []  # offline run: no FoF list available
         if pid not in fof_by_profile:
             try:
+                # Search rows come from bundled JSON; item pages still use cache/network.
                 fof_by_profile[pid] = fetch_fof_type7_augs(
                     pid,
                     html_by_page=fof_type7_html_by_page,

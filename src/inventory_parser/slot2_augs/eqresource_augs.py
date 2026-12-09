@@ -21,6 +21,7 @@ from inventory_parser.slot2_augs.aug_stats import (
 )
 from inventory_parser.slot2_augs.profiles import ProfileId
 from inventory_parser.slot2_augs.raidloot import (
+    TYPE78_AUG_TYPES,
     AugCandidate,
     parse_aug_slot_types,
     parse_slot_restrictions,
@@ -506,8 +507,12 @@ def parse_eqresource_aug_html(
         allowed = frozenset({"Secondary"})
         ear_only = False
 
-    # Require at least one useful parsed stat so empty/error pages do not count.
-    if not stats:
+    aug_types = parse_aug_slot_types(html)
+    # Usual Type 7/8 sticks have AC/HP/heroics. Weapon/focus augs (e.g.
+    # Complimentary Velium Infused Gem of Striking) are still Type 7/8 but often
+    # have no those stats — accept them when slot types parse so equipped
+    # compares do not become "EQ Resource miss".
+    if not stats and not (aug_types & TYPE78_AUG_TYPES):
         return None
 
     return AugCandidate(
@@ -527,7 +532,7 @@ def parse_eqresource_aug_html(
         shield_only=shield_only,
         source="EQ Resource",
         stats=stats,
-        aug_types=parse_aug_slot_types(html),
+        aug_types=aug_types,
     )
 
 
@@ -539,13 +544,18 @@ def _aug_from_cache_entry(
 ) -> AugCandidate | None:
     if not entry.get("ok"):
         return None
-    if int(entry.get("stats_v", 0)) < CACHE_STATS_VERSION or not entry.get("stats"):
+    if int(entry.get("stats_v", 0)) < CACHE_STATS_VERSION:
         return None
-    stats = clean_stats(entry.get("stats") or {})
-    focus, ac, hp, atk = legacy_from_stats(stats, profile)
     types = frozenset(
         int(t) for t in (entry.get("aug_types") or []) if str(t).isdigit()
     )
+    raw_stats = entry.get("stats")
+    if raw_stats is None and not (types & TYPE78_AUG_TYPES):
+        return None
+    stats = clean_stats(raw_stats or {})
+    if not stats and not (types & TYPE78_AUG_TYPES):
+        return None
+    focus, ac, hp, atk = legacy_from_stats(stats, profile)
     return AugCandidate(
         item_id=item_id,
         name=str(entry.get("name") or name_hint or f"Item {item_id}"),

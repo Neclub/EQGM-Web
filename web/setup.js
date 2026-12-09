@@ -191,6 +191,14 @@ async function webApi(method, ...args) {
       window.open("https://neclub.github.io/EQ-Gear-Management/", "_blank", "noopener");
       return { ok: true };
     }
+    case "open_user_manual": {
+      window.open(
+        "https://neclub.github.io/EQ-Gear-Management/manual.html",
+        "_blank",
+        "noopener"
+      );
+      return { ok: true };
+    }
     case "open_html_report":
       return { ok: true };
     case "generate_report":
@@ -638,6 +646,10 @@ function bindEvents() {
   $("helpHowTo").addEventListener("click", () => {
     $("helpMenu").classList.add("hidden");
     showHowToUse();
+  });
+  $("helpManual").addEventListener("click", () => {
+    $("helpMenu").classList.add("hidden");
+    openUserManual();
   });
   $("helpTiers").addEventListener("click", () => {
     $("helpMenu").classList.add("hidden");
@@ -1704,6 +1716,17 @@ function showHowToUse() {
   $("modalClose").addEventListener("click", closeModal);
 }
 
+async function openUserManual() {
+  try {
+    const result = await api("open_user_manual");
+    if (!result || !result.ok) {
+      showToast((result && result.error) || "Could not open the user manual.", true);
+    }
+  } catch (err) {
+    showToast(err && err.message ? err.message : String(err), true);
+  }
+}
+
 async function showAbout() {
   const info = await api("get_version");
   const version = escapeHtml(info.version || "");
@@ -1722,11 +1745,13 @@ async function showAbout() {
         </p>
       </div>
       <div class="modal-footer">
-        <button type="button" class="btn btn-primary" id="aboutWebsite">Website</button>
+        <button type="button" class="btn btn-primary" id="aboutManual">User Manual</button>
+        <button type="button" class="btn" id="aboutWebsite">Website</button>
         <button type="button" class="btn" id="modalClose">Close</button>
       </div>
     </div>`);
   $("modalClose").addEventListener("click", closeModal);
+  $("aboutManual").addEventListener("click", () => openUserManual());
   $("aboutWebsite").addEventListener("click", () => openWebsite());
 }
 

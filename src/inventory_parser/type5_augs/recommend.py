@@ -6,14 +6,23 @@ The best aug for a class is the one with the highest focus heroic stat
 * Not Lore: recommend it for every Type 5 slot.
 * Lore (or Lore Equipped): only one can be worn. Recommend it for one slot,
   then fill every other slot with the best non-Lore aug for the same stat.
+
+Report generation prefers ``%LOCALAPPDATA%\\EQGM\\fof_type5_catalog.json``
+(stats + Lore; seeded from EQGM-Web ``cache/``) so the saved search URL is not
+fetched at runtime. Refresh with ``scripts/scrape_fof_aug_catalogs.py``.
 """
 
 from __future__ import annotations
 
+import json
 import urllib.error
 from collections.abc import Callable
 from dataclasses import dataclass, field
+from functools import lru_cache
+from pathlib import Path
 
+from inventory_parser.generate_log import record_cache
+from inventory_parser.slot2_augs.aug_stats import clean_stats
 from inventory_parser.slot2_augs.eqresource_augs import (
     EQRESOURCE_ITEM_URL,
     USER_AGENT,
@@ -21,11 +30,17 @@ from inventory_parser.slot2_augs.eqresource_augs import (
     parse_eqresource_lore_group,
 )
 from inventory_parser.slot2_augs.eqresource_search import EqrSearchRow
+from inventory_parser.slot2_augs.paths import appdata_dir
 from inventory_parser.slot2_augs.profiles import PROFILE_FOCUS_STAT, profile_for_class
 
 # EQ Resource saved search for Favors of Fortune Type 5 augs.
 TYPE5_CATALOG_URL = "https://items.eqresource.com/itemsearch.php?searchid=519280"
 TYPE5_CATALOG_PAGE_URL = TYPE5_CATALOG_URL + "&page={page}"
+TYPE5_CATALOG_FILENAME = "fof_type5_catalog.json"
+
+
+def type5_catalog_path() -> Path:
+    return appdata_dir() / TYPE5_CATALOG_FILENAME
 
 
 @dataclass(frozen=True)
@@ -143,12 +158,59 @@ def _http_get(url: str, timeout: float = 45.0) -> str:
     return http_get_text(url, timeout=timeout, user_agent=USER_AGENT)
 
 
+def _parse_type5_catalog_payload(data: object) -> tuple[Type5CatalogAug, ...]:
+    if not isinstance(data, dict):
+        return ()
+    raw = data.get("augs")
+    if not isinstance(raw, list):
+        return ()
+    out: list[Type5CatalogAug] = []
+    for entry in raw:
+        if not isinstance(entry, dict):
+            continue
+        try:
+            item_id = int(entry["item_id"])
+        except (KeyError, TypeError, ValueError):
+            continue
+        if item_id <= 0:
+            continue
+        lore_group = entry.get("lore_group")
+        out.append(
+            Type5CatalogAug(
+                item_id=item_id,
+                name=str(entry.get("name") or f"Item {item_id}"),
+                stats=clean_stats(entry.get("stats") or {}),
+                lore=bool(entry.get("lore")),
+                lore_group=str(lore_group) if lore_group else None,
+            )
+        )
+    return tuple(out)
+
+
+@lru_cache(maxsize=1)
+def load_cached_type5_catalog() -> tuple[Type5CatalogAug, ...]:
+    """Augs from AppData ``fof_type5_catalog.json`` (empty when missing/invalid)."""
+    path = type5_catalog_path()
+    if not path.is_file():
+        return ()
+    try:
+        data = json.loads(path.read_text(encoding="utf-8"))
+    except (OSError, json.JSONDecodeError, TypeError, ValueError):
+        return ()
+    return _parse_type5_catalog_payload(data)
+
+
+def load_bundled_type5_catalog() -> tuple[Type5CatalogAug, ...]:
+    """Compatibility alias for :func:`load_cached_type5_catalog`."""
+    return load_cached_type5_catalog()
+
+
 def fetch_type5_search_rows(
     *,
     html_by_page: dict[int, str] | None = None,
     allow_network: bool = True,
 ) -> list[EqrSearchRow]:
-    """Load the Type 5 saved search (all pages)."""
+    """Load the Type 5 saved search (all pages). Live fetch only (no bundle)."""
     from inventory_parser.type18_augs.catalog import fetch_paginated_search_rows
 
     overrides = html_by_page or {}
@@ -204,9 +266,21 @@ def fetch_type5_catalog(
     html_by_page: dict[int, str] | None = None,
     item_html_by_id: dict[int, str] | None = None,
     allow_network: bool = True,
+    prefer_bundled: bool = True,
+    prefer_cached: bool | None = None,
     on_progress: Callable[[int, int], None] | None = None,
 ) -> list[Type5CatalogAug]:
     """Type 5 catalog with stats and LORE flags (empty list when it cannot load)."""
+    use_overrides = html_by_page is not None or item_html_by_id is not None
+    use_cache = prefer_bundled if prefer_cached is None else prefer_cached
+    if use_cache and not use_overrides:
+        cached = list(load_cached_type5_catalog())
+        if cached:
+            record_cache("Type 5 catalog")
+            if on_progress is not None:
+                on_progress(len(cached), len(cached))
+            return cached
+
     rows = fetch_type5_search_rows(html_by_page=html_by_page, allow_network=allow_network)
     return build_type5_catalog(
         rows,

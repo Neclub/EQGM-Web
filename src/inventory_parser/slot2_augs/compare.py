@@ -24,6 +24,10 @@ from inventory_parser.slot2_augs.profiles import (
     VELIUM_FREEZING_GEM_ALLOWED_BASES,
     VELIUM_FREEZING_GEM_ID,
     VELIUM_FREEZING_GEM_NAME,
+    VELIUM_STRIKING_GEM_ALLOWED_BASES,
+    VELIUM_STRIKING_GEM_IDS,
+    VELIUM_STRIKING_GEM_NAME,
+    VELIUM_STRIKING_RANGE_NOTE,
     ProfileId,
 )
 from inventory_parser.slot2_augs.raidloot import AugCandidate, CatalogResult, augs_for_slot, is_type78_aug
@@ -62,6 +66,14 @@ def is_velium_freezing_gem(*, item_id: int | None = None, name: str | None = Non
     if item_id is not None and item_id == VELIUM_FREEZING_GEM_ID:
         return True
     return (name or "").casefold() == VELIUM_FREEZING_GEM_NAME.casefold()
+
+
+def is_velium_striking_gem(*, item_id: int | None = None, name: str | None = None) -> bool:
+    """True for Velium Infused Gem of Striking (including Complimentary)."""
+    if item_id is not None and int(item_id) in VELIUM_STRIKING_GEM_IDS:
+        return True
+    n = (name or "").casefold()
+    return bool(n) and VELIUM_STRIKING_GEM_NAME.casefold() in n
 
 # Keys rolled into the "if all suggested augs equipped" summary.
 SUMMARY_STAT_KEYS: tuple[str, ...] = (
@@ -355,6 +367,71 @@ def _equipped_freezing_gem_slot(
         if cur is None:
             continue
         if is_velium_freezing_gem(item_id=cur.item_id, name=cur.name):
+            return slot
+    return None
+
+
+def _striking_gem_candidate(
+    current: Slot2Aug,
+    catalog: list[AugCandidate],
+    *,
+    profile: ProfileId | None = None,
+) -> AugCandidate:
+    found = next(
+        (
+            a
+            for a in catalog
+            if is_velium_striking_gem(item_id=a.item_id, name=a.name)
+            and (
+                current.item_id is None
+                or a.item_id == current.item_id
+                or (current.name and a.name.casefold() == current.name.casefold())
+            )
+        ),
+        None,
+    )
+    if found is None:
+        found = next(
+            (
+                a
+                for a in catalog
+                if is_velium_striking_gem(item_id=a.item_id, name=a.name)
+            ),
+            None,
+        )
+    if found is not None:
+        return replace(
+            found,
+            allowed_bases=VELIUM_STRIKING_GEM_ALLOWED_BASES,
+            excluded_bases=frozenset(),
+            ear_only=False,
+            shield_only=False,
+            aug_types=found.aug_types or frozenset({4, 7, 8}),
+        )
+    used: ProfileId = profile or (catalog[0].profile if catalog else "dex")
+    return AugCandidate(
+        item_id=int(current.item_id or next(iter(VELIUM_STRIKING_GEM_IDS), 0)),
+        name=current.name or VELIUM_STRIKING_GEM_NAME,
+        profile=used,
+        focus_heroic=0,
+        lore=True,
+        lore_group=VELIUM_STRIKING_GEM_NAME,
+        allowed_bases=VELIUM_STRIKING_GEM_ALLOWED_BASES,
+        slot_text="Primary, Range, Secondary",
+        stats={},
+        aug_types=frozenset({4, 7, 8}),
+        source="EQ Resource",
+    )
+
+
+def _equipped_striking_gem_range_slot(
+    current_by_slot: dict[str, Slot2Aug],
+) -> str | None:
+    """Range only — casters keep this proc stick there on purpose."""
+    for slot, cur in current_by_slot.items():
+        if cur is None or slot != "Range":
+            continue
+        if is_velium_striking_gem(item_id=cur.item_id, name=cur.name):
             return slot
     return None
 
@@ -709,8 +786,9 @@ def assign_slot_recommendations(
     """
     Recommend only ideal BiS augs the character is missing.
 
-    ``fof_pin`` is the best Favors of Fortune Type 7 aug. It is placed in its best
-    legal slot first; claiming it also blocks every aug in its Lore Equipped Group.
+    ``fof_pin`` is optional and unused by normal FoF compares (kept for older
+    call sites). Favors of Fortune Type 7 augs are expected to already sit in
+    ``catalog``; Lore Equipped Group conflicts are enforced when items are claimed.
 
     1. Build the ideal unique loadout (Range/Charm/Feet-when-needed first).
        An equipped Velium Empowered Gem of Freezing is pinned first to the
@@ -750,7 +828,14 @@ def assign_slot_recommendations(
                 priority_slots = (pin,) + priority_slots
             elif pin != priority_slots[0]:
                 priority_slots = (pin,) + tuple(s for s in priority_slots if s != pin)
+    striking_range = _equipped_striking_gem_range_slot(current_by_slot)
+    if striking_range is not None:
+        cur = current_by_slot[striking_range]
+        striking = _striking_gem_candidate(cur, catalog)
+        pinned = {**(pinned or {}), striking_range: striking}
     if fof_pin is not None:
+        # Legacy single-pin path (tests / older callers). Prefer merging the full
+        # FoF list into ``catalog`` instead so multiple lore-safe FoF augs can win.
         fof_current = next(
             (
                 s
@@ -978,6 +1063,12 @@ def classify_status(
         if recommended is None:
             return "no_fit", "Empty; no type 7/8 aug fits this slot"
         return "empty", "Empty Slot2"
+
+    # Casters often keep this Range proc; do not suggest replacing it.
+    if current.gear_slot == "Range" and is_velium_striking_gem(
+        item_id=current.item_id, name=current.name
+    ):
+        return "bis", VELIUM_STRIKING_RANGE_NOTE
 
     if recommended is None:
         return "no_fit", "Current aug present; no catalog aug fits this slot"
@@ -1227,7 +1318,10 @@ def compare_character(
     """Build per-slot comparisons for one character (missing-BiS loadout).
 
     ``fof_augs`` is the Favors of Fortune Type 7 list (target = Favors of Fortune).
-    The best of them is placed first; the other slots come from the older catalog.
+    Those augs are merged into the working catalog so every lore-safe FoF pick can
+    be recommended; Lore Equipped Group siblings still block each other via the
+    normal claim rules. Older catalog rows with the same item ids are replaced by
+    the FoF list entries (which carry lore-group data).
     """
     used_profile = profile or catalog_result.profile
     used_class = class_abbr if class_abbr is not None else data.class_abbr
@@ -1291,20 +1385,13 @@ def compare_character(
             _freezing_gem_candidate(working_catalog, profile=used_profile)
         )
 
-    fof_pin: AugCandidate | None = None
     if fof_augs:
         fof_ids = {a.item_id for a in fof_augs}
-        # FoF rows are skipped in the older catalog; only the one best pick is used.
+        # Prefer FoF list rows (stats + lore group) over older catalog duplicates.
         working_catalog = [a for a in working_catalog if a.item_id not in fof_ids]
-        fof_pin = pick_best_fof_aug(
-            fof_augs,
-            gear_slots,
-            class_abbr=used_class,
-            shield_secondary=shield_secondary,
-        )
-        if fof_pin is not None:
-            # Keep the pick in the catalog so its Lore Equipped Group siblings are blocked.
-            working_catalog.append(fof_pin)
+        for aug in fof_augs:
+            if is_type78_aug(aug, require_known=True):
+                working_catalog.append(aug)
         # Equipped FoF augs still need stats for the current-vs-recommended compare.
         external_augs = {**external_augs, **{a.item_id: a for a in fof_augs}}
 
@@ -1315,7 +1402,6 @@ def compare_character(
         class_abbr=used_class,
         shield_secondary=shield_secondary,
         current_by_slot=by_slot,
-        fof_pin=fof_pin,
     )
     move_from, moved_to = _move_maps(assigned, by_slot)
 

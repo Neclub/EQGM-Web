@@ -126,6 +126,16 @@ VELIUM_FREEZING_GEM_ALLOWED_BASES: frozenset[str] = frozenset(
     }
 )
 
+# Range proc stick (casters often keep it). Complimentary and base share this group.
+VELIUM_STRIKING_GEM_NAME = "Velium Infused Gem of Striking"
+VELIUM_STRIKING_GEM_IDS: frozenset[int] = frozenset({164647})  # Complimentary
+VELIUM_STRIKING_GEM_ALLOWED_BASES: frozenset[str] = frozenset(
+    {"Primary", "Range", "Secondary"}
+)
+VELIUM_STRIKING_RANGE_NOTE = (
+    "Remove if you want a suggested aug for this slot"
+)
+
 
 @dataclass(frozen=True)
 class ProfileInfo:

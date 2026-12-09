@@ -66,6 +66,7 @@ from inventory_parser.slots import NON_VISIBLE_SLOTS, VISIBLE_SLOTS, SlotFilter
 from inventory_parser.team_report import FolderCharacterChoice, discover_folder_character_choices
 
 PRODUCT_WEBSITE_URL = "https://neclub.github.io/EQ-Gear-Management/"
+PRODUCT_MANUAL_URL = "https://neclub.github.io/EQ-Gear-Management/manual.html"
 SESSION_HEADER = "X-EQGM-Session"
 
 _SAFE_NAME_RE = re.compile(r"[^A-Za-z0-9._\- ]+")
@@ -189,6 +190,7 @@ def get_version() -> dict:
         "version": __version__,
         "logoDataUri": logo,
         "websiteUrl": PRODUCT_WEBSITE_URL,
+        "manualUrl": PRODUCT_MANUAL_URL,
     }
 
 

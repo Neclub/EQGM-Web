@@ -11,6 +11,11 @@ from inventory_parser import character_column_order as _settings
 LOG_FILENAME = "last_report.log"
 
 
+def record_cache(category: str, detail: str | None = None) -> None:
+    """No-op on EQGM Web (desktop records cache hits into last_report.log)."""
+    return None
+
+
 def last_report_log_path() -> Path:
     return _settings.settings_path().parent / LOG_FILENAME
 
