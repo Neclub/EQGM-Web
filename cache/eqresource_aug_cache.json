@@ -8463,7 +8463,7 @@
   },
   "int:164647": {
     "ok": false,
-    "fetched_at": "2026-12-01T23:32:38.662772+00:00"
+    "fetched_at": "2026-12-09T21:03:04.085875+00:00"
   },
   "int:173177": {
     "ok": true,
@@ -39258,7 +39258,7 @@
   },
   "dex:151791": {
     "ok": false,
-    "fetched_at": "2026-09-20T04:42:47.857695+00:00"
+    "fetched_at": "2026-12-09T21:03:03.350782+00:00"
   },
   "dex:151792": {
     "ok": false,
@@ -47179,27 +47179,27 @@
   },
   "int:178170": {
     "ok": false,
-    "fetched_at": "2026-12-01T23:32:37.324445+00:00"
+    "fetched_at": "2026-12-09T21:03:03.613940+00:00"
   },
   "int:178171": {
     "ok": false,
-    "fetched_at": "2026-12-01T23:32:37.531438+00:00"
+    "fetched_at": "2026-12-09T21:03:03.673094+00:00"
   },
   "int:178372": {
     "ok": false,
-    "fetched_at": "2026-12-01T23:32:37.831362+00:00"
+    "fetched_at": "2026-12-09T21:03:03.729563+00:00"
   },
   "int:178373": {
     "ok": false,
-    "fetched_at": "2026-12-01T23:32:38.123738+00:00"
+    "fetched_at": "2026-12-09T21:03:03.789349+00:00"
   },
   "int:178575": {
     "ok": false,
-    "fetched_at": "2026-12-01T23:32:38.367013+00:00"
+    "fetched_at": "2026-12-09T21:03:03.853762+00:00"
   },
   "int:178576": {
     "ok": false,
-    "fetched_at": "2026-12-01T23:32:38.567377+00:00"
+    "fetched_at": "2026-12-09T21:03:03.916418+00:00"
   },
   "dex:178172": {
     "ok": true,
@@ -50224,5 +50224,90 @@
     "aug_types": [
       5
     ]
+  },
+  "dex:160677": {
+    "ok": true,
+    "fetched_at": "2026-12-02T03:52:59.732703+00:00",
+    "name": "Fortuitous Scapolite Gemstone",
+    "focus_heroic": 0,
+    "ac": 90,
+    "hp": 1000,
+    "atk": 0,
+    "slot_text": "Head, Shoulder",
+    "excluded_bases": [],
+    "allowed_bases": [
+      "Head",
+      "Shoulders"
+    ],
+    "ear_only": false,
+    "lore": false,
+    "lore_group": null,
+    "shield_only": false,
+    "stats": {
+      "ac": 90,
+      "hp": 1000,
+      "hstr": 20,
+      "hsta": 50
+    },
+    "stats_v": 4,
+    "aug_types": [
+      7,
+      8
+    ]
+  },
+  "dex:160679": {
+    "ok": true,
+    "fetched_at": "2026-12-02T03:53:00.010336+00:00",
+    "name": "Fortuitous Morganite Gemstone",
+    "focus_heroic": 0,
+    "ac": 60,
+    "hp": 850,
+    "atk": 0,
+    "slot_text": "Secondary",
+    "excluded_bases": [],
+    "allowed_bases": [
+      "Secondary"
+    ],
+    "ear_only": false,
+    "lore": false,
+    "lore_group": null,
+    "shield_only": false,
+    "stats": {
+      "ac": 60,
+      "hp": 850,
+      "mana": 1400,
+      "endurance": 1400,
+      "hstr": 40,
+      "hsta": 40
+    },
+    "stats_v": 4,
+    "aug_types": [
+      7,
+      8
+    ]
+  },
+  "dex:178170": {
+    "ok": false,
+    "fetched_at": "2026-12-09T21:03:02.723009+00:00"
+  },
+  "dex:178171": {
+    "ok": false,
+    "fetched_at": "2026-12-09T21:03:02.827766+00:00"
+  },
+  "dex:178372": {
+    "ok": false,
+    "fetched_at": "2026-12-09T21:03:02.941458+00:00"
+  },
+  "dex:178373": {
+    "ok": false,
+    "fetched_at": "2026-12-09T21:03:03.045201+00:00"
+  },
+  "dex:178575": {
+    "ok": false,
+    "fetched_at": "2026-12-09T21:03:03.163865+00:00"
+  },
+  "dex:178576": {
+    "ok": false,
+    "fetched_at": "2026-12-09T21:03:03.273701+00:00"
   }
 }

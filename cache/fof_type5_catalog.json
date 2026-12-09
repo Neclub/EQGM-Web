@@ -1,0 +1,322 @@
+{
+  "version": 1,
+  "source": "https://items.eqresource.com/itemsearch.php?searchid=519280",
+  "fetched_at": "2026-12-09T21:16:12.411480+00:00",
+  "augs": [
+    {
+      "item_id": 178175,
+      "name": "Agile Emblem of Leadership",
+      "stats": {
+        "hstr": 72,
+        "hsta": 48,
+        "hint": 62,
+        "hwis": 62,
+        "hagi": 155,
+        "hdex": 72,
+        "hcha": 72
+      },
+      "lore": false,
+      "lore_group": null
+    },
+    {
+      "item_id": 178577,
+      "name": "Balanced Gem of Mirrored Coins",
+      "stats": {
+        "hstr": 96,
+        "hsta": 96,
+        "hint": 96,
+        "hwis": 96,
+        "hagi": 96,
+        "hdex": 96,
+        "hcha": 96
+      },
+      "lore": true,
+      "lore_group": null
+    },
+    {
+      "item_id": 178582,
+      "name": "Brilliant Gem of Mirrored Coins",
+      "stats": {
+        "hstr": 49,
+        "hsta": 75,
+        "hint": 163,
+        "hwis": 75,
+        "hagi": 64,
+        "hdex": 64,
+        "hcha": 75
+      },
+      "lore": true,
+      "lore_group": null
+    },
+    {
+      "item_id": 178374,
+      "name": "Comrade's Chalice of the Crook",
+      "stats": {
+        "hstr": 93,
+        "hsta": 93,
+        "hint": 93,
+        "hwis": 93,
+        "hagi": 93,
+        "hdex": 93,
+        "hcha": 93
+      },
+      "lore": true,
+      "lore_group": null
+    },
+    {
+      "item_id": 178583,
+      "name": "Empathetic Gem of Mirrored Coins",
+      "stats": {
+        "hstr": 49,
+        "hsta": 75,
+        "hint": 75,
+        "hwis": 163,
+        "hagi": 64,
+        "hdex": 64,
+        "hcha": 75
+      },
+      "lore": true,
+      "lore_group": null
+    },
+    {
+      "item_id": 178580,
+      "name": "Flowing Gem of Mirrored Coins",
+      "stats": {
+        "hstr": 75,
+        "hsta": 49,
+        "hint": 64,
+        "hwis": 64,
+        "hagi": 163,
+        "hdex": 75,
+        "hcha": 75
+      },
+      "lore": true,
+      "lore_group": null
+    },
+    {
+      "item_id": 178377,
+      "name": "Gem of Favor",
+      "stats": {
+        "hstr": 75,
+        "hsta": 49,
+        "hint": 64,
+        "hwis": 64,
+        "hagi": 160,
+        "hdex": 75,
+        "hcha": 75
+      },
+      "lore": true,
+      "lore_group": null
+    },
+    {
+      "item_id": 178375,
+      "name": "Grimy Honey Pot",
+      "stats": {
+        "hstr": 160,
+        "hsta": 49,
+        "hint": 75,
+        "hwis": 75,
+        "hagi": 49,
+        "hdex": 75,
+        "hcha": 75
+      },
+      "lore": true,
+      "lore_group": null
+    },
+    {
+      "item_id": 178173,
+      "name": "Grisly Trophy of the Hunter",
+      "stats": {
+        "hstr": 155,
+        "hsta": 48,
+        "hint": 72,
+        "hwis": 72,
+        "hagi": 48,
+        "hdex": 72,
+        "hcha": 72
+      },
+      "lore": false,
+      "lore_group": null
+    },
+    {
+      "item_id": 178378,
+      "name": "Heart of an Adventurer",
+      "stats": {
+        "hstr": 49,
+        "hsta": 160,
+        "hint": 75,
+        "hwis": 75,
+        "hagi": 75,
+        "hdex": 49,
+        "hcha": 75
+      },
+      "lore": true,
+      "lore_group": null
+    },
+    {
+      "item_id": 178379,
+      "name": "Infinite Acuity",
+      "stats": {
+        "hstr": 49,
+        "hsta": 75,
+        "hint": 160,
+        "hwis": 75,
+        "hagi": 64,
+        "hdex": 64,
+        "hcha": 75
+      },
+      "lore": true,
+      "lore_group": null
+    },
+    {
+      "item_id": 178177,
+      "name": "Lovely Tablet of Poetry",
+      "stats": {
+        "hstr": 48,
+        "hsta": 72,
+        "hint": 155,
+        "hwis": 72,
+        "hagi": 62,
+        "hdex": 62,
+        "hcha": 72
+      },
+      "lore": false,
+      "lore_group": null
+    },
+    {
+      "item_id": 178376,
+      "name": "Mark of Undying Cruelty",
+      "stats": {
+        "hstr": 75,
+        "hsta": 49,
+        "hint": 64,
+        "hwis": 64,
+        "hagi": 75,
+        "hdex": 160,
+        "hcha": 75
+      },
+      "lore": true,
+      "lore_group": null
+    },
+    {
+      "item_id": 178578,
+      "name": "Mighty Gem of Mirrored Coins",
+      "stats": {
+        "hstr": 163,
+        "hsta": 49,
+        "hint": 75,
+        "hwis": 75,
+        "hagi": 49,
+        "hdex": 75,
+        "hcha": 75
+      },
+      "lore": true,
+      "lore_group": null
+    },
+    {
+      "item_id": 178579,
+      "name": "Nimble Gem of Mirrored Coins",
+      "stats": {
+        "hstr": 75,
+        "hsta": 49,
+        "hint": 64,
+        "hwis": 64,
+        "hagi": 75,
+        "hdex": 163,
+        "hcha": 75
+      },
+      "lore": true,
+      "lore_group": null
+    },
+    {
+      "item_id": 178178,
+      "name": "Pastel Paintbrush",
+      "stats": {
+        "hstr": 48,
+        "hsta": 72,
+        "hint": 72,
+        "hwis": 155,
+        "hagi": 62,
+        "hdex": 62,
+        "hcha": 72
+      },
+      "lore": false,
+      "lore_group": null
+    },
+    {
+      "item_id": 178176,
+      "name": "Resolute Sigil of the Dedicated",
+      "stats": {
+        "hstr": 48,
+        "hsta": 155,
+        "hint": 72,
+        "hwis": 72,
+        "hagi": 72,
+        "hdex": 48,
+        "hcha": 72
+      },
+      "lore": false,
+      "lore_group": null
+    },
+    {
+      "item_id": 178581,
+      "name": "Steadfast Gem of Mirrored Coins",
+      "stats": {
+        "hstr": 49,
+        "hsta": 163,
+        "hint": 26,
+        "hwis": 75,
+        "hagi": 75,
+        "hdex": 49,
+        "hcha": 75
+      },
+      "lore": true,
+      "lore_group": null
+    },
+    {
+      "item_id": 178380,
+      "name": "Thraxis' Eye",
+      "stats": {
+        "hstr": 49,
+        "hsta": 75,
+        "hint": 75,
+        "hwis": 160,
+        "hagi": 64,
+        "hdex": 64,
+        "hcha": 75
+      },
+      "lore": true,
+      "lore_group": null
+    },
+    {
+      "item_id": 178174,
+      "name": "Totem of Reckless Luck",
+      "stats": {
+        "hstr": 72,
+        "hsta": 48,
+        "hint": 62,
+        "hwis": 62,
+        "hagi": 72,
+        "hdex": 155,
+        "hcha": 72
+      },
+      "lore": false,
+      "lore_group": null
+    },
+    {
+      "item_id": 178172,
+      "name": "Unsprouted Seed",
+      "stats": {
+        "hstr": 90,
+        "hsta": 90,
+        "hint": 90,
+        "hwis": 90,
+        "hagi": 90,
+        "hdex": 90,
+        "hcha": 90
+      },
+      "lore": false,
+      "lore_group": null
+    }
+  ]
+}
