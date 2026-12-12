@@ -4,6 +4,8 @@ Browser version of **EQ Gear Management (EQGM)**. Upload EverQuest `/outputfile`
 
 This is a **separate project and GitHub repository** from the Windows desktop app ([Neclub/EQ-Gear-Management](https://github.com/Neclub/EQ-Gear-Management)).
 
+**System documentation** (architecture, API, cache, deploy): [docs/SYSTEM.md](docs/SYSTEM.md).
+
 ## Local run
 
 ```bash

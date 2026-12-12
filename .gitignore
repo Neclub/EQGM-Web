@@ -9,6 +9,7 @@ __pycache__/
 .DS_Store
 Thumbs.db
 *.log
+cache_*_warm_log.txt
 dist/
 build/
 

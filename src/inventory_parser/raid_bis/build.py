@@ -11,10 +11,11 @@ from inventory_parser.raid_bis.compare import (
     CharacterRaidBis,
     collect_paperdoll_icon_ids,
     compare_character,
+    merge_previous_expansion_ears,
     missing_paperdoll_icons,
     resolve_equipped_stats,
 )
-from inventory_parser.raid_bis.models import RaidBisCatalog
+from inventory_parser.raid_bis.models import RaidBisCatalog, RaidVendorCatalog
 from inventory_parser.slot2_augs.build import report_progress
 from inventory_parser.team_report import TeamGearReport
 
@@ -29,6 +30,9 @@ class RaidBisExport:
     export_prefix: str = "Team"
     icon_data_uris: dict[str, str] = field(default_factory=dict)
     expansion: str = ""
+    previous_expansion: str = ""
+    previous_vendor: RaidVendorCatalog | None = None
+    previous_ear_ids: frozenset[int] = field(default_factory=frozenset)
 
 
 def build_raid_bis_export(
@@ -46,6 +50,7 @@ def build_raid_bis_export(
     from inventory_parser.target_expansion import (
         default_target_expansion,
         normalize_target_expansion,
+        previous_raid_bis_expansion,
         raid_bis_abbrev,
     )
 
@@ -54,10 +59,14 @@ def build_raid_bis_export(
     warnings: list[str] = []
     last_catalog_msg = [f"Raid BiS ({abbrev}): Fetching from EQ Resource…"]
 
+    previous_name = previous_raid_bis_expansion(expansion_name) or ""
+    # Keep catalog progress monotonic: current first, then previous-expansion ears.
+    catalog_end = 0.28 if previous_name else 0.35
+
     def _catalog_status(message: str, done: int = 0, total: int = 1) -> None:
         labeled = message if message.startswith("Raid BiS") else f"Raid BiS ({abbrev}): {message}"
         last_catalog_msg[0] = labeled
-        report_progress(on_progress, labeled, 0.0, 0.35, done, max(total, 1))
+        report_progress(on_progress, labeled, 0.0, catalog_end, done, max(total, 1))
 
     catalog = fetch_catalog(
         allow_network=allow_network,
@@ -67,9 +76,48 @@ def build_raid_bis_export(
         on_status=_catalog_status if on_progress else None,
         expansion=expansion_name,
     )
-    report_progress(on_progress, last_catalog_msg[0], 0.0, 0.35, 1, 1)
+    report_progress(on_progress, last_catalog_msg[0], 0.0, catalog_end, 1, 1)
     if catalog.warning:
         warnings.append(catalog.warning)
+
+    previous_vendor: RaidVendorCatalog | None = None
+    previous_ear_ids: frozenset[int] = frozenset()
+    if previous_name:
+        prev_abbrev = raid_bis_abbrev(previous_name)
+
+        def _prev_status(message: str, done: int = 0, total: int = 1) -> None:
+            labeled = (
+                message
+                if message.startswith("Raid BiS")
+                else f"Raid BiS ({prev_abbrev} ears): {message}"
+            )
+            report_progress(on_progress, labeled, catalog_end, 0.35, done, max(total, 1))
+
+        # Previous expansion uses its own cache; do not reuse current html_overrides.
+        previous_catalog = fetch_catalog(
+            allow_network=allow_network,
+            html_overrides=None,
+            item_html_by_id=item_html_by_id,
+            hydrate=hydrate,
+            on_status=_prev_status if on_progress else None,
+            expansion=previous_name,
+        )
+        report_progress(
+            on_progress,
+            f"Raid BiS ({prev_abbrev} ears): Catalog ready",
+            catalog_end,
+            0.35,
+            1,
+            1,
+        )
+        if previous_catalog.warning:
+            warnings.append(
+                f"Previous-expansion ears ({prev_abbrev}): {previous_catalog.warning}"
+            )
+        previous_vendor = previous_catalog.vendor
+        previous_ear_ids = merge_previous_expansion_ears(
+            catalog.items, previous_catalog.items
+        )
 
     def _equip_status(message: str, done: int = 0, total: int = 1) -> None:
         report_progress(on_progress, message, 0.35, 0.42, done, max(total, 1))
@@ -86,7 +134,12 @@ def build_raid_bis_export(
     for i, ch in enumerate(team.characters, start=1):
         characters.append(
             compare_character(
-                ch, catalog.items, equipped_stats=equipped, vendor=catalog.vendor
+                ch,
+                catalog.items,
+                equipped_stats=equipped,
+                vendor=catalog.vendor,
+                previous_ear_ids=previous_ear_ids,
+                previous_vendor=previous_vendor,
             )
         )
         report_progress(
@@ -105,6 +158,12 @@ def build_raid_bis_export(
         icon_ids = collect_paperdoll_icon_ids(characters)
         if catalog.vendor and catalog.vendor.currency_icon_id:
             icon_ids.add(str(catalog.vendor.currency_icon_id).strip())
+        if previous_vendor and previous_vendor.currency_icon_id:
+            icon_ids.add(str(previous_vendor.currency_icon_id).strip())
+        for ch in characters:
+            for slot in ch.slots:
+                if slot.vendor_currency_icon_id:
+                    icon_ids.add(str(slot.vendor_currency_icon_id).strip())
 
         last_icon_msg = ["Using cached item icons…"]
 
@@ -133,4 +192,7 @@ def build_raid_bis_export(
         export_prefix=prefix,
         icon_data_uris=icon_data_uris,
         expansion=expansion_name,
+        previous_expansion=previous_name,
+        previous_vendor=previous_vendor,
+        previous_ear_ids=previous_ear_ids,
     )

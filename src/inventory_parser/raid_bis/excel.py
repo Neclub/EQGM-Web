@@ -69,7 +69,14 @@ def append_raid_bis_sheet(wb, bundle: RaidBisExport) -> None:
             _item_cell(ws.cell(row, 6), slot.recommended_name, slot.recommended_id)
             ws.cell(row, 7, slot.recommended_tier)
             if slot.vendor_cost is not None:
-                ws.cell(row, 8, slot.vendor_cost)
+                if slot.vendor_currency_name:
+                    ws.cell(
+                        row,
+                        8,
+                        f"{slot.vendor_cost} {slot.vendor_currency_name}",
+                    )
+                else:
+                    ws.cell(row, 8, slot.vendor_cost)
             _item_cell(ws.cell(row, 9), slot.vendor_item_name, slot.vendor_item_id)
             ws.cell(row, 10, format_stat_deltas(slot.deltas, class_abbr=ch.class_abbr))
             ws.cell(row, 11, slot.note)

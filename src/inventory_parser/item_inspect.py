@@ -186,6 +186,32 @@ def collect_equipped_item_ids(team: TeamGearReport) -> list[int]:
     return out
 
 
+def collect_raid_bis_item_ids(raid_bis: object | None) -> list[int]:
+    """Unique current / recommended / waist-choice item ids from a Raid BiS export."""
+    if raid_bis is None:
+        return []
+    seen: set[int] = set()
+    out: list[int] = []
+
+    def _add(raw: object) -> None:
+        try:
+            iid = int(raw or 0)
+        except (TypeError, ValueError):
+            return
+        if iid <= 0 or iid in seen:
+            return
+        seen.add(iid)
+        out.append(iid)
+
+    for character in getattr(raid_bis, "characters", ()) or ():
+        for slot in getattr(character, "slots", ()) or ():
+            _add(getattr(slot, "current_id", None))
+            _add(getattr(slot, "recommended_id", None))
+            for choice in getattr(slot, "choices", ()) or ():
+                _add(getattr(choice, "item_id", None))
+    return out
+
+
 def parse_item_inspect(
     html: str, item_id: int, *, name_hint: str = ""
 ) -> ItemInspect | None:
@@ -415,13 +441,24 @@ def build_item_inspect_export(
     *,
     raid_bis_icons: dict[str, str] | None = None,
     item_html_by_id: dict[int, str] | None = None,
+    extra_item_ids: list[int] | None = None,
     allow_network: bool = True,
     on_progress: ProgressFn | None = None,
     embed_icons: bool = True,
 ) -> ItemInspectExport:
-    """Hydrate unique equipped items and return inspect cards plus extra icons."""
+    """Hydrate unique equipped (and optional extra) items for inspect cards."""
     item_html_by_id = item_html_by_id or {}
     ids = collect_equipped_item_ids(team)
+    seen = set(ids)
+    for raw in extra_item_ids or []:
+        try:
+            iid = int(raw or 0)
+        except (TypeError, ValueError):
+            continue
+        if iid <= 0 or iid in seen:
+            continue
+        seen.add(iid)
+        ids.append(iid)
     if not ids:
         return ItemInspectExport()
 

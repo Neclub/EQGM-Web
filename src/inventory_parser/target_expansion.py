@@ -323,6 +323,14 @@ def raid_bis_expansions_for_target(target: str) -> list[str]:
     return [name for name in expansions_at_or_before(target) if raid_bis_config(name)]
 
 
+def previous_raid_bis_expansion(target: str) -> str | None:
+    """One step older Raid BiS expansion than Gear-up-to, or None if none."""
+    expansions = raid_bis_expansions_for_target(target)
+    if len(expansions) < 2:
+        return None
+    return expansions[1]
+
+
 def dropdown_payload() -> list[dict]:
     """JSON-friendly list for the GUI Gear-up-to select (FoF + BiS expansions)."""
     return [

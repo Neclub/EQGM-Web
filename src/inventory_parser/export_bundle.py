@@ -33,7 +33,11 @@ from inventory_parser.expansion_cap import (
     cap_useful_spells_report,
 )
 from inventory_parser.raid_bis.build import RaidBisExport, build_raid_bis_export
-from inventory_parser.item_inspect import ItemInspectExport, build_item_inspect_export
+from inventory_parser.item_inspect import (
+    ItemInspectExport,
+    build_item_inspect_export,
+    collect_raid_bis_item_ids,
+)
 from inventory_parser.slot2_augs.build import Slot2Export, build_slot2_export, report_progress
 from inventory_parser.slot2_augs.chest_class import apply_resolved_classes_to_team
 from inventory_parser.slot2_augs.eqresource_gear_tier import apply_resolved_gear_tiers_to_team
@@ -331,6 +335,7 @@ def build_export_bundle(
             report,
             raid_bis_icons=raid_bis.icon_data_uris if raid_bis is not None else None,
             item_html_by_id=merged_item_html or None,
+            extra_item_ids=collect_raid_bis_item_ids(raid_bis),
             allow_network=allow_cards_network,
             on_progress=on_progress,
             embed_icons=bool(item_inspect_embed_icons),

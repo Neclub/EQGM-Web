@@ -169,13 +169,46 @@ def _best_waist(
     return _best(catalog, class_abbr=class_abbr, gear_slot="Waist", used=used)
 
 
+_FINGER_SLOTS: tuple[str, ...] = ("Fingers-1", "Fingers-2")
+
+
+def _finger_fill_order(equipped: dict[str, EquippedItem]) -> tuple[str, ...]:
+    """Non-evolver finger first so it gets the best ring; evolver finger gets 2nd best."""
+    evolver = [
+        slot
+        for slot in _FINGER_SLOTS
+        if (worn := equipped.get(slot)) is not None and worn.is_evolver
+    ]
+    non_evolver = [slot for slot in _FINGER_SLOTS if slot not in evolver]
+    return tuple(non_evolver + evolver)
+
+
+def _scored_slots_for_loadout(equipped: dict[str, EquippedItem]) -> tuple[str, ...]:
+    """SCORED_SLOTS with finger order adjusted when an evolver ring is worn."""
+    finger_order = _finger_fill_order(equipped)
+    if finger_order == _FINGER_SLOTS:
+        return SCORED_SLOTS
+    out: list[str] = []
+    for slot in SCORED_SLOTS:
+        if slot in _FINGER_SLOTS:
+            if slot == _FINGER_SLOTS[0]:
+                out.extend(finger_order)
+            continue
+        out.append(slot)
+    return tuple(out)
+
+
 def build_ideal_loadout(
     catalog: list[RaidGearCandidate],
     *,
     class_abbr: str | None,
     equipped: dict[str, EquippedItem] | None = None,
 ) -> dict[str, RaidGearCandidate]:
-    """Best unique item per scored slot, with MAG/BST/NEC pet-focus ear pinned."""
+    """Best unique item per scored slot, with MAG/BST/NEC pet-focus ear pinned.
+
+    When a finger wears an Evolver, the other finger gets the best ring and the
+    Evolver finger gets the 2nd-best (replace-evolver reference only).
+    """
     equipped = equipped or {}
     used: set[str] = set()
     loadout: dict[str, RaidGearCandidate] = {}
@@ -190,7 +223,7 @@ def build_ideal_loadout(
             loadout[pin_slot] = pin_item
             used.update(_block_keys(pin_item))
 
-    for slot in SCORED_SLOTS:
+    for slot in _scored_slots_for_loadout(equipped):
         if slot in loadout:
             continue
         slot_used = (
@@ -343,6 +376,9 @@ class SlotComparison:
     vendor_cost: int | None = None
     vendor_item_name: str | None = None
     vendor_item_id: int | None = None
+    # Set when the purchase uses a different expansion's raid currency (prev-expansion ear).
+    vendor_currency_name: str | None = None
+    vendor_currency_icon_id: str | None = None
     current_is_evolver: bool = False
 
 
@@ -463,11 +499,37 @@ def _vendor_fields(
     item: RaidGearCandidate | None,
     gear_slot: str,
     vendor: RaidVendorCatalog | None,
-) -> tuple[int | None, str | None, int | None]:
+) -> tuple[int | None, str | None, int | None, str | None, str | None]:
+    """Return cost, item name/id, and that vendor's currency name/icon."""
     offer = vendor_offer_for_item(item, gear_slot, vendor)
     if offer is None:
-        return None, None, None
-    return offer.cost, offer.name, offer.item_id
+        return None, None, None, None, None
+    currency = (vendor.currency_name if vendor else "") or None
+    icon = (vendor.currency_icon_id if vendor else None) or None
+    if icon is not None:
+        icon = str(icon).strip() or None
+    return offer.cost, offer.name, offer.item_id, currency, icon
+
+
+def merge_previous_expansion_ears(
+    catalog_items: list[RaidGearCandidate],
+    previous_items: list[RaidGearCandidate],
+) -> frozenset[int]:
+    """Append previous-expansion Ear candidates missing from ``catalog_items``.
+
+    Returns the item ids that were added (use previous vendor for their cost).
+    """
+    by_id = {c.item_id: c for c in catalog_items if c.item_id > 0}
+    added: set[int] = set()
+    for item in previous_items:
+        if "Ear" not in item.slots or item.item_id <= 0:
+            continue
+        if item.item_id in by_id:
+            continue
+        catalog_items.append(item)
+        by_id[item.item_id] = item
+        added.add(item.item_id)
+    return frozenset(added)
 
 
 def _waist_choice_rows(
@@ -493,7 +555,9 @@ def _waist_choice_rows(
         else:
             status = "upgrade"
             deltas = stat_deltas(current_stats, item.stats)
-        cost, vendor_name, vendor_id = _vendor_fields(item, "Waist", vendor)
+        cost, vendor_name, vendor_id, _curr, _icon = _vendor_fields(
+            item, "Waist", vendor
+        )
         rows.append(
             WaistChoice(
                 effect_label=label,
@@ -524,13 +588,21 @@ def compare_character(
     *,
     equipped_stats: dict[int, RaidGearCandidate] | None = None,
     vendor: RaidVendorCatalog | None = None,
+    previous_ear_ids: frozenset[int] | set[int] | None = None,
+    previous_vendor: RaidVendorCatalog | None = None,
 ) -> CharacterRaidBis:
     equipped_stats = equipped_stats or {}
+    prev_ear_ids = frozenset(previous_ear_ids or ())
     class_abbr = (character.class_abbr or "").strip().upper() or None
     loadout = build_ideal_loadout(
         catalog, class_abbr=class_abbr, equipped=character.slots
     )
     by_id = {c.item_id: c for c in catalog if c.item_id > 0}
+
+    def _vendor_for_item(item: RaidGearCandidate | None) -> RaidVendorCatalog | None:
+        if item is not None and item.item_id in prev_ear_ids:
+            return previous_vendor
+        return vendor
     rows: list[SlotComparison] = []
     delta_rows: list[dict[str, int]] = []
     changed = 0
@@ -613,8 +685,16 @@ def compare_character(
             changed += 1
             delta_rows.append(deltas)
 
+        from_previous = bool(
+            recommended is not None and recommended.item_id in prev_ear_ids
+        )
         if pet_focus:
             note = (note + " " if note else "") + "Required pet focus."
+        if from_previous:
+            note = (
+                (note + " " if note else "")
+                + "Previous-expansion ear (better weighted stats)."
+            ).strip()
         if slot == "Waist" and waist_rows:
             note = (
                 (note + " " if note else "")
@@ -635,7 +715,9 @@ def compare_character(
                 status=status,
             )
 
-        cost, vendor_name, vendor_id = _vendor_fields(recommended, slot, vendor)
+        cost, vendor_name, vendor_id, curr_name, curr_icon = _vendor_fields(
+            recommended, slot, _vendor_for_item(recommended)
+        )
         rows.append(
             SlotComparison(
                 gear_slot=slot,
@@ -656,6 +738,8 @@ def compare_character(
                 vendor_cost=cost,
                 vendor_item_name=vendor_name,
                 vendor_item_id=vendor_id,
+                vendor_currency_name=curr_name if from_previous else None,
+                vendor_currency_icon_id=curr_icon if from_previous else None,
                 current_is_evolver=bool(current and current.is_evolver),
             )
         )

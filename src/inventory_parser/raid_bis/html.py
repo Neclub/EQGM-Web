@@ -10,7 +10,15 @@ from inventory_parser.slot2_augs.aug_stats import STAT_DISPLAY
 from inventory_parser.slot2_augs.html import format_catalog_fetched_at
 
 
-def _vendor_payload(cost: int | None, name: str | None, item_id: int | None, score_gain: float) -> dict:
+def _vendor_payload(
+    cost: int | None,
+    name: str | None,
+    item_id: int | None,
+    score_gain: float,
+    *,
+    currency_name: str | None = None,
+    currency_icon_id: str | None = None,
+) -> dict:
     payload = {"scoreGain": round(float(score_gain or 0), 4)}
     if cost is not None:
         payload["vendorCost"] = int(cost)
@@ -18,6 +26,10 @@ def _vendor_payload(cost: int | None, name: str | None, item_id: int | None, sco
         payload["vendorItemName"] = name
     if item_id:
         payload["vendorItemId"] = int(item_id)
+    if currency_name:
+        payload["vendorCurrencyName"] = currency_name
+    if currency_icon_id:
+        payload["vendorCurrencyIconId"] = str(currency_icon_id).strip()
     return payload
 
 
@@ -65,6 +77,8 @@ def serialize_raid_bis_section(bundle: RaidBisExport) -> dict:
                             s.vendor_item_name,
                             s.vendor_item_id,
                             s.score_gain,
+                            currency_name=s.vendor_currency_name,
+                            currency_icon_id=s.vendor_currency_icon_id,
                         ),
                         **(
                             {
