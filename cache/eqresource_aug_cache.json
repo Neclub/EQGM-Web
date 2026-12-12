@@ -115,7 +115,7 @@
   },
   "dex:166898": {
     "ok": true,
-    "fetched_at": "2026-12-12T15:38:45.135759+00:00",
+    "fetched_at": "2026-12-12T20:53:40.445589+00:00",
     "name": "Unparalleled Finesse Gem of Distant Echoes",
     "focus_heroic": 49,
     "ac": 95,
@@ -1292,7 +1292,7 @@
   },
   "wis:166661": {
     "ok": true,
-    "fetched_at": "2026-12-12T15:39:01.150102+00:00",
+    "fetched_at": "2026-12-12T20:53:54.167860+00:00",
     "name": "Unparalleled Sagacious Gem of Distant Echoes",
     "focus_heroic": 49,
     "ac": 95,
@@ -2516,7 +2516,7 @@
   },
   "dex:88785": {
     "ok": true,
-    "fetched_at": "2026-12-12T15:38:45.013474+00:00",
+    "fetched_at": "2026-12-12T20:53:40.323558+00:00",
     "name": "Artisan's Prize",
     "focus_heroic": 150,
     "ac": 300,
@@ -2563,7 +2563,7 @@
   },
   "dex:167167": {
     "ok": true,
-    "fetched_at": "2026-12-12T15:38:45.199864+00:00",
+    "fetched_at": "2026-12-12T20:53:40.506965+00:00",
     "name": "Tooth Fang Earring",
     "focus_heroic": 33,
     "ac": 73,
@@ -2612,7 +2612,7 @@
   },
   "dex:167369": {
     "ok": true,
-    "fetched_at": "2026-12-12T15:38:45.261685+00:00",
+    "fetched_at": "2026-12-12T20:53:40.570874+00:00",
     "name": "Tormented Lere",
     "focus_heroic": 35,
     "ac": 73,
@@ -2661,7 +2661,7 @@
   },
   "dex:167571": {
     "ok": true,
-    "fetched_at": "2026-12-12T15:38:45.333296+00:00",
+    "fetched_at": "2026-12-12T20:53:40.627714+00:00",
     "name": "Luclinite Ensanguined Gem of Adroitness",
     "focus_heroic": 37,
     "ac": 75,
@@ -2710,7 +2710,7 @@
   },
   "dex:169167": {
     "ok": true,
-    "fetched_at": "2026-12-12T15:38:45.395729+00:00",
+    "fetched_at": "2026-12-12T20:53:40.684559+00:00",
     "name": "Jovial Jharin Jingle",
     "focus_heroic": 39,
     "ac": 83,
@@ -2759,7 +2759,7 @@
   },
   "dex:169369": {
     "ok": true,
-    "fetched_at": "2026-12-12T15:38:45.459170+00:00",
+    "fetched_at": "2026-12-12T20:53:40.744153+00:00",
     "name": "Humongous Corrupted Pincer",
     "focus_heroic": 41,
     "ac": 83,
@@ -2808,7 +2808,7 @@
   },
   "dex:169571": {
     "ok": true,
-    "fetched_at": "2026-12-12T15:38:45.520865+00:00",
+    "fetched_at": "2026-12-12T20:53:40.800926+00:00",
     "name": "Phantasmal Luclinite Gem of Adroitness",
     "focus_heroic": 43,
     "ac": 85,
@@ -2857,7 +2857,7 @@
   },
   "dex:171167": {
     "ok": true,
-    "fetched_at": "2026-12-12T15:38:45.595020+00:00",
+    "fetched_at": "2026-12-12T20:53:40.858134+00:00",
     "name": "Mischievous Reanimating Reagent",
     "focus_heroic": 45,
     "ac": 93,
@@ -2906,7 +2906,7 @@
   },
   "dex:171169": {
     "ok": true,
-    "fetched_at": "2026-12-12T15:38:45.665111+00:00",
+    "fetched_at": "2026-12-12T20:53:40.917924+00:00",
     "name": "Protective Beak Bauble",
     "focus_heroic": 32,
     "ac": 123,
@@ -2957,7 +2957,7 @@
   },
   "dex:171369": {
     "ok": true,
-    "fetched_at": "2026-12-12T15:38:45.729363+00:00",
+    "fetched_at": "2026-12-12T20:53:40.979469+00:00",
     "name": "Violet Edged Rose",
     "focus_heroic": 47,
     "ac": 93,
@@ -3006,7 +3006,7 @@
   },
   "dex:171371": {
     "ok": true,
-    "fetched_at": "2026-12-12T15:38:45.796350+00:00",
+    "fetched_at": "2026-12-12T20:53:41.039970+00:00",
     "name": "Hardened Glowing Diamond",
     "focus_heroic": 33,
     "ac": 125,
@@ -3055,7 +3055,7 @@
   },
   "dex:171571": {
     "ok": true,
-    "fetched_at": "2026-12-12T15:38:45.876397+00:00",
+    "fetched_at": "2026-12-12T20:53:41.100968+00:00",
     "name": "Adroit Gem of Perpetual Reverie",
     "focus_heroic": 49,
     "ac": 95,
@@ -3104,7 +3104,7 @@
   },
   "dex:171573": {
     "ok": true,
-    "fetched_at": "2026-12-12T15:38:45.945899+00:00",
+    "fetched_at": "2026-12-12T20:53:41.163091+00:00",
     "name": "Security Gem of Perpetual Reverie",
     "focus_heroic": 34,
     "ac": 125,
@@ -3153,7 +3153,7 @@
   },
   "dex:173167": {
     "ok": true,
-    "fetched_at": "2026-12-12T15:38:46.011623+00:00",
+    "fetched_at": "2026-12-12T20:53:41.223995+00:00",
     "name": "Ungerminated Spore",
     "focus_heroic": 51,
     "ac": 98,
@@ -3202,7 +3202,7 @@
   },
   "dex:173169": {
     "ok": true,
-    "fetched_at": "2026-12-12T15:38:46.077448+00:00",
+    "fetched_at": "2026-12-12T20:53:41.285817+00:00",
     "name": "Steadfast Shadow Gem",
     "focus_heroic": 33,
     "ac": 128,
@@ -3253,7 +3253,7 @@
   },
   "dex:173369": {
     "ok": true,
-    "fetched_at": "2026-12-12T15:38:46.138215+00:00",
+    "fetched_at": "2026-12-12T20:53:41.347175+00:00",
     "name": "Gleaming Emblem of the Overseer",
     "focus_heroic": 53,
     "ac": 98,
@@ -3302,7 +3302,7 @@
   },
   "dex:173371": {
     "ok": true,
-    "fetched_at": "2026-12-12T15:38:46.203244+00:00",
+    "fetched_at": "2026-12-12T20:53:41.410067+00:00",
     "name": "Bioluminescent Cave Stone",
     "focus_heroic": 34,
     "ac": 130,
@@ -3353,7 +3353,7 @@
   },
   "dex:173572": {
     "ok": true,
-    "fetched_at": "2026-12-12T15:38:46.269618+00:00",
+    "fetched_at": "2026-12-12T20:53:41.466896+00:00",
     "name": "Acrobat's Gem of Uprising",
     "focus_heroic": 55,
     "ac": 100,
@@ -3402,7 +3402,7 @@
   },
   "dex:173574": {
     "ok": true,
-    "fetched_at": "2026-12-12T15:38:46.334321+00:00",
+    "fetched_at": "2026-12-12T20:53:41.526292+00:00",
     "name": "Protector's Gem of Uprising",
     "focus_heroic": 35,
     "ac": 130,
@@ -3453,7 +3453,7 @@
   },
   "dex:175167": {
     "ok": true,
-    "fetched_at": "2026-12-12T15:38:46.402364+00:00",
+    "fetched_at": "2026-12-12T20:53:41.583382+00:00",
     "name": "Gnoll Skull Fragment",
     "focus_heroic": 57,
     "ac": 113,
@@ -3502,7 +3502,7 @@
   },
   "dex:175169": {
     "ok": true,
-    "fetched_at": "2026-12-12T15:38:46.472612+00:00",
+    "fetched_at": "2026-12-12T20:53:41.640245+00:00",
     "name": "Joy of the Dancer",
     "focus_heroic": 41,
     "ac": 143,
@@ -3553,7 +3553,7 @@
   },
   "dex:175369": {
     "ok": true,
-    "fetched_at": "2026-12-12T15:38:46.540592+00:00",
+    "fetched_at": "2026-12-12T20:53:41.697259+00:00",
     "name": "Mist-Filled Vial",
     "focus_heroic": 59,
     "ac": 113,
@@ -3602,7 +3602,7 @@
   },
   "dex:175371": {
     "ok": true,
-    "fetched_at": "2026-12-12T15:38:46.608269+00:00",
+    "fetched_at": "2026-12-12T20:53:41.757016+00:00",
     "name": "Medallion of Loathing",
     "focus_heroic": 42,
     "ac": 145,
@@ -3651,7 +3651,7 @@
   },
   "dex:175572": {
     "ok": true,
-    "fetched_at": "2026-12-12T15:38:46.673473+00:00",
+    "fetched_at": "2026-12-12T20:53:41.818797+00:00",
     "name": "Acrobat's Gem of Unraveling Order",
     "focus_heroic": 61,
     "ac": 115,
@@ -3700,7 +3700,7 @@
   },
   "dex:175574": {
     "ok": true,
-    "fetched_at": "2026-12-12T15:38:46.732473+00:00",
+    "fetched_at": "2026-12-12T20:53:41.878035+00:00",
     "name": "Protector's Gem of Unraveling Order",
     "focus_heroic": 43,
     "ac": 145,
@@ -3749,7 +3749,7 @@
   },
   "wis:88785": {
     "ok": true,
-    "fetched_at": "2026-12-12T15:39:01.020833+00:00",
+    "fetched_at": "2026-12-12T20:53:54.048991+00:00",
     "name": "Artisan's Prize",
     "focus_heroic": 150,
     "ac": 300,
@@ -3796,7 +3796,7 @@
   },
   "wis:167572": {
     "ok": true,
-    "fetched_at": "2026-12-12T15:39:01.214424+00:00",
+    "fetched_at": "2026-12-12T20:53:54.226293+00:00",
     "name": "Luclinite Ensanguined Gem of Brilliance",
     "focus_heroic": 37,
     "ac": 55,
@@ -3846,7 +3846,7 @@
   },
   "wis:169168": {
     "ok": true,
-    "fetched_at": "2026-12-12T15:39:01.283317+00:00",
+    "fetched_at": "2026-12-12T20:53:54.287117+00:00",
     "name": "Kaas Akuel xi Temariel",
     "focus_heroic": 39,
     "ac": 58,
@@ -3896,7 +3896,7 @@
   },
   "wis:169370": {
     "ok": true,
-    "fetched_at": "2026-12-12T15:39:01.350922+00:00",
+    "fetched_at": "2026-12-12T20:53:54.347809+00:00",
     "name": "Spittle Pocked Yttrium Coin",
     "focus_heroic": 41,
     "ac": 58,
@@ -3946,7 +3946,7 @@
   },
   "wis:169572": {
     "ok": true,
-    "fetched_at": "2026-12-12T15:39:01.416780+00:00",
+    "fetched_at": "2026-12-12T20:53:54.410306+00:00",
     "name": "Phantasmal Luclinite Gem of Brilliance",
     "focus_heroic": 43,
     "ac": 60,
@@ -3996,7 +3996,7 @@
   },
   "wis:171168": {
     "ok": true,
-    "fetched_at": "2026-12-12T15:39:01.492569+00:00",
+    "fetched_at": "2026-12-12T20:53:54.469768+00:00",
     "name": "Tiny Tessellated Ootheca",
     "focus_heroic": 45,
     "ac": 63,
@@ -4046,7 +4046,7 @@
   },
   "wis:171370": {
     "ok": true,
-    "fetched_at": "2026-12-12T15:39:01.561194+00:00",
+    "fetched_at": "2026-12-12T20:53:54.532116+00:00",
     "name": "Concentrated Goblin Smarts",
     "focus_heroic": 47,
     "ac": 63,
@@ -4096,7 +4096,7 @@
   },
   "wis:171572": {
     "ok": true,
-    "fetched_at": "2026-12-12T15:39:01.621429+00:00",
+    "fetched_at": "2026-12-12T20:53:54.594180+00:00",
     "name": "Brilliant Gem of Perpetual Reverie",
     "focus_heroic": 49,
     "ac": 65,
@@ -4146,7 +4146,7 @@
   },
   "wis:173168": {
     "ok": true,
-    "fetched_at": "2026-12-12T15:39:01.690715+00:00",
+    "fetched_at": "2026-12-12T20:53:54.655048+00:00",
     "name": "Brilliant Scalewrought Bauble",
     "focus_heroic": 51,
     "ac": 68,
@@ -4196,7 +4196,7 @@
   },
   "wis:173370": {
     "ok": true,
-    "fetched_at": "2026-12-12T15:39:01.752813+00:00",
+    "fetched_at": "2026-12-12T20:53:54.714039+00:00",
     "name": "White Gilded Lodestone",
     "focus_heroic": 53,
     "ac": 68,
@@ -4246,7 +4246,7 @@
   },
   "wis:173573": {
     "ok": true,
-    "fetched_at": "2026-12-12T15:39:01.825335+00:00",
+    "fetched_at": "2026-12-12T20:53:54.773104+00:00",
     "name": "Mystic's Gem of Uprising",
     "focus_heroic": 55,
     "ac": 70,
@@ -4296,7 +4296,7 @@
   },
   "wis:175168": {
     "ok": true,
-    "fetched_at": "2026-12-12T15:39:01.890778+00:00",
+    "fetched_at": "2026-12-12T20:53:54.829756+00:00",
     "name": "Trinket of the Fire Snail",
     "focus_heroic": 57,
     "ac": 113,
@@ -4346,7 +4346,7 @@
   },
   "wis:175179": {
     "ok": true,
-    "fetched_at": "2026-12-12T15:39:01.948685+00:00",
+    "fetched_at": "2026-12-12T20:53:54.886470+00:00",
     "name": "Votive of The Great Shell",
     "focus_heroic": 36,
     "ac": 113,
@@ -4379,7 +4379,7 @@
   },
   "wis:175370": {
     "ok": true,
-    "fetched_at": "2026-12-12T15:39:02.022309+00:00",
+    "fetched_at": "2026-12-12T20:53:54.947186+00:00",
     "name": "Quiet Perception",
     "focus_heroic": 59,
     "ac": 113,
@@ -4429,7 +4429,7 @@
   },
   "wis:175573": {
     "ok": true,
-    "fetched_at": "2026-12-12T15:39:02.084684+00:00",
+    "fetched_at": "2026-12-12T20:53:55.008548+00:00",
     "name": "Mystic's Gem of Unraveling Order",
     "focus_heroic": 61,
     "ac": 115,
@@ -4479,7 +4479,7 @@
   },
   "int:88785": {
     "ok": true,
-    "fetched_at": "2026-12-12T15:38:54.285469+00:00",
+    "fetched_at": "2026-12-12T20:53:48.312351+00:00",
     "name": "Artisan's Prize",
     "focus_heroic": 150,
     "ac": 300,
@@ -4526,7 +4526,7 @@
   },
   "int:111506": {
     "ok": true,
-    "fetched_at": "2026-12-12T15:38:54.352816+00:00",
+    "fetched_at": "2026-12-12T20:53:48.372193+00:00",
     "name": "Unparalleled Vigorous Gem of Distant Echoes",
     "focus_heroic": 16,
     "ac": 95,
@@ -4941,7 +4941,7 @@
   },
   "int:169168": {
     "ok": true,
-    "fetched_at": "2026-12-12T15:38:54.412310+00:00",
+    "fetched_at": "2026-12-12T20:53:48.433623+00:00",
     "name": "Kaas Akuel xi Temariel",
     "focus_heroic": 39,
     "ac": 58,
@@ -5139,7 +5139,7 @@
   },
   "int:169571": {
     "ok": true,
-    "fetched_at": "2026-12-12T15:38:54.474973+00:00",
+    "fetched_at": "2026-12-12T20:53:48.493671+00:00",
     "name": "Phantasmal Luclinite Gem of Adroitness",
     "focus_heroic": 0,
     "ac": 85,
@@ -5188,7 +5188,7 @@
   },
   "int:169572": {
     "ok": true,
-    "fetched_at": "2026-12-12T15:38:54.536510+00:00",
+    "fetched_at": "2026-12-12T20:53:48.554126+00:00",
     "name": "Phantasmal Luclinite Gem of Brilliance",
     "focus_heroic": 43,
     "ac": 60,
@@ -5287,7 +5287,7 @@
   },
   "int:171167": {
     "ok": true,
-    "fetched_at": "2026-12-12T15:38:54.599447+00:00",
+    "fetched_at": "2026-12-12T20:53:48.615093+00:00",
     "name": "Mischievous Reanimating Reagent",
     "focus_heroic": 0,
     "ac": 93,
@@ -5336,7 +5336,7 @@
   },
   "int:171168": {
     "ok": true,
-    "fetched_at": "2026-12-12T15:38:54.669171+00:00",
+    "fetched_at": "2026-12-12T20:53:48.676575+00:00",
     "name": "Tiny Tessellated Ootheca",
     "focus_heroic": 45,
     "ac": 63,
@@ -5386,7 +5386,7 @@
   },
   "int:171169": {
     "ok": true,
-    "fetched_at": "2026-12-12T15:38:54.736247+00:00",
+    "fetched_at": "2026-12-12T20:53:48.735836+00:00",
     "name": "Protective Beak Bauble",
     "focus_heroic": 0,
     "ac": 123,
@@ -5437,7 +5437,7 @@
   },
   "int:171368": {
     "ok": true,
-    "fetched_at": "2026-12-12T15:38:54.806140+00:00",
+    "fetched_at": "2026-12-12T20:53:48.795311+00:00",
     "name": "The Captain's Strength",
     "focus_heroic": 0,
     "ac": 93,
@@ -5486,7 +5486,7 @@
   },
   "int:171369": {
     "ok": true,
-    "fetched_at": "2026-12-12T15:38:54.875889+00:00",
+    "fetched_at": "2026-12-12T20:53:48.852232+00:00",
     "name": "Violet Edged Rose",
     "focus_heroic": 0,
     "ac": 93,
@@ -5535,7 +5535,7 @@
   },
   "int:171370": {
     "ok": true,
-    "fetched_at": "2026-12-12T15:38:54.936565+00:00",
+    "fetched_at": "2026-12-12T20:53:48.909779+00:00",
     "name": "Concentrated Goblin Smarts",
     "focus_heroic": 47,
     "ac": 63,
@@ -5585,7 +5585,7 @@
   },
   "int:171371": {
     "ok": true,
-    "fetched_at": "2026-12-12T15:38:55.003375+00:00",
+    "fetched_at": "2026-12-12T20:53:48.966869+00:00",
     "name": "Hardened Glowing Diamond",
     "focus_heroic": 0,
     "ac": 125,
@@ -5634,7 +5634,7 @@
   },
   "int:171570": {
     "ok": true,
-    "fetched_at": "2026-12-12T15:38:55.065271+00:00",
+    "fetched_at": "2026-12-12T20:53:49.023162+00:00",
     "name": "Vigorous Gem of Perpetual Reverie",
     "focus_heroic": 0,
     "ac": 95,
@@ -5782,7 +5782,7 @@
   },
   "int:171573": {
     "ok": true,
-    "fetched_at": "2026-12-12T15:38:55.125402+00:00",
+    "fetched_at": "2026-12-12T20:53:49.080408+00:00",
     "name": "Security Gem of Perpetual Reverie",
     "focus_heroic": 0,
     "ac": 125,
@@ -5831,7 +5831,7 @@
   },
   "int:173166": {
     "ok": true,
-    "fetched_at": "2026-12-12T15:38:55.190753+00:00",
+    "fetched_at": "2026-12-12T20:53:49.137256+00:00",
     "name": "Leviathan Cabochon",
     "focus_heroic": 0,
     "ac": 98,
@@ -5880,7 +5880,7 @@
   },
   "int:173167": {
     "ok": true,
-    "fetched_at": "2026-12-12T15:38:55.258454+00:00",
+    "fetched_at": "2026-12-12T20:53:49.197672+00:00",
     "name": "Ungerminated Spore",
     "focus_heroic": 0,
     "ac": 98,
@@ -5929,7 +5929,7 @@
   },
   "int:173168": {
     "ok": true,
-    "fetched_at": "2026-12-12T15:38:55.322423+00:00",
+    "fetched_at": "2026-12-12T20:53:49.258076+00:00",
     "name": "Brilliant Scalewrought Bauble",
     "focus_heroic": 51,
     "ac": 68,
@@ -5979,7 +5979,7 @@
   },
   "int:173169": {
     "ok": true,
-    "fetched_at": "2026-12-12T15:38:55.385352+00:00",
+    "fetched_at": "2026-12-12T20:53:49.320622+00:00",
     "name": "Steadfast Shadow Gem",
     "focus_heroic": 0,
     "ac": 128,
@@ -6030,7 +6030,7 @@
   },
   "int:173368": {
     "ok": true,
-    "fetched_at": "2026-12-12T15:38:55.443284+00:00",
+    "fetched_at": "2026-12-12T20:53:49.381011+00:00",
     "name": "Faskan Rift",
     "focus_heroic": 0,
     "ac": 98,
@@ -6079,7 +6079,7 @@
   },
   "int:173369": {
     "ok": true,
-    "fetched_at": "2026-12-12T15:38:55.512847+00:00",
+    "fetched_at": "2026-12-12T20:53:49.443196+00:00",
     "name": "Gleaming Emblem of the Overseer",
     "focus_heroic": 0,
     "ac": 98,
@@ -6128,7 +6128,7 @@
   },
   "int:173370": {
     "ok": true,
-    "fetched_at": "2026-12-12T15:38:55.580140+00:00",
+    "fetched_at": "2026-12-12T20:53:49.503210+00:00",
     "name": "White Gilded Lodestone",
     "focus_heroic": 53,
     "ac": 68,
@@ -6178,7 +6178,7 @@
   },
   "int:173371": {
     "ok": true,
-    "fetched_at": "2026-12-12T15:38:55.651857+00:00",
+    "fetched_at": "2026-12-12T20:53:49.563550+00:00",
     "name": "Bioluminescent Cave Stone",
     "focus_heroic": 0,
     "ac": 130,
@@ -6229,7 +6229,7 @@
   },
   "int:173571": {
     "ok": true,
-    "fetched_at": "2026-12-12T15:38:55.714430+00:00",
+    "fetched_at": "2026-12-12T20:53:49.623559+00:00",
     "name": "Defender's Gem of Uprising",
     "focus_heroic": 0,
     "ac": 100,
@@ -6278,7 +6278,7 @@
   },
   "int:173572": {
     "ok": true,
-    "fetched_at": "2026-12-12T15:38:55.792979+00:00",
+    "fetched_at": "2026-12-12T20:53:49.689142+00:00",
     "name": "Acrobat's Gem of Uprising",
     "focus_heroic": 0,
     "ac": 100,
@@ -6327,7 +6327,7 @@
   },
   "int:173573": {
     "ok": true,
-    "fetched_at": "2026-12-12T15:38:55.860608+00:00",
+    "fetched_at": "2026-12-12T20:53:49.750759+00:00",
     "name": "Mystic's Gem of Uprising",
     "focus_heroic": 55,
     "ac": 70,
@@ -6377,7 +6377,7 @@
   },
   "int:173574": {
     "ok": true,
-    "fetched_at": "2026-12-12T15:38:55.927653+00:00",
+    "fetched_at": "2026-12-12T20:53:49.810618+00:00",
     "name": "Protector's Gem of Uprising",
     "focus_heroic": 0,
     "ac": 130,
@@ -6428,7 +6428,7 @@
   },
   "int:175166": {
     "ok": true,
-    "fetched_at": "2026-12-12T15:38:55.987377+00:00",
+    "fetched_at": "2026-12-12T20:53:49.869073+00:00",
     "name": "Druid's Keepsake",
     "focus_heroic": 0,
     "ac": 113,
@@ -6477,7 +6477,7 @@
   },
   "int:175167": {
     "ok": true,
-    "fetched_at": "2026-12-12T15:38:56.049547+00:00",
+    "fetched_at": "2026-12-12T20:53:49.927729+00:00",
     "name": "Gnoll Skull Fragment",
     "focus_heroic": 0,
     "ac": 113,
@@ -6526,7 +6526,7 @@
   },
   "int:175168": {
     "ok": true,
-    "fetched_at": "2026-12-12T15:38:56.109288+00:00",
+    "fetched_at": "2026-12-12T20:53:49.984267+00:00",
     "name": "Trinket of the Fire Snail",
     "focus_heroic": 57,
     "ac": 113,
@@ -6576,7 +6576,7 @@
   },
   "int:175169": {
     "ok": true,
-    "fetched_at": "2026-12-12T15:38:56.170296+00:00",
+    "fetched_at": "2026-12-12T20:53:50.040978+00:00",
     "name": "Joy of the Dancer",
     "focus_heroic": 0,
     "ac": 143,
@@ -6627,7 +6627,7 @@
   },
   "int:175368": {
     "ok": true,
-    "fetched_at": "2026-12-12T15:38:56.231985+00:00",
+    "fetched_at": "2026-12-12T20:53:50.097705+00:00",
     "name": "Overbound Zerk",
     "focus_heroic": 0,
     "ac": 113,
@@ -6676,7 +6676,7 @@
   },
   "int:175369": {
     "ok": true,
-    "fetched_at": "2026-12-12T15:38:56.289798+00:00",
+    "fetched_at": "2026-12-12T20:53:50.159873+00:00",
     "name": "Mist-Filled Vial",
     "focus_heroic": 0,
     "ac": 113,
@@ -6725,7 +6725,7 @@
   },
   "int:175370": {
     "ok": true,
-    "fetched_at": "2026-12-12T15:38:56.355719+00:00",
+    "fetched_at": "2026-12-12T20:53:50.219963+00:00",
     "name": "Quiet Perception",
     "focus_heroic": 59,
     "ac": 113,
@@ -6775,7 +6775,7 @@
   },
   "int:175371": {
     "ok": true,
-    "fetched_at": "2026-12-12T15:38:56.413213+00:00",
+    "fetched_at": "2026-12-12T20:53:50.278891+00:00",
     "name": "Medallion of Loathing",
     "focus_heroic": 0,
     "ac": 145,
@@ -6824,7 +6824,7 @@
   },
   "int:175571": {
     "ok": true,
-    "fetched_at": "2026-12-12T15:38:56.470290+00:00",
+    "fetched_at": "2026-12-12T20:53:50.339581+00:00",
     "name": "Defender's Gem of Unraveling Order",
     "focus_heroic": 0,
     "ac": 115,
@@ -6873,7 +6873,7 @@
   },
   "int:175572": {
     "ok": true,
-    "fetched_at": "2026-12-12T15:38:56.530593+00:00",
+    "fetched_at": "2026-12-12T20:53:50.396526+00:00",
     "name": "Acrobat's Gem of Unraveling Order",
     "focus_heroic": 0,
     "ac": 115,
@@ -6922,7 +6922,7 @@
   },
   "int:175573": {
     "ok": true,
-    "fetched_at": "2026-12-12T15:38:56.594187+00:00",
+    "fetched_at": "2026-12-12T20:53:50.453364+00:00",
     "name": "Mystic's Gem of Unraveling Order",
     "focus_heroic": 61,
     "ac": 115,
@@ -6972,7 +6972,7 @@
   },
   "int:175574": {
     "ok": true,
-    "fetched_at": "2026-12-12T15:38:56.659322+00:00",
+    "fetched_at": "2026-12-12T20:53:50.510266+00:00",
     "name": "Protector's Gem of Unraveling Order",
     "focus_heroic": 0,
     "ac": 145,
@@ -8685,7 +8685,7 @@
   },
   "dex:52023": {
     "ok": false,
-    "fetched_at": "2026-12-12T15:40:16.465860+00:00"
+    "fetched_at": "2026-12-12T20:54:00.418589+00:00"
   },
   "dex:86157": {
     "ok": true,
@@ -18835,7 +18835,7 @@
   },
   "int:52023": {
     "ok": false,
-    "fetched_at": "2026-12-12T15:40:16.552314+00:00"
+    "fetched_at": "2026-12-12T20:54:00.503857+00:00"
   },
   "int:86157": {
     "ok": true,
@@ -28255,7 +28255,7 @@
   },
   "wis:52023": {
     "ok": false,
-    "fetched_at": "2026-12-12T15:40:16.631574+00:00"
+    "fetched_at": "2026-12-12T20:54:00.550162+00:00"
   },
   "wis:86157": {
     "ok": true,
@@ -44872,7 +44872,7 @@
   },
   "dex:160680": {
     "ok": true,
-    "fetched_at": "2026-12-12T15:38:45.072047+00:00",
+    "fetched_at": "2026-12-12T20:53:40.383798+00:00",
     "name": "Fortuitous Andradite Gemstone",
     "focus_heroic": 40,
     "ac": 60,
@@ -44905,7 +44905,7 @@
   },
   "dex:178167": {
     "ok": true,
-    "fetched_at": "2026-12-12T15:38:46.801830+00:00",
+    "fetched_at": "2026-12-12T20:53:41.938452+00:00",
     "name": "Tideswept Virtue Stone",
     "focus_heroic": 63,
     "ac": 123,
@@ -44954,7 +44954,7 @@
   },
   "dex:178169": {
     "ok": true,
-    "fetched_at": "2026-12-12T15:38:46.863971+00:00",
+    "fetched_at": "2026-12-12T20:53:41.999563+00:00",
     "name": "Rocky Bauble of the Glutton",
     "focus_heroic": 45,
     "ac": 153,
@@ -45005,7 +45005,7 @@
   },
   "dex:178369": {
     "ok": true,
-    "fetched_at": "2026-12-12T15:38:46.925016+00:00",
+    "fetched_at": "2026-12-12T20:53:42.062363+00:00",
     "name": "Visage of Dishonor",
     "focus_heroic": 65,
     "ac": 123,
@@ -45054,7 +45054,7 @@
   },
   "dex:178371": {
     "ok": true,
-    "fetched_at": "2026-12-12T15:38:46.983573+00:00",
+    "fetched_at": "2026-12-12T20:53:42.120511+00:00",
     "name": "Gluttonous Gemstone of Might",
     "focus_heroic": 46,
     "ac": 155,
@@ -45105,7 +45105,7 @@
   },
   "dex:178572": {
     "ok": true,
-    "fetched_at": "2026-12-12T15:38:47.043962+00:00",
+    "fetched_at": "2026-12-12T20:53:42.182648+00:00",
     "name": "Acrobat's Gem of Mirrored Coins",
     "focus_heroic": 67,
     "ac": 125,
@@ -45154,7 +45154,7 @@
   },
   "dex:178574": {
     "ok": true,
-    "fetched_at": "2026-12-12T15:38:47.105797+00:00",
+    "fetched_at": "2026-12-12T20:53:42.242426+00:00",
     "name": "Protector's Gem of Mirrored Coins",
     "focus_heroic": 47,
     "ac": 155,
@@ -45205,7 +45205,7 @@
   },
   "int:178166": {
     "ok": true,
-    "fetched_at": "2026-12-12T15:38:56.723890+00:00",
+    "fetched_at": "2026-12-12T20:53:50.568512+00:00",
     "name": "Chime of Alaryn",
     "focus_heroic": 0,
     "ac": 123,
@@ -45254,7 +45254,7 @@
   },
   "int:178167": {
     "ok": true,
-    "fetched_at": "2026-12-12T15:38:56.791273+00:00",
+    "fetched_at": "2026-12-12T20:53:50.625426+00:00",
     "name": "Tideswept Virtue Stone",
     "focus_heroic": 0,
     "ac": 123,
@@ -45303,7 +45303,7 @@
   },
   "int:178168": {
     "ok": true,
-    "fetched_at": "2026-12-12T15:38:56.857933+00:00",
+    "fetched_at": "2026-12-12T20:53:50.681816+00:00",
     "name": "Faded Rose of the Dancer",
     "focus_heroic": 63,
     "ac": 123,
@@ -45353,7 +45353,7 @@
   },
   "int:178169": {
     "ok": true,
-    "fetched_at": "2026-12-12T15:38:56.923709+00:00",
+    "fetched_at": "2026-12-12T20:53:50.739003+00:00",
     "name": "Rocky Bauble of the Glutton",
     "focus_heroic": 0,
     "ac": 153,
@@ -45404,7 +45404,7 @@
   },
   "int:178368": {
     "ok": true,
-    "fetched_at": "2026-12-12T15:38:56.996278+00:00",
+    "fetched_at": "2026-12-12T20:53:50.798073+00:00",
     "name": "Dented Lucky Stein",
     "focus_heroic": 0,
     "ac": 123,
@@ -45453,7 +45453,7 @@
   },
   "int:178369": {
     "ok": true,
-    "fetched_at": "2026-12-12T15:38:57.066747+00:00",
+    "fetched_at": "2026-12-12T20:53:50.857240+00:00",
     "name": "Visage of Dishonor",
     "focus_heroic": 0,
     "ac": 123,
@@ -45502,7 +45502,7 @@
   },
   "int:178370": {
     "ok": true,
-    "fetched_at": "2026-12-12T15:38:57.128821+00:00",
+    "fetched_at": "2026-12-12T20:53:50.918870+00:00",
     "name": "Adornment of Love",
     "focus_heroic": 65,
     "ac": 123,
@@ -45552,7 +45552,7 @@
   },
   "int:178371": {
     "ok": true,
-    "fetched_at": "2026-12-12T15:38:57.198723+00:00",
+    "fetched_at": "2026-12-12T20:53:50.981923+00:00",
     "name": "Gluttonous Gemstone of Might",
     "focus_heroic": 0,
     "ac": 155,
@@ -45603,7 +45603,7 @@
   },
   "int:178571": {
     "ok": true,
-    "fetched_at": "2026-12-12T15:38:57.276195+00:00",
+    "fetched_at": "2026-12-12T20:53:51.045120+00:00",
     "name": "Defender's Gem of Mirrored Coins",
     "focus_heroic": 0,
     "ac": 125,
@@ -45652,7 +45652,7 @@
   },
   "int:178572": {
     "ok": true,
-    "fetched_at": "2026-12-12T15:38:57.343696+00:00",
+    "fetched_at": "2026-12-12T20:53:51.101578+00:00",
     "name": "Acrobat's Gem of Mirrored Coins",
     "focus_heroic": 0,
     "ac": 125,
@@ -45701,7 +45701,7 @@
   },
   "int:178573": {
     "ok": true,
-    "fetched_at": "2026-12-12T15:38:57.406328+00:00",
+    "fetched_at": "2026-12-12T20:53:51.161872+00:00",
     "name": "Mystic's Gem of Mirrored Coins",
     "focus_heroic": 67,
     "ac": 125,
@@ -45751,7 +45751,7 @@
   },
   "int:178574": {
     "ok": true,
-    "fetched_at": "2026-12-12T15:38:57.474636+00:00",
+    "fetched_at": "2026-12-12T20:53:51.223056+00:00",
     "name": "Protector's Gem of Mirrored Coins",
     "focus_heroic": 0,
     "ac": 155,
@@ -45802,7 +45802,7 @@
   },
   "wis:160678": {
     "ok": true,
-    "fetched_at": "2026-12-12T15:39:01.083884+00:00",
+    "fetched_at": "2026-12-12T20:53:54.111006+00:00",
     "name": "Fortuitous Staurolite Gemstone",
     "focus_heroic": 50,
     "ac": 90,
@@ -45834,7 +45834,7 @@
   },
   "wis:178168": {
     "ok": true,
-    "fetched_at": "2026-12-12T15:39:02.146650+00:00",
+    "fetched_at": "2026-12-12T20:53:55.065431+00:00",
     "name": "Faded Rose of the Dancer",
     "focus_heroic": 63,
     "ac": 123,
@@ -45884,7 +45884,7 @@
   },
   "wis:178370": {
     "ok": true,
-    "fetched_at": "2026-12-12T15:39:02.214463+00:00",
+    "fetched_at": "2026-12-12T20:53:55.126489+00:00",
     "name": "Adornment of Love",
     "focus_heroic": 65,
     "ac": 123,
@@ -45934,7 +45934,7 @@
   },
   "wis:178573": {
     "ok": true,
-    "fetched_at": "2026-12-12T15:39:02.279887+00:00",
+    "fetched_at": "2026-12-12T20:53:55.183142+00:00",
     "name": "Mystic's Gem of Mirrored Coins",
     "focus_heroic": 67,
     "ac": 125,

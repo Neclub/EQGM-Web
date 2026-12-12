@@ -2,7 +2,7 @@
   "109558": {
     "ok": true,
     "stats_v": 2,
-    "fetched_at": "2026-12-12T15:39:07.626028+00:00",
+    "fetched_at": "2026-12-12T20:53:57.995388+00:00",
     "lore_group": "Acolyte's Combatant Augmentation Group",
     "item_lore": null,
     "aug_types": [
@@ -19,7 +19,7 @@
   "52023": {
     "ok": true,
     "stats_v": 2,
-    "fetched_at": "2026-12-12T15:39:07.622173+00:00",
+    "fetched_at": "2026-12-12T20:53:58.070688+00:00",
     "lore_group": null,
     "item_lore": null,
     "aug_types": [],
@@ -28,7 +28,7 @@
   "109559": {
     "ok": true,
     "stats_v": 2,
-    "fetched_at": "2026-12-12T15:39:07.629391+00:00",
+    "fetched_at": "2026-12-12T20:53:57.993903+00:00",
     "lore_group": "Acolyte's Combatant Augmentation Group",
     "item_lore": null,
     "aug_types": [
@@ -45,7 +45,7 @@
   "109560": {
     "ok": true,
     "stats_v": 2,
-    "fetched_at": "2026-12-12T15:39:07.640605+00:00",
+    "fetched_at": "2026-12-12T20:53:57.996029+00:00",
     "lore_group": "Acolyte's Skill Augmentation Group",
     "item_lore": null,
     "aug_types": [
@@ -62,7 +62,7 @@
   "109561": {
     "ok": true,
     "stats_v": 2,
-    "fetched_at": "2026-12-12T15:39:07.645536+00:00",
+    "fetched_at": "2026-12-12T20:53:57.996886+00:00",
     "lore_group": "Whispering Selenelion Acolyte's Skill",
     "item_lore": null,
     "aug_types": [
@@ -79,7 +79,7 @@
   "109562": {
     "ok": true,
     "stats_v": 2,
-    "fetched_at": "2026-12-12T15:39:07.642715+00:00",
+    "fetched_at": "2026-12-12T20:53:57.997900+00:00",
     "lore_group": "Whispering Selenelion Acolyte's Defense",
     "item_lore": null,
     "aug_types": [
@@ -96,7 +96,7 @@
   "109563": {
     "ok": true,
     "stats_v": 2,
-    "fetched_at": "2026-12-12T15:39:07.641820+00:00",
+    "fetched_at": "2026-12-12T20:53:57.997372+00:00",
     "lore_group": "Whispering Selenelion Acolyte's Defense",
     "item_lore": null,
     "aug_types": [
@@ -113,7 +113,7 @@
   "109564": {
     "ok": true,
     "stats_v": 2,
-    "fetched_at": "2026-12-12T15:39:07.643992+00:00",
+    "fetched_at": "2026-12-12T20:53:57.998963+00:00",
     "lore_group": "Whispering Selenelion Acolyte's Casting",
     "item_lore": null,
     "aug_types": [
@@ -130,7 +130,7 @@
   "109565": {
     "ok": true,
     "stats_v": 2,
-    "fetched_at": "2026-12-12T15:39:07.646080+00:00",
+    "fetched_at": "2026-12-12T20:53:57.998481+00:00",
     "lore_group": "Whispering Selenelion Acolyte's Casting",
     "item_lore": null,
     "aug_types": [
@@ -147,7 +147,7 @@
   "109566": {
     "ok": true,
     "stats_v": 2,
-    "fetched_at": "2026-12-12T15:39:07.646872+00:00",
+    "fetched_at": "2026-12-12T20:53:58.000197+00:00",
     "lore_group": "Acolyte's Warding Augmentation Group",
     "item_lore": null,
     "aug_types": [
@@ -164,7 +164,7 @@
   "109570": {
     "ok": true,
     "stats_v": 2,
-    "fetched_at": "2026-12-12T15:39:07.647431+00:00",
+    "fetched_at": "2026-12-12T20:53:58.001215+00:00",
     "lore_group": "Devotee's Combatant Augmentation Group",
     "item_lore": null,
     "aug_types": [
@@ -180,7 +180,7 @@
   "109573": {
     "ok": true,
     "stats_v": 2,
-    "fetched_at": "2026-12-12T15:39:07.652746+00:00",
+    "fetched_at": "2026-12-12T20:53:58.003164+00:00",
     "lore_group": "Blazing Jubilation Defense",
     "item_lore": null,
     "aug_types": [
@@ -196,7 +196,7 @@
   "109574": {
     "ok": true,
     "stats_v": 2,
-    "fetched_at": "2026-12-12T15:39:07.651411+00:00",
+    "fetched_at": "2026-12-12T20:53:58.002364+00:00",
     "lore_group": "Blazing Jubilation Defense",
     "item_lore": null,
     "aug_types": [
@@ -212,7 +212,7 @@
   "109567": {
     "ok": true,
     "stats_v": 2,
-    "fetched_at": "2026-12-12T15:39:07.650639+00:00",
+    "fetched_at": "2026-12-12T20:53:57.999734+00:00",
     "lore_group": "Whispering Selenelion Acolyte's Warding",
     "item_lore": null,
     "aug_types": [
@@ -229,7 +229,7 @@
   "109568": {
     "ok": true,
     "stats_v": 2,
-    "fetched_at": "2026-12-12T15:39:07.644913+00:00",
+    "fetched_at": "2026-12-12T20:53:58.000813+00:00",
     "lore_group": null,
     "item_lore": null,
     "aug_types": [
@@ -246,7 +246,7 @@
   "109577": {
     "ok": true,
     "stats_v": 2,
-    "fetched_at": "2026-12-12T15:39:07.656671+00:00",
+    "fetched_at": "2026-12-12T20:53:58.005227+00:00",
     "lore_group": "Blazing Jubilation Warding",
     "item_lore": null,
     "aug_types": [
@@ -262,7 +262,7 @@
   "109571": {
     "ok": true,
     "stats_v": 2,
-    "fetched_at": "2026-12-12T15:39:07.648660+00:00",
+    "fetched_at": "2026-12-12T20:53:58.002812+00:00",
     "lore_group": "Devotee's Skill Augmentation Group",
     "item_lore": null,
     "aug_types": [
@@ -278,7 +278,7 @@
   "109575": {
     "ok": true,
     "stats_v": 2,
-    "fetched_at": "2026-12-12T15:39:07.653726+00:00",
+    "fetched_at": "2026-12-12T20:53:58.003646+00:00",
     "lore_group": "Devotee's Casting Augmentation Group",
     "item_lore": null,
     "aug_types": [
@@ -294,7 +294,7 @@
   "109580": {
     "ok": true,
     "stats_v": 2,
-    "fetched_at": "2026-12-12T15:39:07.660842+00:00",
+    "fetched_at": "2026-12-12T20:53:58.006443+00:00",
     "lore_group": null,
     "item_lore": null,
     "aug_types": [],
@@ -305,7 +305,7 @@
   "138885": {
     "ok": true,
     "stats_v": 2,
-    "fetched_at": "2026-12-12T15:39:07.667531+00:00",
+    "fetched_at": "2026-12-12T20:53:58.067828+00:00",
     "lore_group": "Devotee's Combatant",
     "item_lore": null,
     "aug_types": [
@@ -321,7 +321,7 @@
   "109576": {
     "ok": true,
     "stats_v": 2,
-    "fetched_at": "2026-12-12T15:39:07.656011+00:00",
+    "fetched_at": "2026-12-12T20:53:58.006849+00:00",
     "lore_group": "Blazing Jubilation Casting",
     "item_lore": null,
     "aug_types": [
@@ -337,7 +337,7 @@
   "138886": {
     "ok": true,
     "stats_v": 2,
-    "fetched_at": "2026-12-12T15:39:07.662524+00:00",
+    "fetched_at": "2026-12-12T20:53:58.066513+00:00",
     "lore_group": "Devotee's Combatant",
     "item_lore": null,
     "aug_types": [
@@ -353,7 +353,7 @@
   "138887": {
     "ok": true,
     "stats_v": 2,
-    "fetched_at": "2026-12-12T15:39:07.664347+00:00",
+    "fetched_at": "2026-12-12T20:53:58.062347+00:00",
     "lore_group": "Devotee's Skill",
     "item_lore": null,
     "aug_types": [
@@ -369,7 +369,7 @@
   "138888": {
     "ok": true,
     "stats_v": 2,
-    "fetched_at": "2026-12-12T15:39:07.661838+00:00",
+    "fetched_at": "2026-12-12T20:53:58.066971+00:00",
     "lore_group": "Devotee's Skill",
     "item_lore": null,
     "aug_types": [
@@ -385,7 +385,7 @@
   "138889": {
     "ok": true,
     "stats_v": 2,
-    "fetched_at": "2026-12-12T15:39:07.667034+00:00",
+    "fetched_at": "2026-12-12T20:53:58.064558+00:00",
     "lore_group": "Devotee's Defense",
     "item_lore": null,
     "aug_types": [
@@ -401,7 +401,7 @@
   "138891": {
     "ok": true,
     "stats_v": 2,
-    "fetched_at": "2026-12-12T15:39:07.668514+00:00",
+    "fetched_at": "2026-12-12T20:53:58.128937+00:00",
     "lore_group": "Devotee's Casting",
     "item_lore": null,
     "aug_types": [
@@ -417,7 +417,7 @@
   "138892": {
     "ok": true,
     "stats_v": 2,
-    "fetched_at": "2026-12-12T15:39:07.665833+00:00",
+    "fetched_at": "2026-12-12T20:53:58.130374+00:00",
     "lore_group": "Devotee's Casting",
     "item_lore": null,
     "aug_types": [
@@ -433,7 +433,7 @@
   "138893": {
     "ok": true,
     "stats_v": 2,
-    "fetched_at": "2026-12-12T15:39:07.669176+00:00",
+    "fetched_at": "2026-12-12T20:53:58.122863+00:00",
     "lore_group": "Devotee's Warding",
     "item_lore": null,
     "aug_types": [
@@ -449,7 +449,7 @@
   "138894": {
     "ok": true,
     "stats_v": 2,
-    "fetched_at": "2026-12-12T15:39:07.673271+00:00",
+    "fetched_at": "2026-12-12T20:53:58.138270+00:00",
     "lore_group": "Devotee's Warding",
     "item_lore": null,
     "aug_types": [
@@ -465,7 +465,7 @@
   "109569": {
     "ok": true,
     "stats_v": 2,
-    "fetched_at": "2026-12-12T15:39:07.654842+00:00",
+    "fetched_at": "2026-12-12T20:53:58.001594+00:00",
     "lore_group": "Blazing Jubilation Combatant",
     "item_lore": null,
     "aug_types": [
@@ -481,7 +481,7 @@
   "138895": {
     "ok": true,
     "stats_v": 2,
-    "fetched_at": "2026-12-12T15:39:07.672499+00:00",
+    "fetched_at": "2026-12-12T20:53:58.128354+00:00",
     "lore_group": null,
     "item_lore": null,
     "aug_types": [
@@ -497,7 +497,7 @@
   "109572": {
     "ok": true,
     "stats_v": 2,
-    "fetched_at": "2026-12-12T15:39:07.649897+00:00",
+    "fetched_at": "2026-12-12T20:53:58.004170+00:00",
     "lore_group": "Blazing Jubilation Skill",
     "item_lore": null,
     "aug_types": [
@@ -513,7 +513,7 @@
   "151489": {
     "ok": true,
     "stats_v": 2,
-    "fetched_at": "2026-12-12T15:39:07.674771+00:00",
+    "fetched_at": "2026-12-12T20:53:58.178197+00:00",
     "lore_group": null,
     "item_lore": null,
     "aug_types": [
@@ -530,7 +530,7 @@
   "109578": {
     "ok": true,
     "stats_v": 2,
-    "fetched_at": "2026-12-12T15:39:07.657456+00:00",
+    "fetched_at": "2026-12-12T20:53:58.004765+00:00",
     "lore_group": "Blazing Jubilation Warding",
     "item_lore": null,
     "aug_types": [
@@ -546,7 +546,7 @@
   "151487": {
     "ok": true,
     "stats_v": 2,
-    "fetched_at": "2026-12-12T15:39:07.671811+00:00",
+    "fetched_at": "2026-12-12T20:53:58.190282+00:00",
     "lore_group": null,
     "item_lore": null,
     "aug_types": [
@@ -563,7 +563,7 @@
   "151488": {
     "ok": true,
     "stats_v": 2,
-    "fetched_at": "2026-12-12T15:39:07.670763+00:00",
+    "fetched_at": "2026-12-12T20:53:58.178929+00:00",
     "lore_group": null,
     "item_lore": null,
     "aug_types": [
@@ -580,7 +580,7 @@
   "109579": {
     "ok": true,
     "stats_v": 2,
-    "fetched_at": "2026-12-12T15:39:07.658936+00:00",
+    "fetched_at": "2026-12-12T20:53:58.005780+00:00",
     "lore_group": null,
     "item_lore": null,
     "aug_types": [
@@ -596,7 +596,7 @@
   "151491": {
     "ok": true,
     "stats_v": 2,
-    "fetched_at": "2026-12-12T15:39:07.676218+00:00",
+    "fetched_at": "2026-12-12T20:53:58.186105+00:00",
     "lore_group": null,
     "item_lore": null,
     "aug_types": [
@@ -612,7 +612,7 @@
   "153881": {
     "ok": true,
     "stats_v": 2,
-    "fetched_at": "2026-12-12T15:39:07.678916+00:00",
+    "fetched_at": "2026-12-12T20:53:58.253432+00:00",
     "lore_group": "Acolyte's Combatant",
     "item_lore": null,
     "aug_types": [
@@ -629,7 +629,7 @@
   "153882": {
     "ok": true,
     "stats_v": 2,
-    "fetched_at": "2026-12-12T15:39:07.677813+00:00",
+    "fetched_at": "2026-12-12T20:53:58.251655+00:00",
     "lore_group": "Acolyte's Combatant",
     "item_lore": null,
     "aug_types": [
@@ -646,7 +646,7 @@
   "153883": {
     "ok": true,
     "stats_v": 2,
-    "fetched_at": "2026-12-12T15:39:07.679487+00:00",
+    "fetched_at": "2026-12-12T20:53:58.258529+00:00",
     "lore_group": "Acolyte's Skill",
     "item_lore": null,
     "aug_types": [
@@ -663,7 +663,7 @@
   "153884": {
     "ok": true,
     "stats_v": 2,
-    "fetched_at": "2026-12-12T15:39:07.680438+00:00",
+    "fetched_at": "2026-12-12T20:53:58.277353+00:00",
     "lore_group": "Acolyte's Skill",
     "item_lore": null,
     "aug_types": [
@@ -680,7 +680,7 @@
   "153885": {
     "ok": true,
     "stats_v": 2,
-    "fetched_at": "2026-12-12T15:39:07.681035+00:00",
+    "fetched_at": "2026-12-12T20:53:58.314587+00:00",
     "lore_group": "Acolyte's Defense",
     "item_lore": null,
     "aug_types": [
@@ -697,7 +697,7 @@
   "153886": {
     "ok": true,
     "stats_v": 2,
-    "fetched_at": "2026-12-12T15:39:07.683862+00:00",
+    "fetched_at": "2026-12-12T20:53:58.315108+00:00",
     "lore_group": "Acolyte's Defense",
     "item_lore": null,
     "aug_types": [
@@ -714,7 +714,7 @@
   "151493": {
     "ok": true,
     "stats_v": 2,
-    "fetched_at": "2026-12-12T15:39:07.678304+00:00",
+    "fetched_at": "2026-12-12T20:53:58.246962+00:00",
     "lore_group": null,
     "item_lore": null,
     "aug_types": [
@@ -730,7 +730,7 @@
   "153887": {
     "ok": true,
     "stats_v": 2,
-    "fetched_at": "2026-12-12T15:39:07.680010+00:00",
+    "fetched_at": "2026-12-12T20:53:58.320660+00:00",
     "lore_group": "Acolyte's Casting",
     "item_lore": null,
     "aug_types": [
@@ -747,7 +747,7 @@
   "151490": {
     "ok": true,
     "stats_v": 2,
-    "fetched_at": "2026-12-12T15:39:07.675368+00:00",
+    "fetched_at": "2026-12-12T20:53:58.184777+00:00",
     "lore_group": null,
     "item_lore": null,
     "aug_types": [
@@ -764,7 +764,7 @@
   "153888": {
     "ok": true,
     "stats_v": 2,
-    "fetched_at": "2026-12-12T15:39:07.681531+00:00",
+    "fetched_at": "2026-12-12T20:53:58.321178+00:00",
     "lore_group": "Acolyte's Casting",
     "item_lore": null,
     "aug_types": [
@@ -781,7 +781,7 @@
   "151492": {
     "ok": true,
     "stats_v": 2,
-    "fetched_at": "2026-12-12T15:39:07.677317+00:00",
+    "fetched_at": "2026-12-12T20:53:58.207884+00:00",
     "lore_group": null,
     "item_lore": null,
     "aug_types": [
@@ -797,7 +797,7 @@
   "151494": {
     "ok": true,
     "stats_v": 2,
-    "fetched_at": "2026-12-12T15:39:07.676779+00:00",
+    "fetched_at": "2026-12-12T20:53:58.243996+00:00",
     "lore_group": null,
     "item_lore": null,
     "aug_types": [
@@ -813,7 +813,7 @@
   "153892": {
     "ok": true,
     "stats_v": 2,
-    "fetched_at": "2026-12-12T15:39:07.683453+00:00",
+    "fetched_at": "2026-12-12T20:53:58.384778+00:00",
     "lore_group": "Devotee's Combatant",
     "item_lore": null,
     "aug_types": [
@@ -829,7 +829,7 @@
   "153889": {
     "ok": true,
     "stats_v": 2,
-    "fetched_at": "2026-12-12T15:39:07.681970+00:00",
+    "fetched_at": "2026-12-12T20:53:58.328748+00:00",
     "lore_group": "Acolyte's Warding",
     "item_lore": null,
     "aug_types": [
@@ -846,7 +846,7 @@
   "153893": {
     "ok": true,
     "stats_v": 2,
-    "fetched_at": "2026-12-12T15:39:07.687098+00:00",
+    "fetched_at": "2026-12-12T20:53:58.369980+00:00",
     "lore_group": "Devotee's Combatant",
     "item_lore": null,
     "aug_types": [
@@ -862,7 +862,7 @@
   "153890": {
     "ok": true,
     "stats_v": 2,
-    "fetched_at": "2026-12-12T15:39:07.684261+00:00",
+    "fetched_at": "2026-12-12T20:53:58.347366+00:00",
     "lore_group": "Acolyte's Warding",
     "item_lore": null,
     "aug_types": [
@@ -879,7 +879,7 @@
   "153894": {
     "ok": true,
     "stats_v": 2,
-    "fetched_at": "2026-12-12T15:39:07.684792+00:00",
+    "fetched_at": "2026-12-12T20:53:58.370544+00:00",
     "lore_group": "Devotee's Skill",
     "item_lore": null,
     "aug_types": [
@@ -895,7 +895,7 @@
   "153895": {
     "ok": true,
     "stats_v": 2,
-    "fetched_at": "2026-12-12T15:39:07.685656+00:00",
+    "fetched_at": "2026-12-12T20:53:58.397093+00:00",
     "lore_group": "Devotee's Skill",
     "item_lore": null,
     "aug_types": [
@@ -911,7 +911,7 @@
   "153900": {
     "ok": true,
     "stats_v": 2,
-    "fetched_at": "2026-12-12T15:39:07.687490+00:00",
+    "fetched_at": "2026-12-12T20:53:58.442520+00:00",
     "lore_group": "Devotee's Warding",
     "item_lore": null,
     "aug_types": [
@@ -927,7 +927,7 @@
   "153896": {
     "ok": true,
     "stats_v": 2,
-    "fetched_at": "2026-12-12T15:39:07.686036+00:00",
+    "fetched_at": "2026-12-12T20:53:58.416459+00:00",
     "lore_group": "Devotee's Defense",
     "item_lore": null,
     "aug_types": [
@@ -943,7 +943,7 @@
   "153897": {
     "ok": true,
     "stats_v": 2,
-    "fetched_at": "2026-12-12T15:39:07.686533+00:00",
+    "fetched_at": "2026-12-12T20:53:58.437716+00:00",
     "lore_group": "Devotee's Defense",
     "item_lore": null,
     "aug_types": [
@@ -959,7 +959,7 @@
   "153898": {
     "ok": true,
     "stats_v": 2,
-    "fetched_at": "2026-12-12T15:39:07.688000+00:00",
+    "fetched_at": "2026-12-12T20:53:58.421353+00:00",
     "lore_group": "Devotee's Casting",
     "item_lore": null,
     "aug_types": [
@@ -975,7 +975,7 @@
   "153902": {
     "ok": true,
     "stats_v": 2,
-    "fetched_at": "2026-12-12T15:39:07.690753+00:00",
+    "fetched_at": "2026-12-12T20:53:58.453935+00:00",
     "lore_group": null,
     "item_lore": null,
     "aug_types": [
@@ -991,7 +991,7 @@
   "161611": {
     "ok": true,
     "stats_v": 2,
-    "fetched_at": "2026-12-12T15:39:07.689448+00:00",
+    "fetched_at": "2026-12-12T20:53:58.466390+00:00",
     "lore_group": null,
     "item_lore": null,
     "aug_types": [
@@ -1008,7 +1008,7 @@
   "161613": {
     "ok": true,
     "stats_v": 2,
-    "fetched_at": "2026-12-12T15:39:07.691767+00:00",
+    "fetched_at": "2026-12-12T20:53:58.489212+00:00",
     "lore_group": null,
     "item_lore": null,
     "aug_types": [
@@ -1025,7 +1025,7 @@
   "161612": {
     "ok": true,
     "stats_v": 2,
-    "fetched_at": "2026-12-12T15:39:07.688824+00:00",
+    "fetched_at": "2026-12-12T20:53:58.483824+00:00",
     "lore_group": null,
     "item_lore": null,
     "aug_types": [
@@ -1042,7 +1042,7 @@
   "161614": {
     "ok": true,
     "stats_v": 2,
-    "fetched_at": "2026-12-12T15:39:07.690033+00:00",
+    "fetched_at": "2026-12-12T20:53:58.503114+00:00",
     "lore_group": null,
     "item_lore": null,
     "aug_types": [
@@ -1059,7 +1059,7 @@
   "161616": {
     "ok": true,
     "stats_v": 2,
-    "fetched_at": "2026-12-12T15:39:07.693508+00:00",
+    "fetched_at": "2026-12-12T20:53:58.523195+00:00",
     "lore_group": null,
     "item_lore": null,
     "aug_types": [
@@ -1076,7 +1076,7 @@
   "161618": {
     "ok": true,
     "stats_v": 2,
-    "fetched_at": "2026-12-12T15:39:07.694793+00:00",
+    "fetched_at": "2026-12-12T20:53:58.554369+00:00",
     "lore_group": null,
     "item_lore": null,
     "aug_types": [
@@ -1093,7 +1093,7 @@
   "161620": {
     "ok": true,
     "stats_v": 2,
-    "fetched_at": "2026-12-12T15:39:07.695894+00:00",
+    "fetched_at": "2026-12-12T20:53:58.573294+00:00",
     "lore_group": "Acolyte's Combatant Augmentation Group",
     "item_lore": null,
     "aug_types": [
@@ -1110,7 +1110,7 @@
   "153891": {
     "ok": true,
     "stats_v": 2,
-    "fetched_at": "2026-12-12T15:39:07.682772+00:00",
+    "fetched_at": "2026-12-12T20:53:58.372730+00:00",
     "lore_group": null,
     "item_lore": null,
     "aug_types": [
@@ -1127,7 +1127,7 @@
   "161621": {
     "ok": true,
     "stats_v": 2,
-    "fetched_at": "2026-12-12T15:39:07.695358+00:00",
+    "fetched_at": "2026-12-12T20:53:58.583950+00:00",
     "lore_group": "Acolyte's Skill Augmentation Group",
     "item_lore": null,
     "aug_types": [
@@ -1144,7 +1144,7 @@
   "161622": {
     "ok": true,
     "stats_v": 2,
-    "fetched_at": "2026-12-12T15:39:07.696384+00:00",
+    "fetched_at": "2026-12-12T20:53:58.592640+00:00",
     "lore_group": "Acolyte's Skill Augmentation Group",
     "item_lore": null,
     "aug_types": [
@@ -1161,7 +1161,7 @@
   "161623": {
     "ok": true,
     "stats_v": 2,
-    "fetched_at": "2026-12-12T15:39:07.697276+00:00",
+    "fetched_at": "2026-12-12T20:53:58.608563+00:00",
     "lore_group": "Acolyte's Skill Augmentation Group",
     "item_lore": null,
     "aug_types": [
@@ -1178,7 +1178,7 @@
   "161624": {
     "ok": true,
     "stats_v": 2,
-    "fetched_at": "2026-12-12T15:39:07.696831+00:00",
+    "fetched_at": "2026-12-12T20:53:58.625043+00:00",
     "lore_group": "Acolyte's Skill Augmentation Group",
     "item_lore": null,
     "aug_types": [
@@ -1195,7 +1195,7 @@
   "161626": {
     "ok": true,
     "stats_v": 2,
-    "fetched_at": "2026-12-12T15:39:07.701413+00:00",
+    "fetched_at": "2026-12-12T20:53:58.644645+00:00",
     "lore_group": "Acolyte's Defense Augmentation Group",
     "item_lore": null,
     "aug_types": [
@@ -1212,7 +1212,7 @@
   "161619": {
     "ok": true,
     "stats_v": 2,
-    "fetched_at": "2026-12-12T15:39:07.692824+00:00",
+    "fetched_at": "2026-12-12T20:53:58.558513+00:00",
     "lore_group": "Acolyte's Combatant Augmentation Group",
     "item_lore": null,
     "aug_types": [
@@ -1229,7 +1229,7 @@
   "161628": {
     "ok": true,
     "stats_v": 2,
-    "fetched_at": "2026-12-12T15:39:07.699554+00:00",
+    "fetched_at": "2026-12-12T20:53:58.660615+00:00",
     "lore_group": "Acolyte's Casting Augmentation Group",
     "item_lore": null,
     "aug_types": [
@@ -1246,7 +1246,7 @@
   "161627": {
     "ok": true,
     "stats_v": 2,
-    "fetched_at": "2026-12-12T15:39:07.698478+00:00",
+    "fetched_at": "2026-12-12T20:53:58.655236+00:00",
     "lore_group": "Acolyte's Casting Augmentation Group",
     "item_lore": null,
     "aug_types": [
@@ -1263,7 +1263,7 @@
   "161630": {
     "ok": true,
     "stats_v": 2,
-    "fetched_at": "2026-12-12T15:39:07.700561+00:00",
+    "fetched_at": "2026-12-12T20:53:58.681107+00:00",
     "lore_group": "Acolyte's Casting Augmentation Group",
     "item_lore": null,
     "aug_types": [
@@ -1280,7 +1280,7 @@
   "161629": {
     "ok": true,
     "stats_v": 2,
-    "fetched_at": "2026-12-12T15:39:07.699037+00:00",
+    "fetched_at": "2026-12-12T20:53:58.679373+00:00",
     "lore_group": "Acolyte's Casting Augmentation Group",
     "item_lore": null,
     "aug_types": [
@@ -1297,7 +1297,7 @@
   "161631": {
     "ok": true,
     "stats_v": 2,
-    "fetched_at": "2026-12-12T15:39:07.700152+00:00",
+    "fetched_at": "2026-12-12T20:53:58.696143+00:00",
     "lore_group": "Acolyte's Warding Augmentation Group",
     "item_lore": null,
     "aug_types": [
@@ -1314,7 +1314,7 @@
   "161632": {
     "ok": true,
     "stats_v": 2,
-    "fetched_at": "2026-12-12T15:39:07.702446+00:00",
+    "fetched_at": "2026-12-12T20:53:58.723998+00:00",
     "lore_group": "Acolyte's Warding Augmentation Group",
     "item_lore": null,
     "aug_types": [
@@ -1331,7 +1331,7 @@
   "161633": {
     "ok": true,
     "stats_v": 2,
-    "fetched_at": "2026-12-12T15:39:07.701996+00:00",
+    "fetched_at": "2026-12-12T20:53:58.720230+00:00",
     "lore_group": "Acolyte's Warding Augmentation Group",
     "item_lore": null,
     "aug_types": [
@@ -1348,7 +1348,7 @@
   "161634": {
     "ok": true,
     "stats_v": 2,
-    "fetched_at": "2026-12-12T15:39:07.703208+00:00",
+    "fetched_at": "2026-12-12T20:53:58.727868+00:00",
     "lore_group": null,
     "item_lore": null,
     "aug_types": [
@@ -1365,7 +1365,7 @@
   "161636": {
     "ok": true,
     "stats_v": 2,
-    "fetched_at": "2026-12-12T15:39:07.704970+00:00",
+    "fetched_at": "2026-12-12T20:53:58.753193+00:00",
     "lore_group": "Devotee's Combatant Augmentation Group",
     "item_lore": null,
     "aug_types": [
@@ -1381,7 +1381,7 @@
   "161615": {
     "ok": true,
     "stats_v": 2,
-    "fetched_at": "2026-12-12T15:39:07.692361+00:00",
+    "fetched_at": "2026-12-12T20:53:58.513102+00:00",
     "lore_group": null,
     "item_lore": null,
     "aug_types": [
@@ -1398,7 +1398,7 @@
   "161637": {
     "ok": true,
     "stats_v": 2,
-    "fetched_at": "2026-12-12T15:39:07.704221+00:00",
+    "fetched_at": "2026-12-12T20:53:58.767175+00:00",
     "lore_group": "Devotee's Skill Augmentation Group",
     "item_lore": null,
     "aug_types": [
@@ -1414,7 +1414,7 @@
   "161638": {
     "ok": true,
     "stats_v": 2,
-    "fetched_at": "2026-12-12T15:39:07.705518+00:00",
+    "fetched_at": "2026-12-12T20:53:58.791543+00:00",
     "lore_group": "Devotee's Skill Augmentation Group",
     "item_lore": null,
     "aug_types": [
@@ -1430,7 +1430,7 @@
   "161640": {
     "ok": true,
     "stats_v": 2,
-    "fetched_at": "2026-12-12T15:39:07.706045+00:00",
+    "fetched_at": "2026-12-12T20:53:58.797326+00:00",
     "lore_group": "Devotee's Skill Augmentation Group",
     "item_lore": null,
     "aug_types": [
@@ -1446,7 +1446,7 @@
   "161641": {
     "ok": true,
     "stats_v": 2,
-    "fetched_at": "2026-12-12T15:39:07.707486+00:00",
+    "fetched_at": "2026-12-12T20:53:58.819562+00:00",
     "lore_group": "Devotee's Defense Augmentation Group",
     "item_lore": null,
     "aug_types": [
@@ -1462,7 +1462,7 @@
   "161635": {
     "ok": true,
     "stats_v": 2,
-    "fetched_at": "2026-12-12T15:39:07.703712+00:00",
+    "fetched_at": "2026-12-12T20:53:58.754908+00:00",
     "lore_group": "Devotee's Combatant Augmentation Group",
     "item_lore": null,
     "aug_types": [
@@ -1478,7 +1478,7 @@
   "161643": {
     "ok": true,
     "stats_v": 2,
-    "fetched_at": "2026-12-12T15:39:07.710503+00:00",
+    "fetched_at": "2026-12-12T20:53:58.832987+00:00",
     "lore_group": "Devotee's Casting Augmentation Group",
     "item_lore": null,
     "aug_types": [
@@ -1494,7 +1494,7 @@
   "161644": {
     "ok": true,
     "stats_v": 2,
-    "fetched_at": "2026-12-12T15:39:07.710136+00:00",
+    "fetched_at": "2026-12-12T20:53:58.864008+00:00",
     "lore_group": "Devotee's Casting Augmentation Group",
     "item_lore": null,
     "aug_types": [
@@ -1510,7 +1510,7 @@
   "161639": {
     "ok": true,
     "stats_v": 2,
-    "fetched_at": "2026-12-12T15:39:07.706446+00:00",
+    "fetched_at": "2026-12-12T20:53:58.796124+00:00",
     "lore_group": "Devotee's Skill Augmentation Group",
     "item_lore": null,
     "aug_types": [
@@ -1526,7 +1526,7 @@
   "161645": {
     "ok": true,
     "stats_v": 2,
-    "fetched_at": "2026-12-12T15:39:07.711714+00:00",
+    "fetched_at": "2026-12-12T20:53:58.863102+00:00",
     "lore_group": "Devotee's Casting Augmentation Group",
     "item_lore": null,
     "aug_types": [
@@ -1542,7 +1542,7 @@
   "161642": {
     "ok": true,
     "stats_v": 2,
-    "fetched_at": "2026-12-12T15:39:07.709078+00:00",
+    "fetched_at": "2026-12-12T20:53:58.824415+00:00",
     "lore_group": "Devotee's Defense Augmentation Group",
     "item_lore": null,
     "aug_types": [
@@ -1558,7 +1558,7 @@
   "161648": {
     "ok": true,
     "stats_v": 2,
-    "fetched_at": "2026-12-12T15:39:07.712295+00:00",
+    "fetched_at": "2026-12-12T20:53:58.881232+00:00",
     "lore_group": "Devotee's Warding Augmentation Group",
     "item_lore": null,
     "aug_types": [
@@ -1574,7 +1574,7 @@
   "161649": {
     "ok": true,
     "stats_v": 2,
-    "fetched_at": "2026-12-12T15:39:07.715181+00:00",
+    "fetched_at": "2026-12-12T20:53:58.903588+00:00",
     "lore_group": "Devotee's Warding Augmentation Group",
     "item_lore": null,
     "aug_types": [
@@ -1590,7 +1590,7 @@
   "161650": {
     "ok": true,
     "stats_v": 2,
-    "fetched_at": "2026-12-12T15:39:07.713399+00:00",
+    "fetched_at": "2026-12-12T20:53:58.932313+00:00",
     "lore_group": null,
     "item_lore": null,
     "aug_types": [
@@ -1606,7 +1606,7 @@
   "161646": {
     "ok": true,
     "stats_v": 2,
-    "fetched_at": "2026-12-12T15:39:07.709750+00:00",
+    "fetched_at": "2026-12-12T20:53:58.867115+00:00",
     "lore_group": "Devotee's Casting Augmentation Group",
     "item_lore": null,
     "aug_types": [
@@ -1622,7 +1622,7 @@
   "164522": {
     "ok": true,
     "stats_v": 2,
-    "fetched_at": "2026-12-12T15:39:07.714038+00:00",
+    "fetched_at": "2026-12-12T20:53:58.936291+00:00",
     "lore_group": null,
     "item_lore": null,
     "aug_types": [
@@ -1639,7 +1639,7 @@
   "161647": {
     "ok": true,
     "stats_v": 2,
-    "fetched_at": "2026-12-12T15:39:07.711063+00:00",
+    "fetched_at": "2026-12-12T20:53:58.893863+00:00",
     "lore_group": "Devotee's Warding Augmentation Group",
     "item_lore": null,
     "aug_types": [
@@ -1655,7 +1655,7 @@
   "164524": {
     "ok": true,
     "stats_v": 2,
-    "fetched_at": "2026-12-12T15:39:07.717244+00:00",
+    "fetched_at": "2026-12-12T20:53:58.964385+00:00",
     "lore_group": null,
     "item_lore": null,
     "aug_types": [
@@ -1672,7 +1672,7 @@
   "164523": {
     "ok": true,
     "stats_v": 2,
-    "fetched_at": "2026-12-12T15:39:07.714670+00:00",
+    "fetched_at": "2026-12-12T20:53:58.952148+00:00",
     "lore_group": null,
     "item_lore": null,
     "aug_types": [
@@ -1689,7 +1689,7 @@
   "164525": {
     "ok": true,
     "stats_v": 2,
-    "fetched_at": "2026-12-12T15:39:07.716401+00:00",
+    "fetched_at": "2026-12-12T20:53:58.974225+00:00",
     "lore_group": null,
     "item_lore": null,
     "aug_types": [
@@ -1705,7 +1705,7 @@
   "164526": {
     "ok": true,
     "stats_v": 2,
-    "fetched_at": "2026-12-12T15:39:07.718918+00:00",
+    "fetched_at": "2026-12-12T20:53:58.984741+00:00",
     "lore_group": null,
     "item_lore": null,
     "aug_types": [
@@ -1721,7 +1721,7 @@
   "164528": {
     "ok": true,
     "stats_v": 2,
-    "fetched_at": "2026-12-12T15:39:07.718352+00:00",
+    "fetched_at": "2026-12-12T20:53:59.007141+00:00",
     "lore_group": null,
     "item_lore": null,
     "aug_types": [
@@ -1737,7 +1737,7 @@
   "164521": {
     "ok": true,
     "stats_v": 2,
-    "fetched_at": "2026-12-12T15:39:07.712900+00:00",
+    "fetched_at": "2026-12-12T20:53:58.933191+00:00",
     "lore_group": null,
     "item_lore": null,
     "aug_types": [
@@ -1754,7 +1754,7 @@
   "164530": {
     "ok": true,
     "stats_v": 2,
-    "fetched_at": "2026-12-12T15:39:07.720307+00:00",
+    "fetched_at": "2026-12-12T20:53:59.039743+00:00",
     "lore_group": "Acolyte's Combatant",
     "item_lore": null,
     "aug_types": [
@@ -1771,7 +1771,7 @@
   "164531": {
     "ok": true,
     "stats_v": 2,
-    "fetched_at": "2026-12-12T15:39:07.722552+00:00",
+    "fetched_at": "2026-12-12T20:53:59.047258+00:00",
     "lore_group": "Acolyte's Skill",
     "item_lore": null,
     "aug_types": [
@@ -1788,7 +1788,7 @@
   "164532": {
     "ok": true,
     "stats_v": 2,
-    "fetched_at": "2026-12-12T15:39:07.720869+00:00",
+    "fetched_at": "2026-12-12T20:53:59.055643+00:00",
     "lore_group": "Acolyte's Skill",
     "item_lore": null,
     "aug_types": [
@@ -1805,7 +1805,7 @@
   "164533": {
     "ok": true,
     "stats_v": 2,
-    "fetched_at": "2026-12-12T15:39:07.721590+00:00",
+    "fetched_at": "2026-12-12T20:53:59.030550+00:00",
     "lore_group": "Acolyte's Defense",
     "item_lore": null,
     "aug_types": [
@@ -1822,7 +1822,7 @@
   "164529": {
     "ok": true,
     "stats_v": 2,
-    "fetched_at": "2026-12-12T15:39:07.723572+00:00",
+    "fetched_at": "2026-12-12T20:53:59.024468+00:00",
     "lore_group": "Acolyte's Combatant",
     "item_lore": null,
     "aug_types": [
@@ -1839,7 +1839,7 @@
   "164535": {
     "ok": true,
     "stats_v": 2,
-    "fetched_at": "2026-12-12T15:39:07.725418+00:00",
+    "fetched_at": "2026-12-12T20:53:59.093595+00:00",
     "lore_group": "Acolyte's Casting",
     "item_lore": null,
     "aug_types": [
@@ -1856,7 +1856,7 @@
   "164536": {
     "ok": true,
     "stats_v": 2,
-    "fetched_at": "2026-12-12T15:39:07.725853+00:00",
+    "fetched_at": "2026-12-12T20:53:59.100450+00:00",
     "lore_group": "Acolyte's Casting",
     "item_lore": null,
     "aug_types": [
@@ -1873,7 +1873,7 @@
   "164537": {
     "ok": true,
     "stats_v": 2,
-    "fetched_at": "2026-12-12T15:39:07.724881+00:00",
+    "fetched_at": "2026-12-12T20:53:59.109287+00:00",
     "lore_group": "Acolyte's Warding",
     "item_lore": null,
     "aug_types": [
@@ -1890,7 +1890,7 @@
   "164534": {
     "ok": true,
     "stats_v": 2,
-    "fetched_at": "2026-12-12T15:39:07.724493+00:00",
+    "fetched_at": "2026-12-12T20:53:59.077134+00:00",
     "lore_group": "Acolyte's Defense",
     "item_lore": null,
     "aug_types": [
@@ -1907,7 +1907,7 @@
   "164539": {
     "ok": true,
     "stats_v": 2,
-    "fetched_at": "2026-12-12T15:39:07.726911+00:00",
+    "fetched_at": "2026-12-12T20:53:59.122790+00:00",
     "lore_group": null,
     "item_lore": null,
     "aug_types": [
@@ -1924,7 +1924,7 @@
   "164540": {
     "ok": true,
     "stats_v": 2,
-    "fetched_at": "2026-12-12T15:39:07.728607+00:00",
+    "fetched_at": "2026-12-12T20:53:59.147471+00:00",
     "lore_group": "Devotee's Combatant",
     "item_lore": null,
     "aug_types": [
@@ -1940,7 +1940,7 @@
   "164541": {
     "ok": true,
     "stats_v": 2,
-    "fetched_at": "2026-12-12T15:39:07.728032+00:00",
+    "fetched_at": "2026-12-12T20:53:59.165135+00:00",
     "lore_group": "Devotee's Combatant",
     "item_lore": null,
     "aug_types": [
@@ -1956,7 +1956,7 @@
   "164542": {
     "ok": true,
     "stats_v": 2,
-    "fetched_at": "2026-12-12T15:39:07.731397+00:00",
+    "fetched_at": "2026-12-12T20:53:59.168445+00:00",
     "lore_group": "Devotee's Skill",
     "item_lore": null,
     "aug_types": [
@@ -1972,7 +1972,7 @@
   "164527": {
     "ok": true,
     "stats_v": 2,
-    "fetched_at": "2026-12-12T15:39:07.719727+00:00",
+    "fetched_at": "2026-12-12T20:53:58.984071+00:00",
     "lore_group": null,
     "item_lore": null,
     "aug_types": [
@@ -1988,7 +1988,7 @@
   "164544": {
     "ok": true,
     "stats_v": 2,
-    "fetched_at": "2026-12-12T15:39:07.733598+00:00",
+    "fetched_at": "2026-12-12T20:53:59.184404+00:00",
     "lore_group": "Devotee's Defense",
     "item_lore": null,
     "aug_types": [
@@ -2004,7 +2004,7 @@
   "164543": {
     "ok": true,
     "stats_v": 2,
-    "fetched_at": "2026-12-12T15:39:07.730557+00:00",
+    "fetched_at": "2026-12-12T20:53:59.177810+00:00",
     "lore_group": "Devotee's Skill",
     "item_lore": null,
     "aug_types": [
@@ -2020,7 +2020,7 @@
   "164546": {
     "ok": true,
     "stats_v": 2,
-    "fetched_at": "2026-12-12T15:39:07.734418+00:00",
+    "fetched_at": "2026-12-12T20:53:59.216116+00:00",
     "lore_group": "Devotee's Casting",
     "item_lore": null,
     "aug_types": [
@@ -2036,7 +2036,7 @@
   "164547": {
     "ok": true,
     "stats_v": 2,
-    "fetched_at": "2026-12-12T15:39:07.735910+00:00",
+    "fetched_at": "2026-12-12T20:53:59.237768+00:00",
     "lore_group": "Devotee's Casting",
     "item_lore": null,
     "aug_types": [
@@ -2052,7 +2052,7 @@
   "164538": {
     "ok": true,
     "stats_v": 2,
-    "fetched_at": "2026-12-12T15:39:07.729065+00:00",
+    "fetched_at": "2026-12-12T20:53:59.115164+00:00",
     "lore_group": "Acolyte's Warding",
     "item_lore": null,
     "aug_types": [
@@ -2069,7 +2069,7 @@
   "164549": {
     "ok": true,
     "stats_v": 2,
-    "fetched_at": "2026-12-12T15:39:07.738230+00:00",
+    "fetched_at": "2026-12-12T20:53:59.247890+00:00",
     "lore_group": "Devotee's Warding",
     "item_lore": null,
     "aug_types": [
@@ -2085,7 +2085,7 @@
   "164550": {
     "ok": true,
     "stats_v": 2,
-    "fetched_at": "2026-12-12T15:39:07.736807+00:00",
+    "fetched_at": "2026-12-12T20:53:59.254558+00:00",
     "lore_group": null,
     "item_lore": null,
     "aug_types": [
@@ -2101,7 +2101,7 @@
   "169183": {
     "ok": true,
     "stats_v": 2,
-    "fetched_at": "2026-12-12T15:39:07.737586+00:00",
+    "fetched_at": "2026-12-12T20:53:59.261671+00:00",
     "lore_group": null,
     "item_lore": null,
     "aug_types": [
@@ -2118,7 +2118,7 @@
   "138890": {
     "ok": true,
     "stats_v": 2,
-    "fetched_at": "2026-12-12T15:39:07.666472+00:00",
+    "fetched_at": "2026-12-12T20:53:58.130891+00:00",
     "lore_group": "Devotee's Defense",
     "item_lore": null,
     "aug_types": [
@@ -2134,7 +2134,7 @@
   "169185": {
     "ok": true,
     "stats_v": 2,
-    "fetched_at": "2026-12-12T15:39:07.739303+00:00",
+    "fetched_at": "2026-12-12T20:53:59.302555+00:00",
     "lore_group": null,
     "item_lore": null,
     "aug_types": [
@@ -2151,7 +2151,7 @@
   "169186": {
     "ok": true,
     "stats_v": 2,
-    "fetched_at": "2026-12-12T15:39:07.741988+00:00",
+    "fetched_at": "2026-12-12T20:53:59.303243+00:00",
     "lore_group": null,
     "item_lore": null,
     "aug_types": [
@@ -2168,7 +2168,7 @@
   "164545": {
     "ok": true,
     "stats_v": 2,
-    "fetched_at": "2026-12-12T15:39:07.732079+00:00",
+    "fetched_at": "2026-12-12T20:53:59.192623+00:00",
     "lore_group": "Devotee's Defense",
     "item_lore": null,
     "aug_types": [
@@ -2184,7 +2184,7 @@
   "169188": {
     "ok": true,
     "stats_v": 2,
-    "fetched_at": "2026-12-12T15:39:07.743511+00:00",
+    "fetched_at": "2026-12-12T20:53:59.324548+00:00",
     "lore_group": null,
     "item_lore": null,
     "aug_types": [
@@ -2200,7 +2200,7 @@
   "169189": {
     "ok": true,
     "stats_v": 2,
-    "fetched_at": "2026-12-12T15:39:07.742782+00:00",
+    "fetched_at": "2026-12-12T20:53:59.332403+00:00",
     "lore_group": null,
     "item_lore": null,
     "aug_types": [
@@ -2216,7 +2216,7 @@
   "169190": {
     "ok": true,
     "stats_v": 2,
-    "fetched_at": "2026-12-12T15:39:07.744767+00:00",
+    "fetched_at": "2026-12-12T20:53:59.357016+00:00",
     "lore_group": null,
     "item_lore": null,
     "aug_types": [
@@ -2232,7 +2232,7 @@
   "169771": {
     "ok": true,
     "stats_v": 2,
-    "fetched_at": "2026-12-12T15:39:07.744182+00:00",
+    "fetched_at": "2026-12-12T20:53:59.354472+00:00",
     "lore_group": null,
     "item_lore": null,
     "aug_types": [
@@ -2249,7 +2249,7 @@
   "161617": {
     "ok": true,
     "stats_v": 2,
-    "fetched_at": "2026-12-12T15:39:07.694043+00:00",
+    "fetched_at": "2026-12-12T20:53:58.539407+00:00",
     "lore_group": null,
     "item_lore": null,
     "aug_types": [
@@ -2266,7 +2266,7 @@
   "169772": {
     "ok": true,
     "stats_v": 2,
-    "fetched_at": "2026-12-12T15:39:07.746460+00:00",
+    "fetched_at": "2026-12-12T20:53:59.356129+00:00",
     "lore_group": null,
     "item_lore": null,
     "aug_types": [
@@ -2283,7 +2283,7 @@
   "169773": {
     "ok": true,
     "stats_v": 2,
-    "fetched_at": "2026-12-12T15:39:07.745894+00:00",
+    "fetched_at": "2026-12-12T20:53:59.386717+00:00",
     "lore_group": null,
     "item_lore": null,
     "aug_types": [
@@ -2300,7 +2300,7 @@
   "169775": {
     "ok": true,
     "stats_v": 2,
-    "fetched_at": "2026-12-12T15:39:07.749250+00:00",
+    "fetched_at": "2026-12-12T20:53:59.401982+00:00",
     "lore_group": null,
     "item_lore": null,
     "aug_types": [
@@ -2316,7 +2316,7 @@
   "169187": {
     "ok": true,
     "stats_v": 2,
-    "fetched_at": "2026-12-12T15:39:07.740377+00:00",
+    "fetched_at": "2026-12-12T20:53:59.319133+00:00",
     "lore_group": null,
     "item_lore": null,
     "aug_types": [
@@ -2332,7 +2332,7 @@
   "169776": {
     "ok": true,
     "stats_v": 2,
-    "fetched_at": "2026-12-12T15:39:07.747124+00:00",
+    "fetched_at": "2026-12-12T20:53:59.422376+00:00",
     "lore_group": null,
     "item_lore": null,
     "aug_types": [
@@ -2348,7 +2348,7 @@
   "169777": {
     "ok": true,
     "stats_v": 2,
-    "fetched_at": "2026-12-12T15:39:07.748553+00:00",
+    "fetched_at": "2026-12-12T20:53:59.423609+00:00",
     "lore_group": null,
     "item_lore": null,
     "aug_types": [
@@ -2364,7 +2364,7 @@
   "169779": {
     "ok": true,
     "stats_v": 2,
-    "fetched_at": "2026-12-12T15:39:07.750360+00:00",
+    "fetched_at": "2026-12-12T20:53:59.457223+00:00",
     "lore_group": "Acolyte's Combatant Augmentation Group",
     "item_lore": null,
     "aug_types": [
@@ -2381,7 +2381,7 @@
   "161625": {
     "ok": true,
     "stats_v": 2,
-    "fetched_at": "2026-12-12T15:39:07.697798+00:00",
+    "fetched_at": "2026-12-12T20:53:58.613884+00:00",
     "lore_group": "Acolyte's Defense Augmentation Group",
     "item_lore": null,
     "aug_types": [
@@ -2398,7 +2398,7 @@
   "169780": {
     "ok": true,
     "stats_v": 2,
-    "fetched_at": "2026-12-12T15:39:07.750802+00:00",
+    "fetched_at": "2026-12-12T20:53:59.465060+00:00",
     "lore_group": "Acolyte's Combatant Augmentation Group",
     "item_lore": null,
     "aug_types": [
@@ -2415,7 +2415,7 @@
   "169774": {
     "ok": true,
     "stats_v": 2,
-    "fetched_at": "2026-12-12T15:39:07.745386+00:00",
+    "fetched_at": "2026-12-12T20:53:59.395028+00:00",
     "lore_group": null,
     "item_lore": null,
     "aug_types": [
@@ -2432,7 +2432,7 @@
   "169783": {
     "ok": true,
     "stats_v": 2,
-    "fetched_at": "2026-12-12T15:39:07.752534+00:00",
+    "fetched_at": "2026-12-12T20:53:59.493718+00:00",
     "lore_group": "Acolyte's Defense Augmentation Group",
     "item_lore": null,
     "aug_types": [
@@ -2449,7 +2449,7 @@
   "169778": {
     "ok": true,
     "stats_v": 2,
-    "fetched_at": "2026-12-12T15:39:07.749786+00:00",
+    "fetched_at": "2026-12-12T20:53:59.425804+00:00",
     "lore_group": null,
     "item_lore": null,
     "aug_types": [
@@ -2465,7 +2465,7 @@
   "169785": {
     "ok": true,
     "stats_v": 2,
-    "fetched_at": "2026-12-12T15:39:07.755453+00:00",
+    "fetched_at": "2026-12-12T20:53:59.528652+00:00",
     "lore_group": "Acolyte's Casting Augmentation Group",
     "item_lore": null,
     "aug_types": [
@@ -2482,7 +2482,7 @@
   "169786": {
     "ok": true,
     "stats_v": 2,
-    "fetched_at": "2026-12-12T15:39:07.754498+00:00",
+    "fetched_at": "2026-12-12T20:53:59.535085+00:00",
     "lore_group": "Acolyte's Casting Augmentation Group",
     "item_lore": null,
     "aug_types": [
@@ -2499,7 +2499,7 @@
   "169781": {
     "ok": true,
     "stats_v": 2,
-    "fetched_at": "2026-12-12T15:39:07.751491+00:00",
+    "fetched_at": "2026-12-12T20:53:59.473641+00:00",
     "lore_group": "Acolyte's Skill Augmentation Group",
     "item_lore": null,
     "aug_types": [
@@ -2516,7 +2516,7 @@
   "169787": {
     "ok": true,
     "stats_v": 2,
-    "fetched_at": "2026-12-12T15:39:07.756459+00:00",
+    "fetched_at": "2026-12-12T20:53:59.542852+00:00",
     "lore_group": "Acolyte's Warding Augmentation Group",
     "item_lore": null,
     "aug_types": [
@@ -2533,7 +2533,7 @@
   "169788": {
     "ok": true,
     "stats_v": 2,
-    "fetched_at": "2026-12-12T15:39:07.756048+00:00",
+    "fetched_at": "2026-12-12T20:53:59.557536+00:00",
     "lore_group": "Acolyte's Warding Augmentation Group",
     "item_lore": null,
     "aug_types": [
@@ -2550,7 +2550,7 @@
   "169789": {
     "ok": true,
     "stats_v": 2,
-    "fetched_at": "2026-12-12T15:39:07.759507+00:00",
+    "fetched_at": "2026-12-12T20:53:59.559773+00:00",
     "lore_group": null,
     "item_lore": null,
     "aug_types": [
@@ -2567,7 +2567,7 @@
   "169791": {
     "ok": true,
     "stats_v": 2,
-    "fetched_at": "2026-12-12T15:39:07.757167+00:00",
+    "fetched_at": "2026-12-12T20:53:59.598667+00:00",
     "lore_group": "Devotee's Combatant Augmentation Group",
     "item_lore": null,
     "aug_types": [
@@ -2583,7 +2583,7 @@
   "169792": {
     "ok": true,
     "stats_v": 2,
-    "fetched_at": "2026-12-12T15:39:07.758295+00:00",
+    "fetched_at": "2026-12-12T20:53:59.604198+00:00",
     "lore_group": "Devotee's Skill Augmentation Group",
     "item_lore": null,
     "aug_types": [
@@ -2599,7 +2599,7 @@
   "169790": {
     "ok": true,
     "stats_v": 2,
-    "fetched_at": "2026-12-12T15:39:07.758905+00:00",
+    "fetched_at": "2026-12-12T20:53:59.559152+00:00",
     "lore_group": "Devotee's Combatant Augmentation Group",
     "item_lore": null,
     "aug_types": [
@@ -2615,7 +2615,7 @@
   "169794": {
     "ok": true,
     "stats_v": 2,
-    "fetched_at": "2026-12-12T15:39:07.760003+00:00",
+    "fetched_at": "2026-12-12T20:53:59.627210+00:00",
     "lore_group": "Devotee's Defense Augmentation Group",
     "item_lore": null,
     "aug_types": [
@@ -2631,7 +2631,7 @@
   "169795": {
     "ok": true,
     "stats_v": 2,
-    "fetched_at": "2026-12-12T15:39:07.760419+00:00",
+    "fetched_at": "2026-12-12T20:53:59.609826+00:00",
     "lore_group": "Devotee's Defense Augmentation Group",
     "item_lore": null,
     "aug_types": [
@@ -2647,7 +2647,7 @@
   "169793": {
     "ok": true,
     "stats_v": 2,
-    "fetched_at": "2026-12-12T15:39:07.761324+00:00",
+    "fetched_at": "2026-12-12T20:53:59.611974+00:00",
     "lore_group": "Devotee's Skill Augmentation Group",
     "item_lore": null,
     "aug_types": [
@@ -2663,7 +2663,7 @@
   "169797": {
     "ok": true,
     "stats_v": 2,
-    "fetched_at": "2026-12-12T15:39:07.765225+00:00",
+    "fetched_at": "2026-12-12T20:53:59.668525+00:00",
     "lore_group": "Devotee's Casting Augmentation Group",
     "item_lore": null,
     "aug_types": [
@@ -2679,7 +2679,7 @@
   "169782": {
     "ok": true,
     "stats_v": 2,
-    "fetched_at": "2026-12-12T15:39:07.752005+00:00",
+    "fetched_at": "2026-12-12T20:53:59.491387+00:00",
     "lore_group": "Acolyte's Skill Augmentation Group",
     "item_lore": null,
     "aug_types": [
@@ -2696,7 +2696,7 @@
   "169798": {
     "ok": true,
     "stats_v": 2,
-    "fetched_at": "2026-12-12T15:39:07.763426+00:00",
+    "fetched_at": "2026-12-12T20:53:59.673511+00:00",
     "lore_group": "Devotee's Warding Augmentation Group",
     "item_lore": null,
     "aug_types": [
@@ -2712,7 +2712,7 @@
   "169799": {
     "ok": true,
     "stats_v": 2,
-    "fetched_at": "2026-12-12T15:39:07.764681+00:00",
+    "fetched_at": "2026-12-12T20:53:59.677728+00:00",
     "lore_group": "Devotee's Warding Augmentation Group",
     "item_lore": null,
     "aug_types": [
@@ -2728,7 +2728,7 @@
   "164548": {
     "ok": true,
     "stats_v": 2,
-    "fetched_at": "2026-12-12T15:39:07.735007+00:00",
+    "fetched_at": "2026-12-12T20:53:59.239177+00:00",
     "lore_group": "Devotee's Warding",
     "item_lore": null,
     "aug_types": [
@@ -2744,7 +2744,7 @@
   "169796": {
     "ok": true,
     "stats_v": 2,
-    "fetched_at": "2026-12-12T15:39:07.762008+00:00",
+    "fetched_at": "2026-12-12T20:53:59.626657+00:00",
     "lore_group": "Devotee's Casting Augmentation Group",
     "item_lore": null,
     "aug_types": [
@@ -2760,7 +2760,7 @@
   "169800": {
     "ok": true,
     "stats_v": 2,
-    "fetched_at": "2026-12-12T15:39:07.763033+00:00",
+    "fetched_at": "2026-12-12T20:53:59.679905+00:00",
     "lore_group": null,
     "item_lore": null,
     "aug_types": [
@@ -2776,7 +2776,7 @@
   "169184": {
     "ok": true,
     "stats_v": 2,
-    "fetched_at": "2026-12-12T15:39:07.741410+00:00",
+    "fetched_at": "2026-12-12T20:53:59.286776+00:00",
     "lore_group": null,
     "item_lore": null,
     "aug_types": [
@@ -2793,7 +2793,7 @@
   "169784": {
     "ok": true,
     "stats_v": 2,
-    "fetched_at": "2026-12-12T15:39:07.755079+00:00",
+    "fetched_at": "2026-12-12T20:53:59.492225+00:00",
     "lore_group": "Acolyte's Defense Augmentation Group",
     "item_lore": null,
     "aug_types": [
@@ -2810,7 +2810,7 @@
   "173974": {
     "ok": true,
     "stats_v": 2,
-    "fetched_at": "2026-12-12T15:39:07.764154+00:00",
+    "fetched_at": "2026-12-12T20:53:59.698126+00:00",
     "lore_group": null,
     "item_lore": null,
     "aug_types": [
@@ -2827,7 +2827,7 @@
   "174000": {
     "ok": true,
     "stats_v": 2,
-    "fetched_at": "2026-12-12T15:39:07.770090+00:00",
+    "fetched_at": "2026-12-12T20:53:59.732858+00:00",
     "lore_group": null,
     "item_lore": null,
     "aug_types": [
@@ -2843,7 +2843,7 @@
   "173972": {
     "ok": true,
     "stats_v": 2,
-    "fetched_at": "2026-12-12T15:39:07.767951+00:00",
+    "fetched_at": "2026-12-12T20:53:59.679300+00:00",
     "lore_group": null,
     "item_lore": null,
     "aug_types": [
@@ -2860,7 +2860,7 @@
   "173980": {
     "ok": true,
     "stats_v": 2,
-    "fetched_at": "2026-12-12T15:39:07.766988+00:00",
+    "fetched_at": "2026-12-12T20:53:59.738327+00:00",
     "lore_group": "Acolyte's Combatant Augmentation Group",
     "item_lore": null,
     "aug_types": [
@@ -2877,7 +2877,7 @@
   "173985": {
     "ok": true,
     "stats_v": 2,
-    "fetched_at": "2026-12-12T15:39:07.766147+00:00",
+    "fetched_at": "2026-12-12T20:53:59.738809+00:00",
     "lore_group": "Acolyte's Casting Augmentation Group",
     "item_lore": null,
     "aug_types": [
@@ -2894,7 +2894,7 @@
   "173989": {
     "ok": true,
     "stats_v": 2,
-    "fetched_at": "2026-12-12T15:39:07.769199+00:00",
+    "fetched_at": "2026-12-12T20:53:59.742127+00:00",
     "lore_group": null,
     "item_lore": null,
     "aug_types": [
