@@ -1,7 +1,7 @@
 {
   "version": 2,
   "source": "https://items.eqresource.com/itemsearch.php?searchid=519279",
-  "fetched_at": "2026-12-09T21:20:02.490248+00:00",
+  "fetched_at": "2026-12-12T15:38:20.855709+00:00",
   "augs": [
     {
       "item_id": 178572,
@@ -477,6 +477,80 @@
       ]
     },
     {
+      "item_id": 178372,
+      "name": "Hollow Soulgem",
+      "focus_heroic": 0,
+      "ac": 0,
+      "hp": 0,
+      "atk": 0,
+      "slot_text": "Primary, Secondary",
+      "excluded_bases": [],
+      "allowed_bases": [
+        "Primary",
+        "Secondary"
+      ],
+      "ear_only": false,
+      "lore": true,
+      "lore_group": null,
+      "shield_only": false,
+      "source": "EQ Resource",
+      "stats": {},
+      "stats_v": 2,
+      "aug_types": [
+        4,
+        8
+      ]
+    },
+    {
+      "item_id": 178575,
+      "name": "Honed Gem of Mirrored Coins",
+      "focus_heroic": 0,
+      "ac": 0,
+      "hp": 0,
+      "atk": 0,
+      "slot_text": "Primary, Secondary",
+      "excluded_bases": [],
+      "allowed_bases": [
+        "Primary",
+        "Secondary"
+      ],
+      "ear_only": false,
+      "lore": true,
+      "lore_group": null,
+      "shield_only": false,
+      "source": "EQ Resource",
+      "stats": {},
+      "stats_v": 2,
+      "aug_types": [
+        4,
+        8
+      ]
+    },
+    {
+      "item_id": 178373,
+      "name": "Magnetic Stone Shards",
+      "focus_heroic": 0,
+      "ac": 0,
+      "hp": 0,
+      "atk": 0,
+      "slot_text": "Primary",
+      "excluded_bases": [],
+      "allowed_bases": [
+        "Primary"
+      ],
+      "ear_only": false,
+      "lore": true,
+      "lore_group": null,
+      "shield_only": false,
+      "source": "EQ Resource",
+      "stats": {},
+      "stats_v": 2,
+      "aug_types": [
+        4,
+        8
+      ]
+    },
+    {
       "item_id": 178573,
       "name": "Mystic's Gem of Mirrored Coins",
       "focus_heroic": 0,
@@ -578,6 +652,30 @@
       ]
     },
     {
+      "item_id": 178171,
+      "name": "Razor-Parchment",
+      "focus_heroic": 0,
+      "ac": 0,
+      "hp": 0,
+      "atk": 0,
+      "slot_text": "Primary",
+      "excluded_bases": [],
+      "allowed_bases": [
+        "Primary"
+      ],
+      "ear_only": false,
+      "lore": true,
+      "lore_group": null,
+      "shield_only": false,
+      "source": "EQ Resource",
+      "stats": {},
+      "stats_v": 2,
+      "aug_types": [
+        4,
+        8
+      ]
+    },
+    {
       "item_id": 178169,
       "name": "Rocky Bauble of the Glutton",
       "focus_heroic": 45,
@@ -625,6 +723,30 @@
       "stats_v": 2,
       "aug_types": [
         7,
+        8
+      ]
+    },
+    {
+      "item_id": 178576,
+      "name": "Sharpened Gem of Mirrored Coins",
+      "focus_heroic": 0,
+      "ac": 0,
+      "hp": 0,
+      "atk": 0,
+      "slot_text": "Primary",
+      "excluded_bases": [],
+      "allowed_bases": [
+        "Primary"
+      ],
+      "ear_only": false,
+      "lore": true,
+      "lore_group": null,
+      "shield_only": false,
+      "source": "EQ Resource",
+      "stats": {},
+      "stats_v": 2,
+      "aug_types": [
+        4,
         8
       ]
     },
@@ -723,6 +845,31 @@
       "stats_v": 2,
       "aug_types": [
         7,
+        8
+      ]
+    },
+    {
+      "item_id": 178170,
+      "name": "Winnowyl's Potato",
+      "focus_heroic": 0,
+      "ac": 0,
+      "hp": 0,
+      "atk": 0,
+      "slot_text": "Primary, Secondary",
+      "excluded_bases": [],
+      "allowed_bases": [
+        "Primary",
+        "Secondary"
+      ],
+      "ear_only": false,
+      "lore": true,
+      "lore_group": null,
+      "shield_only": false,
+      "source": "EQ Resource",
+      "stats": {},
+      "stats_v": 2,
+      "aug_types": [
+        4,
         8
       ]
     }

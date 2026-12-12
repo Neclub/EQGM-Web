@@ -47278,5 +47278,65 @@
     "ok": true,
     "fetched_at": "2026-12-02T00:00:39.307615+00:00",
     "expansion": "Favors of Fortune"
+  },
+  "160677": {
+    "ok": true,
+    "fetched_at": "2026-12-12T15:13:43.578472+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "160679": {
+    "ok": true,
+    "fetched_at": "2026-12-12T15:13:43.644754+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "173972": {
+    "ok": false,
+    "fetched_at": "2026-12-12T15:13:43.708951+00:00",
+    "expansion": null
+  },
+  "173980": {
+    "ok": false,
+    "fetched_at": "2026-12-12T15:13:43.771699+00:00",
+    "expansion": null
+  },
+  "173985": {
+    "ok": false,
+    "fetched_at": "2026-12-12T15:13:43.838053+00:00",
+    "expansion": null
+  },
+  "173989": {
+    "ok": false,
+    "fetched_at": "2026-12-12T15:13:43.902802+00:00",
+    "expansion": null
+  },
+  "178170": {
+    "ok": true,
+    "fetched_at": "2026-12-12T15:13:43.962605+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178171": {
+    "ok": true,
+    "fetched_at": "2026-12-12T15:13:44.027043+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178372": {
+    "ok": true,
+    "fetched_at": "2026-12-12T15:13:44.092737+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178373": {
+    "ok": true,
+    "fetched_at": "2026-12-12T15:13:44.149786+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178575": {
+    "ok": true,
+    "fetched_at": "2026-12-12T15:13:44.208293+00:00",
+    "expansion": "Favors of Fortune"
+  },
+  "178576": {
+    "ok": true,
+    "fetched_at": "2026-12-12T15:13:44.267406+00:00",
+    "expansion": "Favors of Fortune"
   }
 }
