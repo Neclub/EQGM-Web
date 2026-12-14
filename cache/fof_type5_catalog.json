@@ -1,7 +1,23 @@
 {
   "version": 1,
   "source": "https://items.eqresource.com/itemsearch.php?searchid=519280",
-  "fetched_at": "2026-12-14T05:55:06.628392+00:00",
+  "sources": [
+    "https://items.eqresource.com/itemsearch.php?searchid=519280",
+    "https://items.eqresource.com/itemsearch.php?searchid=481762",
+    "https://items.eqresource.com/itemsearch.php?searchid=462388",
+    "https://items.eqresource.com/itemsearch.php?searchid=437539",
+    "https://items.eqresource.com/itemsearch.php?searchid=412206",
+    "https://items.eqresource.com/itemsearch.php?searchid=390266",
+    "https://items.eqresource.com/itemsearch.php?searchid=362722",
+    "https://items.eqresource.com/itemsearch.php?searchid=322672",
+    "https://items.eqresource.com/itemsearch.php?searchid=255884",
+    "https://items.eqresource.com/itemsearch.php?searchid=405808",
+    "https://items.eqresource.com/itemsearch.php?searchid=188241",
+    "https://items.eqresource.com/itemsearch.php?searchid=1930",
+    "https://items.eqresource.com/itemsearch.php?searchid=7480",
+    "https://items.eqresource.com/itemsearch.php?searchid=38223"
+  ],
+  "fetched_at": "2026-12-14T21:44:15.134682+00:00",
   "augs": [
     {
       "item_id": 178175,
@@ -20,6 +36,118 @@
       "prestige": true
     },
     {
+      "item_id": 169173,
+      "name": "Alcyone's Gem of Heliacal Rising",
+      "stats": {
+        "hstr": 103,
+        "hsta": 31,
+        "hint": 48,
+        "hwis": 48,
+        "hagi": 31,
+        "hdex": 48,
+        "hcha": 48
+      },
+      "lore": false,
+      "lore_group": null,
+      "prestige": true
+    },
+    {
+      "item_id": 160668,
+      "name": "Aluminum Coil Spring",
+      "stats": {
+        "hstr": 19,
+        "hsta": 29,
+        "hint": 63,
+        "hwis": 29,
+        "hagi": 25,
+        "hdex": 25,
+        "hcha": 29
+      },
+      "lore": true,
+      "lore_group": null,
+      "prestige": true
+    },
+    {
+      "item_id": 163173,
+      "name": "Amber Infused Velium Jewel",
+      "stats": {
+        "hstr": 70,
+        "hsta": 22,
+        "hint": 33,
+        "hwis": 33,
+        "hagi": 22,
+        "hdex": 33,
+        "hcha": 33
+      },
+      "lore": false,
+      "lore_group": null,
+      "prestige": true
+    },
+    {
+      "item_id": 163178,
+      "name": "Amethyst Infused Velium Jewel",
+      "stats": {
+        "hstr": 22,
+        "hsta": 33,
+        "hint": 33,
+        "hwis": 70,
+        "hagi": 28,
+        "hdex": 28,
+        "hcha": 33
+      },
+      "lore": false,
+      "lore_group": null,
+      "prestige": true
+    },
+    {
+      "item_id": 175174,
+      "name": "Arcane Gem of Artfulness",
+      "stats": {
+        "hstr": 67,
+        "hsta": 44,
+        "hint": 57,
+        "hwis": 57,
+        "hagi": 67,
+        "hdex": 143,
+        "hcha": 67
+      },
+      "lore": false,
+      "lore_group": null,
+      "prestige": true
+    },
+    {
+      "item_id": 175177,
+      "name": "Astute Riven Candelabra",
+      "stats": {
+        "hstr": 44,
+        "hsta": 67,
+        "hint": 143,
+        "hwis": 67,
+        "hagi": 57,
+        "hdex": 57,
+        "hcha": 67
+      },
+      "lore": false,
+      "lore_group": null,
+      "prestige": true
+    },
+    {
+      "item_id": 165378,
+      "name": "Axenic's Tears",
+      "stats": {
+        "hstr": 26,
+        "hsta": 85,
+        "hint": 40,
+        "hwis": 40,
+        "hagi": 40,
+        "hdex": 26,
+        "hcha": 40
+      },
+      "lore": true,
+      "lore_group": null,
+      "prestige": true
+    },
+    {
       "item_id": 178577,
       "name": "Balanced Gem of Mirrored Coins",
       "stats": {
@@ -30,6 +158,118 @@
         "hagi": 96,
         "hdex": 96,
         "hcha": 96
+      },
+      "lore": true,
+      "lore_group": null,
+      "prestige": true
+    },
+    {
+      "item_id": 175577,
+      "name": "Balanced Gem of Unraveling Order",
+      "stats": {
+        "hstr": 89,
+        "hsta": 89,
+        "hint": 89,
+        "hwis": 89,
+        "hagi": 89,
+        "hdex": 89,
+        "hcha": 89
+      },
+      "lore": true,
+      "lore_group": null,
+      "prestige": true
+    },
+    {
+      "item_id": 173577,
+      "name": "Balanced Gem of Uprising",
+      "stats": {
+        "hstr": 80,
+        "hsta": 80,
+        "hint": 80,
+        "hwis": 80,
+        "hagi": 80,
+        "hdex": 80,
+        "hcha": 80
+      },
+      "lore": true,
+      "lore_group": null,
+      "prestige": true
+    },
+    {
+      "item_id": 163377,
+      "name": "Bejeweled Bellikos Doll",
+      "stats": {
+        "hstr": 35,
+        "hsta": 23,
+        "hint": 30,
+        "hwis": 30,
+        "hagi": 75,
+        "hdex": 35,
+        "hcha": 35
+      },
+      "lore": true,
+      "lore_group": null,
+      "prestige": true
+    },
+    {
+      "item_id": 160667,
+      "name": "Black Iron Spring",
+      "stats": {
+        "hstr": 19,
+        "hsta": 63,
+        "hint": 29,
+        "hwis": 29,
+        "hagi": 29,
+        "hdex": 19,
+        "hcha": 29
+      },
+      "lore": true,
+      "lore_group": null,
+      "prestige": true
+    },
+    {
+      "item_id": 167375,
+      "name": "Blakn's Box of Diamonds",
+      "stats": {
+        "hstr": 98,
+        "hsta": 30,
+        "hint": 46,
+        "hwis": 46,
+        "hagi": 30,
+        "hdex": 46,
+        "hcha": 46
+      },
+      "lore": true,
+      "lore_group": null,
+      "prestige": true
+    },
+    {
+      "item_id": 175376,
+      "name": "Blazing Icon of Solusek Ro",
+      "stats": {
+        "hstr": 69,
+        "hsta": 45,
+        "hint": 59,
+        "hwis": 59,
+        "hagi": 69,
+        "hdex": 148,
+        "hcha": 69
+      },
+      "lore": true,
+      "lore_group": null,
+      "prestige": true
+    },
+    {
+      "item_id": 160664,
+      "name": "Bolstering Spring",
+      "stats": {
+        "hstr": 63,
+        "hsta": 19,
+        "hint": 29,
+        "hwis": 29,
+        "hagi": 19,
+        "hdex": 29,
+        "hcha": 29
       },
       "lore": true,
       "lore_group": null,
@@ -52,6 +292,166 @@
       "prestige": true
     },
     {
+      "item_id": 175582,
+      "name": "Brilliant Gem of Unraveling Order",
+      "stats": {
+        "hstr": 45,
+        "hsta": 69,
+        "hint": 150,
+        "hwis": 69,
+        "hagi": 59,
+        "hdex": 59,
+        "hcha": 69
+      },
+      "lore": true,
+      "lore_group": null,
+      "prestige": true
+    },
+    {
+      "item_id": 173582,
+      "name": "Brilliant Gem of Uprising",
+      "stats": {
+        "hstr": 42,
+        "hsta": 64,
+        "hint": 138,
+        "hwis": 64,
+        "hagi": 55,
+        "hdex": 55,
+        "hcha": 64
+      },
+      "lore": true,
+      "lore_group": null,
+      "prestige": true
+    },
+    {
+      "item_id": 165177,
+      "name": "Brilliant White Pearl",
+      "stats": {
+        "hstr": 25,
+        "hsta": 37,
+        "hint": 80,
+        "hwis": 37,
+        "hagi": 32,
+        "hdex": 32,
+        "hcha": 37
+      },
+      "lore": false,
+      "lore_group": null,
+      "prestige": true
+    },
+    {
+      "item_id": 169175,
+      "name": "Caleano's Gem of Heliacal Rising",
+      "stats": {
+        "hstr": 48,
+        "hsta": 31,
+        "hint": 41,
+        "hwis": 41,
+        "hagi": 103,
+        "hdex": 48,
+        "hcha": 48
+      },
+      "lore": false,
+      "lore_group": null,
+      "prestige": true
+    },
+    {
+      "item_id": 171375,
+      "name": "Candescent Heliotrope",
+      "stats": {
+        "hstr": 123,
+        "hsta": 38,
+        "hint": 57,
+        "hwis": 57,
+        "hagi": 38,
+        "hdex": 57,
+        "hcha": 57
+      },
+      "lore": true,
+      "lore_group": null,
+      "prestige": true
+    },
+    {
+      "item_id": 173379,
+      "name": "Captured Reflection of the Aurora",
+      "stats": {
+        "hstr": 41,
+        "hsta": 63,
+        "hint": 135,
+        "hwis": 63,
+        "hagi": 54,
+        "hdex": 54,
+        "hcha": 63
+      },
+      "lore": true,
+      "lore_group": null,
+      "prestige": true
+    },
+    {
+      "item_id": 165175,
+      "name": "Carved Panther Fang",
+      "stats": {
+        "hstr": 37,
+        "hsta": 25,
+        "hint": 32,
+        "hwis": 32,
+        "hagi": 80,
+        "hdex": 37,
+        "hcha": 37
+      },
+      "lore": false,
+      "lore_group": null,
+      "prestige": true
+    },
+    {
+      "item_id": 171579,
+      "name": "Celerity Stone of Perpetual Reverie",
+      "stats": {
+        "hstr": 58,
+        "hsta": 38,
+        "hint": 50,
+        "hwis": 50,
+        "hagi": 125,
+        "hdex": 58,
+        "hcha": 58
+      },
+      "lore": true,
+      "lore_group": null,
+      "prestige": true
+    },
+    {
+      "item_id": 165176,
+      "name": "Chunk of Glowing Health",
+      "stats": {
+        "hstr": 25,
+        "hsta": 80,
+        "hint": 37,
+        "hwis": 37,
+        "hagi": 37,
+        "hdex": 25,
+        "hcha": 37
+      },
+      "lore": false,
+      "lore_group": null,
+      "prestige": true
+    },
+    {
+      "item_id": 175377,
+      "name": "Codex of the Eightfold Dance",
+      "stats": {
+        "hstr": 69,
+        "hsta": 45,
+        "hint": 59,
+        "hwis": 59,
+        "hagi": 148,
+        "hdex": 69,
+        "hcha": 69
+      },
+      "lore": true,
+      "lore_group": null,
+      "prestige": true
+    },
+    {
       "item_id": 178374,
       "name": "Comrade's Chalice of the Crook",
       "stats": {
@@ -68,6 +468,502 @@
       "prestige": true
     },
     {
+      "item_id": 175375,
+      "name": "Comrade's Corrupted Cinderheart",
+      "stats": {
+        "hstr": 148,
+        "hsta": 45,
+        "hint": 69,
+        "hwis": 69,
+        "hagi": 45,
+        "hdex": 69,
+        "hcha": 69
+      },
+      "lore": true,
+      "lore_group": null,
+      "prestige": true
+    },
+    {
+      "item_id": 152188,
+      "name": "Conflagrant Celerity",
+      "stats": {
+        "hstr": 23,
+        "hsta": 16,
+        "hint": 19,
+        "hwis": 19,
+        "hagi": 48,
+        "hdex": 23,
+        "hcha": 23
+      },
+      "lore": true,
+      "lore_group": null,
+      "prestige": true
+    },
+    {
+      "item_id": 152185,
+      "name": "Conflagrant Harmony",
+      "stats": {
+        "hstr": 22,
+        "hsta": 22,
+        "hint": 22,
+        "hwis": 22,
+        "hagi": 22,
+        "hdex": 22,
+        "hcha": 22
+      },
+      "lore": true,
+      "lore_group": null,
+      "prestige": true
+    },
+    {
+      "item_id": 152190,
+      "name": "Conflagrant Ingenuity",
+      "stats": {
+        "hstr": 16,
+        "hsta": 23,
+        "hint": 48,
+        "hwis": 23,
+        "hagi": 19,
+        "hdex": 19,
+        "hcha": 23
+      },
+      "lore": true,
+      "lore_group": null,
+      "prestige": true
+    },
+    {
+      "item_id": 152186,
+      "name": "Conflagrant Intensity",
+      "stats": {
+        "hstr": 48,
+        "hsta": 16,
+        "hint": 23,
+        "hwis": 23,
+        "hagi": 16,
+        "hdex": 23,
+        "hcha": 23
+      },
+      "lore": true,
+      "lore_group": null,
+      "prestige": true
+    },
+    {
+      "item_id": 152187,
+      "name": "Conflagrant Proficiency",
+      "stats": {
+        "hstr": 23,
+        "hsta": 16,
+        "hint": 19,
+        "hwis": 19,
+        "hagi": 23,
+        "hdex": 48,
+        "hcha": 23
+      },
+      "lore": true,
+      "lore_group": null,
+      "prestige": true
+    },
+    {
+      "item_id": 152189,
+      "name": "Conflagrant Resilience",
+      "stats": {
+        "hstr": 16,
+        "hsta": 48,
+        "hint": 23,
+        "hwis": 23,
+        "hagi": 23,
+        "hdex": 16,
+        "hcha": 23
+      },
+      "lore": true,
+      "lore_group": null,
+      "prestige": true
+    },
+    {
+      "item_id": 152191,
+      "name": "Conflagrant Savviness",
+      "stats": {
+        "hstr": 16,
+        "hsta": 23,
+        "hint": 23,
+        "hwis": 48,
+        "hagi": 19,
+        "hdex": 19,
+        "hcha": 23
+      },
+      "lore": true,
+      "lore_group": null,
+      "prestige": true
+    },
+    {
+      "item_id": 163379,
+      "name": "Crystallized Memories",
+      "stats": {
+        "hstr": 23,
+        "hsta": 35,
+        "hint": 75,
+        "hwis": 35,
+        "hagi": 30,
+        "hdex": 30,
+        "hcha": 35
+      },
+      "lore": true,
+      "lore_group": null,
+      "prestige": true
+    },
+    {
+      "item_id": 171173,
+      "name": "Delight",
+      "stats": {
+        "hstr": 118,
+        "hsta": 36,
+        "hint": 55,
+        "hwis": 55,
+        "hagi": 36,
+        "hdex": 55,
+        "hcha": 55
+      },
+      "lore": false,
+      "lore_group": null,
+      "prestige": true
+    },
+    {
+      "item_id": 175178,
+      "name": "Diminished Oily Vial of the Canny",
+      "stats": {
+        "hstr": 44,
+        "hsta": 67,
+        "hint": 67,
+        "hwis": 143,
+        "hagi": 57,
+        "hdex": 57,
+        "hcha": 67
+      },
+      "lore": false,
+      "lore_group": null,
+      "prestige": true
+    },
+    {
+      "item_id": 169375,
+      "name": "Dire Fulgurating Amethyst",
+      "stats": {
+        "hstr": 110,
+        "hsta": 34,
+        "hint": 51,
+        "hwis": 51,
+        "hagi": 34,
+        "hdex": 51,
+        "hcha": 51
+      },
+      "lore": true,
+      "lore_group": null,
+      "prestige": true
+    },
+    {
+      "item_id": 165173,
+      "name": "Dire Hairball",
+      "stats": {
+        "hstr": 80,
+        "hsta": 25,
+        "hint": 37,
+        "hwis": 37,
+        "hagi": 25,
+        "hdex": 37,
+        "hcha": 37
+      },
+      "lore": false,
+      "lore_group": null,
+      "prestige": true
+    },
+    {
+      "item_id": 169379,
+      "name": "Doodad of Aurora's Luminosity",
+      "stats": {
+        "hstr": 34,
+        "hsta": 51,
+        "hint": 110,
+        "hwis": 51,
+        "hagi": 44,
+        "hdex": 44,
+        "hcha": 51
+      },
+      "lore": true,
+      "lore_group": null,
+      "prestige": true
+    },
+    {
+      "item_id": 151438,
+      "name": "Draconic Celerity",
+      "stats": {
+        "hstr": 24,
+        "hsta": 16,
+        "hint": 20,
+        "hwis": 20,
+        "hagi": 50,
+        "hdex": 24,
+        "hcha": 24
+      },
+      "lore": true,
+      "lore_group": null,
+      "prestige": true
+    },
+    {
+      "item_id": 151435,
+      "name": "Draconic Harmony",
+      "stats": {
+        "hstr": 23,
+        "hsta": 23,
+        "hint": 23,
+        "hwis": 23,
+        "hagi": 23,
+        "hdex": 23,
+        "hcha": 23
+      },
+      "lore": true,
+      "lore_group": null,
+      "prestige": true
+    },
+    {
+      "item_id": 151440,
+      "name": "Draconic Ingenuity",
+      "stats": {
+        "hstr": 16,
+        "hsta": 24,
+        "hint": 50,
+        "hwis": 24,
+        "hagi": 20,
+        "hdex": 20,
+        "hcha": 24
+      },
+      "lore": true,
+      "lore_group": null,
+      "prestige": true
+    },
+    {
+      "item_id": 151436,
+      "name": "Draconic Intensity",
+      "stats": {
+        "hstr": 50,
+        "hsta": 16,
+        "hint": 24,
+        "hwis": 24,
+        "hagi": 16,
+        "hdex": 24,
+        "hcha": 24
+      },
+      "lore": true,
+      "lore_group": null,
+      "prestige": true
+    },
+    {
+      "item_id": 151437,
+      "name": "Draconic Proficiency",
+      "stats": {
+        "hstr": 24,
+        "hsta": 16,
+        "hint": 20,
+        "hwis": 20,
+        "hagi": 24,
+        "hdex": 50,
+        "hcha": 24
+      },
+      "lore": true,
+      "lore_group": null,
+      "prestige": true
+    },
+    {
+      "item_id": 151439,
+      "name": "Draconic Resilience",
+      "stats": {
+        "hstr": 16,
+        "hsta": 50,
+        "hint": 24,
+        "hwis": 24,
+        "hagi": 24,
+        "hdex": 16,
+        "hcha": 24
+      },
+      "lore": true,
+      "lore_group": null,
+      "prestige": true
+    },
+    {
+      "item_id": 151441,
+      "name": "Draconic Savviness",
+      "stats": {
+        "hstr": 16,
+        "hsta": 24,
+        "hint": 24,
+        "hwis": 50,
+        "hagi": 20,
+        "hdex": 20,
+        "hcha": 24
+      },
+      "lore": true,
+      "lore_group": null,
+      "prestige": true
+    },
+    {
+      "item_id": 165376,
+      "name": "Driz's Rage",
+      "stats": {
+        "hstr": 40,
+        "hsta": 26,
+        "hint": 34,
+        "hwis": 34,
+        "hagi": 40,
+        "hdex": 85,
+        "hcha": 40
+      },
+      "lore": true,
+      "lore_group": null,
+      "prestige": true
+    },
+    {
+      "item_id": 171380,
+      "name": "Elisel's Gem of Virtue",
+      "stats": {
+        "hstr": 38,
+        "hsta": 57,
+        "hint": 57,
+        "hwis": 123,
+        "hagi": 49,
+        "hdex": 49,
+        "hcha": 57
+      },
+      "lore": true,
+      "lore_group": null,
+      "prestige": true
+    },
+    {
+      "item_id": 148179,
+      "name": "Emblem of Adroitness",
+      "stats": {
+        "hstr": 12,
+        "hsta": 12,
+        "hint": 12,
+        "hwis": 12,
+        "hagi": 34,
+        "hdex": 12,
+        "hcha": 12
+      },
+      "lore": false,
+      "lore_group": null,
+      "prestige": true
+    },
+    {
+      "item_id": 148176,
+      "name": "Emblem of Combine Diplomacy",
+      "stats": {
+        "hstr": 17,
+        "hsta": 17,
+        "hint": 17,
+        "hwis": 17,
+        "hagi": 17,
+        "hdex": 17,
+        "hcha": 17
+      },
+      "lore": false,
+      "lore_group": null,
+      "prestige": true
+    },
+    {
+      "item_id": 148178,
+      "name": "Emblem of Finesse",
+      "stats": {
+        "hstr": 12,
+        "hsta": 12,
+        "hint": 12,
+        "hwis": 12,
+        "hagi": 12,
+        "hdex": 34,
+        "hcha": 12
+      },
+      "lore": false,
+      "lore_group": null,
+      "prestige": true
+    },
+    {
+      "item_id": 148181,
+      "name": "Emblem of Lcea Katta's Insight",
+      "stats": {
+        "hstr": 12,
+        "hsta": 12,
+        "hint": 34,
+        "hwis": 12,
+        "hagi": 12,
+        "hdex": 12,
+        "hcha": 12
+      },
+      "lore": false,
+      "lore_group": null,
+      "prestige": true
+    },
+    {
+      "item_id": 148177,
+      "name": "Emblem of Potency",
+      "stats": {
+        "hstr": 34,
+        "hsta": 12,
+        "hint": 12,
+        "hwis": 12,
+        "hagi": 12,
+        "hdex": 12,
+        "hcha": 12
+      },
+      "lore": false,
+      "lore_group": null,
+      "prestige": true
+    },
+    {
+      "item_id": 148183,
+      "name": "Emblem of Tenacity",
+      "stats": {
+        "hstr": 12,
+        "hsta": 12,
+        "hint": 12,
+        "hwis": 12,
+        "hagi": 12,
+        "hdex": 12,
+        "hcha": 34
+      },
+      "lore": false,
+      "lore_group": null,
+      "prestige": true
+    },
+    {
+      "item_id": 148182,
+      "name": "Emblem of Tsaph Katta's Wisdom",
+      "stats": {
+        "hstr": 12,
+        "hsta": 12,
+        "hint": 12,
+        "hwis": 34,
+        "hagi": 12,
+        "hdex": 12,
+        "hcha": 12
+      },
+      "lore": false,
+      "lore_group": null,
+      "prestige": true
+    },
+    {
+      "item_id": 148180,
+      "name": "Emblem of Vigor",
+      "stats": {
+        "hstr": 12,
+        "hsta": 34,
+        "hint": 12,
+        "hwis": 12,
+        "hagi": 12,
+        "hdex": 12,
+        "hcha": 12
+      },
+      "lore": false,
+      "lore_group": null,
+      "prestige": true
+    },
+    {
       "item_id": 178583,
       "name": "Empathetic Gem of Mirrored Coins",
       "stats": {
@@ -78,6 +974,102 @@
         "hagi": 64,
         "hdex": 64,
         "hcha": 75
+      },
+      "lore": true,
+      "lore_group": null,
+      "prestige": true
+    },
+    {
+      "item_id": 175583,
+      "name": "Empathetic Gem of Unraveling Order",
+      "stats": {
+        "hstr": 45,
+        "hsta": 69,
+        "hint": 69,
+        "hwis": 150,
+        "hagi": 59,
+        "hdex": 59,
+        "hcha": 69
+      },
+      "lore": true,
+      "lore_group": null,
+      "prestige": true
+    },
+    {
+      "item_id": 173583,
+      "name": "Empathetic Gem of Uprising",
+      "stats": {
+        "hstr": 42,
+        "hsta": 64,
+        "hint": 64,
+        "hwis": 138,
+        "hagi": 55,
+        "hdex": 55,
+        "hcha": 64
+      },
+      "lore": true,
+      "lore_group": null,
+      "prestige": true
+    },
+    {
+      "item_id": 165178,
+      "name": "Enchanted Ancient Chain",
+      "stats": {
+        "hstr": 25,
+        "hsta": 37,
+        "hint": 37,
+        "hwis": 80,
+        "hagi": 32,
+        "hdex": 32,
+        "hcha": 37
+      },
+      "lore": false,
+      "lore_group": null,
+      "prestige": true
+    },
+    {
+      "item_id": 171172,
+      "name": "Equivalence of the Trepid Water",
+      "stats": {
+        "hstr": 69,
+        "hsta": 69,
+        "hint": 69,
+        "hwis": 69,
+        "hagi": 69,
+        "hdex": 69,
+        "hcha": 69
+      },
+      "lore": false,
+      "lore_group": null,
+      "prestige": true
+    },
+    {
+      "item_id": 165379,
+      "name": "Ethereal Gold Dragon Heart",
+      "stats": {
+        "hstr": 26,
+        "hsta": 40,
+        "hint": 85,
+        "hwis": 40,
+        "hagi": 34,
+        "hdex": 34,
+        "hcha": 40
+      },
+      "lore": true,
+      "lore_group": null,
+      "prestige": true
+    },
+    {
+      "item_id": 165380,
+      "name": "Flayed Paebala Stone Eye",
+      "stats": {
+        "hstr": 26,
+        "hsta": 40,
+        "hint": 40,
+        "hwis": 85,
+        "hagi": 34,
+        "hdex": 34,
+        "hcha": 40
       },
       "lore": true,
       "lore_group": null,
@@ -100,6 +1092,70 @@
       "prestige": true
     },
     {
+      "item_id": 175580,
+      "name": "Flowing Gem of Unraveling Order",
+      "stats": {
+        "hstr": 69,
+        "hsta": 45,
+        "hint": 59,
+        "hwis": 59,
+        "hagi": 150,
+        "hdex": 69,
+        "hcha": 69
+      },
+      "lore": true,
+      "lore_group": null,
+      "prestige": true
+    },
+    {
+      "item_id": 173580,
+      "name": "Flowing Gem of Uprising",
+      "stats": {
+        "hstr": 64,
+        "hsta": 42,
+        "hint": 55,
+        "hwis": 55,
+        "hagi": 138,
+        "hdex": 64,
+        "hcha": 64
+      },
+      "lore": true,
+      "lore_group": null,
+      "prestige": true
+    },
+    {
+      "item_id": 129895,
+      "name": "Forgotten Gemstone",
+      "stats": {
+        "hstr": 45,
+        "hsta": 45,
+        "hint": 45,
+        "hwis": 45,
+        "hagi": 45,
+        "hdex": 45,
+        "hcha": 45
+      },
+      "lore": true,
+      "lore_group": "Ancient Treasures",
+      "prestige": true
+    },
+    {
+      "item_id": 163375,
+      "name": "Frozen Gnome Eye",
+      "stats": {
+        "hstr": 75,
+        "hsta": 23,
+        "hint": 35,
+        "hwis": 35,
+        "hagi": 23,
+        "hdex": 35,
+        "hcha": 35
+      },
+      "lore": true,
+      "lore_group": null,
+      "prestige": true
+    },
+    {
       "item_id": 178377,
       "name": "Gem of Favor",
       "stats": {
@@ -110,6 +1166,150 @@
         "hagi": 160,
         "hdex": 75,
         "hcha": 75
+      },
+      "lore": true,
+      "lore_group": null,
+      "prestige": true
+    },
+    {
+      "item_id": 175378,
+      "name": "Gem of Sly Wind",
+      "stats": {
+        "hstr": 45,
+        "hsta": 148,
+        "hint": 69,
+        "hwis": 69,
+        "hagi": 69,
+        "hdex": 45,
+        "hcha": 69
+      },
+      "lore": true,
+      "lore_group": null,
+      "prestige": true
+    },
+    {
+      "item_id": 175374,
+      "name": "Gemstone of Convergence",
+      "stats": {
+        "hstr": 86,
+        "hsta": 86,
+        "hint": 86,
+        "hwis": 86,
+        "hagi": 86,
+        "hdex": 86,
+        "hcha": 86
+      },
+      "lore": true,
+      "lore_group": null,
+      "prestige": true
+    },
+    {
+      "item_id": 173174,
+      "name": "Glittering Token of Horror",
+      "stats": {
+        "hstr": 61,
+        "hsta": 40,
+        "hint": 52,
+        "hwis": 52,
+        "hagi": 61,
+        "hdex": 130,
+        "hcha": 61
+      },
+      "lore": false,
+      "lore_group": null,
+      "prestige": true
+    },
+    {
+      "item_id": 173177,
+      "name": "Glittering Token of Joy",
+      "stats": {
+        "hstr": 40,
+        "hsta": 61,
+        "hint": 130,
+        "hwis": 61,
+        "hagi": 52,
+        "hdex": 52,
+        "hcha": 61
+      },
+      "lore": false,
+      "lore_group": null,
+      "prestige": true
+    },
+    {
+      "item_id": 173173,
+      "name": "Glittering Token of Rage",
+      "stats": {
+        "hstr": 130,
+        "hsta": 40,
+        "hint": 61,
+        "hwis": 61,
+        "hagi": 40,
+        "hdex": 61,
+        "hcha": 61
+      },
+      "lore": false,
+      "lore_group": null,
+      "prestige": true
+    },
+    {
+      "item_id": 173178,
+      "name": "Glittering Token of Serenity",
+      "stats": {
+        "hstr": 40,
+        "hsta": 61,
+        "hint": 61,
+        "hwis": 130,
+        "hagi": 52,
+        "hdex": 52,
+        "hcha": 61
+      },
+      "lore": false,
+      "lore_group": null,
+      "prestige": true
+    },
+    {
+      "item_id": 173176,
+      "name": "Glittering Token of Sorrow",
+      "stats": {
+        "hstr": 40,
+        "hsta": 130,
+        "hint": 61,
+        "hwis": 61,
+        "hagi": 61,
+        "hdex": 40,
+        "hcha": 61
+      },
+      "lore": false,
+      "lore_group": null,
+      "prestige": true
+    },
+    {
+      "item_id": 173175,
+      "name": "Glittering Token of Surprise",
+      "stats": {
+        "hstr": 61,
+        "hsta": 40,
+        "hint": 52,
+        "hwis": 52,
+        "hagi": 130,
+        "hdex": 61,
+        "hcha": 61
+      },
+      "lore": false,
+      "lore_group": null,
+      "prestige": true
+    },
+    {
+      "item_id": 160663,
+      "name": "Gnomelike Gyro Pinion",
+      "stats": {
+        "hstr": 28,
+        "hsta": 28,
+        "hint": 28,
+        "hwis": 28,
+        "hagi": 28,
+        "hdex": 28,
+        "hcha": 28
       },
       "lore": true,
       "lore_group": null,
@@ -148,6 +1348,22 @@
       "prestige": true
     },
     {
+      "item_id": 171576,
+      "name": "Harmonious Stone of Perpetual Reverie",
+      "stats": {
+        "hstr": 79,
+        "hsta": 79,
+        "hint": 79,
+        "hwis": 79,
+        "hagi": 79,
+        "hdex": 79,
+        "hcha": 79
+      },
+      "lore": true,
+      "lore_group": null,
+      "prestige": true
+    },
+    {
       "item_id": 178378,
       "name": "Heart of an Adventurer",
       "stats": {
@@ -158,6 +1374,70 @@
         "hagi": 75,
         "hdex": 49,
         "hcha": 75
+      },
+      "lore": true,
+      "lore_group": null,
+      "prestige": true
+    },
+    {
+      "item_id": 165377,
+      "name": "Icy Barrier of the Loresinger",
+      "stats": {
+        "hstr": 40,
+        "hsta": 26,
+        "hint": 34,
+        "hwis": 34,
+        "hagi": 85,
+        "hdex": 40,
+        "hcha": 40
+      },
+      "lore": true,
+      "lore_group": null,
+      "prestige": true
+    },
+    {
+      "item_id": 167380,
+      "name": "Illusive Sound",
+      "stats": {
+        "hstr": 30,
+        "hsta": 46,
+        "hint": 46,
+        "hwis": 98,
+        "hagi": 39,
+        "hdex": 39,
+        "hcha": 46
+      },
+      "lore": true,
+      "lore_group": null,
+      "prestige": true
+    },
+    {
+      "item_id": 173378,
+      "name": "Immovable Green Gem",
+      "stats": {
+        "hstr": 41,
+        "hsta": 135,
+        "hint": 63,
+        "hwis": 63,
+        "hagi": 63,
+        "hdex": 41,
+        "hcha": 63
+      },
+      "lore": true,
+      "lore_group": null,
+      "prestige": true
+    },
+    {
+      "item_id": 173375,
+      "name": "Indurate Monitor Eye",
+      "stats": {
+        "hstr": 135,
+        "hsta": 41,
+        "hint": 63,
+        "hwis": 63,
+        "hagi": 41,
+        "hdex": 63,
+        "hcha": 63
       },
       "lore": true,
       "lore_group": null,
@@ -180,6 +1460,86 @@
       "prestige": true
     },
     {
+      "item_id": 171581,
+      "name": "Ingenious Stone of Perpetual Reverie",
+      "stats": {
+        "hstr": 38,
+        "hsta": 58,
+        "hint": 125,
+        "hwis": 58,
+        "hagi": 50,
+        "hdex": 50,
+        "hcha": 58
+      },
+      "lore": true,
+      "lore_group": null,
+      "prestige": true
+    },
+    {
+      "item_id": 171577,
+      "name": "Intense Stone of Perpetual Reverie",
+      "stats": {
+        "hstr": 125,
+        "hsta": 38,
+        "hint": 58,
+        "hwis": 58,
+        "hagi": 38,
+        "hdex": 58,
+        "hcha": 58
+      },
+      "lore": true,
+      "lore_group": null,
+      "prestige": true
+    },
+    {
+      "item_id": 163175,
+      "name": "Jade Infused Velium Jewel",
+      "stats": {
+        "hstr": 33,
+        "hsta": 22,
+        "hint": 28,
+        "hwis": 28,
+        "hagi": 70,
+        "hdex": 33,
+        "hcha": 33
+      },
+      "lore": false,
+      "lore_group": null,
+      "prestige": true
+    },
+    {
+      "item_id": 163174,
+      "name": "Jasper Infused Velium Jewel",
+      "stats": {
+        "hstr": 33,
+        "hsta": 22,
+        "hint": 28,
+        "hwis": 28,
+        "hagi": 33,
+        "hdex": 70,
+        "hcha": 33
+      },
+      "lore": false,
+      "lore_group": null,
+      "prestige": true
+    },
+    {
+      "item_id": 171176,
+      "name": "Lazam's Tune",
+      "stats": {
+        "hstr": 36,
+        "hsta": 118,
+        "hint": 55,
+        "hwis": 55,
+        "hagi": 55,
+        "hdex": 36,
+        "hcha": 55
+      },
+      "lore": false,
+      "lore_group": null,
+      "prestige": true
+    },
+    {
       "item_id": 178177,
       "name": "Lovely Tablet of Poetry",
       "stats": {
@@ -190,6 +1550,150 @@
         "hagi": 62,
         "hdex": 62,
         "hcha": 72
+      },
+      "lore": false,
+      "lore_group": null,
+      "prestige": true
+    },
+    {
+      "item_id": 167579,
+      "name": "Luclinite Ensanguined Celerity",
+      "stats": {
+        "hstr": 47,
+        "hsta": 31,
+        "hint": 40,
+        "hwis": 40,
+        "hagi": 100,
+        "hdex": 47,
+        "hcha": 47
+      },
+      "lore": true,
+      "lore_group": null,
+      "prestige": true
+    },
+    {
+      "item_id": 167576,
+      "name": "Luclinite Ensanguined Harmony",
+      "stats": {
+        "hstr": 63,
+        "hsta": 63,
+        "hint": 63,
+        "hwis": 63,
+        "hagi": 63,
+        "hdex": 63,
+        "hcha": 63
+      },
+      "lore": true,
+      "lore_group": null,
+      "prestige": true
+    },
+    {
+      "item_id": 167581,
+      "name": "Luclinite Ensanguined Ingenuity",
+      "stats": {
+        "hstr": 31,
+        "hsta": 47,
+        "hint": 100,
+        "hwis": 47,
+        "hagi": 40,
+        "hdex": 40,
+        "hcha": 47
+      },
+      "lore": true,
+      "lore_group": null,
+      "prestige": true
+    },
+    {
+      "item_id": 167577,
+      "name": "Luclinite Ensanguined Intensity",
+      "stats": {
+        "hstr": 100,
+        "hsta": 31,
+        "hint": 47,
+        "hwis": 47,
+        "hagi": 31,
+        "hdex": 47,
+        "hcha": 47
+      },
+      "lore": true,
+      "lore_group": null,
+      "prestige": true
+    },
+    {
+      "item_id": 167578,
+      "name": "Luclinite Ensanguined Proficiency",
+      "stats": {
+        "hstr": 47,
+        "hsta": 31,
+        "hint": 40,
+        "hwis": 40,
+        "hagi": 47,
+        "hdex": 100,
+        "hcha": 47
+      },
+      "lore": true,
+      "lore_group": null,
+      "prestige": true
+    },
+    {
+      "item_id": 167580,
+      "name": "Luclinite Ensanguined Resilience",
+      "stats": {
+        "hstr": 31,
+        "hsta": 100,
+        "hint": 47,
+        "hwis": 47,
+        "hagi": 47,
+        "hdex": 31,
+        "hcha": 47
+      },
+      "lore": true,
+      "lore_group": null,
+      "prestige": true
+    },
+    {
+      "item_id": 167582,
+      "name": "Luclinite Ensanguined Savviness",
+      "stats": {
+        "hstr": 31,
+        "hsta": 47,
+        "hint": 47,
+        "hwis": 100,
+        "hagi": 40,
+        "hdex": 40,
+        "hcha": 47
+      },
+      "lore": true,
+      "lore_group": null,
+      "prestige": true
+    },
+    {
+      "item_id": 173374,
+      "name": "Magically Balanced Green Gem",
+      "stats": {
+        "hstr": 78,
+        "hsta": 78,
+        "hint": 78,
+        "hwis": 78,
+        "hagi": 78,
+        "hdex": 78,
+        "hcha": 78
+      },
+      "lore": true,
+      "lore_group": null,
+      "prestige": true
+    },
+    {
+      "item_id": 169178,
+      "name": "Maia's Gem of Heliacal Rising",
+      "stats": {
+        "hstr": 31,
+        "hsta": 48,
+        "hint": 48,
+        "hwis": 103,
+        "hagi": 41,
+        "hdex": 41,
+        "hcha": 48
       },
       "lore": false,
       "lore_group": null,
@@ -212,6 +1716,54 @@
       "prestige": true
     },
     {
+      "item_id": 165375,
+      "name": "Massive Stone of Hsagra",
+      "stats": {
+        "hstr": 85,
+        "hsta": 26,
+        "hint": 40,
+        "hwis": 40,
+        "hagi": 26,
+        "hdex": 40,
+        "hcha": 40
+      },
+      "lore": true,
+      "lore_group": null,
+      "prestige": true
+    },
+    {
+      "item_id": 163995,
+      "name": "Master's Curio",
+      "stats": {
+        "hstr": 140,
+        "hsta": 140,
+        "hint": 140,
+        "hwis": 140,
+        "hagi": 140,
+        "hdex": 140,
+        "hcha": 140
+      },
+      "lore": true,
+      "lore_group": null,
+      "prestige": true
+    },
+    {
+      "item_id": 169174,
+      "name": "Merope's Gem of Heliacal Rising",
+      "stats": {
+        "hstr": 48,
+        "hsta": 31,
+        "hint": 41,
+        "hwis": 41,
+        "hagi": 48,
+        "hdex": 103,
+        "hcha": 48
+      },
+      "lore": false,
+      "lore_group": null,
+      "prestige": true
+    },
+    {
       "item_id": 178578,
       "name": "Mighty Gem of Mirrored Coins",
       "stats": {
@@ -222,6 +1774,342 @@
         "hagi": 49,
         "hdex": 75,
         "hcha": 75
+      },
+      "lore": true,
+      "lore_group": null,
+      "prestige": true
+    },
+    {
+      "item_id": 175578,
+      "name": "Mighty Gem of Unraveling Order",
+      "stats": {
+        "hstr": 150,
+        "hsta": 45,
+        "hint": 69,
+        "hwis": 69,
+        "hagi": 45,
+        "hdex": 69,
+        "hcha": 69
+      },
+      "lore": true,
+      "lore_group": null,
+      "prestige": true
+    },
+    {
+      "item_id": 173578,
+      "name": "Mighty Gem of Uprising",
+      "stats": {
+        "hstr": 138,
+        "hsta": 42,
+        "hint": 64,
+        "hwis": 64,
+        "hagi": 42,
+        "hdex": 64,
+        "hcha": 64
+      },
+      "lore": true,
+      "lore_group": null,
+      "prestige": true
+    },
+    {
+      "item_id": 160666,
+      "name": "Miniature Spring",
+      "stats": {
+        "hstr": 29,
+        "hsta": 19,
+        "hint": 25,
+        "hwis": 25,
+        "hagi": 63,
+        "hdex": 29,
+        "hcha": 29
+      },
+      "lore": true,
+      "lore_group": null,
+      "prestige": true
+    },
+    {
+      "item_id": 173377,
+      "name": "Monitor's Iris Shard",
+      "stats": {
+        "hstr": 63,
+        "hsta": 41,
+        "hint": 54,
+        "hwis": 54,
+        "hagi": 135,
+        "hdex": 63,
+        "hcha": 63
+      },
+      "lore": true,
+      "lore_group": null,
+      "prestige": true
+    },
+    {
+      "item_id": 160386,
+      "name": "Mortal Celestial Brawny Spark",
+      "stats": {
+        "hstr": 60,
+        "hsta": 18,
+        "hint": 28,
+        "hwis": 28,
+        "hagi": 18,
+        "hdex": 28,
+        "hcha": 28
+      },
+      "lore": true,
+      "lore_group": null,
+      "prestige": true
+    },
+    {
+      "item_id": 160387,
+      "name": "Mortal Celestial Deft Spark",
+      "stats": {
+        "hstr": 28,
+        "hsta": 18,
+        "hint": 24,
+        "hwis": 24,
+        "hagi": 28,
+        "hdex": 60,
+        "hcha": 28
+      },
+      "lore": true,
+      "lore_group": null,
+      "prestige": true
+    },
+    {
+      "item_id": 160385,
+      "name": "Mortal Celestial Equilibrium Spark",
+      "stats": {
+        "hstr": 27,
+        "hsta": 27,
+        "hint": 27,
+        "hwis": 27,
+        "hagi": 27,
+        "hdex": 27,
+        "hcha": 27
+      },
+      "lore": true,
+      "lore_group": null,
+      "prestige": true
+    },
+    {
+      "item_id": 160390,
+      "name": "Mortal Celestial Incisive Spark",
+      "stats": {
+        "hstr": 18,
+        "hsta": 28,
+        "hint": 60,
+        "hwis": 28,
+        "hagi": 24,
+        "hdex": 24,
+        "hcha": 28
+      },
+      "lore": true,
+      "lore_group": null,
+      "prestige": true
+    },
+    {
+      "item_id": 160388,
+      "name": "Mortal Celestial Nimble Spark",
+      "stats": {
+        "hstr": 28,
+        "hsta": 18,
+        "hint": 24,
+        "hwis": 24,
+        "hagi": 60,
+        "hdex": 28,
+        "hcha": 28
+      },
+      "lore": true,
+      "lore_group": null,
+      "prestige": true
+    },
+    {
+      "item_id": 160391,
+      "name": "Mortal Celestial Shrewd Spark",
+      "stats": {
+        "hstr": 18,
+        "hsta": 28,
+        "hint": 28,
+        "hwis": 60,
+        "hagi": 24,
+        "hdex": 24,
+        "hcha": 28
+      },
+      "lore": true,
+      "lore_group": null,
+      "prestige": true
+    },
+    {
+      "item_id": 160389,
+      "name": "Mortal Celestial Vigorous Spark",
+      "stats": {
+        "hstr": 18,
+        "hsta": 60,
+        "hint": 28,
+        "hwis": 28,
+        "hagi": 28,
+        "hdex": 18,
+        "hcha": 28
+      },
+      "lore": true,
+      "lore_group": null,
+      "prestige": true
+    },
+    {
+      "item_id": 160176,
+      "name": "Mortal Corporeal Brawny Zephyr",
+      "stats": {
+        "hstr": 55,
+        "hsta": 17,
+        "hint": 26,
+        "hwis": 26,
+        "hagi": 17,
+        "hdex": 26,
+        "hcha": 26
+      },
+      "lore": false,
+      "lore_group": null,
+      "prestige": true
+    },
+    {
+      "item_id": 160177,
+      "name": "Mortal Corporeal Deft Zephyr",
+      "stats": {
+        "hstr": 26,
+        "hsta": 17,
+        "hint": 22,
+        "hwis": 22,
+        "hagi": 26,
+        "hdex": 55,
+        "hcha": 26
+      },
+      "lore": false,
+      "lore_group": null,
+      "prestige": true
+    },
+    {
+      "item_id": 160175,
+      "name": "Mortal Corporeal Equilibrium Zephyr",
+      "stats": {
+        "hstr": 25,
+        "hsta": 25,
+        "hint": 25,
+        "hwis": 25,
+        "hagi": 25,
+        "hdex": 25,
+        "hcha": 25
+      },
+      "lore": false,
+      "lore_group": null,
+      "prestige": true
+    },
+    {
+      "item_id": 160180,
+      "name": "Mortal Corporeal Incisive Zephyr",
+      "stats": {
+        "hstr": 17,
+        "hsta": 26,
+        "hint": 55,
+        "hwis": 26,
+        "hagi": 22,
+        "hdex": 22,
+        "hcha": 26
+      },
+      "lore": false,
+      "lore_group": null,
+      "prestige": true
+    },
+    {
+      "item_id": 160178,
+      "name": "Mortal Corporeal Nimble Zephyr",
+      "stats": {
+        "hstr": 26,
+        "hsta": 17,
+        "hint": 22,
+        "hwis": 22,
+        "hagi": 55,
+        "hdex": 26,
+        "hcha": 26
+      },
+      "lore": false,
+      "lore_group": null,
+      "prestige": true
+    },
+    {
+      "item_id": 160181,
+      "name": "Mortal Corporeal Shrewd Zephyr",
+      "stats": {
+        "hstr": 17,
+        "hsta": 26,
+        "hint": 26,
+        "hwis": 55,
+        "hagi": 22,
+        "hdex": 22,
+        "hcha": 26
+      },
+      "lore": false,
+      "lore_group": null,
+      "prestige": true
+    },
+    {
+      "item_id": 160179,
+      "name": "Mortal Corporeal Vigorous Zephyr",
+      "stats": {
+        "hstr": 17,
+        "hsta": 55,
+        "hint": 26,
+        "hwis": 26,
+        "hagi": 26,
+        "hdex": 17,
+        "hcha": 26
+      },
+      "lore": false,
+      "lore_group": null,
+      "prestige": true
+    },
+    {
+      "item_id": 167374,
+      "name": "Mysterious Medicine Vessel",
+      "stats": {
+        "hstr": 59,
+        "hsta": 59,
+        "hint": 59,
+        "hwis": 59,
+        "hagi": 59,
+        "hdex": 59,
+        "hcha": 59
+      },
+      "lore": true,
+      "lore_group": null,
+      "prestige": true
+    },
+    {
+      "item_id": 129896,
+      "name": "Nathsar Diamond",
+      "stats": {
+        "hstr": 80,
+        "hsta": 80,
+        "hint": 80,
+        "hwis": 80,
+        "hagi": 80,
+        "hdex": 80,
+        "hcha": 80
+      },
+      "lore": true,
+      "lore_group": "Ancient Treasures",
+      "prestige": true
+    },
+    {
+      "item_id": 167377,
+      "name": "Nimble Crystalline Shard",
+      "stats": {
+        "hstr": 46,
+        "hsta": 30,
+        "hint": 39,
+        "hwis": 39,
+        "hagi": 98,
+        "hdex": 46,
+        "hcha": 46
       },
       "lore": true,
       "lore_group": null,
@@ -244,6 +2132,86 @@
       "prestige": true
     },
     {
+      "item_id": 175579,
+      "name": "Nimble Gem of Unraveling Order",
+      "stats": {
+        "hstr": 69,
+        "hsta": 45,
+        "hint": 59,
+        "hwis": 59,
+        "hagi": 69,
+        "hdex": 150,
+        "hcha": 69
+      },
+      "lore": true,
+      "lore_group": null,
+      "prestige": true
+    },
+    {
+      "item_id": 173579,
+      "name": "Nimble Gem of Uprising",
+      "stats": {
+        "hstr": 64,
+        "hsta": 42,
+        "hint": 55,
+        "hwis": 55,
+        "hagi": 64,
+        "hdex": 138,
+        "hcha": 64
+      },
+      "lore": true,
+      "lore_group": null,
+      "prestige": true
+    },
+    {
+      "item_id": 167376,
+      "name": "Norrathian Stone of Sure Flight",
+      "stats": {
+        "hstr": 46,
+        "hsta": 30,
+        "hint": 39,
+        "hwis": 39,
+        "hagi": 46,
+        "hdex": 98,
+        "hcha": 46
+      },
+      "lore": true,
+      "lore_group": null,
+      "prestige": true
+    },
+    {
+      "item_id": 175380,
+      "name": "Obsidian Orb of Scrykin Suffering",
+      "stats": {
+        "hstr": 45,
+        "hsta": 69,
+        "hint": 69,
+        "hwis": 148,
+        "hagi": 59,
+        "hdex": 59,
+        "hcha": 69
+      },
+      "lore": true,
+      "lore_group": null,
+      "prestige": true
+    },
+    {
+      "item_id": 169378,
+      "name": "Ossified Eye of the Eelworm",
+      "stats": {
+        "hstr": 34,
+        "hsta": 110,
+        "hint": 51,
+        "hwis": 51,
+        "hagi": 51,
+        "hdex": 34,
+        "hcha": 51
+      },
+      "lore": true,
+      "lore_group": null,
+      "prestige": true
+    },
+    {
       "item_id": 178178,
       "name": "Pastel Paintbrush",
       "stats": {
@@ -260,6 +2228,294 @@
       "prestige": true
     },
     {
+      "item_id": 165172,
+      "name": "Pearlescent Scale",
+      "stats": {
+        "hstr": 47,
+        "hsta": 47,
+        "hint": 47,
+        "hwis": 47,
+        "hagi": 47,
+        "hdex": 47,
+        "hcha": 47
+      },
+      "lore": false,
+      "lore_group": null,
+      "prestige": true
+    },
+    {
+      "item_id": 169374,
+      "name": "Perfectly Balanced Pocketknife",
+      "stats": {
+        "hstr": 66,
+        "hsta": 66,
+        "hint": 66,
+        "hwis": 66,
+        "hagi": 66,
+        "hdex": 66,
+        "hcha": 66
+      },
+      "lore": true,
+      "lore_group": null,
+      "prestige": true
+    },
+    {
+      "item_id": 169579,
+      "name": "Phantasmal Luclinite Stone of Celerity",
+      "stats": {
+        "hstr": 54,
+        "hsta": 35,
+        "hint": 46,
+        "hwis": 46,
+        "hagi": 115,
+        "hdex": 54,
+        "hcha": 54
+      },
+      "lore": true,
+      "lore_group": null,
+      "prestige": true
+    },
+    {
+      "item_id": 169576,
+      "name": "Phantasmal Luclinite Stone of Harmony",
+      "stats": {
+        "hstr": 73,
+        "hsta": 73,
+        "hint": 73,
+        "hwis": 73,
+        "hagi": 73,
+        "hdex": 73,
+        "hcha": 73
+      },
+      "lore": true,
+      "lore_group": null,
+      "prestige": true
+    },
+    {
+      "item_id": 169581,
+      "name": "Phantasmal Luclinite Stone of Ingenuity",
+      "stats": {
+        "hstr": 35,
+        "hsta": 54,
+        "hint": 115,
+        "hwis": 54,
+        "hagi": 46,
+        "hdex": 46,
+        "hcha": 54
+      },
+      "lore": true,
+      "lore_group": null,
+      "prestige": true
+    },
+    {
+      "item_id": 169577,
+      "name": "Phantasmal Luclinite Stone of Intensity",
+      "stats": {
+        "hstr": 115,
+        "hsta": 35,
+        "hint": 54,
+        "hwis": 54,
+        "hagi": 35,
+        "hdex": 54,
+        "hcha": 54
+      },
+      "lore": true,
+      "lore_group": null,
+      "prestige": true
+    },
+    {
+      "item_id": 169578,
+      "name": "Phantasmal Luclinite Stone of Proficiency",
+      "stats": {
+        "hstr": 54,
+        "hsta": 35,
+        "hint": 46,
+        "hwis": 46,
+        "hagi": 54,
+        "hdex": 115,
+        "hcha": 54
+      },
+      "lore": true,
+      "lore_group": null,
+      "prestige": true
+    },
+    {
+      "item_id": 169580,
+      "name": "Phantasmal Luclinite Stone of Resilience",
+      "stats": {
+        "hstr": 35,
+        "hsta": 115,
+        "hint": 54,
+        "hwis": 54,
+        "hagi": 54,
+        "hdex": 35,
+        "hcha": 54
+      },
+      "lore": true,
+      "lore_group": null,
+      "prestige": true
+    },
+    {
+      "item_id": 169582,
+      "name": "Phantasmal Luclinite Stone of Savviness",
+      "stats": {
+        "hstr": 35,
+        "hsta": 54,
+        "hint": 54,
+        "hwis": 115,
+        "hagi": 46,
+        "hdex": 46,
+        "hcha": 54
+      },
+      "lore": true,
+      "lore_group": null,
+      "prestige": true
+    },
+    {
+      "item_id": 171376,
+      "name": "Pieces of Shredded Wings",
+      "stats": {
+        "hstr": 57,
+        "hsta": 38,
+        "hint": 49,
+        "hwis": 49,
+        "hagi": 57,
+        "hdex": 123,
+        "hcha": 57
+      },
+      "lore": true,
+      "lore_group": null,
+      "prestige": true
+    },
+    {
+      "item_id": 169172,
+      "name": "Pleione's Gem of Heliacal Rising",
+      "stats": {
+        "hstr": 60,
+        "hsta": 60,
+        "hint": 60,
+        "hwis": 60,
+        "hagi": 60,
+        "hdex": 60,
+        "hcha": 60
+      },
+      "lore": false,
+      "lore_group": null,
+      "prestige": true
+    },
+    {
+      "item_id": 171578,
+      "name": "Proficient Stone of Perpetual Reverie",
+      "stats": {
+        "hstr": 58,
+        "hsta": 38,
+        "hint": 50,
+        "hwis": 50,
+        "hagi": 58,
+        "hdex": 125,
+        "hcha": 58
+      },
+      "lore": true,
+      "lore_group": null,
+      "prestige": true
+    },
+    {
+      "item_id": 163374,
+      "name": "Prophecy Shard",
+      "stats": {
+        "hstr": 34,
+        "hsta": 34,
+        "hint": 34,
+        "hwis": 34,
+        "hagi": 34,
+        "hdex": 34,
+        "hcha": 34
+      },
+      "lore": true,
+      "lore_group": null,
+      "prestige": true
+    },
+    {
+      "item_id": 171377,
+      "name": "Ransomed Collection",
+      "stats": {
+        "hstr": 57,
+        "hsta": 38,
+        "hint": 49,
+        "hwis": 49,
+        "hagi": 123,
+        "hdex": 57,
+        "hcha": 57
+      },
+      "lore": true,
+      "lore_group": null,
+      "prestige": true
+    },
+    {
+      "item_id": 171174,
+      "name": "Rapidious Sun Shaving",
+      "stats": {
+        "hstr": 55,
+        "hsta": 36,
+        "hint": 47,
+        "hwis": 47,
+        "hagi": 55,
+        "hdex": 118,
+        "hcha": 55
+      },
+      "lore": false,
+      "lore_group": null,
+      "prestige": true
+    },
+    {
+      "item_id": 160665,
+      "name": "Refining Spring",
+      "stats": {
+        "hstr": 29,
+        "hsta": 19,
+        "hint": 25,
+        "hwis": 25,
+        "hagi": 29,
+        "hdex": 63,
+        "hcha": 29
+      },
+      "lore": true,
+      "lore_group": null,
+      "prestige": true
+    },
+    {
+      "item_id": 171379,
+      "name": "Rekindled Ember",
+      "stats": {
+        "hstr": 38,
+        "hsta": 57,
+        "hint": 123,
+        "hwis": 57,
+        "hagi": 49,
+        "hdex": 49,
+        "hcha": 57
+      },
+      "lore": true,
+      "lore_group": null,
+      "prestige": true
+    },
+    {
+      "item_id": 171580,
+      "name": "Resilient Stone of Perpetual Reverie",
+      "stats": {
+        "hstr": 38,
+        "hsta": 125,
+        "hint": 58,
+        "hwis": 58,
+        "hagi": 58,
+        "hdex": 38,
+        "hcha": 58
+      },
+      "lore": true,
+      "lore_group": null,
+      "prestige": true
+    },
+    {
       "item_id": 178176,
       "name": "Resolute Sigil of the Dedicated",
       "stats": {
@@ -270,6 +2526,694 @@
         "hagi": 72,
         "hdex": 48,
         "hcha": 72
+      },
+      "lore": false,
+      "lore_group": null,
+      "prestige": true
+    },
+    {
+      "item_id": 175172,
+      "name": "Rift-Touched Cereous Bar",
+      "stats": {
+        "hstr": 83,
+        "hsta": 83,
+        "hint": 83,
+        "hwis": 83,
+        "hagi": 83,
+        "hdex": 83,
+        "hcha": 83
+      },
+      "lore": false,
+      "lore_group": null,
+      "prestige": true
+    },
+    {
+      "item_id": 163172,
+      "name": "Ruby Infused Velium Jewel",
+      "stats": {
+        "hstr": 32,
+        "hsta": 32,
+        "hint": 32,
+        "hwis": 32,
+        "hagi": 32,
+        "hdex": 32,
+        "hcha": 32
+      },
+      "lore": false,
+      "lore_group": null,
+      "prestige": true
+    },
+    {
+      "item_id": 171178,
+      "name": "Sagacious Moon Sliver",
+      "stats": {
+        "hstr": 36,
+        "hsta": 55,
+        "hint": 55,
+        "hwis": 118,
+        "hagi": 47,
+        "hdex": 47,
+        "hcha": 55
+      },
+      "lore": false,
+      "lore_group": null,
+      "prestige": true
+    },
+    {
+      "item_id": 163177,
+      "name": "Sapphire Infused Velium Jewel",
+      "stats": {
+        "hstr": 22,
+        "hsta": 33,
+        "hint": 70,
+        "hwis": 33,
+        "hagi": 28,
+        "hdex": 28,
+        "hcha": 33
+      },
+      "lore": false,
+      "lore_group": null,
+      "prestige": true
+    },
+    {
+      "item_id": 171582,
+      "name": "Savvy Stone of Perpetual Reverie",
+      "stats": {
+        "hstr": 38,
+        "hsta": 58,
+        "hint": 58,
+        "hwis": 125,
+        "hagi": 50,
+        "hdex": 50,
+        "hcha": 58
+      },
+      "lore": true,
+      "lore_group": null,
+      "prestige": true
+    },
+    {
+      "item_id": 151179,
+      "name": "Scale Touched Celerity",
+      "stats": {
+        "hstr": 22,
+        "hsta": 15,
+        "hint": 18,
+        "hwis": 18,
+        "hagi": 45,
+        "hdex": 22,
+        "hcha": 22
+      },
+      "lore": false,
+      "lore_group": null,
+      "prestige": true
+    },
+    {
+      "item_id": 151176,
+      "name": "Scale Touched Harmony",
+      "stats": {
+        "hstr": 21,
+        "hsta": 21,
+        "hint": 21,
+        "hwis": 21,
+        "hagi": 21,
+        "hdex": 21,
+        "hcha": 21
+      },
+      "lore": false,
+      "lore_group": null,
+      "prestige": true
+    },
+    {
+      "item_id": 151181,
+      "name": "Scale Touched Ingenuity",
+      "stats": {
+        "hstr": 15,
+        "hsta": 22,
+        "hint": 45,
+        "hwis": 22,
+        "hagi": 18,
+        "hdex": 18,
+        "hcha": 22
+      },
+      "lore": false,
+      "lore_group": null,
+      "prestige": true
+    },
+    {
+      "item_id": 151177,
+      "name": "Scale Touched Intensity",
+      "stats": {
+        "hstr": 45,
+        "hsta": 15,
+        "hint": 22,
+        "hwis": 22,
+        "hagi": 15,
+        "hdex": 22,
+        "hcha": 22
+      },
+      "lore": false,
+      "lore_group": null,
+      "prestige": true
+    },
+    {
+      "item_id": 151178,
+      "name": "Scale Touched Proficiency",
+      "stats": {
+        "hstr": 22,
+        "hsta": 15,
+        "hint": 18,
+        "hwis": 18,
+        "hagi": 22,
+        "hdex": 45,
+        "hcha": 22
+      },
+      "lore": false,
+      "lore_group": null,
+      "prestige": true
+    },
+    {
+      "item_id": 151180,
+      "name": "Scale Touched Resilience",
+      "stats": {
+        "hstr": 15,
+        "hsta": 45,
+        "hint": 22,
+        "hwis": 22,
+        "hagi": 22,
+        "hdex": 15,
+        "hcha": 22
+      },
+      "lore": false,
+      "lore_group": null,
+      "prestige": true
+    },
+    {
+      "item_id": 151182,
+      "name": "Scale Touched Savviness",
+      "stats": {
+        "hstr": 15,
+        "hsta": 22,
+        "hint": 22,
+        "hwis": 45,
+        "hagi": 18,
+        "hdex": 18,
+        "hcha": 22
+      },
+      "lore": false,
+      "lore_group": null,
+      "prestige": true
+    },
+    {
+      "item_id": 165174,
+      "name": "Seaglass Curio",
+      "stats": {
+        "hstr": 37,
+        "hsta": 25,
+        "hint": 32,
+        "hwis": 32,
+        "hagi": 37,
+        "hdex": 80,
+        "hcha": 37
+      },
+      "lore": false,
+      "lore_group": null,
+      "prestige": true
+    },
+    {
+      "item_id": 148431,
+      "name": "Sebilisian Brilliance",
+      "stats": {
+        "hstr": 14,
+        "hsta": 21,
+        "hint": 42,
+        "hwis": 42,
+        "hagi": 14,
+        "hdex": 14,
+        "hcha": 14
+      },
+      "lore": true,
+      "lore_group": null,
+      "prestige": true
+    },
+    {
+      "item_id": 148429,
+      "name": "Sebilisian Celerity",
+      "stats": {
+        "hstr": 14,
+        "hsta": 14,
+        "hint": 21,
+        "hwis": 21,
+        "hagi": 42,
+        "hdex": 14,
+        "hcha": 21
+      },
+      "lore": true,
+      "lore_group": null,
+      "prestige": true
+    },
+    {
+      "item_id": 148433,
+      "name": "Sebilisian Efficacy",
+      "stats": {
+        "hstr": 42,
+        "hsta": 14,
+        "hint": 21,
+        "hwis": 21,
+        "hagi": 14,
+        "hdex": 14,
+        "hcha": 14
+      },
+      "lore": true,
+      "lore_group": null,
+      "prestige": true
+    },
+    {
+      "item_id": 148426,
+      "name": "Sebilisian Harmony",
+      "stats": {
+        "hstr": 20,
+        "hsta": 20,
+        "hint": 20,
+        "hwis": 20,
+        "hagi": 20,
+        "hdex": 20,
+        "hcha": 20
+      },
+      "lore": true,
+      "lore_group": null,
+      "prestige": true
+    },
+    {
+      "item_id": 148427,
+      "name": "Sebilisian Intensity",
+      "stats": {
+        "hstr": 42,
+        "hsta": 14,
+        "hint": 14,
+        "hwis": 14,
+        "hagi": 14,
+        "hdex": 21,
+        "hcha": 14
+      },
+      "lore": true,
+      "lore_group": null,
+      "prestige": true
+    },
+    {
+      "item_id": 148428,
+      "name": "Sebilisian Proficiency",
+      "stats": {
+        "hstr": 21,
+        "hsta": 14,
+        "hint": 14,
+        "hwis": 14,
+        "hagi": 14,
+        "hdex": 42,
+        "hcha": 14
+      },
+      "lore": true,
+      "lore_group": null,
+      "prestige": true
+    },
+    {
+      "item_id": 148432,
+      "name": "Sebilisian Prudence",
+      "stats": {
+        "hstr": 14,
+        "hsta": 14,
+        "hint": 21,
+        "hwis": 21,
+        "hagi": 14,
+        "hdex": 42,
+        "hcha": 14
+      },
+      "lore": true,
+      "lore_group": null,
+      "prestige": true
+    },
+    {
+      "item_id": 148430,
+      "name": "Sebilisian Resilience",
+      "stats": {
+        "hstr": 14,
+        "hsta": 42,
+        "hint": 14,
+        "hwis": 14,
+        "hagi": 21,
+        "hdex": 21,
+        "hcha": 14
+      },
+      "lore": true,
+      "lore_group": null,
+      "prestige": true
+    },
+    {
+      "item_id": 160588,
+      "name": "Secret Dawn Celerity",
+      "stats": {
+        "hstr": 29,
+        "hsta": 19,
+        "hint": 25,
+        "hwis": 25,
+        "hagi": 63,
+        "hdex": 29,
+        "hcha": 29
+      },
+      "lore": true,
+      "lore_group": null,
+      "prestige": true
+    },
+    {
+      "item_id": 160585,
+      "name": "Secret Dawn Harmony",
+      "stats": {
+        "hstr": 28,
+        "hsta": 28,
+        "hint": 28,
+        "hwis": 28,
+        "hagi": 28,
+        "hdex": 28,
+        "hcha": 28
+      },
+      "lore": true,
+      "lore_group": null,
+      "prestige": true
+    },
+    {
+      "item_id": 160590,
+      "name": "Secret Dawn Ingenuity",
+      "stats": {
+        "hstr": 19,
+        "hsta": 29,
+        "hint": 63,
+        "hwis": 29,
+        "hagi": 25,
+        "hdex": 25,
+        "hcha": 29
+      },
+      "lore": true,
+      "lore_group": null,
+      "prestige": true
+    },
+    {
+      "item_id": 160586,
+      "name": "Secret Dawn Intensity",
+      "stats": {
+        "hstr": 63,
+        "hsta": 19,
+        "hint": 29,
+        "hwis": 29,
+        "hagi": 19,
+        "hdex": 29,
+        "hcha": 29
+      },
+      "lore": true,
+      "lore_group": null,
+      "prestige": true
+    },
+    {
+      "item_id": 160587,
+      "name": "Secret Dawn Proficiency",
+      "stats": {
+        "hstr": 29,
+        "hsta": 19,
+        "hint": 25,
+        "hwis": 25,
+        "hagi": 29,
+        "hdex": 63,
+        "hcha": 29
+      },
+      "lore": true,
+      "lore_group": null,
+      "prestige": true
+    },
+    {
+      "item_id": 160589,
+      "name": "Secret Dawn Resilience",
+      "stats": {
+        "hstr": 19,
+        "hsta": 63,
+        "hint": 29,
+        "hwis": 29,
+        "hagi": 29,
+        "hdex": 19,
+        "hcha": 29
+      },
+      "lore": true,
+      "lore_group": null,
+      "prestige": true
+    },
+    {
+      "item_id": 160591,
+      "name": "Secret Dawn Savviness",
+      "stats": {
+        "hstr": 19,
+        "hsta": 29,
+        "hint": 29,
+        "hwis": 63,
+        "hagi": 25,
+        "hdex": 25,
+        "hcha": 29
+      },
+      "lore": true,
+      "lore_group": null,
+      "prestige": true
+    },
+    {
+      "item_id": 171374,
+      "name": "Septagonal Sapphire",
+      "stats": {
+        "hstr": 74,
+        "hsta": 74,
+        "hint": 74,
+        "hwis": 74,
+        "hagi": 74,
+        "hdex": 74,
+        "hcha": 74
+      },
+      "lore": true,
+      "lore_group": null,
+      "prestige": true
+    },
+    {
+      "item_id": 167378,
+      "name": "Servant's Sustenance",
+      "stats": {
+        "hstr": 30,
+        "hsta": 98,
+        "hint": 46,
+        "hwis": 46,
+        "hagi": 46,
+        "hdex": 30,
+        "hcha": 46
+      },
+      "lore": true,
+      "lore_group": null,
+      "prestige": true
+    },
+    {
+      "item_id": 167379,
+      "name": "Shade Stone of Intellect",
+      "stats": {
+        "hstr": 30,
+        "hsta": 46,
+        "hint": 98,
+        "hwis": 46,
+        "hagi": 39,
+        "hdex": 39,
+        "hcha": 46
+      },
+      "lore": true,
+      "lore_group": null,
+      "prestige": true
+    },
+    {
+      "item_id": 167177,
+      "name": "Shadowed Stone of Cleverness",
+      "stats": {
+        "hstr": 28,
+        "hsta": 43,
+        "hint": 93,
+        "hwis": 43,
+        "hagi": 37,
+        "hdex": 37,
+        "hcha": 43
+      },
+      "lore": false,
+      "lore_group": null,
+      "prestige": true
+    },
+    {
+      "item_id": 167173,
+      "name": "Shadowed Stone of Crises",
+      "stats": {
+        "hstr": 93,
+        "hsta": 28,
+        "hint": 43,
+        "hwis": 43,
+        "hagi": 28,
+        "hdex": 43,
+        "hcha": 43
+      },
+      "lore": false,
+      "lore_group": null,
+      "prestige": true
+    },
+    {
+      "item_id": 167178,
+      "name": "Shadowed Stone of Knowledge",
+      "stats": {
+        "hstr": 28,
+        "hsta": 43,
+        "hint": 43,
+        "hwis": 93,
+        "hagi": 37,
+        "hdex": 37,
+        "hcha": 43
+      },
+      "lore": false,
+      "lore_group": null,
+      "prestige": true
+    },
+    {
+      "item_id": 167175,
+      "name": "Shadowed Stone of Showers",
+      "stats": {
+        "hstr": 43,
+        "hsta": 28,
+        "hint": 37,
+        "hwis": 37,
+        "hagi": 93,
+        "hdex": 43,
+        "hcha": 43
+      },
+      "lore": false,
+      "lore_group": null,
+      "prestige": true
+    },
+    {
+      "item_id": 167176,
+      "name": "Shadowed Stone of Storms",
+      "stats": {
+        "hstr": 28,
+        "hsta": 93,
+        "hint": 43,
+        "hwis": 43,
+        "hagi": 43,
+        "hdex": 28,
+        "hcha": 43
+      },
+      "lore": false,
+      "lore_group": null,
+      "prestige": true
+    },
+    {
+      "item_id": 167172,
+      "name": "Shadowed Stone of Tranquility",
+      "stats": {
+        "hstr": 54,
+        "hsta": 54,
+        "hint": 54,
+        "hwis": 54,
+        "hagi": 54,
+        "hdex": 54,
+        "hcha": 54
+      },
+      "lore": false,
+      "lore_group": null,
+      "prestige": true
+    },
+    {
+      "item_id": 167174,
+      "name": "Shadowed Stone of Waves",
+      "stats": {
+        "hstr": 43,
+        "hsta": 28,
+        "hint": 37,
+        "hwis": 37,
+        "hagi": 43,
+        "hdex": 93,
+        "hcha": 43
+      },
+      "lore": false,
+      "lore_group": null,
+      "prestige": true
+    },
+    {
+      "item_id": 173380,
+      "name": "Shard of Illumination",
+      "stats": {
+        "hstr": 41,
+        "hsta": 63,
+        "hint": 63,
+        "hwis": 135,
+        "hagi": 54,
+        "hdex": 54,
+        "hcha": 63
+      },
+      "lore": true,
+      "lore_group": null,
+      "prestige": true
+    },
+    {
+      "item_id": 160669,
+      "name": "Silver Coil Spring",
+      "stats": {
+        "hstr": 19,
+        "hsta": 29,
+        "hint": 29,
+        "hwis": 63,
+        "hagi": 25,
+        "hdex": 25,
+        "hcha": 29
+      },
+      "lore": true,
+      "lore_group": null,
+      "prestige": true
+    },
+    {
+      "item_id": 163380,
+      "name": "Silver Frost Crystal",
+      "stats": {
+        "hstr": 23,
+        "hsta": 35,
+        "hint": 35,
+        "hwis": 75,
+        "hagi": 30,
+        "hdex": 30,
+        "hcha": 35
+      },
+      "lore": true,
+      "lore_group": null,
+      "prestige": true
+    },
+    {
+      "item_id": 169377,
+      "name": "Splendid Panther Figurine",
+      "stats": {
+        "hstr": 51,
+        "hsta": 34,
+        "hint": 44,
+        "hwis": 44,
+        "hagi": 110,
+        "hdex": 51,
+        "hcha": 51
+      },
+      "lore": true,
+      "lore_group": null,
+      "prestige": true
+    },
+    {
+      "item_id": 171175,
+      "name": "Stately Seal of Takish`Hiz",
+      "stats": {
+        "hstr": 55,
+        "hsta": 36,
+        "hint": 47,
+        "hwis": 47,
+        "hagi": 118,
+        "hdex": 55,
+        "hcha": 55
       },
       "lore": false,
       "lore_group": null,
@@ -292,6 +3236,118 @@
       "prestige": true
     },
     {
+      "item_id": 175581,
+      "name": "Steadfast Gem of Unraveling Order",
+      "stats": {
+        "hstr": 45,
+        "hsta": 150,
+        "hint": 26,
+        "hwis": 69,
+        "hagi": 69,
+        "hdex": 45,
+        "hcha": 69
+      },
+      "lore": true,
+      "lore_group": null,
+      "prestige": true
+    },
+    {
+      "item_id": 173581,
+      "name": "Steadfast Gem of Uprising",
+      "stats": {
+        "hstr": 42,
+        "hsta": 138,
+        "hint": 64,
+        "hwis": 64,
+        "hagi": 64,
+        "hdex": 42,
+        "hcha": 64
+      },
+      "lore": true,
+      "lore_group": null,
+      "prestige": true
+    },
+    {
+      "item_id": 169177,
+      "name": "Sterope's Gem of Heliacal Rising",
+      "stats": {
+        "hstr": 31,
+        "hsta": 48,
+        "hint": 103,
+        "hwis": 48,
+        "hagi": 41,
+        "hdex": 41,
+        "hcha": 48
+      },
+      "lore": false,
+      "lore_group": null,
+      "prestige": true
+    },
+    {
+      "item_id": 175379,
+      "name": "Stone of Shame",
+      "stats": {
+        "hstr": 45,
+        "hsta": 69,
+        "hint": 148,
+        "hwis": 69,
+        "hagi": 59,
+        "hdex": 59,
+        "hcha": 69
+      },
+      "lore": true,
+      "lore_group": null,
+      "prestige": true
+    },
+    {
+      "item_id": 169376,
+      "name": "Stone of Unified Spirits",
+      "stats": {
+        "hstr": 51,
+        "hsta": 34,
+        "hint": 44,
+        "hwis": 44,
+        "hagi": 51,
+        "hdex": 110,
+        "hcha": 51
+      },
+      "lore": true,
+      "lore_group": null,
+      "prestige": true
+    },
+    {
+      "item_id": 169176,
+      "name": "Taygeta's Gem of Heliacal Rising",
+      "stats": {
+        "hstr": 31,
+        "hsta": 103,
+        "hint": 48,
+        "hwis": 48,
+        "hagi": 48,
+        "hdex": 31,
+        "hcha": 48
+      },
+      "lore": false,
+      "lore_group": null,
+      "prestige": true
+    },
+    {
+      "item_id": 171378,
+      "name": "Terracotta Torc",
+      "stats": {
+        "hstr": 38,
+        "hsta": 123,
+        "hint": 57,
+        "hwis": 57,
+        "hagi": 57,
+        "hdex": 38,
+        "hcha": 57
+      },
+      "lore": true,
+      "lore_group": null,
+      "prestige": true
+    },
+    {
       "item_id": 178380,
       "name": "Thraxis' Eye",
       "stats": {
@@ -304,6 +3360,22 @@
         "hcha": 75
       },
       "lore": true,
+      "lore_group": null,
+      "prestige": true
+    },
+    {
+      "item_id": 163176,
+      "name": "Topaz Infused Velium Jewel",
+      "stats": {
+        "hstr": 22,
+        "hsta": 70,
+        "hint": 33,
+        "hwis": 33,
+        "hagi": 33,
+        "hdex": 22,
+        "hcha": 33
+      },
+      "lore": false,
       "lore_group": null,
       "prestige": true
     },
@@ -324,6 +3396,70 @@
       "prestige": true
     },
     {
+      "item_id": 171177,
+      "name": "Tribute to the Fallen",
+      "stats": {
+        "hstr": 36,
+        "hsta": 55,
+        "hint": 118,
+        "hwis": 55,
+        "hagi": 47,
+        "hdex": 47,
+        "hcha": 55
+      },
+      "lore": false,
+      "lore_group": null,
+      "prestige": true
+    },
+    {
+      "item_id": 173376,
+      "name": "Tumbler's Balancing Orb",
+      "stats": {
+        "hstr": 63,
+        "hsta": 41,
+        "hint": 54,
+        "hwis": 54,
+        "hagi": 63,
+        "hdex": 135,
+        "hcha": 63
+      },
+      "lore": true,
+      "lore_group": null,
+      "prestige": true
+    },
+    {
+      "item_id": 169380,
+      "name": "Twin Effigies of Knowledge and Experience",
+      "stats": {
+        "hstr": 34,
+        "hsta": 51,
+        "hint": 51,
+        "hwis": 110,
+        "hagi": 44,
+        "hdex": 44,
+        "hcha": 51
+      },
+      "lore": true,
+      "lore_group": null,
+      "prestige": true
+    },
+    {
+      "item_id": 175175,
+      "name": "Uncanny Deft Wick",
+      "stats": {
+        "hstr": 67,
+        "hsta": 44,
+        "hint": 57,
+        "hwis": 57,
+        "hagi": 143,
+        "hdex": 67,
+        "hcha": 67
+      },
+      "lore": false,
+      "lore_group": null,
+      "prestige": true
+    },
+    {
       "item_id": 178172,
       "name": "Unsprouted Seed",
       "stats": {
@@ -336,6 +3472,326 @@
         "hcha": 90
       },
       "lore": false,
+      "lore_group": null,
+      "prestige": true
+    },
+    {
+      "item_id": 173172,
+      "name": "Van's Gem of Tranquility",
+      "stats": {
+        "hstr": 76,
+        "hsta": 76,
+        "hint": 76,
+        "hwis": 76,
+        "hagi": 76,
+        "hdex": 76,
+        "hcha": 76
+      },
+      "lore": false,
+      "lore_group": null,
+      "prestige": true
+    },
+    {
+      "item_id": 163579,
+      "name": "Velium Infused Celerity",
+      "stats": {
+        "hstr": 36,
+        "hsta": 24,
+        "hint": 31,
+        "hwis": 31,
+        "hagi": 77,
+        "hdex": 36,
+        "hcha": 36
+      },
+      "lore": true,
+      "lore_group": null,
+      "prestige": true
+    },
+    {
+      "item_id": 163576,
+      "name": "Velium Infused Harmony",
+      "stats": {
+        "hstr": 35,
+        "hsta": 35,
+        "hint": 35,
+        "hwis": 35,
+        "hagi": 35,
+        "hdex": 35,
+        "hcha": 35
+      },
+      "lore": true,
+      "lore_group": null,
+      "prestige": true
+    },
+    {
+      "item_id": 163581,
+      "name": "Velium Infused Ingenuity",
+      "stats": {
+        "hstr": 24,
+        "hsta": 36,
+        "hint": 77,
+        "hwis": 36,
+        "hagi": 31,
+        "hdex": 31,
+        "hcha": 36
+      },
+      "lore": true,
+      "lore_group": null,
+      "prestige": true
+    },
+    {
+      "item_id": 163577,
+      "name": "Velium Infused Intensity",
+      "stats": {
+        "hstr": 77,
+        "hsta": 24,
+        "hint": 36,
+        "hwis": 36,
+        "hagi": 24,
+        "hdex": 36,
+        "hcha": 36
+      },
+      "lore": true,
+      "lore_group": null,
+      "prestige": true
+    },
+    {
+      "item_id": 163578,
+      "name": "Velium Infused Proficiency",
+      "stats": {
+        "hstr": 36,
+        "hsta": 24,
+        "hint": 31,
+        "hwis": 31,
+        "hagi": 36,
+        "hdex": 77,
+        "hcha": 36
+      },
+      "lore": true,
+      "lore_group": null,
+      "prestige": true
+    },
+    {
+      "item_id": 163580,
+      "name": "Velium Infused Resilience",
+      "stats": {
+        "hstr": 24,
+        "hsta": 77,
+        "hint": 36,
+        "hwis": 36,
+        "hagi": 36,
+        "hdex": 24,
+        "hcha": 36
+      },
+      "lore": true,
+      "lore_group": null,
+      "prestige": true
+    },
+    {
+      "item_id": 163582,
+      "name": "Velium Infused Savviness",
+      "stats": {
+        "hstr": 24,
+        "hsta": 36,
+        "hint": 36,
+        "hwis": 77,
+        "hagi": 31,
+        "hdex": 31,
+        "hcha": 36
+      },
+      "lore": true,
+      "lore_group": null,
+      "prestige": true
+    },
+    {
+      "item_id": 165579,
+      "name": "Velium Threaded Celerity",
+      "stats": {
+        "hstr": 42,
+        "hsta": 28,
+        "hint": 36,
+        "hwis": 36,
+        "hagi": 90,
+        "hdex": 42,
+        "hcha": 42
+      },
+      "lore": true,
+      "lore_group": null,
+      "prestige": true
+    },
+    {
+      "item_id": 165576,
+      "name": "Velium Threaded Harmony",
+      "stats": {
+        "hstr": 57,
+        "hsta": 57,
+        "hint": 57,
+        "hwis": 57,
+        "hagi": 57,
+        "hdex": 57,
+        "hcha": 57
+      },
+      "lore": true,
+      "lore_group": null,
+      "prestige": true
+    },
+    {
+      "item_id": 165581,
+      "name": "Velium Threaded Ingenuity",
+      "stats": {
+        "hstr": 28,
+        "hsta": 42,
+        "hint": 90,
+        "hwis": 42,
+        "hagi": 36,
+        "hdex": 36,
+        "hcha": 42
+      },
+      "lore": true,
+      "lore_group": null,
+      "prestige": true
+    },
+    {
+      "item_id": 165577,
+      "name": "Velium Threaded Intensity",
+      "stats": {
+        "hstr": 90,
+        "hsta": 28,
+        "hint": 42,
+        "hwis": 42,
+        "hagi": 28,
+        "hdex": 42,
+        "hcha": 42
+      },
+      "lore": true,
+      "lore_group": null,
+      "prestige": true
+    },
+    {
+      "item_id": 165578,
+      "name": "Velium Threaded Proficiency",
+      "stats": {
+        "hstr": 42,
+        "hsta": 28,
+        "hint": 36,
+        "hwis": 36,
+        "hagi": 42,
+        "hdex": 90,
+        "hcha": 42
+      },
+      "lore": true,
+      "lore_group": null,
+      "prestige": true
+    },
+    {
+      "item_id": 165580,
+      "name": "Velium Threaded Resilience",
+      "stats": {
+        "hstr": 28,
+        "hsta": 90,
+        "hint": 42,
+        "hwis": 42,
+        "hagi": 42,
+        "hdex": 28,
+        "hcha": 42
+      },
+      "lore": true,
+      "lore_group": null,
+      "prestige": true
+    },
+    {
+      "item_id": 165582,
+      "name": "Velium Threaded Savviness",
+      "stats": {
+        "hstr": 28,
+        "hsta": 42,
+        "hint": 42,
+        "hwis": 90,
+        "hagi": 36,
+        "hdex": 36,
+        "hcha": 42
+      },
+      "lore": true,
+      "lore_group": null,
+      "prestige": true
+    },
+    {
+      "item_id": 163378,
+      "name": "Velium Troll Figurine",
+      "stats": {
+        "hstr": 23,
+        "hsta": 75,
+        "hint": 35,
+        "hwis": 35,
+        "hagi": 35,
+        "hdex": 23,
+        "hcha": 35
+      },
+      "lore": true,
+      "lore_group": null,
+      "prestige": true
+    },
+    {
+      "item_id": 163376,
+      "name": "Velvet Frost",
+      "stats": {
+        "hstr": 35,
+        "hsta": 23,
+        "hint": 30,
+        "hwis": 30,
+        "hagi": 35,
+        "hdex": 75,
+        "hcha": 35
+      },
+      "lore": true,
+      "lore_group": null,
+      "prestige": true
+    },
+    {
+      "item_id": 175176,
+      "name": "Vortex Bauble of Hardiness",
+      "stats": {
+        "hstr": 44,
+        "hsta": 143,
+        "hint": 67,
+        "hwis": 67,
+        "hagi": 67,
+        "hdex": 44,
+        "hcha": 67
+      },
+      "lore": false,
+      "lore_group": null,
+      "prestige": true
+    },
+    {
+      "item_id": 175173,
+      "name": "Votive of Unraveling Sinew",
+      "stats": {
+        "hstr": 143,
+        "hsta": 44,
+        "hint": 67,
+        "hwis": 67,
+        "hagi": 44,
+        "hdex": 67,
+        "hcha": 67
+      },
+      "lore": false,
+      "lore_group": null,
+      "prestige": true
+    },
+    {
+      "item_id": 165374,
+      "name": "Warlord's Stone",
+      "stats": {
+        "hstr": 52,
+        "hsta": 52,
+        "hint": 52,
+        "hwis": 52,
+        "hagi": 52,
+        "hdex": 52,
+        "hcha": 52
+      },
+      "lore": true,
       "lore_group": null,
       "prestige": true
     }

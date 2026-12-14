@@ -1,12 +1,12 @@
 {
   "catalog": {
-    "fetched_at": "2026-12-14T05:36:50.301915+00:00",
+    "fetched_at": "2026-12-14T21:33:32.038967+00:00",
     "urls": [
       "https://cotf.eqresource.com/grouparmor.php",
-      "https://cotf.eqresource.com/groupgear.php?class=&type=neck&stat=ac&Submit=Submit&tier=1",
-      "https://cotf.eqresource.com/groupgear.php?class=&type=neck&stat=ac&Submit=Submit&tier=2",
-      "https://cotf.eqresource.com/groupgear.php?class=&type=neck&stat=ac&Submit=Submit&tier=3",
-      "https://cotf.eqresource.com/groupgear.php?class=&type=neck&stat=ac&Submit=Submit&tier=4",
+      "https://cotf.eqresource.com/groupgear.php?class=&type=finger&stat=ac&Submit=Submit&tier=1",
+      "https://cotf.eqresource.com/groupgear.php?class=&type=finger&stat=ac&Submit=Submit&tier=2",
+      "https://cotf.eqresource.com/groupgear.php?class=&type=finger&stat=ac&Submit=Submit&tier=3",
+      "https://cotf.eqresource.com/groupgear.php?class=&type=finger&stat=ac&Submit=Submit&tier=4",
       "https://cotf.eqresource.com/groupgear.php?class=&type=ear&stat=ac&Submit=Submit&tier=1",
       "https://cotf.eqresource.com/groupgear.php?class=&type=ear&stat=ac&Submit=Submit&tier=2",
       "https://cotf.eqresource.com/groupgear.php?class=&type=ear&stat=ac&Submit=Submit&tier=3",
@@ -23,10 +23,10 @@
       "https://cotf.eqresource.com/groupgear.php?class=&type=back&stat=ac&Submit=Submit&tier=2",
       "https://cotf.eqresource.com/groupgear.php?class=&type=back&stat=ac&Submit=Submit&tier=3",
       "https://cotf.eqresource.com/groupgear.php?class=&type=back&stat=ac&Submit=Submit&tier=4",
-      "https://cotf.eqresource.com/groupgear.php?class=&type=finger&stat=ac&Submit=Submit&tier=1",
-      "https://cotf.eqresource.com/groupgear.php?class=&type=finger&stat=ac&Submit=Submit&tier=2",
-      "https://cotf.eqresource.com/groupgear.php?class=&type=finger&stat=ac&Submit=Submit&tier=3",
-      "https://cotf.eqresource.com/groupgear.php?class=&type=finger&stat=ac&Submit=Submit&tier=4",
+      "https://cotf.eqresource.com/groupgear.php?class=&type=neck&stat=ac&Submit=Submit&tier=1",
+      "https://cotf.eqresource.com/groupgear.php?class=&type=neck&stat=ac&Submit=Submit&tier=2",
+      "https://cotf.eqresource.com/groupgear.php?class=&type=neck&stat=ac&Submit=Submit&tier=3",
+      "https://cotf.eqresource.com/groupgear.php?class=&type=neck&stat=ac&Submit=Submit&tier=4",
       "https://cotf.eqresource.com/groupgear.php?class=&type=shoulder&stat=ac&Submit=Submit&tier=1",
       "https://cotf.eqresource.com/groupgear.php?class=&type=shoulder&stat=ac&Submit=Submit&tier=2",
       "https://cotf.eqresource.com/groupgear.php?class=&type=shoulder&stat=ac&Submit=Submit&tier=3",
@@ -35,34 +35,30 @@
       "https://cotf.eqresource.com/groupgear.php?class=&type=rangex&stat=ac&Submit=Submit&tier=2",
       "https://cotf.eqresource.com/groupgear.php?class=&type=rangex&stat=ac&Submit=Submit&tier=3",
       "https://cotf.eqresource.com/groupgear.php?class=&type=rangex&stat=ac&Submit=Submit&tier=4",
-      "https://cotf.eqresource.com/groupgear.php?class=&type=shield&stat=damage&Submit=Submit&tier=1",
-      "https://cotf.eqresource.com/groupgear.php?class=&type=shield&stat=damage&Submit=Submit&tier=2",
-      "https://cotf.eqresource.com/groupgear.php?class=&type=shield&stat=damage&Submit=Submit&tier=3",
-      "https://cotf.eqresource.com/groupgear.php?class=&type=shield&stat=damage&Submit=Submit&tier=4",
-      "https://cotf.eqresource.com/groupgear.php?class=&type=waist&stat=ac&Submit=Submit&tier=1",
-      "https://cotf.eqresource.com/groupgear.php?class=&type=waist&stat=ac&Submit=Submit&tier=2",
-      "https://cotf.eqresource.com/groupgear.php?class=&type=waist&stat=ac&Submit=Submit&tier=3",
-      "https://cotf.eqresource.com/groupgear.php?class=&type=waist&stat=ac&Submit=Submit&tier=4",
       "https://cotf.eqresource.com/groupgear.php?class=&type=bow&stat=damage&Submit=Submit&tier=1",
       "https://cotf.eqresource.com/groupgear.php?class=&type=bow&stat=damage&Submit=Submit&tier=2",
       "https://cotf.eqresource.com/groupgear.php?class=&type=bow&stat=damage&Submit=Submit&tier=3",
       "https://cotf.eqresource.com/groupgear.php?class=&type=bow&stat=damage&Submit=Submit&tier=4",
-      "https://cotf.eqresource.com/groupgear.php?class=&type=1hb&stat=damage&Submit=Submit&tier=1",
-      "https://cotf.eqresource.com/groupgear.php?class=&type=1hb&stat=damage&Submit=Submit&tier=2",
-      "https://cotf.eqresource.com/groupgear.php?class=&type=1hb&stat=damage&Submit=Submit&tier=3",
-      "https://cotf.eqresource.com/groupgear.php?class=&type=1hb&stat=damage&Submit=Submit&tier=4",
-      "https://cotf.eqresource.com/groupgear.php?class=&type=1hs&stat=damage&Submit=Submit&tier=1",
-      "https://cotf.eqresource.com/groupgear.php?class=&type=1hs&stat=damage&Submit=Submit&tier=2",
-      "https://cotf.eqresource.com/groupgear.php?class=&type=1hs&stat=damage&Submit=Submit&tier=3",
-      "https://cotf.eqresource.com/groupgear.php?class=&type=1hs&stat=damage&Submit=Submit&tier=4",
+      "https://cotf.eqresource.com/groupgear.php?class=&type=waist&stat=ac&Submit=Submit&tier=1",
+      "https://cotf.eqresource.com/groupgear.php?class=&type=waist&stat=ac&Submit=Submit&tier=2",
+      "https://cotf.eqresource.com/groupgear.php?class=&type=waist&stat=ac&Submit=Submit&tier=3",
+      "https://cotf.eqresource.com/groupgear.php?class=&type=waist&stat=ac&Submit=Submit&tier=4",
       "https://cotf.eqresource.com/groupgear.php?class=&type=hth&stat=damage&Submit=Submit&tier=1",
       "https://cotf.eqresource.com/groupgear.php?class=&type=hth&stat=damage&Submit=Submit&tier=2",
       "https://cotf.eqresource.com/groupgear.php?class=&type=hth&stat=damage&Submit=Submit&tier=3",
       "https://cotf.eqresource.com/groupgear.php?class=&type=hth&stat=damage&Submit=Submit&tier=4",
-      "https://cotf.eqresource.com/groupgear.php?class=&type=2hb&stat=damage&Submit=Submit&tier=1",
-      "https://cotf.eqresource.com/groupgear.php?class=&type=2hb&stat=damage&Submit=Submit&tier=2",
-      "https://cotf.eqresource.com/groupgear.php?class=&type=2hb&stat=damage&Submit=Submit&tier=3",
-      "https://cotf.eqresource.com/groupgear.php?class=&type=2hb&stat=damage&Submit=Submit&tier=4",
+      "https://cotf.eqresource.com/groupgear.php?class=&type=shield&stat=damage&Submit=Submit&tier=1",
+      "https://cotf.eqresource.com/groupgear.php?class=&type=shield&stat=damage&Submit=Submit&tier=2",
+      "https://cotf.eqresource.com/groupgear.php?class=&type=shield&stat=damage&Submit=Submit&tier=3",
+      "https://cotf.eqresource.com/groupgear.php?class=&type=shield&stat=damage&Submit=Submit&tier=4",
+      "https://cotf.eqresource.com/groupgear.php?class=&type=1hs&stat=damage&Submit=Submit&tier=1",
+      "https://cotf.eqresource.com/groupgear.php?class=&type=1hs&stat=damage&Submit=Submit&tier=2",
+      "https://cotf.eqresource.com/groupgear.php?class=&type=1hs&stat=damage&Submit=Submit&tier=3",
+      "https://cotf.eqresource.com/groupgear.php?class=&type=1hs&stat=damage&Submit=Submit&tier=4",
+      "https://cotf.eqresource.com/groupgear.php?class=&type=1hb&stat=damage&Submit=Submit&tier=1",
+      "https://cotf.eqresource.com/groupgear.php?class=&type=1hb&stat=damage&Submit=Submit&tier=2",
+      "https://cotf.eqresource.com/groupgear.php?class=&type=1hb&stat=damage&Submit=Submit&tier=3",
+      "https://cotf.eqresource.com/groupgear.php?class=&type=1hb&stat=damage&Submit=Submit&tier=4",
       "https://cotf.eqresource.com/groupgear.php?class=&type=1hp&stat=damage&Submit=Submit&tier=1",
       "https://cotf.eqresource.com/groupgear.php?class=&type=1hp&stat=damage&Submit=Submit&tier=2",
       "https://cotf.eqresource.com/groupgear.php?class=&type=1hp&stat=damage&Submit=Submit&tier=3",
@@ -71,6 +67,10 @@
       "https://cotf.eqresource.com/groupgear.php?class=&type=2hs&stat=damage&Submit=Submit&tier=2",
       "https://cotf.eqresource.com/groupgear.php?class=&type=2hs&stat=damage&Submit=Submit&tier=3",
       "https://cotf.eqresource.com/groupgear.php?class=&type=2hs&stat=damage&Submit=Submit&tier=4",
+      "https://cotf.eqresource.com/groupgear.php?class=&type=2hb&stat=damage&Submit=Submit&tier=1",
+      "https://cotf.eqresource.com/groupgear.php?class=&type=2hb&stat=damage&Submit=Submit&tier=2",
+      "https://cotf.eqresource.com/groupgear.php?class=&type=2hb&stat=damage&Submit=Submit&tier=3",
+      "https://cotf.eqresource.com/groupgear.php?class=&type=2hb&stat=damage&Submit=Submit&tier=4",
       "https://cotf.eqresource.com/groupgear.php?class=&type=2hp&stat=damage&Submit=Submit&tier=1",
       "https://cotf.eqresource.com/groupgear.php?class=&type=2hp&stat=damage&Submit=Submit&tier=2",
       "https://cotf.eqresource.com/groupgear.php?class=&type=2hp&stat=damage&Submit=Submit&tier=3",
@@ -8839,10 +8839,10 @@
         "prestige": true
       },
       {
-        "item_id": 94585,
-        "name": "Blood Drop Ruby Pendant",
+        "item_id": 94629,
+        "name": "Digested Dread Ring",
         "stats": {
-          "ac": 122,
+          "ac": 111,
           "hp": 2588,
           "mana": 2390,
           "endurance": 2489,
@@ -8885,21 +8885,21 @@
         ],
         "class_all": true,
         "slots": [
-          "Neck"
+          "Fingers"
         ],
         "tier": "T1",
         "lore_group": null,
-        "icon_id": "1058",
-        "focus": "Remembered Respite I",
-        "effect": "Improved Parry / Block V",
+        "icon_id": "748",
+        "focus": "River's Flow",
+        "effect": "Form of Defense XIII",
         "source": "EQ Resource groupgear",
         "prestige": false
       },
       {
-        "item_id": 94324,
-        "name": "Chain of Tangled Teeth",
+        "item_id": 94368,
+        "name": "Mole Whisker Ring",
         "stats": {
-          "ac": 120,
+          "ac": 109,
           "hp": 2578,
           "mana": 2380,
           "endurance": 2479,
@@ -8942,21 +8942,21 @@
         ],
         "class_all": true,
         "slots": [
-          "Neck"
+          "Fingers"
         ],
         "tier": "T1",
         "lore_group": null,
-        "icon_id": "1634",
-        "focus": "Remembered Respite I",
-        "effect": "Improved Parry / Block V",
+        "icon_id": "6571",
+        "focus": "River's Flow",
+        "effect": "Form of Defense XIII",
         "source": "EQ Resource groupgear",
         "prestige": false
       },
       {
-        "item_id": 94590,
-        "name": "Elaborate Vine Pendant",
+        "item_id": 94634,
+        "name": "Sign of Fury",
         "stats": {
-          "ac": 118,
+          "ac": 107,
           "hp": 2506,
           "mana": 2456,
           "endurance": 2506,
@@ -8999,21 +8999,21 @@
         ],
         "class_all": true,
         "slots": [
-          "Neck"
+          "Fingers"
         ],
         "tier": "T1",
         "lore_group": null,
-        "icon_id": "6614",
-        "focus": "Remembered Respite I",
-        "effect": "Improved Parry / Block V",
+        "icon_id": "1617",
+        "focus": "Portentous Gift",
+        "effect": "Form of Defense XIII",
         "source": "EQ Resource groupgear",
         "prestige": false
       },
       {
-        "item_id": 94591,
-        "name": "Striped Bandit's Cravat",
+        "item_id": 94635,
+        "name": "Hive Guard's Ring",
         "stats": {
-          "ac": 118,
+          "ac": 107,
           "hp": 2530,
           "mana": 2395,
           "endurance": 2493,
@@ -9056,21 +9056,21 @@
         ],
         "class_all": true,
         "slots": [
-          "Neck"
+          "Fingers"
         ],
         "tier": "T1",
         "lore_group": null,
-        "icon_id": "5047",
-        "focus": "Remembered Respite I",
-        "effect": "Improved Parry / Block V",
+        "icon_id": "6624",
+        "focus": "Portentous Gift",
+        "effect": "Form of Defense XIII",
         "source": "EQ Resource groupgear",
         "prestige": false
       },
       {
-        "item_id": 94592,
-        "name": "Tirun Claw Choker",
+        "item_id": 94636,
+        "name": "Drone's Fury",
         "stats": {
-          "ac": 118,
+          "ac": 107,
           "hp": 2530,
           "mana": 2357,
           "endurance": 2506,
@@ -9113,21 +9113,21 @@
         ],
         "class_all": true,
         "slots": [
-          "Neck"
+          "Fingers"
         ],
         "tier": "T1",
         "lore_group": null,
-        "icon_id": "2844",
-        "focus": "Remembered Respite I",
-        "effect": "Improved Parry / Block V",
+        "icon_id": "6636",
+        "focus": "River's Flow",
+        "effect": "Form of Defense XIII",
         "source": "EQ Resource groupgear",
         "prestige": false
       },
       {
-        "item_id": 94593,
-        "name": "Harmonic Beaded Choker",
+        "item_id": 94637,
+        "name": "Chronomage's Band",
         "stats": {
-          "ac": 118,
+          "ac": 107,
           "hp": 2506,
           "mana": 2357,
           "endurance": 2481,
@@ -9170,21 +9170,21 @@
         ],
         "class_all": true,
         "slots": [
-          "Neck"
+          "Fingers"
         ],
         "tier": "T1",
         "lore_group": null,
-        "icon_id": "1646",
-        "focus": "Remembered Respite I",
-        "effect": "Improved Parry / Block V",
+        "icon_id": "6620",
+        "focus": "Portentous Gift",
+        "effect": "Form of Defense XIII",
         "source": "EQ Resource groupgear",
         "prestige": false
       },
       {
-        "item_id": 94594,
-        "name": "Pendant of the Sole Survivor",
+        "item_id": 94638,
+        "name": "Signet of Blood",
         "stats": {
-          "ac": 118,
+          "ac": 107,
           "hp": 2506,
           "mana": 2357,
           "endurance": 2506,
@@ -9227,21 +9227,21 @@
         ],
         "class_all": true,
         "slots": [
-          "Neck"
+          "Fingers"
         ],
         "tier": "T1",
         "lore_group": null,
-        "icon_id": "6637",
-        "focus": "Remembered Respite I",
-        "effect": "Improved Parry / Block V",
+        "icon_id": "1721",
+        "focus": "River's Flow",
+        "effect": "Form of Defense XIII",
         "source": "EQ Resource groupgear",
         "prestige": false
       },
       {
-        "item_id": 94329,
-        "name": "bst neck",
+        "item_id": 94373,
+        "name": "Primal Force Ring",
         "stats": {
-          "ac": 116,
+          "ac": 105,
           "hp": 2496,
           "mana": 2446,
           "endurance": 2496,
@@ -9284,21 +9284,21 @@
         ],
         "class_all": true,
         "slots": [
-          "Neck"
+          "Fingers"
         ],
         "tier": "T1",
         "lore_group": null,
-        "icon_id": "639",
-        "focus": "Remembered Respite I",
-        "effect": "Improved Parry / Block V",
+        "icon_id": "617",
+        "focus": "Portentous Gift",
+        "effect": "Form of Defense XIII",
         "source": "EQ Resource groupgear",
         "prestige": false
       },
       {
-        "item_id": 94330,
-        "name": "Blood Red Cravat",
+        "item_id": 94374,
+        "name": "Honeycomb Band",
         "stats": {
-          "ac": 116,
+          "ac": 105,
           "hp": 2520,
           "mana": 2385,
           "endurance": 2483,
@@ -9341,21 +9341,21 @@
         ],
         "class_all": true,
         "slots": [
-          "Neck"
+          "Fingers"
         ],
         "tier": "T1",
         "lore_group": null,
-        "icon_id": "5046",
-        "focus": "Remembered Respite I",
-        "effect": "Improved Parry / Block V",
+        "icon_id": "6629",
+        "focus": "Portentous Gift",
+        "effect": "Form of Defense XIII",
         "source": "EQ Resource groupgear",
         "prestige": false
       },
       {
-        "item_id": 94331,
-        "name": "ber neck",
+        "item_id": 94375,
+        "name": "Ring of Rage",
         "stats": {
-          "ac": 116,
+          "ac": 105,
           "hp": 2520,
           "mana": 2347,
           "endurance": 2496,
@@ -9398,21 +9398,21 @@
         ],
         "class_all": true,
         "slots": [
-          "Neck"
+          "Fingers"
         ],
         "tier": "T1",
         "lore_group": null,
-        "icon_id": "639",
-        "focus": "Remembered Respite I",
-        "effect": "Improved Parry / Block V",
+        "icon_id": "6547",
+        "focus": "River's Flow",
+        "effect": "Form of Defense XIII",
         "source": "EQ Resource groupgear",
         "prestige": false
       },
       {
-        "item_id": 94332,
-        "name": "brd neck",
+        "item_id": 94376,
+        "name": "Endless Melody",
         "stats": {
-          "ac": 116,
+          "ac": 105,
           "hp": 2496,
           "mana": 2347,
           "endurance": 2471,
@@ -9455,21 +9455,21 @@
         ],
         "class_all": true,
         "slots": [
-          "Neck"
+          "Fingers"
         ],
         "tier": "T1",
         "lore_group": null,
-        "icon_id": "639",
-        "focus": "Remembered Respite I",
-        "effect": "Improved Parry / Block V",
+        "icon_id": "513",
+        "focus": "Portentous Gift",
+        "effect": "Form of Defense XIII",
         "source": "EQ Resource groupgear",
         "prestige": false
       },
       {
-        "item_id": 94333,
-        "name": "rog neck",
+        "item_id": 94377,
+        "name": "Ring of Stolen Graves",
         "stats": {
-          "ac": 116,
+          "ac": 105,
           "hp": 2496,
           "mana": 2347,
           "endurance": 2496,
@@ -9512,21 +9512,21 @@
         ],
         "class_all": true,
         "slots": [
-          "Neck"
+          "Fingers"
         ],
         "tier": "T1",
         "lore_group": null,
-        "icon_id": "639",
-        "focus": "Remembered Respite I",
-        "effect": "Improved Parry / Block V",
+        "icon_id": "1890",
+        "focus": "River's Flow",
+        "effect": "Form of Defense XIII",
         "source": "EQ Resource groupgear",
         "prestige": false
       },
       {
-        "item_id": 94589,
-        "name": "Chandelier Bib Necklace",
+        "item_id": 94633,
+        "name": "Tleroth's Ring",
         "stats": {
-          "ac": 116,
+          "ac": 105,
           "hp": 2456,
           "mana": 2530,
           "endurance": 2407,
@@ -9569,21 +9569,21 @@
         ],
         "class_all": true,
         "slots": [
-          "Neck"
+          "Fingers"
         ],
         "tier": "T1",
         "lore_group": null,
-        "icon_id": "6641",
-        "focus": "Remembered Respite I",
-        "effect": "Improved Parry / Block V",
+        "icon_id": "6616",
+        "focus": "River's Flow",
+        "effect": "Form of Defense XIII",
         "source": "EQ Resource groupgear",
         "prestige": false
       },
       {
-        "item_id": 94588,
-        "name": "Tear-Stained Linked Necklace",
+        "item_id": 94632,
+        "name": "Tainted Band of the Avaricious",
         "stats": {
-          "ac": 115,
+          "ac": 104,
           "hp": 2456,
           "mana": 2580,
           "endurance": 2357,
@@ -9626,21 +9626,21 @@
         ],
         "class_all": true,
         "slots": [
-          "Neck"
+          "Fingers"
         ],
         "tier": "T1",
         "lore_group": null,
-        "icon_id": "849",
-        "focus": "Remembered Respite I",
-        "effect": "Improved Parry / Block V",
+        "icon_id": "6565",
+        "focus": "Portentous Gift",
+        "effect": "Knowledge of the Past XII",
         "source": "EQ Resource groupgear",
         "prestige": false
       },
       {
-        "item_id": 94328,
-        "name": "enc neck",
+        "item_id": 94372,
+        "name": "Mistress's Web",
         "stats": {
-          "ac": 114,
+          "ac": 103,
           "hp": 2446,
           "mana": 2520,
           "endurance": 2397,
@@ -9683,21 +9683,21 @@
         ],
         "class_all": true,
         "slots": [
-          "Neck"
+          "Fingers"
         ],
         "tier": "T1",
         "lore_group": null,
-        "icon_id": "639",
-        "focus": "Remembered Respite I",
-        "effect": "Improved Parry / Block V",
+        "icon_id": "880",
+        "focus": "River's Flow",
+        "effect": "Form of Defense XIII",
         "source": "EQ Resource groupgear",
         "prestige": false
       },
       {
-        "item_id": 94586,
-        "name": "Snazlieu's Snazzy Amber Pendant",
+        "item_id": 94630,
+        "name": "Ring of Endless Demise",
         "stats": {
-          "ac": 114,
+          "ac": 103,
           "hp": 2432,
           "mana": 2543,
           "endurance": 2382,
@@ -9740,21 +9740,21 @@
         ],
         "class_all": true,
         "slots": [
-          "Neck"
+          "Fingers"
         ],
         "tier": "T1",
         "lore_group": null,
-        "icon_id": "6587",
-        "focus": "Remembered Respite I",
-        "effect": "Improved Parry / Block V",
+        "icon_id": "6561",
+        "focus": "River's Flow",
+        "effect": "Knowledge of the Past XII",
         "source": "EQ Resource groupgear",
         "prestige": false
       },
       {
-        "item_id": 94327,
-        "name": "clr neck",
+        "item_id": 94371,
+        "name": "Etherforce Ring",
         "stats": {
-          "ac": 113,
+          "ac": 102,
           "hp": 2446,
           "mana": 2570,
           "endurance": 2347,
@@ -9797,21 +9797,21 @@
         ],
         "class_all": true,
         "slots": [
-          "Neck"
+          "Fingers"
         ],
         "tier": "T1",
         "lore_group": null,
-        "icon_id": "639",
-        "focus": "Remembered Respite I",
-        "effect": "Improved Parry / Block V",
+        "icon_id": "2674",
+        "focus": "Portentous Gift",
+        "effect": "Knowledge of the Past XII",
         "source": "EQ Resource groupgear",
         "prestige": false
       },
       {
-        "item_id": 94587,
-        "name": "Eleven Emerald Oxon Necklace",
+        "item_id": 94631,
+        "name": "Bixie Mage Band",
         "stats": {
-          "ac": 113,
+          "ac": 102,
           "hp": 2357,
           "mana": 2605,
           "endurance": 2357,
@@ -9854,21 +9854,21 @@
         ],
         "class_all": true,
         "slots": [
-          "Neck"
+          "Fingers"
         ],
         "tier": "T1",
         "lore_group": null,
-        "icon_id": "2562",
-        "focus": "Remembered Respite I",
-        "effect": "Improved Parry / Block V",
+        "icon_id": "6627",
+        "focus": "Portentous Gift",
+        "effect": "Knowledge of the Past XII",
         "source": "EQ Resource groupgear",
         "prestige": false
       },
       {
-        "item_id": 94325,
-        "name": "shm nec neck",
+        "item_id": 94369,
+        "name": "Signet of Tomorrow",
         "stats": {
-          "ac": 112,
+          "ac": 101,
           "hp": 2422,
           "mana": 2533,
           "endurance": 2372,
@@ -9911,78 +9911,21 @@
         ],
         "class_all": true,
         "slots": [
-          "Neck"
+          "Fingers"
         ],
         "tier": "T1",
         "lore_group": null,
-        "icon_id": "639",
-        "focus": "Remembered Respite I",
-        "effect": "Improved Parry / Block V",
+        "icon_id": "1892",
+        "focus": "River's Flow",
+        "effect": "Knowledge of the Past XII",
         "source": "EQ Resource groupgear",
         "prestige": false
       },
       {
-        "item_id": 94326,
-        "name": "wiz neck",
+        "item_id": 98829,
+        "name": "Stolen Ring of Ancients",
         "stats": {
-          "ac": 111,
-          "hp": 2347,
-          "mana": 2595,
-          "endurance": 2347,
-          "hstr": 7,
-          "hsta": 10,
-          "hint": 11,
-          "hwis": 7,
-          "hagi": 9,
-          "hdex": 7,
-          "hcha": 9,
-          "atk": 16,
-          "heal_amount": 14,
-          "spell_damage": 28,
-          "clairvoyance": 40,
-          "str": 18,
-          "sta": 27,
-          "int": 30,
-          "wis": 20,
-          "agi": 26,
-          "dex": 20,
-          "cha": 24
-        },
-        "classes": [
-          "BER",
-          "BRD",
-          "BST",
-          "CLR",
-          "DRU",
-          "ENC",
-          "MAG",
-          "MNK",
-          "NEC",
-          "PAL",
-          "RNG",
-          "ROG",
-          "SHD",
-          "SHM",
-          "WAR",
-          "WIZ"
-        ],
-        "class_all": true,
-        "slots": [
-          "Neck"
-        ],
-        "tier": "T1",
-        "lore_group": null,
-        "icon_id": "639",
-        "focus": "Remembered Respite I",
-        "effect": "Improved Parry / Block V",
-        "source": "EQ Resource groupgear",
-        "prestige": false
-      },
-      {
-        "item_id": 98785,
-        "name": "Kyle's Gorget",
-        "stats": {
-          "ac": 131,
+          "ac": 118,
           "hp": 2741,
           "mana": 2532,
           "endurance": 2637,
@@ -10025,21 +9968,21 @@
         ],
         "class_all": true,
         "slots": [
-          "Neck"
+          "Fingers"
         ],
         "tier": "T2",
         "lore_group": null,
-        "icon_id": "3226",
-        "focus": "Remembered Respite II",
-        "effect": "Improved Parry / Block V",
+        "icon_id": "6633",
+        "focus": "Portentous Gift",
+        "effect": "Form of Defense XIV",
         "source": "EQ Resource groupgear",
         "prestige": true
       },
       {
-        "item_id": 98524,
-        "name": "war pal shd neck",
+        "item_id": 98568,
+        "name": "Gnarled Bonering",
         "stats": {
-          "ac": 129,
+          "ac": 116,
           "hp": 2731,
           "mana": 2522,
           "endurance": 2627,
@@ -10082,21 +10025,21 @@
         ],
         "class_all": true,
         "slots": [
-          "Neck"
+          "Fingers"
         ],
         "tier": "T2",
         "lore_group": null,
-        "icon_id": "639",
-        "focus": "Remembered Respite II",
-        "effect": "Improved Parry / Block V",
+        "icon_id": "5688",
+        "focus": "Portentous Gift",
+        "effect": "Form of Defense XIV",
         "source": "EQ Resource groupgear",
         "prestige": true
       },
       {
-        "item_id": 98790,
-        "name": "Necklace of Dreams",
+        "item_id": 98834,
+        "name": "Ring of Scales",
         "stats": {
-          "ac": 127,
+          "ac": 114,
           "hp": 2654,
           "mana": 2602,
           "endurance": 2654,
@@ -10139,21 +10082,21 @@
         ],
         "class_all": true,
         "slots": [
-          "Neck"
+          "Fingers"
         ],
         "tier": "T2",
         "lore_group": null,
-        "icon_id": "6586",
-        "focus": "Remembered Respite II",
-        "effect": "Improved Parry / Block V",
+        "icon_id": "6564",
+        "focus": "River's Flow",
+        "effect": "Form of Defense XIV",
         "source": "EQ Resource groupgear",
         "prestige": true
       },
       {
-        "item_id": 98791,
-        "name": "Calming Collar",
+        "item_id": 98835,
+        "name": "Penitence",
         "stats": {
-          "ac": 127,
+          "ac": 114,
           "hp": 2680,
           "mana": 2536,
           "endurance": 2641,
@@ -10196,21 +10139,21 @@
         ],
         "class_all": true,
         "slots": [
-          "Neck"
+          "Fingers"
         ],
         "tier": "T2",
         "lore_group": null,
-        "icon_id": "643",
-        "focus": "Remembered Respite II",
-        "effect": "Improved Parry / Block V",
+        "icon_id": "6624",
+        "focus": "River's Flow",
+        "effect": "Taelosian Guard",
         "source": "EQ Resource groupgear",
         "prestige": true
       },
       {
-        "item_id": 98792,
-        "name": "Bloody Skull Necklace",
+        "item_id": 98836,
+        "name": "Seeping Ring",
         "stats": {
-          "ac": 127,
+          "ac": 114,
           "hp": 2680,
           "mana": 2497,
           "endurance": 2654,
@@ -10253,21 +10196,21 @@
         ],
         "class_all": true,
         "slots": [
-          "Neck"
+          "Fingers"
         ],
         "tier": "T2",
         "lore_group": null,
-        "icon_id": "619",
-        "focus": "Remembered Respite II",
-        "effect": "Improved Parry / Block V",
+        "icon_id": "6534",
+        "focus": "Portentous Gift",
+        "effect": "Form of Defense XIV",
         "source": "EQ Resource groupgear",
         "prestige": true
       },
       {
-        "item_id": 98793,
-        "name": "Sanguine Scarf",
+        "item_id": 98837,
+        "name": "Ring of Runes",
         "stats": {
-          "ac": 127,
+          "ac": 114,
           "hp": 2654,
           "mana": 2497,
           "endurance": 2628,
@@ -10310,21 +10253,21 @@
         ],
         "class_all": true,
         "slots": [
-          "Neck"
+          "Fingers"
         ],
         "tier": "T2",
         "lore_group": null,
-        "icon_id": "5046",
-        "focus": "Remembered Respite II",
-        "effect": "Improved Parry / Block V",
+        "icon_id": "6560",
+        "focus": "River's Flow",
+        "effect": "Form of Defense XIV",
         "source": "EQ Resource groupgear",
         "prestige": true
       },
       {
-        "item_id": 98794,
-        "name": "Bandit Bandana",
+        "item_id": 98838,
+        "name": "Ring of the Veiled Eye",
         "stats": {
-          "ac": 127,
+          "ac": 114,
           "hp": 2654,
           "mana": 2497,
           "endurance": 2654,
@@ -10367,21 +10310,21 @@
         ],
         "class_all": true,
         "slots": [
-          "Neck"
+          "Fingers"
         ],
         "tier": "T2",
         "lore_group": null,
-        "icon_id": "5047",
-        "focus": "Remembered Respite II",
-        "effect": "Improved Parry / Block V",
+        "icon_id": "6563",
+        "focus": "Portentous Gift",
+        "effect": "Taelosian Guard",
         "source": "EQ Resource groupgear",
         "prestige": true
       },
       {
-        "item_id": 98529,
-        "name": "bst neck",
+        "item_id": 98573,
+        "name": "bst finger",
         "stats": {
-          "ac": 125,
+          "ac": 112,
           "hp": 2644,
           "mana": 2592,
           "endurance": 2644,
@@ -10424,21 +10367,21 @@
         ],
         "class_all": true,
         "slots": [
-          "Neck"
+          "Fingers"
         ],
         "tier": "T2",
         "lore_group": null,
         "icon_id": "639",
-        "focus": "Remembered Respite II",
-        "effect": "Improved Parry / Block V",
+        "focus": "River's Flow",
+        "effect": "Form of Defense XIV",
         "source": "EQ Resource groupgear",
         "prestige": true
       },
       {
-        "item_id": 98530,
-        "name": "mnk rng neck",
+        "item_id": 98574,
+        "name": "mnk rng finger",
         "stats": {
-          "ac": 125,
+          "ac": 112,
           "hp": 2670,
           "mana": 2526,
           "endurance": 2631,
@@ -10481,21 +10424,21 @@
         ],
         "class_all": true,
         "slots": [
-          "Neck"
+          "Fingers"
         ],
         "tier": "T2",
         "lore_group": null,
         "icon_id": "639",
-        "focus": "Remembered Respite II",
-        "effect": "Improved Parry / Block V",
+        "focus": "River's Flow",
+        "effect": "Form of Defense XIV",
         "source": "EQ Resource groupgear",
         "prestige": true
       },
       {
-        "item_id": 98531,
-        "name": "ber neck",
+        "item_id": 98575,
+        "name": "Spiked Fingersheath",
         "stats": {
-          "ac": 125,
+          "ac": 112,
           "hp": 2670,
           "mana": 2487,
           "endurance": 2644,
@@ -10538,21 +10481,21 @@
         ],
         "class_all": true,
         "slots": [
-          "Neck"
+          "Fingers"
         ],
         "tier": "T2",
         "lore_group": null,
-        "icon_id": "639",
-        "focus": "Remembered Respite II",
-        "effect": "Improved Parry / Block V",
+        "icon_id": "6429",
+        "focus": "Portentous Gift",
+        "effect": "Form of Defense XIV",
         "source": "EQ Resource groupgear",
         "prestige": true
       },
       {
-        "item_id": 98532,
-        "name": "brd neck",
+        "item_id": 98576,
+        "name": "brd finger",
         "stats": {
-          "ac": 125,
+          "ac": 112,
           "hp": 2644,
           "mana": 2487,
           "endurance": 2618,
@@ -10595,21 +10538,21 @@
         ],
         "class_all": true,
         "slots": [
-          "Neck"
+          "Fingers"
         ],
         "tier": "T2",
         "lore_group": null,
         "icon_id": "639",
-        "focus": "Remembered Respite II",
-        "effect": "Improved Parry / Block V",
+        "focus": "River's Flow",
+        "effect": "Form of Defense XIV",
         "source": "EQ Resource groupgear",
         "prestige": true
       },
       {
-        "item_id": 98533,
-        "name": "rog neck",
+        "item_id": 98577,
+        "name": "rog finger",
         "stats": {
-          "ac": 125,
+          "ac": 112,
           "hp": 2644,
           "mana": 2487,
           "endurance": 2644,
@@ -10652,21 +10595,21 @@
         ],
         "class_all": true,
         "slots": [
-          "Neck"
+          "Fingers"
         ],
         "tier": "T2",
         "lore_group": null,
         "icon_id": "639",
-        "focus": "Remembered Respite II",
-        "effect": "Improved Parry / Block V",
+        "focus": "Portentous Gift",
+        "effect": "Form of Defense XIV",
         "source": "EQ Resource groupgear",
         "prestige": true
       },
       {
-        "item_id": 98789,
-        "name": "Starlight",
+        "item_id": 98833,
+        "name": "Band of Brevity",
         "stats": {
-          "ac": 125,
+          "ac": 112,
           "hp": 2602,
           "mana": 2680,
           "endurance": 2549,
@@ -10709,21 +10652,21 @@
         ],
         "class_all": true,
         "slots": [
-          "Neck"
+          "Fingers"
         ],
         "tier": "T2",
         "lore_group": null,
-        "icon_id": "2502",
-        "focus": "Remembered Respite II",
-        "effect": "Improved Parry / Block V",
+        "icon_id": "6636",
+        "focus": "Portentous Gift",
+        "effect": "Form of Defense XIV",
         "source": "EQ Resource groupgear",
         "prestige": true
       },
       {
-        "item_id": 98788,
-        "name": "Ancient Chain of Office",
+        "item_id": 98832,
+        "name": "Sanguine Bloodband",
         "stats": {
-          "ac": 124,
+          "ac": 111,
           "hp": 2602,
           "mana": 2733,
           "endurance": 2497,
@@ -10766,21 +10709,21 @@
         ],
         "class_all": true,
         "slots": [
-          "Neck"
+          "Fingers"
         ],
         "tier": "T2",
         "lore_group": null,
-        "icon_id": "6644",
-        "focus": "Remembered Respite II",
-        "effect": "Improved Parry / Block V",
+        "icon_id": "6619",
+        "focus": "River's Flow",
+        "effect": "Knowledge of the Past XIII",
         "source": "EQ Resource groupgear",
         "prestige": true
       },
       {
-        "item_id": 98528,
-        "name": "enc neck",
+        "item_id": 98572,
+        "name": "enc finger",
         "stats": {
-          "ac": 123,
+          "ac": 110,
           "hp": 2592,
           "mana": 2670,
           "endurance": 2539,
@@ -10823,21 +10766,21 @@
         ],
         "class_all": true,
         "slots": [
-          "Neck"
+          "Fingers"
         ],
         "tier": "T2",
         "lore_group": null,
         "icon_id": "639",
-        "focus": "Remembered Respite II",
-        "effect": "Improved Parry / Block V",
+        "focus": "Portentous Gift",
+        "effect": "Form of Defense XIV",
         "source": "EQ Resource groupgear",
         "prestige": true
       },
       {
-        "item_id": 98786,
-        "name": "Necklace of Spirits",
+        "item_id": 98830,
+        "name": "Blightforce Ring",
         "stats": {
-          "ac": 123,
+          "ac": 110,
           "hp": 2576,
           "mana": 2693,
           "endurance": 2523,
@@ -10880,21 +10823,21 @@
         ],
         "class_all": true,
         "slots": [
-          "Neck"
+          "Fingers"
         ],
         "tier": "T2",
         "lore_group": null,
-        "icon_id": "2844",
-        "focus": "Remembered Respite II",
-        "effect": "Improved Parry / Block V",
+        "icon_id": "6558",
+        "focus": "Portentous Gift",
+        "effect": "Knowledge of the Past XIII",
         "source": "EQ Resource groupgear",
         "prestige": true
       },
       {
-        "item_id": 98527,
-        "name": "clr neck",
+        "item_id": 98571,
+        "name": "Martyr's Loop of Dedication",
         "stats": {
-          "ac": 122,
+          "ac": 109,
           "hp": 2592,
           "mana": 2723,
           "endurance": 2487,
@@ -10937,21 +10880,21 @@
         ],
         "class_all": true,
         "slots": [
-          "Neck"
+          "Fingers"
         ],
         "tier": "T2",
         "lore_group": null,
-        "icon_id": "639",
-        "focus": "Remembered Respite II",
-        "effect": "Improved Parry / Block V",
+        "icon_id": "6624",
+        "focus": "River's Flow",
+        "effect": "Knowledge of the Past XIII",
         "source": "EQ Resource groupgear",
         "prestige": true
       },
       {
-        "item_id": 98787,
-        "name": "Pendant of the Tower",
+        "item_id": 98831,
+        "name": "Grasping Spider Husk",
         "stats": {
-          "ac": 122,
+          "ac": 109,
           "hp": 2497,
           "mana": 2759,
           "endurance": 2497,
@@ -10994,21 +10937,21 @@
         ],
         "class_all": true,
         "slots": [
-          "Neck"
+          "Fingers"
         ],
         "tier": "T2",
         "lore_group": null,
-        "icon_id": "566",
-        "focus": "Remembered Respite II",
-        "effect": "Improved Parry / Block V",
+        "icon_id": "5938",
+        "focus": "River's Flow",
+        "effect": "Knowledge of the Past XIII",
         "source": "EQ Resource groupgear",
         "prestige": true
       },
       {
-        "item_id": 98525,
-        "name": "shm nec neck",
+        "item_id": 98569,
+        "name": "Ring of Rot",
         "stats": {
-          "ac": 121,
+          "ac": 108,
           "hp": 2566,
           "mana": 2683,
           "endurance": 2513,
@@ -11051,21 +10994,21 @@
         ],
         "class_all": true,
         "slots": [
-          "Neck"
+          "Fingers"
         ],
         "tier": "T2",
         "lore_group": null,
-        "icon_id": "639",
-        "focus": "Remembered Respite II",
-        "effect": "Improved Parry / Block V",
+        "icon_id": "6634",
+        "focus": "Portentous Gift",
+        "effect": "Knowledge of the Past XIII",
         "source": "EQ Resource groupgear",
         "prestige": true
       },
       {
-        "item_id": 98526,
-        "name": "wiz neck",
+        "item_id": 98570,
+        "name": "Wilted Rose Ring",
         "stats": {
-          "ac": 120,
+          "ac": 107,
           "hp": 2487,
           "mana": 2749,
           "endurance": 2487,
@@ -11108,40 +11051,40 @@
         ],
         "class_all": true,
         "slots": [
-          "Neck"
+          "Fingers"
         ],
         "tier": "T2",
         "lore_group": null,
-        "icon_id": "639",
-        "focus": "Remembered Respite II",
-        "effect": "Improved Parry / Block V",
+        "icon_id": "6154",
+        "focus": "River's Flow",
+        "effect": "Knowledge of the Past XIII",
         "source": "EQ Resource groupgear",
         "prestige": true
       },
       {
-        "item_id": 87976,
-        "name": "Breakneck Choker",
+        "item_id": 87980,
+        "name": "Warmonger's Circlet",
         "stats": {
-          "ac": 148,
-          "hp": 3059,
-          "mana": 2894,
-          "endurance": 3014,
-          "hstr": 14,
+          "ac": 137,
+          "hp": 3129,
+          "mana": 2889,
+          "endurance": 3009,
+          "hstr": 11,
           "hsta": 13,
-          "hint": 9,
+          "hint": 11,
           "hwis": 11,
-          "hagi": 11,
+          "hagi": 14,
           "hdex": 15,
           "hcha": 11,
-          "atk": 33,
+          "atk": 35,
           "heal_amount": 28,
           "spell_damage": 28,
           "clairvoyance": 40,
-          "str": 27,
+          "str": 23,
           "sta": 26,
           "int": 20,
           "wis": 20,
-          "agi": 23,
+          "agi": 27,
           "dex": 30,
           "cha": 23
         },
@@ -11165,13 +11108,70 @@
         ],
         "class_all": true,
         "slots": [
-          "Neck"
+          "Fingers"
         ],
         "tier": "T3",
         "lore_group": null,
-        "icon_id": "3220",
-        "focus": "Blooming of the Bosque I",
-        "effect": "Might of Stone V; Improved Parry / Block V",
+        "icon_id": "674",
+        "focus": "River's Flow",
+        "effect": "Form of Defense XVI",
+        "source": "EQ Resource groupgear",
+        "prestige": true
+      },
+      {
+        "item_id": 86164,
+        "name": "Signet of Gannar",
+        "stats": {
+          "ac": 130,
+          "hp": 2954,
+          "mana": 3119,
+          "endurance": 2849,
+          "hstr": 11,
+          "hsta": 14,
+          "hint": 9,
+          "hwis": 15,
+          "hagi": 13,
+          "hdex": 9,
+          "hcha": 12,
+          "atk": 25,
+          "heal_amount": 37,
+          "spell_damage": 28,
+          "clairvoyance": 53,
+          "str": 21,
+          "sta": 27,
+          "int": 20,
+          "wis": 30,
+          "agi": 26,
+          "dex": 20,
+          "cha": 24
+        },
+        "classes": [
+          "BER",
+          "BRD",
+          "BST",
+          "CLR",
+          "DRU",
+          "ENC",
+          "MAG",
+          "MNK",
+          "NEC",
+          "PAL",
+          "RNG",
+          "ROG",
+          "SHD",
+          "SHM",
+          "WAR",
+          "WIZ"
+        ],
+        "class_all": true,
+        "slots": [
+          "Fingers"
+        ],
+        "tier": "T3",
+        "lore_group": "Signet of Gannar",
+        "icon_id": "6569",
+        "focus": "Boon of the Oracle",
+        "effect": "Circle of Life IV",
         "source": "EQ Resource groupgear",
         "prestige": true
       },
@@ -19665,10 +19665,10 @@
         "prestige": true
       },
       {
-        "item_id": 94629,
-        "name": "Digested Dread Ring",
+        "item_id": 94585,
+        "name": "Blood Drop Ruby Pendant",
         "stats": {
-          "ac": 111,
+          "ac": 122,
           "hp": 2588,
           "mana": 2390,
           "endurance": 2489,
@@ -19711,21 +19711,21 @@
         ],
         "class_all": true,
         "slots": [
-          "Fingers"
+          "Neck"
         ],
         "tier": "T1",
         "lore_group": null,
-        "icon_id": "748",
-        "focus": "River's Flow",
-        "effect": "Form of Defense XIII",
+        "icon_id": "1058",
+        "focus": "Remembered Respite I",
+        "effect": "Improved Parry / Block V",
         "source": "EQ Resource groupgear",
         "prestige": false
       },
       {
-        "item_id": 94368,
-        "name": "Mole Whisker Ring",
+        "item_id": 94324,
+        "name": "Chain of Tangled Teeth",
         "stats": {
-          "ac": 109,
+          "ac": 120,
           "hp": 2578,
           "mana": 2380,
           "endurance": 2479,
@@ -19768,21 +19768,21 @@
         ],
         "class_all": true,
         "slots": [
-          "Fingers"
+          "Neck"
         ],
         "tier": "T1",
         "lore_group": null,
-        "icon_id": "6571",
-        "focus": "River's Flow",
-        "effect": "Form of Defense XIII",
+        "icon_id": "1634",
+        "focus": "Remembered Respite I",
+        "effect": "Improved Parry / Block V",
         "source": "EQ Resource groupgear",
         "prestige": false
       },
       {
-        "item_id": 94634,
-        "name": "Sign of Fury",
+        "item_id": 94590,
+        "name": "Elaborate Vine Pendant",
         "stats": {
-          "ac": 107,
+          "ac": 118,
           "hp": 2506,
           "mana": 2456,
           "endurance": 2506,
@@ -19825,21 +19825,21 @@
         ],
         "class_all": true,
         "slots": [
-          "Fingers"
+          "Neck"
         ],
         "tier": "T1",
         "lore_group": null,
-        "icon_id": "1617",
-        "focus": "Portentous Gift",
-        "effect": "Form of Defense XIII",
+        "icon_id": "6614",
+        "focus": "Remembered Respite I",
+        "effect": "Improved Parry / Block V",
         "source": "EQ Resource groupgear",
         "prestige": false
       },
       {
-        "item_id": 94635,
-        "name": "Hive Guard's Ring",
+        "item_id": 94591,
+        "name": "Striped Bandit's Cravat",
         "stats": {
-          "ac": 107,
+          "ac": 118,
           "hp": 2530,
           "mana": 2395,
           "endurance": 2493,
@@ -19882,21 +19882,21 @@
         ],
         "class_all": true,
         "slots": [
-          "Fingers"
+          "Neck"
         ],
         "tier": "T1",
         "lore_group": null,
-        "icon_id": "6624",
-        "focus": "Portentous Gift",
-        "effect": "Form of Defense XIII",
+        "icon_id": "5047",
+        "focus": "Remembered Respite I",
+        "effect": "Improved Parry / Block V",
         "source": "EQ Resource groupgear",
         "prestige": false
       },
       {
-        "item_id": 94636,
-        "name": "Drone's Fury",
+        "item_id": 94592,
+        "name": "Tirun Claw Choker",
         "stats": {
-          "ac": 107,
+          "ac": 118,
           "hp": 2530,
           "mana": 2357,
           "endurance": 2506,
@@ -19939,21 +19939,21 @@
         ],
         "class_all": true,
         "slots": [
-          "Fingers"
+          "Neck"
         ],
         "tier": "T1",
         "lore_group": null,
-        "icon_id": "6636",
-        "focus": "River's Flow",
-        "effect": "Form of Defense XIII",
+        "icon_id": "2844",
+        "focus": "Remembered Respite I",
+        "effect": "Improved Parry / Block V",
         "source": "EQ Resource groupgear",
         "prestige": false
       },
       {
-        "item_id": 94637,
-        "name": "Chronomage's Band",
+        "item_id": 94593,
+        "name": "Harmonic Beaded Choker",
         "stats": {
-          "ac": 107,
+          "ac": 118,
           "hp": 2506,
           "mana": 2357,
           "endurance": 2481,
@@ -19996,21 +19996,21 @@
         ],
         "class_all": true,
         "slots": [
-          "Fingers"
+          "Neck"
         ],
         "tier": "T1",
         "lore_group": null,
-        "icon_id": "6620",
-        "focus": "Portentous Gift",
-        "effect": "Form of Defense XIII",
+        "icon_id": "1646",
+        "focus": "Remembered Respite I",
+        "effect": "Improved Parry / Block V",
         "source": "EQ Resource groupgear",
         "prestige": false
       },
       {
-        "item_id": 94638,
-        "name": "Signet of Blood",
+        "item_id": 94594,
+        "name": "Pendant of the Sole Survivor",
         "stats": {
-          "ac": 107,
+          "ac": 118,
           "hp": 2506,
           "mana": 2357,
           "endurance": 2506,
@@ -20053,21 +20053,21 @@
         ],
         "class_all": true,
         "slots": [
-          "Fingers"
+          "Neck"
         ],
         "tier": "T1",
         "lore_group": null,
-        "icon_id": "1721",
-        "focus": "River's Flow",
-        "effect": "Form of Defense XIII",
+        "icon_id": "6637",
+        "focus": "Remembered Respite I",
+        "effect": "Improved Parry / Block V",
         "source": "EQ Resource groupgear",
         "prestige": false
       },
       {
-        "item_id": 94373,
-        "name": "Primal Force Ring",
+        "item_id": 94329,
+        "name": "bst neck",
         "stats": {
-          "ac": 105,
+          "ac": 116,
           "hp": 2496,
           "mana": 2446,
           "endurance": 2496,
@@ -20110,21 +20110,21 @@
         ],
         "class_all": true,
         "slots": [
-          "Fingers"
+          "Neck"
         ],
         "tier": "T1",
         "lore_group": null,
-        "icon_id": "617",
-        "focus": "Portentous Gift",
-        "effect": "Form of Defense XIII",
+        "icon_id": "639",
+        "focus": "Remembered Respite I",
+        "effect": "Improved Parry / Block V",
         "source": "EQ Resource groupgear",
         "prestige": false
       },
       {
-        "item_id": 94374,
-        "name": "Honeycomb Band",
+        "item_id": 94330,
+        "name": "Blood Red Cravat",
         "stats": {
-          "ac": 105,
+          "ac": 116,
           "hp": 2520,
           "mana": 2385,
           "endurance": 2483,
@@ -20167,21 +20167,21 @@
         ],
         "class_all": true,
         "slots": [
-          "Fingers"
+          "Neck"
         ],
         "tier": "T1",
         "lore_group": null,
-        "icon_id": "6629",
-        "focus": "Portentous Gift",
-        "effect": "Form of Defense XIII",
+        "icon_id": "5046",
+        "focus": "Remembered Respite I",
+        "effect": "Improved Parry / Block V",
         "source": "EQ Resource groupgear",
         "prestige": false
       },
       {
-        "item_id": 94375,
-        "name": "Ring of Rage",
+        "item_id": 94331,
+        "name": "ber neck",
         "stats": {
-          "ac": 105,
+          "ac": 116,
           "hp": 2520,
           "mana": 2347,
           "endurance": 2496,
@@ -20224,21 +20224,21 @@
         ],
         "class_all": true,
         "slots": [
-          "Fingers"
+          "Neck"
         ],
         "tier": "T1",
         "lore_group": null,
-        "icon_id": "6547",
-        "focus": "River's Flow",
-        "effect": "Form of Defense XIII",
+        "icon_id": "639",
+        "focus": "Remembered Respite I",
+        "effect": "Improved Parry / Block V",
         "source": "EQ Resource groupgear",
         "prestige": false
       },
       {
-        "item_id": 94376,
-        "name": "Endless Melody",
+        "item_id": 94332,
+        "name": "brd neck",
         "stats": {
-          "ac": 105,
+          "ac": 116,
           "hp": 2496,
           "mana": 2347,
           "endurance": 2471,
@@ -20281,21 +20281,21 @@
         ],
         "class_all": true,
         "slots": [
-          "Fingers"
+          "Neck"
         ],
         "tier": "T1",
         "lore_group": null,
-        "icon_id": "513",
-        "focus": "Portentous Gift",
-        "effect": "Form of Defense XIII",
+        "icon_id": "639",
+        "focus": "Remembered Respite I",
+        "effect": "Improved Parry / Block V",
         "source": "EQ Resource groupgear",
         "prestige": false
       },
       {
-        "item_id": 94377,
-        "name": "Ring of Stolen Graves",
+        "item_id": 94333,
+        "name": "rog neck",
         "stats": {
-          "ac": 105,
+          "ac": 116,
           "hp": 2496,
           "mana": 2347,
           "endurance": 2496,
@@ -20338,21 +20338,21 @@
         ],
         "class_all": true,
         "slots": [
-          "Fingers"
+          "Neck"
         ],
         "tier": "T1",
         "lore_group": null,
-        "icon_id": "1890",
-        "focus": "River's Flow",
-        "effect": "Form of Defense XIII",
+        "icon_id": "639",
+        "focus": "Remembered Respite I",
+        "effect": "Improved Parry / Block V",
         "source": "EQ Resource groupgear",
         "prestige": false
       },
       {
-        "item_id": 94633,
-        "name": "Tleroth's Ring",
+        "item_id": 94589,
+        "name": "Chandelier Bib Necklace",
         "stats": {
-          "ac": 105,
+          "ac": 116,
           "hp": 2456,
           "mana": 2530,
           "endurance": 2407,
@@ -20395,21 +20395,21 @@
         ],
         "class_all": true,
         "slots": [
-          "Fingers"
+          "Neck"
         ],
         "tier": "T1",
         "lore_group": null,
-        "icon_id": "6616",
-        "focus": "River's Flow",
-        "effect": "Form of Defense XIII",
+        "icon_id": "6641",
+        "focus": "Remembered Respite I",
+        "effect": "Improved Parry / Block V",
         "source": "EQ Resource groupgear",
         "prestige": false
       },
       {
-        "item_id": 94632,
-        "name": "Tainted Band of the Avaricious",
+        "item_id": 94588,
+        "name": "Tear-Stained Linked Necklace",
         "stats": {
-          "ac": 104,
+          "ac": 115,
           "hp": 2456,
           "mana": 2580,
           "endurance": 2357,
@@ -20452,21 +20452,21 @@
         ],
         "class_all": true,
         "slots": [
-          "Fingers"
+          "Neck"
         ],
         "tier": "T1",
         "lore_group": null,
-        "icon_id": "6565",
-        "focus": "Portentous Gift",
-        "effect": "Knowledge of the Past XII",
+        "icon_id": "849",
+        "focus": "Remembered Respite I",
+        "effect": "Improved Parry / Block V",
         "source": "EQ Resource groupgear",
         "prestige": false
       },
       {
-        "item_id": 94372,
-        "name": "Mistress's Web",
+        "item_id": 94328,
+        "name": "enc neck",
         "stats": {
-          "ac": 103,
+          "ac": 114,
           "hp": 2446,
           "mana": 2520,
           "endurance": 2397,
@@ -20509,21 +20509,21 @@
         ],
         "class_all": true,
         "slots": [
-          "Fingers"
+          "Neck"
         ],
         "tier": "T1",
         "lore_group": null,
-        "icon_id": "880",
-        "focus": "River's Flow",
-        "effect": "Form of Defense XIII",
+        "icon_id": "639",
+        "focus": "Remembered Respite I",
+        "effect": "Improved Parry / Block V",
         "source": "EQ Resource groupgear",
         "prestige": false
       },
       {
-        "item_id": 94630,
-        "name": "Ring of Endless Demise",
+        "item_id": 94586,
+        "name": "Snazlieu's Snazzy Amber Pendant",
         "stats": {
-          "ac": 103,
+          "ac": 114,
           "hp": 2432,
           "mana": 2543,
           "endurance": 2382,
@@ -20566,21 +20566,21 @@
         ],
         "class_all": true,
         "slots": [
-          "Fingers"
+          "Neck"
         ],
         "tier": "T1",
         "lore_group": null,
-        "icon_id": "6561",
-        "focus": "River's Flow",
-        "effect": "Knowledge of the Past XII",
+        "icon_id": "6587",
+        "focus": "Remembered Respite I",
+        "effect": "Improved Parry / Block V",
         "source": "EQ Resource groupgear",
         "prestige": false
       },
       {
-        "item_id": 94371,
-        "name": "Etherforce Ring",
+        "item_id": 94327,
+        "name": "clr neck",
         "stats": {
-          "ac": 102,
+          "ac": 113,
           "hp": 2446,
           "mana": 2570,
           "endurance": 2347,
@@ -20623,21 +20623,21 @@
         ],
         "class_all": true,
         "slots": [
-          "Fingers"
+          "Neck"
         ],
         "tier": "T1",
         "lore_group": null,
-        "icon_id": "2674",
-        "focus": "Portentous Gift",
-        "effect": "Knowledge of the Past XII",
+        "icon_id": "639",
+        "focus": "Remembered Respite I",
+        "effect": "Improved Parry / Block V",
         "source": "EQ Resource groupgear",
         "prestige": false
       },
       {
-        "item_id": 94631,
-        "name": "Bixie Mage Band",
+        "item_id": 94587,
+        "name": "Eleven Emerald Oxon Necklace",
         "stats": {
-          "ac": 102,
+          "ac": 113,
           "hp": 2357,
           "mana": 2605,
           "endurance": 2357,
@@ -20680,21 +20680,21 @@
         ],
         "class_all": true,
         "slots": [
-          "Fingers"
+          "Neck"
         ],
         "tier": "T1",
         "lore_group": null,
-        "icon_id": "6627",
-        "focus": "Portentous Gift",
-        "effect": "Knowledge of the Past XII",
+        "icon_id": "2562",
+        "focus": "Remembered Respite I",
+        "effect": "Improved Parry / Block V",
         "source": "EQ Resource groupgear",
         "prestige": false
       },
       {
-        "item_id": 94369,
-        "name": "Signet of Tomorrow",
+        "item_id": 94325,
+        "name": "shm nec neck",
         "stats": {
-          "ac": 101,
+          "ac": 112,
           "hp": 2422,
           "mana": 2533,
           "endurance": 2372,
@@ -20737,21 +20737,78 @@
         ],
         "class_all": true,
         "slots": [
-          "Fingers"
+          "Neck"
         ],
         "tier": "T1",
         "lore_group": null,
-        "icon_id": "1892",
-        "focus": "River's Flow",
-        "effect": "Knowledge of the Past XII",
+        "icon_id": "639",
+        "focus": "Remembered Respite I",
+        "effect": "Improved Parry / Block V",
         "source": "EQ Resource groupgear",
         "prestige": false
       },
       {
-        "item_id": 98829,
-        "name": "Stolen Ring of Ancients",
+        "item_id": 94326,
+        "name": "wiz neck",
         "stats": {
-          "ac": 118,
+          "ac": 111,
+          "hp": 2347,
+          "mana": 2595,
+          "endurance": 2347,
+          "hstr": 7,
+          "hsta": 10,
+          "hint": 11,
+          "hwis": 7,
+          "hagi": 9,
+          "hdex": 7,
+          "hcha": 9,
+          "atk": 16,
+          "heal_amount": 14,
+          "spell_damage": 28,
+          "clairvoyance": 40,
+          "str": 18,
+          "sta": 27,
+          "int": 30,
+          "wis": 20,
+          "agi": 26,
+          "dex": 20,
+          "cha": 24
+        },
+        "classes": [
+          "BER",
+          "BRD",
+          "BST",
+          "CLR",
+          "DRU",
+          "ENC",
+          "MAG",
+          "MNK",
+          "NEC",
+          "PAL",
+          "RNG",
+          "ROG",
+          "SHD",
+          "SHM",
+          "WAR",
+          "WIZ"
+        ],
+        "class_all": true,
+        "slots": [
+          "Neck"
+        ],
+        "tier": "T1",
+        "lore_group": null,
+        "icon_id": "639",
+        "focus": "Remembered Respite I",
+        "effect": "Improved Parry / Block V",
+        "source": "EQ Resource groupgear",
+        "prestige": false
+      },
+      {
+        "item_id": 98785,
+        "name": "Kyle's Gorget",
+        "stats": {
+          "ac": 131,
           "hp": 2741,
           "mana": 2532,
           "endurance": 2637,
@@ -20794,21 +20851,21 @@
         ],
         "class_all": true,
         "slots": [
-          "Fingers"
+          "Neck"
         ],
         "tier": "T2",
         "lore_group": null,
-        "icon_id": "6633",
-        "focus": "Portentous Gift",
-        "effect": "Form of Defense XIV",
+        "icon_id": "3226",
+        "focus": "Remembered Respite II",
+        "effect": "Improved Parry / Block V",
         "source": "EQ Resource groupgear",
         "prestige": true
       },
       {
-        "item_id": 98568,
-        "name": "Gnarled Bonering",
+        "item_id": 98524,
+        "name": "war pal shd neck",
         "stats": {
-          "ac": 116,
+          "ac": 129,
           "hp": 2731,
           "mana": 2522,
           "endurance": 2627,
@@ -20851,21 +20908,21 @@
         ],
         "class_all": true,
         "slots": [
-          "Fingers"
+          "Neck"
         ],
         "tier": "T2",
         "lore_group": null,
-        "icon_id": "5688",
-        "focus": "Portentous Gift",
-        "effect": "Form of Defense XIV",
+        "icon_id": "639",
+        "focus": "Remembered Respite II",
+        "effect": "Improved Parry / Block V",
         "source": "EQ Resource groupgear",
         "prestige": true
       },
       {
-        "item_id": 98834,
-        "name": "Ring of Scales",
+        "item_id": 98790,
+        "name": "Necklace of Dreams",
         "stats": {
-          "ac": 114,
+          "ac": 127,
           "hp": 2654,
           "mana": 2602,
           "endurance": 2654,
@@ -20908,21 +20965,21 @@
         ],
         "class_all": true,
         "slots": [
-          "Fingers"
+          "Neck"
         ],
         "tier": "T2",
         "lore_group": null,
-        "icon_id": "6564",
-        "focus": "River's Flow",
-        "effect": "Form of Defense XIV",
+        "icon_id": "6586",
+        "focus": "Remembered Respite II",
+        "effect": "Improved Parry / Block V",
         "source": "EQ Resource groupgear",
         "prestige": true
       },
       {
-        "item_id": 98835,
-        "name": "Penitence",
+        "item_id": 98791,
+        "name": "Calming Collar",
         "stats": {
-          "ac": 114,
+          "ac": 127,
           "hp": 2680,
           "mana": 2536,
           "endurance": 2641,
@@ -20965,21 +21022,21 @@
         ],
         "class_all": true,
         "slots": [
-          "Fingers"
+          "Neck"
         ],
         "tier": "T2",
         "lore_group": null,
-        "icon_id": "6624",
-        "focus": "River's Flow",
-        "effect": "Taelosian Guard",
+        "icon_id": "643",
+        "focus": "Remembered Respite II",
+        "effect": "Improved Parry / Block V",
         "source": "EQ Resource groupgear",
         "prestige": true
       },
       {
-        "item_id": 98836,
-        "name": "Seeping Ring",
+        "item_id": 98792,
+        "name": "Bloody Skull Necklace",
         "stats": {
-          "ac": 114,
+          "ac": 127,
           "hp": 2680,
           "mana": 2497,
           "endurance": 2654,
@@ -21022,21 +21079,21 @@
         ],
         "class_all": true,
         "slots": [
-          "Fingers"
+          "Neck"
         ],
         "tier": "T2",
         "lore_group": null,
-        "icon_id": "6534",
-        "focus": "Portentous Gift",
-        "effect": "Form of Defense XIV",
+        "icon_id": "619",
+        "focus": "Remembered Respite II",
+        "effect": "Improved Parry / Block V",
         "source": "EQ Resource groupgear",
         "prestige": true
       },
       {
-        "item_id": 98837,
-        "name": "Ring of Runes",
+        "item_id": 98793,
+        "name": "Sanguine Scarf",
         "stats": {
-          "ac": 114,
+          "ac": 127,
           "hp": 2654,
           "mana": 2497,
           "endurance": 2628,
@@ -21079,21 +21136,21 @@
         ],
         "class_all": true,
         "slots": [
-          "Fingers"
+          "Neck"
         ],
         "tier": "T2",
         "lore_group": null,
-        "icon_id": "6560",
-        "focus": "River's Flow",
-        "effect": "Form of Defense XIV",
+        "icon_id": "5046",
+        "focus": "Remembered Respite II",
+        "effect": "Improved Parry / Block V",
         "source": "EQ Resource groupgear",
         "prestige": true
       },
       {
-        "item_id": 98838,
-        "name": "Ring of the Veiled Eye",
+        "item_id": 98794,
+        "name": "Bandit Bandana",
         "stats": {
-          "ac": 114,
+          "ac": 127,
           "hp": 2654,
           "mana": 2497,
           "endurance": 2654,
@@ -21136,21 +21193,21 @@
         ],
         "class_all": true,
         "slots": [
-          "Fingers"
+          "Neck"
         ],
         "tier": "T2",
         "lore_group": null,
-        "icon_id": "6563",
-        "focus": "Portentous Gift",
-        "effect": "Taelosian Guard",
+        "icon_id": "5047",
+        "focus": "Remembered Respite II",
+        "effect": "Improved Parry / Block V",
         "source": "EQ Resource groupgear",
         "prestige": true
       },
       {
-        "item_id": 98573,
-        "name": "bst finger",
+        "item_id": 98529,
+        "name": "bst neck",
         "stats": {
-          "ac": 112,
+          "ac": 125,
           "hp": 2644,
           "mana": 2592,
           "endurance": 2644,
@@ -21193,21 +21250,21 @@
         ],
         "class_all": true,
         "slots": [
-          "Fingers"
+          "Neck"
         ],
         "tier": "T2",
         "lore_group": null,
         "icon_id": "639",
-        "focus": "River's Flow",
-        "effect": "Form of Defense XIV",
+        "focus": "Remembered Respite II",
+        "effect": "Improved Parry / Block V",
         "source": "EQ Resource groupgear",
         "prestige": true
       },
       {
-        "item_id": 98574,
-        "name": "mnk rng finger",
+        "item_id": 98530,
+        "name": "mnk rng neck",
         "stats": {
-          "ac": 112,
+          "ac": 125,
           "hp": 2670,
           "mana": 2526,
           "endurance": 2631,
@@ -21250,21 +21307,21 @@
         ],
         "class_all": true,
         "slots": [
-          "Fingers"
+          "Neck"
         ],
         "tier": "T2",
         "lore_group": null,
         "icon_id": "639",
-        "focus": "River's Flow",
-        "effect": "Form of Defense XIV",
+        "focus": "Remembered Respite II",
+        "effect": "Improved Parry / Block V",
         "source": "EQ Resource groupgear",
         "prestige": true
       },
       {
-        "item_id": 98575,
-        "name": "Spiked Fingersheath",
+        "item_id": 98531,
+        "name": "ber neck",
         "stats": {
-          "ac": 112,
+          "ac": 125,
           "hp": 2670,
           "mana": 2487,
           "endurance": 2644,
@@ -21307,21 +21364,21 @@
         ],
         "class_all": true,
         "slots": [
-          "Fingers"
+          "Neck"
         ],
         "tier": "T2",
         "lore_group": null,
-        "icon_id": "6429",
-        "focus": "Portentous Gift",
-        "effect": "Form of Defense XIV",
+        "icon_id": "639",
+        "focus": "Remembered Respite II",
+        "effect": "Improved Parry / Block V",
         "source": "EQ Resource groupgear",
         "prestige": true
       },
       {
-        "item_id": 98576,
-        "name": "brd finger",
+        "item_id": 98532,
+        "name": "brd neck",
         "stats": {
-          "ac": 112,
+          "ac": 125,
           "hp": 2644,
           "mana": 2487,
           "endurance": 2618,
@@ -21364,21 +21421,21 @@
         ],
         "class_all": true,
         "slots": [
-          "Fingers"
+          "Neck"
         ],
         "tier": "T2",
         "lore_group": null,
         "icon_id": "639",
-        "focus": "River's Flow",
-        "effect": "Form of Defense XIV",
+        "focus": "Remembered Respite II",
+        "effect": "Improved Parry / Block V",
         "source": "EQ Resource groupgear",
         "prestige": true
       },
       {
-        "item_id": 98577,
-        "name": "rog finger",
+        "item_id": 98533,
+        "name": "rog neck",
         "stats": {
-          "ac": 112,
+          "ac": 125,
           "hp": 2644,
           "mana": 2487,
           "endurance": 2644,
@@ -21421,21 +21478,21 @@
         ],
         "class_all": true,
         "slots": [
-          "Fingers"
+          "Neck"
         ],
         "tier": "T2",
         "lore_group": null,
         "icon_id": "639",
-        "focus": "Portentous Gift",
-        "effect": "Form of Defense XIV",
+        "focus": "Remembered Respite II",
+        "effect": "Improved Parry / Block V",
         "source": "EQ Resource groupgear",
         "prestige": true
       },
       {
-        "item_id": 98833,
-        "name": "Band of Brevity",
+        "item_id": 98789,
+        "name": "Starlight",
         "stats": {
-          "ac": 112,
+          "ac": 125,
           "hp": 2602,
           "mana": 2680,
           "endurance": 2549,
@@ -21478,21 +21535,21 @@
         ],
         "class_all": true,
         "slots": [
-          "Fingers"
+          "Neck"
         ],
         "tier": "T2",
         "lore_group": null,
-        "icon_id": "6636",
-        "focus": "Portentous Gift",
-        "effect": "Form of Defense XIV",
+        "icon_id": "2502",
+        "focus": "Remembered Respite II",
+        "effect": "Improved Parry / Block V",
         "source": "EQ Resource groupgear",
         "prestige": true
       },
       {
-        "item_id": 98832,
-        "name": "Sanguine Bloodband",
+        "item_id": 98788,
+        "name": "Ancient Chain of Office",
         "stats": {
-          "ac": 111,
+          "ac": 124,
           "hp": 2602,
           "mana": 2733,
           "endurance": 2497,
@@ -21535,21 +21592,21 @@
         ],
         "class_all": true,
         "slots": [
-          "Fingers"
+          "Neck"
         ],
         "tier": "T2",
         "lore_group": null,
-        "icon_id": "6619",
-        "focus": "River's Flow",
-        "effect": "Knowledge of the Past XIII",
+        "icon_id": "6644",
+        "focus": "Remembered Respite II",
+        "effect": "Improved Parry / Block V",
         "source": "EQ Resource groupgear",
         "prestige": true
       },
       {
-        "item_id": 98572,
-        "name": "enc finger",
+        "item_id": 98528,
+        "name": "enc neck",
         "stats": {
-          "ac": 110,
+          "ac": 123,
           "hp": 2592,
           "mana": 2670,
           "endurance": 2539,
@@ -21592,21 +21649,21 @@
         ],
         "class_all": true,
         "slots": [
-          "Fingers"
+          "Neck"
         ],
         "tier": "T2",
         "lore_group": null,
         "icon_id": "639",
-        "focus": "Portentous Gift",
-        "effect": "Form of Defense XIV",
+        "focus": "Remembered Respite II",
+        "effect": "Improved Parry / Block V",
         "source": "EQ Resource groupgear",
         "prestige": true
       },
       {
-        "item_id": 98830,
-        "name": "Blightforce Ring",
+        "item_id": 98786,
+        "name": "Necklace of Spirits",
         "stats": {
-          "ac": 110,
+          "ac": 123,
           "hp": 2576,
           "mana": 2693,
           "endurance": 2523,
@@ -21649,21 +21706,21 @@
         ],
         "class_all": true,
         "slots": [
-          "Fingers"
+          "Neck"
         ],
         "tier": "T2",
         "lore_group": null,
-        "icon_id": "6558",
-        "focus": "Portentous Gift",
-        "effect": "Knowledge of the Past XIII",
+        "icon_id": "2844",
+        "focus": "Remembered Respite II",
+        "effect": "Improved Parry / Block V",
         "source": "EQ Resource groupgear",
         "prestige": true
       },
       {
-        "item_id": 98571,
-        "name": "Martyr's Loop of Dedication",
+        "item_id": 98527,
+        "name": "clr neck",
         "stats": {
-          "ac": 109,
+          "ac": 122,
           "hp": 2592,
           "mana": 2723,
           "endurance": 2487,
@@ -21706,21 +21763,21 @@
         ],
         "class_all": true,
         "slots": [
-          "Fingers"
+          "Neck"
         ],
         "tier": "T2",
         "lore_group": null,
-        "icon_id": "6624",
-        "focus": "River's Flow",
-        "effect": "Knowledge of the Past XIII",
+        "icon_id": "639",
+        "focus": "Remembered Respite II",
+        "effect": "Improved Parry / Block V",
         "source": "EQ Resource groupgear",
         "prestige": true
       },
       {
-        "item_id": 98831,
-        "name": "Grasping Spider Husk",
+        "item_id": 98787,
+        "name": "Pendant of the Tower",
         "stats": {
-          "ac": 109,
+          "ac": 122,
           "hp": 2497,
           "mana": 2759,
           "endurance": 2497,
@@ -21763,21 +21820,21 @@
         ],
         "class_all": true,
         "slots": [
-          "Fingers"
+          "Neck"
         ],
         "tier": "T2",
         "lore_group": null,
-        "icon_id": "5938",
-        "focus": "River's Flow",
-        "effect": "Knowledge of the Past XIII",
+        "icon_id": "566",
+        "focus": "Remembered Respite II",
+        "effect": "Improved Parry / Block V",
         "source": "EQ Resource groupgear",
         "prestige": true
       },
       {
-        "item_id": 98569,
-        "name": "Ring of Rot",
+        "item_id": 98525,
+        "name": "shm nec neck",
         "stats": {
-          "ac": 108,
+          "ac": 121,
           "hp": 2566,
           "mana": 2683,
           "endurance": 2513,
@@ -21820,21 +21877,21 @@
         ],
         "class_all": true,
         "slots": [
-          "Fingers"
+          "Neck"
         ],
         "tier": "T2",
         "lore_group": null,
-        "icon_id": "6634",
-        "focus": "Portentous Gift",
-        "effect": "Knowledge of the Past XIII",
+        "icon_id": "639",
+        "focus": "Remembered Respite II",
+        "effect": "Improved Parry / Block V",
         "source": "EQ Resource groupgear",
         "prestige": true
       },
       {
-        "item_id": 98570,
-        "name": "Wilted Rose Ring",
+        "item_id": 98526,
+        "name": "wiz neck",
         "stats": {
-          "ac": 107,
+          "ac": 120,
           "hp": 2487,
           "mana": 2749,
           "endurance": 2487,
@@ -21877,40 +21934,40 @@
         ],
         "class_all": true,
         "slots": [
-          "Fingers"
+          "Neck"
         ],
         "tier": "T2",
         "lore_group": null,
-        "icon_id": "6154",
-        "focus": "River's Flow",
-        "effect": "Knowledge of the Past XIII",
+        "icon_id": "639",
+        "focus": "Remembered Respite II",
+        "effect": "Improved Parry / Block V",
         "source": "EQ Resource groupgear",
         "prestige": true
       },
       {
-        "item_id": 87980,
-        "name": "Warmonger's Circlet",
+        "item_id": 87976,
+        "name": "Breakneck Choker",
         "stats": {
-          "ac": 137,
-          "hp": 3129,
-          "mana": 2889,
-          "endurance": 3009,
-          "hstr": 11,
+          "ac": 148,
+          "hp": 3059,
+          "mana": 2894,
+          "endurance": 3014,
+          "hstr": 14,
           "hsta": 13,
-          "hint": 11,
+          "hint": 9,
           "hwis": 11,
-          "hagi": 14,
+          "hagi": 11,
           "hdex": 15,
           "hcha": 11,
-          "atk": 35,
+          "atk": 33,
           "heal_amount": 28,
           "spell_damage": 28,
           "clairvoyance": 40,
-          "str": 23,
+          "str": 27,
           "sta": 26,
           "int": 20,
           "wis": 20,
-          "agi": 27,
+          "agi": 23,
           "dex": 30,
           "cha": 23
         },
@@ -21934,70 +21991,13 @@
         ],
         "class_all": true,
         "slots": [
-          "Fingers"
+          "Neck"
         ],
         "tier": "T3",
         "lore_group": null,
-        "icon_id": "674",
-        "focus": "River's Flow",
-        "effect": "Form of Defense XVI",
-        "source": "EQ Resource groupgear",
-        "prestige": true
-      },
-      {
-        "item_id": 86164,
-        "name": "Signet of Gannar",
-        "stats": {
-          "ac": 130,
-          "hp": 2954,
-          "mana": 3119,
-          "endurance": 2849,
-          "hstr": 11,
-          "hsta": 14,
-          "hint": 9,
-          "hwis": 15,
-          "hagi": 13,
-          "hdex": 9,
-          "hcha": 12,
-          "atk": 25,
-          "heal_amount": 37,
-          "spell_damage": 28,
-          "clairvoyance": 53,
-          "str": 21,
-          "sta": 27,
-          "int": 20,
-          "wis": 30,
-          "agi": 26,
-          "dex": 20,
-          "cha": 24
-        },
-        "classes": [
-          "BER",
-          "BRD",
-          "BST",
-          "CLR",
-          "DRU",
-          "ENC",
-          "MAG",
-          "MNK",
-          "NEC",
-          "PAL",
-          "RNG",
-          "ROG",
-          "SHD",
-          "SHM",
-          "WAR",
-          "WIZ"
-        ],
-        "class_all": true,
-        "slots": [
-          "Fingers"
-        ],
-        "tier": "T3",
-        "lore_group": "Signet of Gannar",
-        "icon_id": "6569",
-        "focus": "Boon of the Oracle",
-        "effect": "Circle of Life IV",
+        "icon_id": "3220",
+        "focus": "Blooming of the Bosque I",
+        "effect": "Might of Stone V; Improved Parry / Block V",
         "source": "EQ Resource groupgear",
         "prestige": true
       },
@@ -26889,422 +26889,6 @@
         "prestige": true
       },
       {
-        "item_id": 94660,
-        "name": "Buckler of the Turncoat's Anguish",
-        "stats": {
-          "ac": 220,
-          "hp": 2578,
-          "mana": 2380,
-          "endurance": 2479,
-          "hstr": 8,
-          "hsta": 9,
-          "hint": 8,
-          "hwis": 8,
-          "hagi": 10,
-          "hdex": 11,
-          "hcha": 8,
-          "atk": 26,
-          "heal_amount": 21,
-          "spell_damage": 21,
-          "clairvoyance": 30,
-          "str": 23,
-          "sta": 26,
-          "int": 20,
-          "wis": 20,
-          "agi": 27,
-          "dex": 30,
-          "cha": 23
-        },
-        "classes": [
-          "PAL",
-          "SHD",
-          "WAR"
-        ],
-        "class_all": false,
-        "slots": [
-          "Secondary"
-        ],
-        "tier": "T1",
-        "lore_group": null,
-        "icon_id": "7216",
-        "focus": "",
-        "effect": "Heartspike",
-        "source": "EQ Resource groupgear weapon",
-        "prestige": true
-      },
-      {
-        "item_id": 94392,
-        "name": "Abandoned Bulwark",
-        "stats": {
-          "ac": 220,
-          "hp": 2578,
-          "mana": 2380,
-          "endurance": 2479,
-          "hstr": 8,
-          "hsta": 9,
-          "hint": 8,
-          "hwis": 8,
-          "hagi": 10,
-          "hdex": 11,
-          "hcha": 8,
-          "atk": 26,
-          "heal_amount": 21,
-          "spell_damage": 21,
-          "clairvoyance": 30,
-          "str": 23,
-          "sta": 26,
-          "int": 20,
-          "wis": 20,
-          "agi": 27,
-          "dex": 30,
-          "cha": 23
-        },
-        "classes": [
-          "PAL",
-          "SHD",
-          "WAR"
-        ],
-        "class_all": false,
-        "slots": [
-          "Secondary"
-        ],
-        "tier": "T1",
-        "lore_group": null,
-        "icon_id": "7227",
-        "focus": "",
-        "effect": "",
-        "source": "EQ Resource groupgear weapon",
-        "prestige": false
-      },
-      {
-        "item_id": 94393,
-        "name": "Aegis of Prince's Court",
-        "stats": {
-          "ac": 215,
-          "hp": 2446,
-          "mana": 2520,
-          "hstr": 8,
-          "hsta": 11,
-          "hwis": 10,
-          "hagi": 9,
-          "hdex": 7,
-          "hcha": 9,
-          "atk": 18,
-          "heal_amount": 28,
-          "spell_damage": 21,
-          "clairvoyance": 40,
-          "str": 21,
-          "sta": 30,
-          "int": 20,
-          "wis": 27,
-          "agi": 26,
-          "dex": 20,
-          "cha": 24
-        },
-        "classes": [
-          "CLR",
-          "DRU",
-          "SHM"
-        ],
-        "class_all": false,
-        "slots": [
-          "Secondary"
-        ],
-        "tier": "T1",
-        "lore_group": null,
-        "icon_id": "7222",
-        "focus": "",
-        "effect": "",
-        "source": "EQ Resource groupgear weapon",
-        "prestige": false
-      },
-      {
-        "item_id": 94394,
-        "name": "Thexian Kite Shield",
-        "stats": {
-          "ac": 215,
-          "hp": 2397,
-          "mana": 2545,
-          "hstr": 7,
-          "hsta": 11,
-          "hint": 10,
-          "hagi": 9,
-          "hdex": 7,
-          "hcha": 9,
-          "atk": 16,
-          "heal_amount": 19,
-          "spell_damage": 28,
-          "clairvoyance": 40,
-          "str": 18,
-          "sta": 30,
-          "int": 27,
-          "wis": 20,
-          "agi": 26,
-          "dex": 20,
-          "cha": 24
-        },
-        "classes": [
-          "ENC",
-          "MAG",
-          "NEC",
-          "WIZ"
-        ],
-        "class_all": false,
-        "slots": [
-          "Secondary"
-        ],
-        "tier": "T1",
-        "lore_group": null,
-        "icon_id": "7198",
-        "focus": "",
-        "effect": "",
-        "source": "EQ Resource groupgear weapon",
-        "prestige": false
-      },
-      {
-        "item_id": 94395,
-        "name": "Spiritist's Ornate Aegis",
-        "stats": {
-          "ac": 215,
-          "hp": 2249,
-          "mana": 2224,
-          "endurance": 2224,
-          "hstr": 8,
-          "hsta": 8,
-          "hint": 8,
-          "hwis": 8,
-          "hagi": 8,
-          "hdex": 9,
-          "hcha": 8,
-          "atk": 18,
-          "heal_amount": 17,
-          "spell_damage": 17,
-          "clairvoyance": 24,
-          "str": 26,
-          "sta": 26,
-          "int": 20,
-          "wis": 24,
-          "agi": 26,
-          "dex": 23,
-          "cha": 23
-        },
-        "classes": [
-          "BER",
-          "BRD",
-          "BST",
-          "CLR",
-          "DRU",
-          "ENC",
-          "MAG",
-          "MNK",
-          "NEC",
-          "PAL",
-          "RNG",
-          "ROG",
-          "SHD",
-          "SHM",
-          "WAR",
-          "WIZ"
-        ],
-        "class_all": true,
-        "slots": [
-          "Secondary"
-        ],
-        "tier": "T1",
-        "lore_group": null,
-        "icon_id": "7210",
-        "focus": "",
-        "effect": "",
-        "source": "EQ Resource groupgear weapon",
-        "prestige": false
-      },
-      {
-        "item_id": 98592,
-        "name": "Shield of Bayle",
-        "stats": {
-          "ac": 225,
-          "hp": 2731,
-          "mana": 2522,
-          "endurance": 2627,
-          "hstr": 9,
-          "hsta": 10,
-          "hint": 8,
-          "hwis": 8,
-          "hagi": 11,
-          "hdex": 12,
-          "hcha": 9,
-          "atk": 26,
-          "heal_amount": 23,
-          "spell_damage": 23,
-          "clairvoyance": 33,
-          "str": 23,
-          "sta": 26,
-          "int": 20,
-          "wis": 20,
-          "agi": 27,
-          "dex": 30,
-          "cha": 23
-        },
-        "classes": [
-          "PAL",
-          "SHD",
-          "WAR"
-        ],
-        "class_all": false,
-        "slots": [
-          "Secondary"
-        ],
-        "tier": "T2",
-        "lore_group": null,
-        "icon_id": "7462",
-        "focus": "",
-        "effect": "",
-        "source": "EQ Resource groupgear weapon",
-        "prestige": true
-      },
-      {
-        "item_id": 98593,
-        "name": "Fenn's Targe",
-        "stats": {
-          "ac": 220,
-          "hp": 2592,
-          "mana": 2670,
-          "hstr": 8,
-          "hsta": 12,
-          "hwis": 11,
-          "hagi": 10,
-          "hdex": 7,
-          "hcha": 10,
-          "atk": 18,
-          "heal_amount": 30,
-          "spell_damage": 23,
-          "clairvoyance": 44,
-          "str": 21,
-          "sta": 30,
-          "int": 20,
-          "wis": 27,
-          "agi": 26,
-          "dex": 20,
-          "cha": 24
-        },
-        "classes": [
-          "CLR",
-          "DRU",
-          "SHM"
-        ],
-        "class_all": false,
-        "slots": [
-          "Secondary"
-        ],
-        "tier": "T2",
-        "lore_group": null,
-        "icon_id": "7458",
-        "focus": "",
-        "effect": "",
-        "source": "EQ Resource groupgear weapon",
-        "prestige": true
-      },
-      {
-        "item_id": 98594,
-        "name": "Burning Soul Bulwark",
-        "stats": {
-          "ac": 220,
-          "hp": 2539,
-          "mana": 2697,
-          "hstr": 7,
-          "hsta": 12,
-          "hint": 11,
-          "hagi": 10,
-          "hdex": 7,
-          "hcha": 10,
-          "atk": 16,
-          "heal_amount": 21,
-          "spell_damage": 30,
-          "clairvoyance": 44,
-          "str": 18,
-          "sta": 30,
-          "int": 27,
-          "wis": 20,
-          "agi": 26,
-          "dex": 20,
-          "cha": 24
-        },
-        "classes": [
-          "ENC",
-          "MAG",
-          "NEC",
-          "WIZ"
-        ],
-        "class_all": false,
-        "slots": [
-          "Secondary"
-        ],
-        "tier": "T2",
-        "lore_group": null,
-        "icon_id": "7460",
-        "focus": "",
-        "effect": "",
-        "source": "EQ Resource groupgear weapon",
-        "prestige": true
-      },
-      {
-        "item_id": 98595,
-        "name": "Hearthshield",
-        "stats": {
-          "ac": 220,
-          "hp": 2382,
-          "mana": 2356,
-          "endurance": 2356,
-          "hstr": 8,
-          "hsta": 8,
-          "hint": 8,
-          "hwis": 8,
-          "hagi": 8,
-          "hdex": 10,
-          "hcha": 8,
-          "atk": 18,
-          "heal_amount": 18,
-          "spell_damage": 18,
-          "clairvoyance": 26,
-          "str": 26,
-          "sta": 26,
-          "int": 20,
-          "wis": 24,
-          "agi": 26,
-          "dex": 23,
-          "cha": 23
-        },
-        "classes": [
-          "BER",
-          "BRD",
-          "BST",
-          "CLR",
-          "DRU",
-          "ENC",
-          "MAG",
-          "MNK",
-          "NEC",
-          "PAL",
-          "RNG",
-          "ROG",
-          "SHD",
-          "SHM",
-          "WAR",
-          "WIZ"
-        ],
-        "class_all": true,
-        "slots": [
-          "Secondary"
-        ],
-        "tier": "T2",
-        "lore_group": null,
-        "icon_id": "1707",
-        "focus": "",
-        "effect": "",
-        "source": "EQ Resource groupgear weapon",
-        "prestige": true
-      },
-      {
         "item_id": 94640,
         "name": "Reinforced Waistband",
         "stats": {
@@ -29699,6 +29283,953 @@
         "prestige": true
       },
       {
+        "item_id": 94421,
+        "name": "Tu'gar, the Eternal Grudge",
+        "stats": {
+          "ac": 65,
+          "hp": 2508,
+          "mana": 2446,
+          "endurance": 2496,
+          "hstr": 10,
+          "hsta": 9,
+          "hwis": 8,
+          "hagi": 9,
+          "hdex": 10,
+          "hcha": 8,
+          "atk": 25,
+          "heal_amount": 22,
+          "spell_damage": 22,
+          "clairvoyance": 30,
+          "str": 29,
+          "sta": 24,
+          "int": 20,
+          "wis": 20,
+          "agi": 25,
+          "dex": 28,
+          "cha": 23
+        },
+        "classes": [
+          "BST",
+          "MNK"
+        ],
+        "class_all": false,
+        "slots": [
+          "Primary",
+          "Secondary"
+        ],
+        "tier": "T1",
+        "lore_group": null,
+        "icon_id": "7153",
+        "focus": "",
+        "effect": "Vampiric Strike V",
+        "source": "EQ Resource groupgear weapon",
+        "prestige": false
+      },
+      {
+        "item_id": 94422,
+        "name": "Scavenged Bone Handblade",
+        "stats": {
+          "ac": 65,
+          "hp": 2508,
+          "mana": 2446,
+          "endurance": 2496,
+          "hstr": 10,
+          "hsta": 9,
+          "hwis": 8,
+          "hagi": 9,
+          "hdex": 10,
+          "hcha": 8,
+          "atk": 25,
+          "heal_amount": 22,
+          "spell_damage": 22,
+          "clairvoyance": 30,
+          "str": 29,
+          "sta": 24,
+          "int": 20,
+          "wis": 20,
+          "agi": 25,
+          "dex": 28,
+          "cha": 23
+        },
+        "classes": [
+          "BST",
+          "MNK"
+        ],
+        "class_all": false,
+        "slots": [
+          "Primary",
+          "Secondary"
+        ],
+        "tier": "T1",
+        "lore_group": null,
+        "icon_id": "7166",
+        "focus": "",
+        "effect": "Burst of Ice V",
+        "source": "EQ Resource groupgear weapon",
+        "prestige": false
+      },
+      {
+        "item_id": 98621,
+        "name": "Sol Cestus",
+        "stats": {
+          "ac": 70,
+          "hp": 2657,
+          "mana": 2592,
+          "endurance": 2644,
+          "hstr": 11,
+          "hsta": 10,
+          "hwis": 8,
+          "hagi": 10,
+          "hdex": 11,
+          "hcha": 9,
+          "atk": 25,
+          "heal_amount": 24,
+          "spell_damage": 24,
+          "clairvoyance": 33,
+          "str": 29,
+          "sta": 24,
+          "int": 20,
+          "wis": 20,
+          "agi": 25,
+          "dex": 28,
+          "cha": 23
+        },
+        "classes": [
+          "BST",
+          "MNK"
+        ],
+        "class_all": false,
+        "slots": [
+          "Primary",
+          "Secondary"
+        ],
+        "tier": "T2",
+        "lore_group": null,
+        "icon_id": "7428",
+        "focus": "",
+        "effect": "Strike of Flames VI",
+        "source": "EQ Resource groupgear weapon",
+        "prestige": true
+      },
+      {
+        "item_id": 87991,
+        "name": "Knuckles of Pain",
+        "stats": {
+          "ac": 80,
+          "hp": 3044,
+          "mana": 2969,
+          "endurance": 3029,
+          "hstr": 14,
+          "hsta": 12,
+          "hwis": 11,
+          "hagi": 12,
+          "hdex": 14,
+          "hcha": 11,
+          "atk": 33,
+          "heal_amount": 30,
+          "spell_damage": 30,
+          "clairvoyance": 40,
+          "str": 29,
+          "sta": 24,
+          "int": 20,
+          "wis": 20,
+          "agi": 25,
+          "dex": 28,
+          "cha": 23
+        },
+        "classes": [
+          "BST",
+          "MNK"
+        ],
+        "class_all": false,
+        "slots": [
+          "Primary",
+          "Secondary"
+        ],
+        "tier": "T3",
+        "lore_group": null,
+        "icon_id": "3140",
+        "focus": "",
+        "effect": "Vampiric Strike VI",
+        "source": "EQ Resource groupgear weapon",
+        "prestige": true
+      },
+      {
+        "item_id": 94660,
+        "name": "Buckler of the Turncoat's Anguish",
+        "stats": {
+          "ac": 220,
+          "hp": 2578,
+          "mana": 2380,
+          "endurance": 2479,
+          "hstr": 8,
+          "hsta": 9,
+          "hint": 8,
+          "hwis": 8,
+          "hagi": 10,
+          "hdex": 11,
+          "hcha": 8,
+          "atk": 26,
+          "heal_amount": 21,
+          "spell_damage": 21,
+          "clairvoyance": 30,
+          "str": 23,
+          "sta": 26,
+          "int": 20,
+          "wis": 20,
+          "agi": 27,
+          "dex": 30,
+          "cha": 23
+        },
+        "classes": [
+          "PAL",
+          "SHD",
+          "WAR"
+        ],
+        "class_all": false,
+        "slots": [
+          "Secondary"
+        ],
+        "tier": "T1",
+        "lore_group": null,
+        "icon_id": "7216",
+        "focus": "",
+        "effect": "Heartspike",
+        "source": "EQ Resource groupgear weapon",
+        "prestige": true
+      },
+      {
+        "item_id": 94392,
+        "name": "Abandoned Bulwark",
+        "stats": {
+          "ac": 220,
+          "hp": 2578,
+          "mana": 2380,
+          "endurance": 2479,
+          "hstr": 8,
+          "hsta": 9,
+          "hint": 8,
+          "hwis": 8,
+          "hagi": 10,
+          "hdex": 11,
+          "hcha": 8,
+          "atk": 26,
+          "heal_amount": 21,
+          "spell_damage": 21,
+          "clairvoyance": 30,
+          "str": 23,
+          "sta": 26,
+          "int": 20,
+          "wis": 20,
+          "agi": 27,
+          "dex": 30,
+          "cha": 23
+        },
+        "classes": [
+          "PAL",
+          "SHD",
+          "WAR"
+        ],
+        "class_all": false,
+        "slots": [
+          "Secondary"
+        ],
+        "tier": "T1",
+        "lore_group": null,
+        "icon_id": "7227",
+        "focus": "",
+        "effect": "",
+        "source": "EQ Resource groupgear weapon",
+        "prestige": false
+      },
+      {
+        "item_id": 94393,
+        "name": "Aegis of Prince's Court",
+        "stats": {
+          "ac": 215,
+          "hp": 2446,
+          "mana": 2520,
+          "hstr": 8,
+          "hsta": 11,
+          "hwis": 10,
+          "hagi": 9,
+          "hdex": 7,
+          "hcha": 9,
+          "atk": 18,
+          "heal_amount": 28,
+          "spell_damage": 21,
+          "clairvoyance": 40,
+          "str": 21,
+          "sta": 30,
+          "int": 20,
+          "wis": 27,
+          "agi": 26,
+          "dex": 20,
+          "cha": 24
+        },
+        "classes": [
+          "CLR",
+          "DRU",
+          "SHM"
+        ],
+        "class_all": false,
+        "slots": [
+          "Secondary"
+        ],
+        "tier": "T1",
+        "lore_group": null,
+        "icon_id": "7222",
+        "focus": "",
+        "effect": "",
+        "source": "EQ Resource groupgear weapon",
+        "prestige": false
+      },
+      {
+        "item_id": 94394,
+        "name": "Thexian Kite Shield",
+        "stats": {
+          "ac": 215,
+          "hp": 2397,
+          "mana": 2545,
+          "hstr": 7,
+          "hsta": 11,
+          "hint": 10,
+          "hagi": 9,
+          "hdex": 7,
+          "hcha": 9,
+          "atk": 16,
+          "heal_amount": 19,
+          "spell_damage": 28,
+          "clairvoyance": 40,
+          "str": 18,
+          "sta": 30,
+          "int": 27,
+          "wis": 20,
+          "agi": 26,
+          "dex": 20,
+          "cha": 24
+        },
+        "classes": [
+          "ENC",
+          "MAG",
+          "NEC",
+          "WIZ"
+        ],
+        "class_all": false,
+        "slots": [
+          "Secondary"
+        ],
+        "tier": "T1",
+        "lore_group": null,
+        "icon_id": "7198",
+        "focus": "",
+        "effect": "",
+        "source": "EQ Resource groupgear weapon",
+        "prestige": false
+      },
+      {
+        "item_id": 94395,
+        "name": "Spiritist's Ornate Aegis",
+        "stats": {
+          "ac": 215,
+          "hp": 2249,
+          "mana": 2224,
+          "endurance": 2224,
+          "hstr": 8,
+          "hsta": 8,
+          "hint": 8,
+          "hwis": 8,
+          "hagi": 8,
+          "hdex": 9,
+          "hcha": 8,
+          "atk": 18,
+          "heal_amount": 17,
+          "spell_damage": 17,
+          "clairvoyance": 24,
+          "str": 26,
+          "sta": 26,
+          "int": 20,
+          "wis": 24,
+          "agi": 26,
+          "dex": 23,
+          "cha": 23
+        },
+        "classes": [
+          "BER",
+          "BRD",
+          "BST",
+          "CLR",
+          "DRU",
+          "ENC",
+          "MAG",
+          "MNK",
+          "NEC",
+          "PAL",
+          "RNG",
+          "ROG",
+          "SHD",
+          "SHM",
+          "WAR",
+          "WIZ"
+        ],
+        "class_all": true,
+        "slots": [
+          "Secondary"
+        ],
+        "tier": "T1",
+        "lore_group": null,
+        "icon_id": "7210",
+        "focus": "",
+        "effect": "",
+        "source": "EQ Resource groupgear weapon",
+        "prestige": false
+      },
+      {
+        "item_id": 98592,
+        "name": "Shield of Bayle",
+        "stats": {
+          "ac": 225,
+          "hp": 2731,
+          "mana": 2522,
+          "endurance": 2627,
+          "hstr": 9,
+          "hsta": 10,
+          "hint": 8,
+          "hwis": 8,
+          "hagi": 11,
+          "hdex": 12,
+          "hcha": 9,
+          "atk": 26,
+          "heal_amount": 23,
+          "spell_damage": 23,
+          "clairvoyance": 33,
+          "str": 23,
+          "sta": 26,
+          "int": 20,
+          "wis": 20,
+          "agi": 27,
+          "dex": 30,
+          "cha": 23
+        },
+        "classes": [
+          "PAL",
+          "SHD",
+          "WAR"
+        ],
+        "class_all": false,
+        "slots": [
+          "Secondary"
+        ],
+        "tier": "T2",
+        "lore_group": null,
+        "icon_id": "7462",
+        "focus": "",
+        "effect": "",
+        "source": "EQ Resource groupgear weapon",
+        "prestige": true
+      },
+      {
+        "item_id": 98593,
+        "name": "Fenn's Targe",
+        "stats": {
+          "ac": 220,
+          "hp": 2592,
+          "mana": 2670,
+          "hstr": 8,
+          "hsta": 12,
+          "hwis": 11,
+          "hagi": 10,
+          "hdex": 7,
+          "hcha": 10,
+          "atk": 18,
+          "heal_amount": 30,
+          "spell_damage": 23,
+          "clairvoyance": 44,
+          "str": 21,
+          "sta": 30,
+          "int": 20,
+          "wis": 27,
+          "agi": 26,
+          "dex": 20,
+          "cha": 24
+        },
+        "classes": [
+          "CLR",
+          "DRU",
+          "SHM"
+        ],
+        "class_all": false,
+        "slots": [
+          "Secondary"
+        ],
+        "tier": "T2",
+        "lore_group": null,
+        "icon_id": "7458",
+        "focus": "",
+        "effect": "",
+        "source": "EQ Resource groupgear weapon",
+        "prestige": true
+      },
+      {
+        "item_id": 98594,
+        "name": "Burning Soul Bulwark",
+        "stats": {
+          "ac": 220,
+          "hp": 2539,
+          "mana": 2697,
+          "hstr": 7,
+          "hsta": 12,
+          "hint": 11,
+          "hagi": 10,
+          "hdex": 7,
+          "hcha": 10,
+          "atk": 16,
+          "heal_amount": 21,
+          "spell_damage": 30,
+          "clairvoyance": 44,
+          "str": 18,
+          "sta": 30,
+          "int": 27,
+          "wis": 20,
+          "agi": 26,
+          "dex": 20,
+          "cha": 24
+        },
+        "classes": [
+          "ENC",
+          "MAG",
+          "NEC",
+          "WIZ"
+        ],
+        "class_all": false,
+        "slots": [
+          "Secondary"
+        ],
+        "tier": "T2",
+        "lore_group": null,
+        "icon_id": "7460",
+        "focus": "",
+        "effect": "",
+        "source": "EQ Resource groupgear weapon",
+        "prestige": true
+      },
+      {
+        "item_id": 98595,
+        "name": "Hearthshield",
+        "stats": {
+          "ac": 220,
+          "hp": 2382,
+          "mana": 2356,
+          "endurance": 2356,
+          "hstr": 8,
+          "hsta": 8,
+          "hint": 8,
+          "hwis": 8,
+          "hagi": 8,
+          "hdex": 10,
+          "hcha": 8,
+          "atk": 18,
+          "heal_amount": 18,
+          "spell_damage": 18,
+          "clairvoyance": 26,
+          "str": 26,
+          "sta": 26,
+          "int": 20,
+          "wis": 24,
+          "agi": 26,
+          "dex": 23,
+          "cha": 23
+        },
+        "classes": [
+          "BER",
+          "BRD",
+          "BST",
+          "CLR",
+          "DRU",
+          "ENC",
+          "MAG",
+          "MNK",
+          "NEC",
+          "PAL",
+          "RNG",
+          "ROG",
+          "SHD",
+          "SHM",
+          "WAR",
+          "WIZ"
+        ],
+        "class_all": true,
+        "slots": [
+          "Secondary"
+        ],
+        "tier": "T2",
+        "lore_group": null,
+        "icon_id": "1707",
+        "focus": "",
+        "effect": "",
+        "source": "EQ Resource groupgear weapon",
+        "prestige": true
+      },
+      {
+        "item_id": 94415,
+        "name": "Broadaxe of the Bixies",
+        "stats": {
+          "ac": 80,
+          "hp": 2502,
+          "mana": 2397,
+          "endurance": 2490,
+          "hstr": 11,
+          "hsta": 9,
+          "hint": 8,
+          "hwis": 8,
+          "hagi": 9,
+          "hdex": 10,
+          "hcha": 8,
+          "atk": 24,
+          "heal_amount": 18,
+          "spell_damage": 18,
+          "clairvoyance": 30,
+          "str": 29,
+          "sta": 23,
+          "int": 20,
+          "wis": 20,
+          "agi": 26,
+          "dex": 27,
+          "cha": 23
+        },
+        "classes": [
+          "BRD",
+          "RNG",
+          "ROG",
+          "WAR"
+        ],
+        "class_all": false,
+        "slots": [
+          "Primary",
+          "Secondary"
+        ],
+        "tier": "T1",
+        "lore_group": null,
+        "icon_id": "7142",
+        "focus": "",
+        "effect": "Strike of Disease V",
+        "source": "EQ Resource groupgear weapon",
+        "prestige": false
+      },
+      {
+        "item_id": 94416,
+        "name": "Hate's Bleeder",
+        "stats": {
+          "ac": 80,
+          "hp": 2502,
+          "mana": 2397,
+          "endurance": 2490,
+          "hstr": 11,
+          "hsta": 9,
+          "hint": 8,
+          "hwis": 8,
+          "hagi": 9,
+          "hdex": 10,
+          "hcha": 8,
+          "atk": 24,
+          "heal_amount": 18,
+          "spell_damage": 18,
+          "clairvoyance": 30,
+          "str": 29,
+          "sta": 23,
+          "int": 20,
+          "wis": 20,
+          "agi": 26,
+          "dex": 27,
+          "cha": 23
+        },
+        "classes": [
+          "BRD",
+          "RNG",
+          "ROG",
+          "WAR"
+        ],
+        "class_all": false,
+        "slots": [
+          "Primary",
+          "Secondary"
+        ],
+        "tier": "T1",
+        "lore_group": null,
+        "icon_id": "7132",
+        "focus": "",
+        "effect": "Force of Magic V",
+        "source": "EQ Resource groupgear weapon",
+        "prestige": false
+      },
+      {
+        "item_id": 94424,
+        "name": "Ethereal Steel Axe",
+        "stats": {
+          "ac": 80,
+          "hp": 2570,
+          "mana": 2397,
+          "endurance": 2471,
+          "hstr": 8,
+          "hsta": 9,
+          "hint": 8,
+          "hwis": 8,
+          "hagi": 10,
+          "hdex": 11,
+          "hcha": 8,
+          "atk": 26,
+          "heal_amount": 21,
+          "spell_damage": 21,
+          "clairvoyance": 30,
+          "str": 23,
+          "sta": 26,
+          "int": 20,
+          "wis": 20,
+          "agi": 27,
+          "dex": 30,
+          "cha": 23
+        },
+        "classes": [
+          "PAL",
+          "SHD"
+        ],
+        "class_all": false,
+        "slots": [
+          "Primary"
+        ],
+        "tier": "T1",
+        "lore_group": null,
+        "icon_id": "7148",
+        "focus": "",
+        "effect": "Blessed Rune VII",
+        "source": "EQ Resource groupgear weapon",
+        "prestige": false
+      },
+      {
+        "item_id": 98615,
+        "name": "Adana's Blade",
+        "stats": {
+          "ac": 86,
+          "hp": 2651,
+          "mana": 2539,
+          "endurance": 2638,
+          "hstr": 12,
+          "hsta": 9,
+          "hint": 8,
+          "hwis": 8,
+          "hagi": 10,
+          "hdex": 11,
+          "hcha": 9,
+          "atk": 24,
+          "heal_amount": 20,
+          "spell_damage": 20,
+          "clairvoyance": 33,
+          "str": 29,
+          "sta": 23,
+          "int": 20,
+          "wis": 20,
+          "agi": 26,
+          "dex": 27,
+          "cha": 23
+        },
+        "classes": [
+          "BRD",
+          "RNG",
+          "ROG",
+          "WAR"
+        ],
+        "class_all": false,
+        "slots": [
+          "Primary",
+          "Secondary"
+        ],
+        "tier": "T2",
+        "lore_group": null,
+        "icon_id": "7422",
+        "focus": "",
+        "effect": "Strike of Disease VI",
+        "source": "EQ Resource groupgear weapon",
+        "prestige": true
+      },
+      {
+        "item_id": 98616,
+        "name": "Serrated Limb Lopper",
+        "stats": {
+          "ac": 86,
+          "hp": 2651,
+          "mana": 2539,
+          "endurance": 2638,
+          "hstr": 12,
+          "hsta": 9,
+          "hint": 8,
+          "hwis": 8,
+          "hagi": 10,
+          "hdex": 11,
+          "hcha": 9,
+          "atk": 24,
+          "heal_amount": 20,
+          "spell_damage": 20,
+          "clairvoyance": 33,
+          "str": 29,
+          "sta": 23,
+          "int": 20,
+          "wis": 20,
+          "agi": 26,
+          "dex": 27,
+          "cha": 23
+        },
+        "classes": [
+          "BRD",
+          "RNG",
+          "ROG",
+          "WAR"
+        ],
+        "class_all": false,
+        "slots": [
+          "Primary",
+          "Secondary"
+        ],
+        "tier": "T2",
+        "lore_group": null,
+        "icon_id": "7420",
+        "focus": "",
+        "effect": "Strike of Venom VI",
+        "source": "EQ Resource groupgear weapon",
+        "prestige": true
+      },
+      {
+        "item_id": 98623,
+        "name": "Iron Bloodsaber",
+        "stats": {
+          "ac": 86,
+          "hp": 2749,
+          "endurance": 2644,
+          "hstr": 9,
+          "hsta": 10,
+          "hint": 2,
+          "hwis": 2,
+          "hagi": 11,
+          "hdex": 12,
+          "hcha": 9,
+          "atk": 26,
+          "heal_amount": 15,
+          "spell_damage": 15,
+          "str": 23,
+          "sta": 26,
+          "int": 20,
+          "wis": 20,
+          "agi": 27,
+          "dex": 30,
+          "cha": 23
+        },
+        "classes": [
+          "WAR"
+        ],
+        "class_all": false,
+        "slots": [
+          "Primary",
+          "Secondary"
+        ],
+        "tier": "T2",
+        "lore_group": null,
+        "icon_id": "7446",
+        "focus": "",
+        "effect": "Stunning Strike VI",
+        "source": "EQ Resource groupgear weapon",
+        "prestige": true
+      },
+      {
+        "item_id": 98624,
+        "name": "Runic Chamberlain's Blade",
+        "stats": {
+          "ac": 86,
+          "hp": 2723,
+          "mana": 2539,
+          "endurance": 2618,
+          "hstr": 9,
+          "hsta": 10,
+          "hint": 8,
+          "hwis": 8,
+          "hagi": 11,
+          "hdex": 12,
+          "hcha": 9,
+          "atk": 26,
+          "heal_amount": 23,
+          "spell_damage": 23,
+          "clairvoyance": 33,
+          "str": 23,
+          "sta": 26,
+          "int": 20,
+          "wis": 20,
+          "agi": 27,
+          "dex": 30,
+          "cha": 23
+        },
+        "classes": [
+          "PAL",
+          "SHD"
+        ],
+        "class_all": false,
+        "slots": [
+          "Primary"
+        ],
+        "tier": "T2",
+        "lore_group": null,
+        "icon_id": "7434",
+        "focus": "",
+        "effect": "Blessed Rune VIII",
+        "source": "EQ Resource groupgear weapon",
+        "prestige": true
+      },
+      {
+        "item_id": 98857,
+        "name": "Sword of the Sanative",
+        "stats": {
+          "ac": 86,
+          "hp": 2651,
+          "mana": 2539,
+          "endurance": 2638,
+          "hstr": 12,
+          "hsta": 9,
+          "hint": 8,
+          "hwis": 8,
+          "hagi": 10,
+          "hdex": 11,
+          "hcha": 9,
+          "atk": 24,
+          "heal_amount": 20,
+          "spell_damage": 20,
+          "clairvoyance": 33,
+          "str": 29,
+          "sta": 23,
+          "int": 20,
+          "wis": 20,
+          "agi": 26,
+          "dex": 27,
+          "cha": 23
+        },
+        "classes": [
+          "BRD",
+          "PAL",
+          "RNG",
+          "ROG",
+          "SHD",
+          "WAR"
+        ],
+        "class_all": false,
+        "slots": [
+          "Primary",
+          "Secondary"
+        ],
+        "tier": "T2",
+        "lore_group": null,
+        "icon_id": "7144",
+        "focus": "Sympathetic Remote Healing Surge VII",
+        "effect": "Soothing Wave",
+        "source": "EQ Resource groupgear weapon",
+        "prestige": true
+      },
+      {
         "item_id": 94417,
         "name": "Ethergem Skullmasher",
         "stats": {
@@ -30291,972 +30822,6 @@
         "prestige": true
       },
       {
-        "item_id": 94415,
-        "name": "Broadaxe of the Bixies",
-        "stats": {
-          "ac": 80,
-          "hp": 2502,
-          "mana": 2397,
-          "endurance": 2490,
-          "hstr": 11,
-          "hsta": 9,
-          "hint": 8,
-          "hwis": 8,
-          "hagi": 9,
-          "hdex": 10,
-          "hcha": 8,
-          "atk": 24,
-          "heal_amount": 18,
-          "spell_damage": 18,
-          "clairvoyance": 30,
-          "str": 29,
-          "sta": 23,
-          "int": 20,
-          "wis": 20,
-          "agi": 26,
-          "dex": 27,
-          "cha": 23
-        },
-        "classes": [
-          "BRD",
-          "RNG",
-          "ROG",
-          "WAR"
-        ],
-        "class_all": false,
-        "slots": [
-          "Primary",
-          "Secondary"
-        ],
-        "tier": "T1",
-        "lore_group": null,
-        "icon_id": "7142",
-        "focus": "",
-        "effect": "Strike of Disease V",
-        "source": "EQ Resource groupgear weapon",
-        "prestige": false
-      },
-      {
-        "item_id": 94416,
-        "name": "Hate's Bleeder",
-        "stats": {
-          "ac": 80,
-          "hp": 2502,
-          "mana": 2397,
-          "endurance": 2490,
-          "hstr": 11,
-          "hsta": 9,
-          "hint": 8,
-          "hwis": 8,
-          "hagi": 9,
-          "hdex": 10,
-          "hcha": 8,
-          "atk": 24,
-          "heal_amount": 18,
-          "spell_damage": 18,
-          "clairvoyance": 30,
-          "str": 29,
-          "sta": 23,
-          "int": 20,
-          "wis": 20,
-          "agi": 26,
-          "dex": 27,
-          "cha": 23
-        },
-        "classes": [
-          "BRD",
-          "RNG",
-          "ROG",
-          "WAR"
-        ],
-        "class_all": false,
-        "slots": [
-          "Primary",
-          "Secondary"
-        ],
-        "tier": "T1",
-        "lore_group": null,
-        "icon_id": "7132",
-        "focus": "",
-        "effect": "Force of Magic V",
-        "source": "EQ Resource groupgear weapon",
-        "prestige": false
-      },
-      {
-        "item_id": 94424,
-        "name": "Ethereal Steel Axe",
-        "stats": {
-          "ac": 80,
-          "hp": 2570,
-          "mana": 2397,
-          "endurance": 2471,
-          "hstr": 8,
-          "hsta": 9,
-          "hint": 8,
-          "hwis": 8,
-          "hagi": 10,
-          "hdex": 11,
-          "hcha": 8,
-          "atk": 26,
-          "heal_amount": 21,
-          "spell_damage": 21,
-          "clairvoyance": 30,
-          "str": 23,
-          "sta": 26,
-          "int": 20,
-          "wis": 20,
-          "agi": 27,
-          "dex": 30,
-          "cha": 23
-        },
-        "classes": [
-          "PAL",
-          "SHD"
-        ],
-        "class_all": false,
-        "slots": [
-          "Primary"
-        ],
-        "tier": "T1",
-        "lore_group": null,
-        "icon_id": "7148",
-        "focus": "",
-        "effect": "Blessed Rune VII",
-        "source": "EQ Resource groupgear weapon",
-        "prestige": false
-      },
-      {
-        "item_id": 98615,
-        "name": "Adana's Blade",
-        "stats": {
-          "ac": 86,
-          "hp": 2651,
-          "mana": 2539,
-          "endurance": 2638,
-          "hstr": 12,
-          "hsta": 9,
-          "hint": 8,
-          "hwis": 8,
-          "hagi": 10,
-          "hdex": 11,
-          "hcha": 9,
-          "atk": 24,
-          "heal_amount": 20,
-          "spell_damage": 20,
-          "clairvoyance": 33,
-          "str": 29,
-          "sta": 23,
-          "int": 20,
-          "wis": 20,
-          "agi": 26,
-          "dex": 27,
-          "cha": 23
-        },
-        "classes": [
-          "BRD",
-          "RNG",
-          "ROG",
-          "WAR"
-        ],
-        "class_all": false,
-        "slots": [
-          "Primary",
-          "Secondary"
-        ],
-        "tier": "T2",
-        "lore_group": null,
-        "icon_id": "7422",
-        "focus": "",
-        "effect": "Strike of Disease VI",
-        "source": "EQ Resource groupgear weapon",
-        "prestige": true
-      },
-      {
-        "item_id": 98616,
-        "name": "Serrated Limb Lopper",
-        "stats": {
-          "ac": 86,
-          "hp": 2651,
-          "mana": 2539,
-          "endurance": 2638,
-          "hstr": 12,
-          "hsta": 9,
-          "hint": 8,
-          "hwis": 8,
-          "hagi": 10,
-          "hdex": 11,
-          "hcha": 9,
-          "atk": 24,
-          "heal_amount": 20,
-          "spell_damage": 20,
-          "clairvoyance": 33,
-          "str": 29,
-          "sta": 23,
-          "int": 20,
-          "wis": 20,
-          "agi": 26,
-          "dex": 27,
-          "cha": 23
-        },
-        "classes": [
-          "BRD",
-          "RNG",
-          "ROG",
-          "WAR"
-        ],
-        "class_all": false,
-        "slots": [
-          "Primary",
-          "Secondary"
-        ],
-        "tier": "T2",
-        "lore_group": null,
-        "icon_id": "7420",
-        "focus": "",
-        "effect": "Strike of Venom VI",
-        "source": "EQ Resource groupgear weapon",
-        "prestige": true
-      },
-      {
-        "item_id": 98623,
-        "name": "Iron Bloodsaber",
-        "stats": {
-          "ac": 86,
-          "hp": 2749,
-          "endurance": 2644,
-          "hstr": 9,
-          "hsta": 10,
-          "hint": 2,
-          "hwis": 2,
-          "hagi": 11,
-          "hdex": 12,
-          "hcha": 9,
-          "atk": 26,
-          "heal_amount": 15,
-          "spell_damage": 15,
-          "str": 23,
-          "sta": 26,
-          "int": 20,
-          "wis": 20,
-          "agi": 27,
-          "dex": 30,
-          "cha": 23
-        },
-        "classes": [
-          "WAR"
-        ],
-        "class_all": false,
-        "slots": [
-          "Primary",
-          "Secondary"
-        ],
-        "tier": "T2",
-        "lore_group": null,
-        "icon_id": "7446",
-        "focus": "",
-        "effect": "Stunning Strike VI",
-        "source": "EQ Resource groupgear weapon",
-        "prestige": true
-      },
-      {
-        "item_id": 98624,
-        "name": "Runic Chamberlain's Blade",
-        "stats": {
-          "ac": 86,
-          "hp": 2723,
-          "mana": 2539,
-          "endurance": 2618,
-          "hstr": 9,
-          "hsta": 10,
-          "hint": 8,
-          "hwis": 8,
-          "hagi": 11,
-          "hdex": 12,
-          "hcha": 9,
-          "atk": 26,
-          "heal_amount": 23,
-          "spell_damage": 23,
-          "clairvoyance": 33,
-          "str": 23,
-          "sta": 26,
-          "int": 20,
-          "wis": 20,
-          "agi": 27,
-          "dex": 30,
-          "cha": 23
-        },
-        "classes": [
-          "PAL",
-          "SHD"
-        ],
-        "class_all": false,
-        "slots": [
-          "Primary"
-        ],
-        "tier": "T2",
-        "lore_group": null,
-        "icon_id": "7434",
-        "focus": "",
-        "effect": "Blessed Rune VIII",
-        "source": "EQ Resource groupgear weapon",
-        "prestige": true
-      },
-      {
-        "item_id": 98857,
-        "name": "Sword of the Sanative",
-        "stats": {
-          "ac": 86,
-          "hp": 2651,
-          "mana": 2539,
-          "endurance": 2638,
-          "hstr": 12,
-          "hsta": 9,
-          "hint": 8,
-          "hwis": 8,
-          "hagi": 10,
-          "hdex": 11,
-          "hcha": 9,
-          "atk": 24,
-          "heal_amount": 20,
-          "spell_damage": 20,
-          "clairvoyance": 33,
-          "str": 29,
-          "sta": 23,
-          "int": 20,
-          "wis": 20,
-          "agi": 26,
-          "dex": 27,
-          "cha": 23
-        },
-        "classes": [
-          "BRD",
-          "PAL",
-          "RNG",
-          "ROG",
-          "SHD",
-          "WAR"
-        ],
-        "class_all": false,
-        "slots": [
-          "Primary",
-          "Secondary"
-        ],
-        "tier": "T2",
-        "lore_group": null,
-        "icon_id": "7144",
-        "focus": "Sympathetic Remote Healing Surge VII",
-        "effect": "Soothing Wave",
-        "source": "EQ Resource groupgear weapon",
-        "prestige": true
-      },
-      {
-        "item_id": 94421,
-        "name": "Tu'gar, the Eternal Grudge",
-        "stats": {
-          "ac": 65,
-          "hp": 2508,
-          "mana": 2446,
-          "endurance": 2496,
-          "hstr": 10,
-          "hsta": 9,
-          "hwis": 8,
-          "hagi": 9,
-          "hdex": 10,
-          "hcha": 8,
-          "atk": 25,
-          "heal_amount": 22,
-          "spell_damage": 22,
-          "clairvoyance": 30,
-          "str": 29,
-          "sta": 24,
-          "int": 20,
-          "wis": 20,
-          "agi": 25,
-          "dex": 28,
-          "cha": 23
-        },
-        "classes": [
-          "BST",
-          "MNK"
-        ],
-        "class_all": false,
-        "slots": [
-          "Primary",
-          "Secondary"
-        ],
-        "tier": "T1",
-        "lore_group": null,
-        "icon_id": "7153",
-        "focus": "",
-        "effect": "Vampiric Strike V",
-        "source": "EQ Resource groupgear weapon",
-        "prestige": false
-      },
-      {
-        "item_id": 94422,
-        "name": "Scavenged Bone Handblade",
-        "stats": {
-          "ac": 65,
-          "hp": 2508,
-          "mana": 2446,
-          "endurance": 2496,
-          "hstr": 10,
-          "hsta": 9,
-          "hwis": 8,
-          "hagi": 9,
-          "hdex": 10,
-          "hcha": 8,
-          "atk": 25,
-          "heal_amount": 22,
-          "spell_damage": 22,
-          "clairvoyance": 30,
-          "str": 29,
-          "sta": 24,
-          "int": 20,
-          "wis": 20,
-          "agi": 25,
-          "dex": 28,
-          "cha": 23
-        },
-        "classes": [
-          "BST",
-          "MNK"
-        ],
-        "class_all": false,
-        "slots": [
-          "Primary",
-          "Secondary"
-        ],
-        "tier": "T1",
-        "lore_group": null,
-        "icon_id": "7166",
-        "focus": "",
-        "effect": "Burst of Ice V",
-        "source": "EQ Resource groupgear weapon",
-        "prestige": false
-      },
-      {
-        "item_id": 98621,
-        "name": "Sol Cestus",
-        "stats": {
-          "ac": 70,
-          "hp": 2657,
-          "mana": 2592,
-          "endurance": 2644,
-          "hstr": 11,
-          "hsta": 10,
-          "hwis": 8,
-          "hagi": 10,
-          "hdex": 11,
-          "hcha": 9,
-          "atk": 25,
-          "heal_amount": 24,
-          "spell_damage": 24,
-          "clairvoyance": 33,
-          "str": 29,
-          "sta": 24,
-          "int": 20,
-          "wis": 20,
-          "agi": 25,
-          "dex": 28,
-          "cha": 23
-        },
-        "classes": [
-          "BST",
-          "MNK"
-        ],
-        "class_all": false,
-        "slots": [
-          "Primary",
-          "Secondary"
-        ],
-        "tier": "T2",
-        "lore_group": null,
-        "icon_id": "7428",
-        "focus": "",
-        "effect": "Strike of Flames VI",
-        "source": "EQ Resource groupgear weapon",
-        "prestige": true
-      },
-      {
-        "item_id": 87991,
-        "name": "Knuckles of Pain",
-        "stats": {
-          "ac": 80,
-          "hp": 3044,
-          "mana": 2969,
-          "endurance": 3029,
-          "hstr": 14,
-          "hsta": 12,
-          "hwis": 11,
-          "hagi": 12,
-          "hdex": 14,
-          "hcha": 11,
-          "atk": 33,
-          "heal_amount": 30,
-          "spell_damage": 30,
-          "clairvoyance": 40,
-          "str": 29,
-          "sta": 24,
-          "int": 20,
-          "wis": 20,
-          "agi": 25,
-          "dex": 28,
-          "cha": 23
-        },
-        "classes": [
-          "BST",
-          "MNK"
-        ],
-        "class_all": false,
-        "slots": [
-          "Primary",
-          "Secondary"
-        ],
-        "tier": "T3",
-        "lore_group": null,
-        "icon_id": "3140",
-        "focus": "",
-        "effect": "Vampiric Strike VI",
-        "source": "EQ Resource groupgear weapon",
-        "prestige": true
-      },
-      {
-        "item_id": 94430,
-        "name": "Em'ath, Stave of Agony",
-        "stats": {
-          "ac": 121,
-          "hp": 4378,
-          "mana": 4195,
-          "endurance": 4357,
-          "hstr": 19,
-          "hsta": 15,
-          "hint": 13,
-          "hwis": 13,
-          "hagi": 16,
-          "hdex": 18,
-          "hcha": 14,
-          "atk": 42,
-          "heal_amount": 32,
-          "spell_damage": 32,
-          "clairvoyance": 52,
-          "str": 51,
-          "sta": 41,
-          "int": 35,
-          "wis": 35,
-          "agi": 45,
-          "dex": 48,
-          "cha": 39
-        },
-        "classes": [
-          "BER",
-          "BST",
-          "MNK",
-          "PAL",
-          "RNG",
-          "SHD",
-          "WAR"
-        ],
-        "class_all": false,
-        "slots": [
-          "Primary"
-        ],
-        "tier": "T1",
-        "lore_group": null,
-        "icon_id": "7170",
-        "focus": "",
-        "effect": "Strike of Venom VII",
-        "source": "EQ Resource groupgear weapon",
-        "prestige": false
-      },
-      {
-        "item_id": 94433,
-        "name": "Guardsman's Battle Club",
-        "stats": {
-          "ac": 121,
-          "hp": 4281,
-          "mana": 4411,
-          "hstr": 13,
-          "hsta": 19,
-          "hwis": 17,
-          "hagi": 16,
-          "hdex": 3,
-          "hcha": 15,
-          "atk": 32,
-          "heal_amount": 49,
-          "spell_damage": 36,
-          "clairvoyance": 70,
-          "str": 37,
-          "sta": 53,
-          "int": 34,
-          "wis": 47,
-          "agi": 45,
-          "dex": 34,
-          "cha": 42
-        },
-        "classes": [
-          "CLR",
-          "DRU",
-          "SHM"
-        ],
-        "class_all": false,
-        "slots": [
-          "Primary"
-        ],
-        "tier": "T1",
-        "lore_group": null,
-        "icon_id": "7167",
-        "focus": "Sympathetic Force of Magic XI",
-        "effect": "Hand of Holy Vengeance VII",
-        "source": "EQ Resource groupgear weapon",
-        "prestige": false
-      },
-      {
-        "item_id": 94434,
-        "name": "Plundered Sceptre of the Court",
-        "stats": {
-          "ac": 121,
-          "hp": 4108,
-          "mana": 5163,
-          "hstr": 12,
-          "hsta": 17,
-          "hint": 22,
-          "hagi": 16,
-          "hdex": 2,
-          "hcha": 18,
-          "heal_amount": 24,
-          "spell_damage": 58,
-          "clairvoyance": 70,
-          "str": 32,
-          "sta": 47,
-          "int": 53,
-          "wis": 34,
-          "agi": 45,
-          "dex": 34,
-          "cha": 42
-        },
-        "classes": [
-          "ENC",
-          "MAG",
-          "NEC",
-          "WIZ"
-        ],
-        "class_all": false,
-        "slots": [
-          "Primary"
-        ],
-        "tier": "T1",
-        "lore_group": null,
-        "icon_id": "7182",
-        "focus": "Sympathetic Strike of Disease XI",
-        "effect": "Strike of Disease XI",
-        "source": "EQ Resource groupgear weapon",
-        "prestige": false
-      },
-      {
-        "item_id": 94437,
-        "name": "Disciple's Dragonstaff",
-        "stats": {
-          "ac": 121,
-          "hp": 4411,
-          "endurance": 4367,
-          "hstr": 17,
-          "hsta": 16,
-          "hint": 4,
-          "hwis": 4,
-          "hagi": 14,
-          "hdex": 19,
-          "hcha": 14,
-          "atk": 46,
-          "heal_amount": 24,
-          "spell_damage": 24,
-          "str": 47,
-          "sta": 45,
-          "int": 34,
-          "wis": 34,
-          "agi": 39,
-          "dex": 53,
-          "cha": 39
-        },
-        "classes": [
-          "MNK"
-        ],
-        "class_all": false,
-        "slots": [
-          "Primary"
-        ],
-        "tier": "T1",
-        "lore_group": null,
-        "icon_id": "1530",
-        "focus": "",
-        "effect": "Strike of Venom VIII",
-        "source": "EQ Resource groupgear weapon",
-        "prestige": false
-      },
-      {
-        "item_id": 98630,
-        "name": "Sol Staff",
-        "stats": {
-          "ac": 129,
-          "hp": 4639,
-          "mana": 4444,
-          "endurance": 4616,
-          "hstr": 20,
-          "hsta": 16,
-          "hint": 15,
-          "hwis": 15,
-          "hagi": 18,
-          "hdex": 19,
-          "hcha": 16,
-          "atk": 42,
-          "heal_amount": 34,
-          "spell_damage": 34,
-          "clairvoyance": 57,
-          "str": 51,
-          "sta": 41,
-          "int": 35,
-          "wis": 35,
-          "agi": 45,
-          "dex": 48,
-          "cha": 39
-        },
-        "classes": [
-          "BER",
-          "BST",
-          "MNK",
-          "PAL",
-          "RNG",
-          "SHD",
-          "WAR"
-        ],
-        "class_all": false,
-        "slots": [
-          "Primary"
-        ],
-        "tier": "T2",
-        "lore_group": null,
-        "icon_id": "7454",
-        "focus": "",
-        "effect": "Burst of Ice VIII",
-        "source": "EQ Resource groupgear weapon",
-        "prestige": true
-      },
-      {
-        "item_id": 98633,
-        "name": "Sledge of Sagacity",
-        "stats": {
-          "ac": 129,
-          "hp": 4536,
-          "mana": 4673,
-          "hstr": 15,
-          "hsta": 21,
-          "hwis": 19,
-          "hagi": 18,
-          "hdex": 3,
-          "hcha": 17,
-          "atk": 32,
-          "heal_amount": 53,
-          "spell_damage": 39,
-          "clairvoyance": 76,
-          "str": 37,
-          "sta": 53,
-          "int": 34,
-          "wis": 47,
-          "agi": 45,
-          "dex": 34,
-          "cha": 42
-        },
-        "classes": [
-          "CLR",
-          "DRU",
-          "SHM"
-        ],
-        "class_all": false,
-        "slots": [
-          "Primary"
-        ],
-        "tier": "T2",
-        "lore_group": null,
-        "icon_id": "7173",
-        "focus": "Sympathetic Burst of Ice XII",
-        "effect": "Hand of Holy Vengeance VIII",
-        "source": "EQ Resource groupgear weapon",
-        "prestige": true
-      },
-      {
-        "item_id": 98634,
-        "name": "Firemage's Staff",
-        "stats": {
-          "ac": 129,
-          "hp": 4352,
-          "mana": 5470,
-          "hstr": 13,
-          "hsta": 19,
-          "hint": 24,
-          "hagi": 18,
-          "hdex": 2,
-          "hcha": 19,
-          "heal_amount": 26,
-          "spell_damage": 63,
-          "clairvoyance": 76,
-          "str": 32,
-          "sta": 47,
-          "int": 53,
-          "wis": 34,
-          "agi": 45,
-          "dex": 34,
-          "cha": 42
-        },
-        "classes": [
-          "ENC",
-          "MAG",
-          "NEC",
-          "WIZ"
-        ],
-        "class_all": false,
-        "slots": [
-          "Primary"
-        ],
-        "tier": "T2",
-        "lore_group": null,
-        "icon_id": "7440",
-        "focus": "Sympathetic Strike of Flames XII",
-        "effect": "Strike of Flames XII",
-        "source": "EQ Resource groupgear weapon",
-        "prestige": true
-      },
-      {
-        "item_id": 98637,
-        "name": "Narius' Staff",
-        "stats": {
-          "ac": 129,
-          "hp": 4673,
-          "endurance": 4627,
-          "hstr": 19,
-          "hsta": 18,
-          "hint": 4,
-          "hwis": 4,
-          "hagi": 16,
-          "hdex": 21,
-          "hcha": 16,
-          "atk": 46,
-          "heal_amount": 26,
-          "spell_damage": 26,
-          "str": 47,
-          "sta": 45,
-          "int": 34,
-          "wis": 34,
-          "agi": 39,
-          "dex": 53,
-          "cha": 39
-        },
-        "classes": [
-          "MNK"
-        ],
-        "class_all": false,
-        "slots": [
-          "Primary"
-        ],
-        "tier": "T2",
-        "lore_group": null,
-        "icon_id": "7176",
-        "focus": "",
-        "effect": "Force of Magic VIII",
-        "source": "EQ Resource groupgear weapon",
-        "prestige": true
-      },
-      {
-        "item_id": 87997,
-        "name": "Darksoul Staff",
-        "stats": {
-          "ac": 149,
-          "hp": 5427,
-          "mana": 5108,
-          "endurance": 5269,
-          "hstr": 22,
-          "hsta": 22,
-          "hint": 18,
-          "hwis": 18,
-          "hagi": 23,
-          "hdex": 26,
-          "hcha": 20,
-          "atk": 59,
-          "heal_amount": 49,
-          "spell_damage": 49,
-          "clairvoyance": 70,
-          "str": 44,
-          "sta": 44,
-          "int": 35,
-          "wis": 35,
-          "agi": 45,
-          "dex": 51,
-          "cha": 39
-        },
-        "classes": [
-          "BER",
-          "BST",
-          "MNK",
-          "PAL",
-          "RNG",
-          "SHD",
-          "WAR"
-        ],
-        "class_all": false,
-        "slots": [
-          "Primary"
-        ],
-        "tier": "T3",
-        "lore_group": null,
-        "icon_id": "1283",
-        "focus": "",
-        "effect": "Vampiric Strike IX",
-        "source": "EQ Resource groupgear weapon",
-        "prestige": true
-      },
-      {
-        "item_id": 87998,
-        "name": "Embraor, Warhammer of Strife",
-        "stats": {
-          "ac": 149,
-          "hp": 5458,
-          "mana": 5091,
-          "endurance": 5248,
-          "hstr": 20,
-          "hsta": 22,
-          "hint": 18,
-          "hwis": 18,
-          "hagi": 24,
-          "hdex": 26,
-          "hcha": 20,
-          "atk": 61,
-          "heal_amount": 49,
-          "spell_damage": 49,
-          "clairvoyance": 70,
-          "str": 39,
-          "sta": 45,
-          "int": 35,
-          "wis": 35,
-          "agi": 47,
-          "dex": 53,
-          "cha": 39
-        },
-        "classes": [
-          "PAL",
-          "SHD"
-        ],
-        "class_all": false,
-        "slots": [
-          "Primary"
-        ],
-        "tier": "T3",
-        "lore_group": null,
-        "icon_id": "1349",
-        "focus": "",
-        "effect": "Force of Magic X",
-        "source": "EQ Resource groupgear weapon",
-        "prestige": true
-      },
-      {
         "item_id": 94419,
         "name": "Wentera's Sharpened Branch",
         "stats": {
@@ -31782,6 +31347,441 @@
         "icon_id": "7418",
         "focus": "",
         "effect": "Vampiric Strike X",
+        "source": "EQ Resource groupgear weapon",
+        "prestige": true
+      },
+      {
+        "item_id": 94430,
+        "name": "Em'ath, Stave of Agony",
+        "stats": {
+          "ac": 121,
+          "hp": 4378,
+          "mana": 4195,
+          "endurance": 4357,
+          "hstr": 19,
+          "hsta": 15,
+          "hint": 13,
+          "hwis": 13,
+          "hagi": 16,
+          "hdex": 18,
+          "hcha": 14,
+          "atk": 42,
+          "heal_amount": 32,
+          "spell_damage": 32,
+          "clairvoyance": 52,
+          "str": 51,
+          "sta": 41,
+          "int": 35,
+          "wis": 35,
+          "agi": 45,
+          "dex": 48,
+          "cha": 39
+        },
+        "classes": [
+          "BER",
+          "BST",
+          "MNK",
+          "PAL",
+          "RNG",
+          "SHD",
+          "WAR"
+        ],
+        "class_all": false,
+        "slots": [
+          "Primary"
+        ],
+        "tier": "T1",
+        "lore_group": null,
+        "icon_id": "7170",
+        "focus": "",
+        "effect": "Strike of Venom VII",
+        "source": "EQ Resource groupgear weapon",
+        "prestige": false
+      },
+      {
+        "item_id": 94433,
+        "name": "Guardsman's Battle Club",
+        "stats": {
+          "ac": 121,
+          "hp": 4281,
+          "mana": 4411,
+          "hstr": 13,
+          "hsta": 19,
+          "hwis": 17,
+          "hagi": 16,
+          "hdex": 3,
+          "hcha": 15,
+          "atk": 32,
+          "heal_amount": 49,
+          "spell_damage": 36,
+          "clairvoyance": 70,
+          "str": 37,
+          "sta": 53,
+          "int": 34,
+          "wis": 47,
+          "agi": 45,
+          "dex": 34,
+          "cha": 42
+        },
+        "classes": [
+          "CLR",
+          "DRU",
+          "SHM"
+        ],
+        "class_all": false,
+        "slots": [
+          "Primary"
+        ],
+        "tier": "T1",
+        "lore_group": null,
+        "icon_id": "7167",
+        "focus": "Sympathetic Force of Magic XI",
+        "effect": "Hand of Holy Vengeance VII",
+        "source": "EQ Resource groupgear weapon",
+        "prestige": false
+      },
+      {
+        "item_id": 94434,
+        "name": "Plundered Sceptre of the Court",
+        "stats": {
+          "ac": 121,
+          "hp": 4108,
+          "mana": 5163,
+          "hstr": 12,
+          "hsta": 17,
+          "hint": 22,
+          "hagi": 16,
+          "hdex": 2,
+          "hcha": 18,
+          "heal_amount": 24,
+          "spell_damage": 58,
+          "clairvoyance": 70,
+          "str": 32,
+          "sta": 47,
+          "int": 53,
+          "wis": 34,
+          "agi": 45,
+          "dex": 34,
+          "cha": 42
+        },
+        "classes": [
+          "ENC",
+          "MAG",
+          "NEC",
+          "WIZ"
+        ],
+        "class_all": false,
+        "slots": [
+          "Primary"
+        ],
+        "tier": "T1",
+        "lore_group": null,
+        "icon_id": "7182",
+        "focus": "Sympathetic Strike of Disease XI",
+        "effect": "Strike of Disease XI",
+        "source": "EQ Resource groupgear weapon",
+        "prestige": false
+      },
+      {
+        "item_id": 94437,
+        "name": "Disciple's Dragonstaff",
+        "stats": {
+          "ac": 121,
+          "hp": 4411,
+          "endurance": 4367,
+          "hstr": 17,
+          "hsta": 16,
+          "hint": 4,
+          "hwis": 4,
+          "hagi": 14,
+          "hdex": 19,
+          "hcha": 14,
+          "atk": 46,
+          "heal_amount": 24,
+          "spell_damage": 24,
+          "str": 47,
+          "sta": 45,
+          "int": 34,
+          "wis": 34,
+          "agi": 39,
+          "dex": 53,
+          "cha": 39
+        },
+        "classes": [
+          "MNK"
+        ],
+        "class_all": false,
+        "slots": [
+          "Primary"
+        ],
+        "tier": "T1",
+        "lore_group": null,
+        "icon_id": "1530",
+        "focus": "",
+        "effect": "Strike of Venom VIII",
+        "source": "EQ Resource groupgear weapon",
+        "prestige": false
+      },
+      {
+        "item_id": 98630,
+        "name": "Sol Staff",
+        "stats": {
+          "ac": 129,
+          "hp": 4639,
+          "mana": 4444,
+          "endurance": 4616,
+          "hstr": 20,
+          "hsta": 16,
+          "hint": 15,
+          "hwis": 15,
+          "hagi": 18,
+          "hdex": 19,
+          "hcha": 16,
+          "atk": 42,
+          "heal_amount": 34,
+          "spell_damage": 34,
+          "clairvoyance": 57,
+          "str": 51,
+          "sta": 41,
+          "int": 35,
+          "wis": 35,
+          "agi": 45,
+          "dex": 48,
+          "cha": 39
+        },
+        "classes": [
+          "BER",
+          "BST",
+          "MNK",
+          "PAL",
+          "RNG",
+          "SHD",
+          "WAR"
+        ],
+        "class_all": false,
+        "slots": [
+          "Primary"
+        ],
+        "tier": "T2",
+        "lore_group": null,
+        "icon_id": "7454",
+        "focus": "",
+        "effect": "Burst of Ice VIII",
+        "source": "EQ Resource groupgear weapon",
+        "prestige": true
+      },
+      {
+        "item_id": 98633,
+        "name": "Sledge of Sagacity",
+        "stats": {
+          "ac": 129,
+          "hp": 4536,
+          "mana": 4673,
+          "hstr": 15,
+          "hsta": 21,
+          "hwis": 19,
+          "hagi": 18,
+          "hdex": 3,
+          "hcha": 17,
+          "atk": 32,
+          "heal_amount": 53,
+          "spell_damage": 39,
+          "clairvoyance": 76,
+          "str": 37,
+          "sta": 53,
+          "int": 34,
+          "wis": 47,
+          "agi": 45,
+          "dex": 34,
+          "cha": 42
+        },
+        "classes": [
+          "CLR",
+          "DRU",
+          "SHM"
+        ],
+        "class_all": false,
+        "slots": [
+          "Primary"
+        ],
+        "tier": "T2",
+        "lore_group": null,
+        "icon_id": "7173",
+        "focus": "Sympathetic Burst of Ice XII",
+        "effect": "Hand of Holy Vengeance VIII",
+        "source": "EQ Resource groupgear weapon",
+        "prestige": true
+      },
+      {
+        "item_id": 98634,
+        "name": "Firemage's Staff",
+        "stats": {
+          "ac": 129,
+          "hp": 4352,
+          "mana": 5470,
+          "hstr": 13,
+          "hsta": 19,
+          "hint": 24,
+          "hagi": 18,
+          "hdex": 2,
+          "hcha": 19,
+          "heal_amount": 26,
+          "spell_damage": 63,
+          "clairvoyance": 76,
+          "str": 32,
+          "sta": 47,
+          "int": 53,
+          "wis": 34,
+          "agi": 45,
+          "dex": 34,
+          "cha": 42
+        },
+        "classes": [
+          "ENC",
+          "MAG",
+          "NEC",
+          "WIZ"
+        ],
+        "class_all": false,
+        "slots": [
+          "Primary"
+        ],
+        "tier": "T2",
+        "lore_group": null,
+        "icon_id": "7440",
+        "focus": "Sympathetic Strike of Flames XII",
+        "effect": "Strike of Flames XII",
+        "source": "EQ Resource groupgear weapon",
+        "prestige": true
+      },
+      {
+        "item_id": 98637,
+        "name": "Narius' Staff",
+        "stats": {
+          "ac": 129,
+          "hp": 4673,
+          "endurance": 4627,
+          "hstr": 19,
+          "hsta": 18,
+          "hint": 4,
+          "hwis": 4,
+          "hagi": 16,
+          "hdex": 21,
+          "hcha": 16,
+          "atk": 46,
+          "heal_amount": 26,
+          "spell_damage": 26,
+          "str": 47,
+          "sta": 45,
+          "int": 34,
+          "wis": 34,
+          "agi": 39,
+          "dex": 53,
+          "cha": 39
+        },
+        "classes": [
+          "MNK"
+        ],
+        "class_all": false,
+        "slots": [
+          "Primary"
+        ],
+        "tier": "T2",
+        "lore_group": null,
+        "icon_id": "7176",
+        "focus": "",
+        "effect": "Force of Magic VIII",
+        "source": "EQ Resource groupgear weapon",
+        "prestige": true
+      },
+      {
+        "item_id": 87997,
+        "name": "Darksoul Staff",
+        "stats": {
+          "ac": 149,
+          "hp": 5427,
+          "mana": 5108,
+          "endurance": 5269,
+          "hstr": 22,
+          "hsta": 22,
+          "hint": 18,
+          "hwis": 18,
+          "hagi": 23,
+          "hdex": 26,
+          "hcha": 20,
+          "atk": 59,
+          "heal_amount": 49,
+          "spell_damage": 49,
+          "clairvoyance": 70,
+          "str": 44,
+          "sta": 44,
+          "int": 35,
+          "wis": 35,
+          "agi": 45,
+          "dex": 51,
+          "cha": 39
+        },
+        "classes": [
+          "BER",
+          "BST",
+          "MNK",
+          "PAL",
+          "RNG",
+          "SHD",
+          "WAR"
+        ],
+        "class_all": false,
+        "slots": [
+          "Primary"
+        ],
+        "tier": "T3",
+        "lore_group": null,
+        "icon_id": "1283",
+        "focus": "",
+        "effect": "Vampiric Strike IX",
+        "source": "EQ Resource groupgear weapon",
+        "prestige": true
+      },
+      {
+        "item_id": 87998,
+        "name": "Embraor, Warhammer of Strife",
+        "stats": {
+          "ac": 149,
+          "hp": 5458,
+          "mana": 5091,
+          "endurance": 5248,
+          "hstr": 20,
+          "hsta": 22,
+          "hint": 18,
+          "hwis": 18,
+          "hagi": 24,
+          "hdex": 26,
+          "hcha": 20,
+          "atk": 61,
+          "heal_amount": 49,
+          "spell_damage": 49,
+          "clairvoyance": 70,
+          "str": 39,
+          "sta": 45,
+          "int": 35,
+          "wis": 35,
+          "agi": 47,
+          "dex": 53,
+          "cha": 39
+        },
+        "classes": [
+          "PAL",
+          "SHD"
+        ],
+        "class_all": false,
+        "slots": [
+          "Primary"
+        ],
+        "tier": "T3",
+        "lore_group": null,
+        "icon_id": "1349",
+        "focus": "",
+        "effect": "Force of Magic X",
         "source": "EQ Resource groupgear weapon",
         "prestige": true
       },

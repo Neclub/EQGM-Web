@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-14T05:55:34.157603+00:00",
+  "fetched_at": "2026-12-14T21:44:44.636140+00:00",
   "rows": [
     {
       "item_id": 151487,
@@ -1417,6 +1417,59 @@
       }
     },
     {
+      "item_id": 169187,
+      "name": "Devotee's Assault of the Selenelion",
+      "stats": {
+        "ac": 86,
+        "hp": 1230,
+        "mana": 1535,
+        "endurance": 1535,
+        "hstr": 36,
+        "hsta": 12,
+        "hcha": 12
+      }
+    },
+    {
+      "item_id": 169189,
+      "name": "Devotee's Strategy of the Selenelion",
+      "stats": {
+        "ac": 60,
+        "hp": 842,
+        "mana": 713,
+        "endurance": 713,
+        "hsta": 12,
+        "hint": 36,
+        "hwis": 36,
+        "hcha": 12
+      }
+    },
+    {
+      "item_id": 169188,
+      "name": "Devotee's Stealth of the Selenelion",
+      "stats": {
+        "ac": 80,
+        "hp": 999,
+        "mana": 999,
+        "endurance": 999,
+        "hsta": 12,
+        "hagi": 36,
+        "hcha": 12
+      }
+    },
+    {
+      "item_id": 169190,
+      "name": "Devotee's Fortification of the Selenelion",
+      "stats": {
+        "ac": 117,
+        "hp": 624,
+        "mana": 624,
+        "endurance": 624,
+        "hsta": 12,
+        "hdex": 36,
+        "hcha": 12
+      }
+    },
+    {
       "item_id": 174000,
       "name": "Devotee's Enhancement of Unspoken Odds",
       "stats": {
@@ -1508,19 +1561,6 @@
         "hagi": 36,
         "hdex": 36,
         "hcha": 36
-      }
-    },
-    {
-      "item_id": 169187,
-      "name": "Devotee's Assault of the Selenelion",
-      "stats": {
-        "ac": 86,
-        "hp": 1230,
-        "mana": 1535,
-        "endurance": 1535,
-        "hstr": 36,
-        "hsta": 12,
-        "hcha": 12
       }
     },
     {
@@ -2013,216 +2053,6 @@
       }
     },
     {
-      "item_id": 109569,
-      "name": "Silver Defense of Jubilation",
-      "stats": {
-        "ac": 31,
-        "hp": 307,
-        "mana": 307,
-        "endurance": 307,
-        "hstr": 9,
-        "hsta": 9,
-        "hint": 9,
-        "hwis": 9,
-        "hagi": 9,
-        "hdex": 9,
-        "hcha": 9
-      }
-    },
-    {
-      "item_id": 109570,
-      "name": "Silver Attacker of Jubilation",
-      "stats": {
-        "ac": 31,
-        "hp": 307,
-        "mana": 307,
-        "endurance": 307,
-        "hstr": 9,
-        "hsta": 9,
-        "hint": 9,
-        "hwis": 9,
-        "hagi": 9,
-        "hdex": 9,
-        "hcha": 9
-      }
-    },
-    {
-      "item_id": 109571,
-      "name": "Silver Assaulting Magic of Jubilation",
-      "stats": {
-        "ac": 31,
-        "hp": 307,
-        "mana": 307,
-        "endurance": 307,
-        "hstr": 9,
-        "hsta": 9,
-        "hint": 9,
-        "hwis": 9,
-        "hagi": 9,
-        "hdex": 9,
-        "hcha": 9
-      }
-    },
-    {
-      "item_id": 109572,
-      "name": "Silver Defending Magic of Jubilation",
-      "stats": {
-        "ac": 31,
-        "hp": 307,
-        "mana": 307,
-        "endurance": 307,
-        "hstr": 9,
-        "hsta": 9,
-        "hint": 9,
-        "hwis": 9,
-        "hagi": 9,
-        "hdex": 9,
-        "hcha": 9
-      }
-    },
-    {
-      "item_id": 109573,
-      "name": "Silver Ventral Defense of Jubilation",
-      "stats": {
-        "ac": 31,
-        "hp": 307,
-        "mana": 307,
-        "endurance": 307,
-        "hstr": 9,
-        "hsta": 9,
-        "hint": 9,
-        "hwis": 9,
-        "hagi": 9,
-        "hdex": 9,
-        "hcha": 9
-      }
-    },
-    {
-      "item_id": 109574,
-      "name": "Silver Dorsal Defense of Jubilation",
-      "stats": {
-        "ac": 31,
-        "hp": 307,
-        "mana": 307,
-        "endurance": 307,
-        "hstr": 9,
-        "hsta": 9,
-        "hint": 9,
-        "hwis": 9,
-        "hagi": 9,
-        "hdex": 9,
-        "hcha": 9
-      }
-    },
-    {
-      "item_id": 109575,
-      "name": "Silver Casting Magic of Jubilation",
-      "stats": {
-        "ac": 31,
-        "hp": 307,
-        "mana": 307,
-        "endurance": 307,
-        "hstr": 9,
-        "hsta": 9,
-        "hint": 9,
-        "hwis": 9,
-        "hagi": 9,
-        "hdex": 9,
-        "hcha": 9
-      }
-    },
-    {
-      "item_id": 109576,
-      "name": "Silver Protecting Magic of Jubilation",
-      "stats": {
-        "ac": 31,
-        "hp": 307,
-        "mana": 307,
-        "endurance": 307,
-        "hstr": 9,
-        "hsta": 9,
-        "hint": 9,
-        "hwis": 9,
-        "hagi": 9,
-        "hdex": 9,
-        "hcha": 9
-      }
-    },
-    {
-      "item_id": 109577,
-      "name": "Silver Soothing of Jubilation",
-      "stats": {
-        "ac": 31,
-        "hp": 307,
-        "mana": 307,
-        "endurance": 307,
-        "hstr": 9,
-        "hsta": 9,
-        "hint": 9,
-        "hwis": 9,
-        "hagi": 9,
-        "hdex": 9,
-        "hcha": 9
-      }
-    },
-    {
-      "item_id": 109578,
-      "name": "Silver Warding Magic of Jubilation",
-      "stats": {
-        "ac": 31,
-        "hp": 307,
-        "mana": 307,
-        "endurance": 307,
-        "hstr": 9,
-        "hsta": 9,
-        "hint": 9,
-        "hwis": 9,
-        "hagi": 9,
-        "hdex": 9,
-        "hcha": 9
-      }
-    },
-    {
-      "item_id": 169189,
-      "name": "Devotee's Strategy of the Selenelion",
-      "stats": {
-        "ac": 60,
-        "hp": 842,
-        "mana": 713,
-        "endurance": 713,
-        "hsta": 12,
-        "hint": 36,
-        "hwis": 36,
-        "hcha": 12
-      }
-    },
-    {
-      "item_id": 169188,
-      "name": "Devotee's Stealth of the Selenelion",
-      "stats": {
-        "ac": 80,
-        "hp": 999,
-        "mana": 999,
-        "endurance": 999,
-        "hsta": 12,
-        "hagi": 36,
-        "hcha": 12
-      }
-    },
-    {
-      "item_id": 169190,
-      "name": "Devotee's Fortification of the Selenelion",
-      "stats": {
-        "ac": 117,
-        "hp": 624,
-        "mana": 624,
-        "endurance": 624,
-        "hsta": 12,
-        "hdex": 36,
-        "hcha": 12
-      }
-    },
-    {
       "item_id": 161635,
       "name": "Blazing Euphoria Defender",
       "stats": {
@@ -2478,54 +2308,173 @@
       }
     },
     {
-      "item_id": 153893,
-      "name": "Devotee's Attacker of Legacies Lost",
+      "item_id": 109569,
+      "name": "Silver Defense of Jubilation",
       "stats": {
-        "ac": 36,
-        "hp": 356,
-        "mana": 356,
-        "endurance": 356,
-        "hstr": 10,
-        "hsta": 10,
-        "hint": 10,
-        "hwis": 10,
-        "hagi": 10,
-        "hdex": 10,
-        "hcha": 10
+        "ac": 31,
+        "hp": 307,
+        "mana": 307,
+        "endurance": 307,
+        "hstr": 9,
+        "hsta": 9,
+        "hint": 9,
+        "hwis": 9,
+        "hagi": 9,
+        "hdex": 9,
+        "hcha": 9
       }
     },
     {
-      "item_id": 164541,
-      "name": "Rallos Zek Devotee's Attacker",
+      "item_id": 109570,
+      "name": "Silver Attacker of Jubilation",
       "stats": {
-        "ac": 21,
-        "hp": 205,
-        "mana": 205,
-        "endurance": 205,
-        "hstr": 6,
-        "hsta": 6,
-        "hint": 6,
-        "hwis": 6,
-        "hagi": 6,
-        "hdex": 6,
-        "hcha": 6
+        "ac": 31,
+        "hp": 307,
+        "mana": 307,
+        "endurance": 307,
+        "hstr": 9,
+        "hsta": 9,
+        "hint": 9,
+        "hwis": 9,
+        "hagi": 9,
+        "hdex": 9,
+        "hcha": 9
       }
     },
     {
-      "item_id": 164546,
-      "name": "Rallos Zek Devotee's Casting Ice",
+      "item_id": 109571,
+      "name": "Silver Assaulting Magic of Jubilation",
       "stats": {
-        "ac": 21,
-        "hp": 205,
-        "mana": 205,
-        "endurance": 205,
-        "hstr": 6,
-        "hsta": 6,
-        "hint": 6,
-        "hwis": 6,
-        "hagi": 6,
-        "hdex": 6,
-        "hcha": 6
+        "ac": 31,
+        "hp": 307,
+        "mana": 307,
+        "endurance": 307,
+        "hstr": 9,
+        "hsta": 9,
+        "hint": 9,
+        "hwis": 9,
+        "hagi": 9,
+        "hdex": 9,
+        "hcha": 9
+      }
+    },
+    {
+      "item_id": 109572,
+      "name": "Silver Defending Magic of Jubilation",
+      "stats": {
+        "ac": 31,
+        "hp": 307,
+        "mana": 307,
+        "endurance": 307,
+        "hstr": 9,
+        "hsta": 9,
+        "hint": 9,
+        "hwis": 9,
+        "hagi": 9,
+        "hdex": 9,
+        "hcha": 9
+      }
+    },
+    {
+      "item_id": 109573,
+      "name": "Silver Ventral Defense of Jubilation",
+      "stats": {
+        "ac": 31,
+        "hp": 307,
+        "mana": 307,
+        "endurance": 307,
+        "hstr": 9,
+        "hsta": 9,
+        "hint": 9,
+        "hwis": 9,
+        "hagi": 9,
+        "hdex": 9,
+        "hcha": 9
+      }
+    },
+    {
+      "item_id": 109574,
+      "name": "Silver Dorsal Defense of Jubilation",
+      "stats": {
+        "ac": 31,
+        "hp": 307,
+        "mana": 307,
+        "endurance": 307,
+        "hstr": 9,
+        "hsta": 9,
+        "hint": 9,
+        "hwis": 9,
+        "hagi": 9,
+        "hdex": 9,
+        "hcha": 9
+      }
+    },
+    {
+      "item_id": 109575,
+      "name": "Silver Casting Magic of Jubilation",
+      "stats": {
+        "ac": 31,
+        "hp": 307,
+        "mana": 307,
+        "endurance": 307,
+        "hstr": 9,
+        "hsta": 9,
+        "hint": 9,
+        "hwis": 9,
+        "hagi": 9,
+        "hdex": 9,
+        "hcha": 9
+      }
+    },
+    {
+      "item_id": 109576,
+      "name": "Silver Protecting Magic of Jubilation",
+      "stats": {
+        "ac": 31,
+        "hp": 307,
+        "mana": 307,
+        "endurance": 307,
+        "hstr": 9,
+        "hsta": 9,
+        "hint": 9,
+        "hwis": 9,
+        "hagi": 9,
+        "hdex": 9,
+        "hcha": 9
+      }
+    },
+    {
+      "item_id": 109577,
+      "name": "Silver Soothing of Jubilation",
+      "stats": {
+        "ac": 31,
+        "hp": 307,
+        "mana": 307,
+        "endurance": 307,
+        "hstr": 9,
+        "hsta": 9,
+        "hint": 9,
+        "hwis": 9,
+        "hagi": 9,
+        "hdex": 9,
+        "hcha": 9
+      }
+    },
+    {
+      "item_id": 109578,
+      "name": "Silver Warding Magic of Jubilation",
+      "stats": {
+        "ac": 31,
+        "hp": 307,
+        "mana": 307,
+        "endurance": 307,
+        "hstr": 9,
+        "hsta": 9,
+        "hint": 9,
+        "hwis": 9,
+        "hagi": 9,
+        "hdex": 9,
+        "hcha": 9
       }
     },
     {
@@ -2580,6 +2529,23 @@
       }
     },
     {
+      "item_id": 164541,
+      "name": "Rallos Zek Devotee's Attacker",
+      "stats": {
+        "ac": 21,
+        "hp": 205,
+        "mana": 205,
+        "endurance": 205,
+        "hstr": 6,
+        "hsta": 6,
+        "hint": 6,
+        "hwis": 6,
+        "hagi": 6,
+        "hdex": 6,
+        "hcha": 6
+      }
+    },
+    {
       "item_id": 164543,
       "name": "Rallos Zek Devotee's Defending Ice",
       "stats": {
@@ -2616,6 +2582,23 @@
     {
       "item_id": 164545,
       "name": "Rallos Zek Devotee's Dorsal Defense",
+      "stats": {
+        "ac": 21,
+        "hp": 205,
+        "mana": 205,
+        "endurance": 205,
+        "hstr": 6,
+        "hsta": 6,
+        "hint": 6,
+        "hwis": 6,
+        "hagi": 6,
+        "hdex": 6,
+        "hcha": 6
+      }
+    },
+    {
+      "item_id": 164546,
+      "name": "Rallos Zek Devotee's Casting Ice",
       "stats": {
         "ac": 21,
         "hp": 205,
@@ -2722,6 +2705,23 @@
       }
     },
     {
+      "item_id": 153893,
+      "name": "Devotee's Attacker of Legacies Lost",
+      "stats": {
+        "ac": 36,
+        "hp": 356,
+        "mana": 356,
+        "endurance": 356,
+        "hstr": 10,
+        "hsta": 10,
+        "hint": 10,
+        "hwis": 10,
+        "hagi": 10,
+        "hdex": 10,
+        "hcha": 10
+      }
+    },
+    {
       "item_id": 153892,
       "name": "Devotee's Defense of Legacies Lost",
       "stats": {
@@ -2765,32 +2765,6 @@
       }
     },
     {
-      "item_id": 169776,
-      "name": "Devotee's Stealth of the Harbinger",
-      "stats": {
-        "ac": 107,
-        "hp": 1333,
-        "mana": 1333,
-        "endurance": 1333,
-        "hsta": 16,
-        "hagi": 48,
-        "hcha": 16
-      }
-    },
-    {
-      "item_id": 151492,
-      "name": "Devotee's Stealth of Legacies Lost",
-      "stats": {
-        "ac": 93,
-        "hp": 1159,
-        "mana": 1159,
-        "endurance": 1159,
-        "hsta": 14,
-        "hagi": 42,
-        "hcha": 14
-      }
-    },
-    {
       "item_id": 169777,
       "name": "Devotee's Strategy of the Harbinger",
       "stats": {
@@ -2819,8 +2793,34 @@
       }
     },
     {
+      "item_id": 169776,
+      "name": "Devotee's Stealth of the Harbinger",
+      "stats": {
+        "ac": 107,
+        "hp": 1333,
+        "mana": 1333,
+        "endurance": 1333,
+        "hsta": 16,
+        "hagi": 48,
+        "hcha": 16
+      }
+    },
+    {
+      "item_id": 151492,
+      "name": "Devotee's Stealth of Legacies Lost",
+      "stats": {
+        "ac": 93,
+        "hp": 1159,
+        "mana": 1159,
+        "endurance": 1159,
+        "hsta": 14,
+        "hagi": 42,
+        "hcha": 14
+      }
+    },
+    {
       "item_id": 52023,
-      "name": "Item Information : Lore Equipped Group: Devotee's Combatant Augmentation Group You must use a solvent Class XXI Augmentation Distiller or higher, or use a Perfected Augmentation Distiller , to remove this augment safely.",
+      "name": "Item Information : Lore Equipped Group: Devotee's Skill Augmentation Group You must use a solvent Class XXI Augmentation Distiller or higher, or use a Perfected Augmentation Distiller , to remove this augment safely.",
       "stats": {}
     },
     {
