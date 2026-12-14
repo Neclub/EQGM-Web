@@ -100,8 +100,70 @@ class ItemInspectExport:
     expansion_data_uris: dict[str, str] = field(default_factory=dict)
 
 
-def inspect_to_dict(item: ItemInspect) -> dict:
-    payload = {
+def _stat_block_to_pairs(block: StatBlock) -> list[list[str]]:
+    pairs: list[list[str]] = []
+    for i, label in enumerate(block.labels):
+        lab = str(label).strip()
+        if not lab:
+            continue
+        value = block.values[i] if i < len(block.values) else ""
+        pairs.append([lab, str(value)])
+    return pairs
+
+
+def _stat_block_from_raw(block: object) -> StatBlock | None:
+    """Accept lean ``[[label, value], ...]`` blocks or legacy ``{labels, values}``."""
+    if isinstance(block, list):
+        labels: list[str] = []
+        values: list[str] = []
+        for pair in block:
+            if not isinstance(pair, (list, tuple)) or not pair:
+                continue
+            lab = str(pair[0]).strip()
+            if not lab:
+                continue
+            labels.append(lab)
+            values.append(str(pair[1]) if len(pair) > 1 else "")
+        if labels:
+            return StatBlock(labels=labels, values=values)
+        return None
+    if isinstance(block, dict):
+        labels = [str(x) for x in (block.get("labels") or []) if str(x).strip()]
+        values = [str(x) for x in (block.get("values") or [])]
+        if labels:
+            return StatBlock(labels=labels, values=values[: len(labels)])
+    return None
+
+
+def lean_stat_blocks_for_storage(raw_blocks: object) -> list[list[list[str]]]:
+    """Normalize inspect ``statBlocks`` to lean pair-lists for disk cache."""
+    out: list[list[list[str]]] = []
+    if not isinstance(raw_blocks, list):
+        return out
+    for block in raw_blocks:
+        parsed = _stat_block_from_raw(block)
+        if parsed is None:
+            continue
+        pairs = _stat_block_to_pairs(parsed)
+        if pairs:
+            out.append(pairs)
+    return out
+
+
+def _inspect_payload(item: ItemInspect, *, lean_stat_blocks: bool) -> dict:
+    if lean_stat_blocks:
+        stat_blocks: list = [
+            pairs
+            for block in item.stat_blocks
+            if (pairs := _stat_block_to_pairs(block))
+        ]
+    else:
+        stat_blocks = [
+            {"labels": list(block.labels), "values": list(block.values)}
+            for block in item.stat_blocks
+            if block.labels
+        ]
+    return {
         "name": item.name,
         "iconId": item.icon_id or "",
         "flags": list(item.flags),
@@ -117,16 +179,21 @@ def inspect_to_dict(item: ItemInspect) -> dict:
         "expansionCode": item.expansion_code or "",
         "augSlotsTop": _aug_slots_without_power_source(item.aug_slots_top),
         "augSlotsBottom": _aug_slots_without_power_source(item.aug_slots_bottom),
-        "statBlocks": [
-            {"labels": list(block.labels), "values": list(block.values)}
-            for block in item.stat_blocks
-            if block.labels
-        ],
+        "statBlocks": stat_blocks,
         "effect": item.effect,
         "focus": item.focus,
         "lore": item.lore,
     }
-    return payload
+
+
+def inspect_to_dict(item: ItemInspect) -> dict:
+    """Browser/HTML card shape: ``statBlocks`` as ``{labels, values}`` objects."""
+    return _inspect_payload(item, lean_stat_blocks=False)
+
+
+def inspect_to_storage_dict(item: ItemInspect) -> dict:
+    """Disk-cache shape: ``statBlocks`` as lean ``[[label, value], ...]`` blocks."""
+    return _inspect_payload(item, lean_stat_blocks=True)
 
 
 def inspect_from_dict(raw: dict, *, item_id: int = 0) -> ItemInspect | None:
@@ -138,12 +205,9 @@ def inspect_from_dict(raw: dict, *, item_id: int = 0) -> ItemInspect | None:
         return None
     blocks: list[StatBlock] = []
     for block in raw.get("statBlocks") or []:
-        if not isinstance(block, dict):
-            continue
-        labels = [str(x) for x in (block.get("labels") or []) if str(x).strip()]
-        values = [str(x) for x in (block.get("values") or [])]
-        if labels:
-            blocks.append(StatBlock(labels=labels, values=values[: len(labels)]))
+        parsed = _stat_block_from_raw(block)
+        if parsed is not None:
+            blocks.append(parsed)
     return ItemInspect(
         item_id=iid,
         name=name,

@@ -231,7 +231,7 @@ Cleanup:
 | Max characters per generate | 20 |
 | Session TTL | 30 minutes |
 | Job TTL | 15 minutes |
-| Generate timeout (configured) | 10 minutes |
+| Generate timeout constant | 10 minutes in `limits.py`; not enforced (job TTL is the real cutoff) |
 | Global concurrent generates | 1 (non-blocking lock) |
 | Per-IP cooldown | 30 seconds |
 | Per-IP generates / hour | 20 |

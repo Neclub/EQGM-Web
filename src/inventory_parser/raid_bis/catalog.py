@@ -44,7 +44,9 @@ from inventory_parser.slot2_augs.paths import appdata_dir
 
 CACHE_FILENAME = "raid_bis_catalog.json"
 ITEM_CACHE_FILENAME = "raid_bis_item_cache.json"
-ITEM_CACHE_VERSION = 8
+ITEM_CACHE_VERSION = 10
+# Local caches written before lean statBlocks still ship as v9.
+_ITEM_CACHE_MIGRATE_FROM_VERSION = 9
 _CLASS_ALL_TOKEN = "ALL"
 _CATALOG_FETCH_WORKERS = 6
 # Defaults keep older call sites / tests on Shattering of Ro.
@@ -148,17 +150,53 @@ def _http_get(url: str, timeout: float = 45.0) -> str:
     return http_get_text(url, timeout=timeout, user_agent=USER_AGENT)
 
 
+def _migrate_item_cache_v9_to_v10(entries: dict) -> dict:
+    """Convert legacy inspect ``{labels, values}`` blocks to lean pair-lists."""
+    from inventory_parser.item_inspect import lean_stat_blocks_for_storage
+
+    migrated: dict = {}
+    for key, entry in entries.items():
+        if not isinstance(entry, dict):
+            migrated[key] = entry
+            continue
+        inspect = entry.get("inspect")
+        if not isinstance(inspect, dict):
+            migrated[key] = entry
+            continue
+        next_entry = dict(entry)
+        next_inspect = dict(inspect)
+        next_inspect["statBlocks"] = lean_stat_blocks_for_storage(
+            inspect.get("statBlocks")
+        )
+        next_entry["inspect"] = next_inspect
+        migrated[key] = next_entry
+    return migrated
+
+
 def _load_item_cache() -> dict:
     data = _load_json(item_cache_path())
-    if int(data.get("_version") or 0) != ITEM_CACHE_VERSION:
-        return {}
-    return {k: v for k, v in data.items() if k != "_version"}
+    version = int(data.get("_version") or 0)
+    entries = {k: v for k, v in data.items() if k != "_version"}
+    if version == ITEM_CACHE_VERSION:
+        return entries
+    if version == _ITEM_CACHE_MIGRATE_FROM_VERSION:
+        migrated = _migrate_item_cache_v9_to_v10(entries)
+        try:
+            _save_item_cache(migrated)
+        except OSError:
+            pass
+        return migrated
+    return {}
 
 
 def _save_item_cache(cache: dict) -> None:
     payload = dict(cache)
     payload["_version"] = ITEM_CACHE_VERSION
-    _save_json(item_cache_path(), payload)
+    path = item_cache_path()
+    path.write_text(
+        json.dumps(payload, separators=(",", ":"), ensure_ascii=False),
+        encoding="utf-8",
+    )
 
 
 def _load_json(path: Path) -> dict:
@@ -772,13 +810,17 @@ def _item_cache_entry(
         "item": payload,
     }
     if inspect is not None:
-        from inventory_parser.item_inspect import inspect_to_dict
+        from inventory_parser.item_inspect import inspect_to_storage_dict
 
-        stored = inspect_to_dict(inspect)
+        stored = inspect_to_storage_dict(inspect)
         stored["itemId"] = item.item_id
         entry["inspect"] = stored
     elif isinstance(inspect_raw, dict) and inspect_raw.get("name"):
-        entry["inspect"] = dict(inspect_raw)
+        from inventory_parser.item_inspect import lean_stat_blocks_for_storage
+
+        stored = dict(inspect_raw)
+        stored["statBlocks"] = lean_stat_blocks_for_storage(stored.get("statBlocks"))
+        entry["inspect"] = stored
     return entry
 
 
