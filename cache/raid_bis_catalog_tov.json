@@ -1,49 +1,49 @@
 {
   "catalog": {
-    "fetched_at": "2026-12-12T20:52:14.255223+00:00",
+    "fetched_at": "2026-12-14T02:48:36.547631+00:00",
     "urls": [
       "https://tov.eqresource.com/raidarmor.php",
       "https://tov.eqresource.com/raidvendor.php",
-      "https://tov.eqresource.com/raidgear.php?class=&type=ear&stat=ac&Submit=Submit&tier=1",
-      "https://tov.eqresource.com/raidgear.php?class=&type=ear&stat=ac&Submit=Submit&tier=2",
-      "https://tov.eqresource.com/raidgear.php?class=&type=ear&stat=ac&Submit=Submit&tier=3",
-      "https://tov.eqresource.com/raidgear.php?class=&type=ear&stat=ac&Submit=Submit&tier=4",
-      "https://tov.eqresource.com/raidgear.php?class=&type=charm&stat=ac&Submit=Submit&tier=1",
-      "https://tov.eqresource.com/raidgear.php?class=&type=charm&stat=ac&Submit=Submit&tier=2",
-      "https://tov.eqresource.com/raidgear.php?class=&type=charm&stat=ac&Submit=Submit&tier=3",
-      "https://tov.eqresource.com/raidgear.php?class=&type=charm&stat=ac&Submit=Submit&tier=4",
       "https://tov.eqresource.com/raidgear.php?class=&type=face&stat=ac&Submit=Submit&tier=1",
       "https://tov.eqresource.com/raidgear.php?class=&type=face&stat=ac&Submit=Submit&tier=2",
       "https://tov.eqresource.com/raidgear.php?class=&type=face&stat=ac&Submit=Submit&tier=3",
       "https://tov.eqresource.com/raidgear.php?class=&type=face&stat=ac&Submit=Submit&tier=4",
-      "https://tov.eqresource.com/raidgear.php?class=&type=back&stat=ac&Submit=Submit&tier=1",
-      "https://tov.eqresource.com/raidgear.php?class=&type=back&stat=ac&Submit=Submit&tier=2",
-      "https://tov.eqresource.com/raidgear.php?class=&type=back&stat=ac&Submit=Submit&tier=3",
-      "https://tov.eqresource.com/raidgear.php?class=&type=back&stat=ac&Submit=Submit&tier=4",
       "https://tov.eqresource.com/raidgear.php?class=&type=finger&stat=ac&Submit=Submit&tier=1",
       "https://tov.eqresource.com/raidgear.php?class=&type=finger&stat=ac&Submit=Submit&tier=2",
       "https://tov.eqresource.com/raidgear.php?class=&type=finger&stat=ac&Submit=Submit&tier=3",
       "https://tov.eqresource.com/raidgear.php?class=&type=finger&stat=ac&Submit=Submit&tier=4",
+      "https://tov.eqresource.com/raidgear.php?class=&type=charm&stat=ac&Submit=Submit&tier=1",
+      "https://tov.eqresource.com/raidgear.php?class=&type=charm&stat=ac&Submit=Submit&tier=2",
+      "https://tov.eqresource.com/raidgear.php?class=&type=charm&stat=ac&Submit=Submit&tier=3",
+      "https://tov.eqresource.com/raidgear.php?class=&type=charm&stat=ac&Submit=Submit&tier=4",
+      "https://tov.eqresource.com/raidgear.php?class=&type=ear&stat=ac&Submit=Submit&tier=1",
+      "https://tov.eqresource.com/raidgear.php?class=&type=ear&stat=ac&Submit=Submit&tier=2",
+      "https://tov.eqresource.com/raidgear.php?class=&type=ear&stat=ac&Submit=Submit&tier=3",
+      "https://tov.eqresource.com/raidgear.php?class=&type=ear&stat=ac&Submit=Submit&tier=4",
       "https://tov.eqresource.com/raidgear.php?class=&type=neck&stat=ac&Submit=Submit&tier=1",
       "https://tov.eqresource.com/raidgear.php?class=&type=neck&stat=ac&Submit=Submit&tier=2",
       "https://tov.eqresource.com/raidgear.php?class=&type=neck&stat=ac&Submit=Submit&tier=3",
       "https://tov.eqresource.com/raidgear.php?class=&type=neck&stat=ac&Submit=Submit&tier=4",
-      "https://tov.eqresource.com/raidgear.php?class=&type=shoulder&stat=ac&Submit=Submit&tier=1",
-      "https://tov.eqresource.com/raidgear.php?class=&type=shoulder&stat=ac&Submit=Submit&tier=2",
-      "https://tov.eqresource.com/raidgear.php?class=&type=shoulder&stat=ac&Submit=Submit&tier=3",
-      "https://tov.eqresource.com/raidgear.php?class=&type=shoulder&stat=ac&Submit=Submit&tier=4",
-      "https://tov.eqresource.com/raidgear.php?class=&type=waist&stat=ac&Submit=Submit&tier=1",
-      "https://tov.eqresource.com/raidgear.php?class=&type=waist&stat=ac&Submit=Submit&tier=2",
-      "https://tov.eqresource.com/raidgear.php?class=&type=waist&stat=ac&Submit=Submit&tier=3",
-      "https://tov.eqresource.com/raidgear.php?class=&type=waist&stat=ac&Submit=Submit&tier=4",
+      "https://tov.eqresource.com/raidgear.php?class=&type=back&stat=ac&Submit=Submit&tier=1",
+      "https://tov.eqresource.com/raidgear.php?class=&type=back&stat=ac&Submit=Submit&tier=2",
+      "https://tov.eqresource.com/raidgear.php?class=&type=back&stat=ac&Submit=Submit&tier=3",
+      "https://tov.eqresource.com/raidgear.php?class=&type=back&stat=ac&Submit=Submit&tier=4",
       "https://tov.eqresource.com/raidgear.php?class=&type=rangex&stat=ac&Submit=Submit&tier=1",
       "https://tov.eqresource.com/raidgear.php?class=&type=rangex&stat=ac&Submit=Submit&tier=2",
       "https://tov.eqresource.com/raidgear.php?class=&type=rangex&stat=ac&Submit=Submit&tier=3",
       "https://tov.eqresource.com/raidgear.php?class=&type=rangex&stat=ac&Submit=Submit&tier=4",
+      "https://tov.eqresource.com/raidgear.php?class=&type=waist&stat=ac&Submit=Submit&tier=1",
+      "https://tov.eqresource.com/raidgear.php?class=&type=waist&stat=ac&Submit=Submit&tier=2",
+      "https://tov.eqresource.com/raidgear.php?class=&type=waist&stat=ac&Submit=Submit&tier=3",
+      "https://tov.eqresource.com/raidgear.php?class=&type=waist&stat=ac&Submit=Submit&tier=4",
       "https://tov.eqresource.com/raidgear.php?class=&type=shield&stat=damage&Submit=Submit&tier=1",
       "https://tov.eqresource.com/raidgear.php?class=&type=shield&stat=damage&Submit=Submit&tier=2",
       "https://tov.eqresource.com/raidgear.php?class=&type=shield&stat=damage&Submit=Submit&tier=3",
       "https://tov.eqresource.com/raidgear.php?class=&type=shield&stat=damage&Submit=Submit&tier=4",
+      "https://tov.eqresource.com/raidgear.php?class=&type=shoulder&stat=ac&Submit=Submit&tier=1",
+      "https://tov.eqresource.com/raidgear.php?class=&type=shoulder&stat=ac&Submit=Submit&tier=2",
+      "https://tov.eqresource.com/raidgear.php?class=&type=shoulder&stat=ac&Submit=Submit&tier=3",
+      "https://tov.eqresource.com/raidgear.php?class=&type=shoulder&stat=ac&Submit=Submit&tier=4",
       "https://tov.eqresource.com/raidgear.php?class=&type=bow&stat=damage&Submit=Submit&tier=1",
       "https://tov.eqresource.com/raidgear.php?class=&type=bow&stat=damage&Submit=Submit&tier=2",
       "https://tov.eqresource.com/raidgear.php?class=&type=bow&stat=damage&Submit=Submit&tier=3",
@@ -52,6 +52,10 @@
       "https://tov.eqresource.com/raidgear.php?class=&type=hth&stat=damage&Submit=Submit&tier=2",
       "https://tov.eqresource.com/raidgear.php?class=&type=hth&stat=damage&Submit=Submit&tier=3",
       "https://tov.eqresource.com/raidgear.php?class=&type=hth&stat=damage&Submit=Submit&tier=4",
+      "https://tov.eqresource.com/raidgear.php?class=&type=1hb&stat=damage&Submit=Submit&tier=1",
+      "https://tov.eqresource.com/raidgear.php?class=&type=1hb&stat=damage&Submit=Submit&tier=2",
+      "https://tov.eqresource.com/raidgear.php?class=&type=1hb&stat=damage&Submit=Submit&tier=3",
+      "https://tov.eqresource.com/raidgear.php?class=&type=1hb&stat=damage&Submit=Submit&tier=4",
       "https://tov.eqresource.com/raidgear.php?class=&type=1hs&stat=damage&Submit=Submit&tier=1",
       "https://tov.eqresource.com/raidgear.php?class=&type=1hs&stat=damage&Submit=Submit&tier=2",
       "https://tov.eqresource.com/raidgear.php?class=&type=1hs&stat=damage&Submit=Submit&tier=3",
@@ -60,22 +64,18 @@
       "https://tov.eqresource.com/raidgear.php?class=&type=2hs&stat=damage&Submit=Submit&tier=2",
       "https://tov.eqresource.com/raidgear.php?class=&type=2hs&stat=damage&Submit=Submit&tier=3",
       "https://tov.eqresource.com/raidgear.php?class=&type=2hs&stat=damage&Submit=Submit&tier=4",
-      "https://tov.eqresource.com/raidgear.php?class=&type=1hb&stat=damage&Submit=Submit&tier=1",
-      "https://tov.eqresource.com/raidgear.php?class=&type=1hb&stat=damage&Submit=Submit&tier=2",
-      "https://tov.eqresource.com/raidgear.php?class=&type=1hb&stat=damage&Submit=Submit&tier=3",
-      "https://tov.eqresource.com/raidgear.php?class=&type=1hb&stat=damage&Submit=Submit&tier=4",
       "https://tov.eqresource.com/raidgear.php?class=&type=1hp&stat=damage&Submit=Submit&tier=1",
       "https://tov.eqresource.com/raidgear.php?class=&type=1hp&stat=damage&Submit=Submit&tier=2",
       "https://tov.eqresource.com/raidgear.php?class=&type=1hp&stat=damage&Submit=Submit&tier=3",
       "https://tov.eqresource.com/raidgear.php?class=&type=1hp&stat=damage&Submit=Submit&tier=4",
-      "https://tov.eqresource.com/raidgear.php?class=&type=2hp&stat=damage&Submit=Submit&tier=1",
-      "https://tov.eqresource.com/raidgear.php?class=&type=2hp&stat=damage&Submit=Submit&tier=2",
-      "https://tov.eqresource.com/raidgear.php?class=&type=2hp&stat=damage&Submit=Submit&tier=3",
-      "https://tov.eqresource.com/raidgear.php?class=&type=2hp&stat=damage&Submit=Submit&tier=4",
       "https://tov.eqresource.com/raidgear.php?class=&type=2hb&stat=damage&Submit=Submit&tier=1",
       "https://tov.eqresource.com/raidgear.php?class=&type=2hb&stat=damage&Submit=Submit&tier=2",
       "https://tov.eqresource.com/raidgear.php?class=&type=2hb&stat=damage&Submit=Submit&tier=3",
-      "https://tov.eqresource.com/raidgear.php?class=&type=2hb&stat=damage&Submit=Submit&tier=4"
+      "https://tov.eqresource.com/raidgear.php?class=&type=2hb&stat=damage&Submit=Submit&tier=4",
+      "https://tov.eqresource.com/raidgear.php?class=&type=2hp&stat=damage&Submit=Submit&tier=1",
+      "https://tov.eqresource.com/raidgear.php?class=&type=2hp&stat=damage&Submit=Submit&tier=2",
+      "https://tov.eqresource.com/raidgear.php?class=&type=2hp&stat=damage&Submit=Submit&tier=3",
+      "https://tov.eqresource.com/raidgear.php?class=&type=2hp&stat=damage&Submit=Submit&tier=4"
     ],
     "items": [
       {
@@ -114,7 +114,8 @@
         "icon_id": "2678",
         "focus": "",
         "effect": "",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 163802,
@@ -152,7 +153,8 @@
         "icon_id": "2679",
         "focus": "",
         "effect": "",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 163803,
@@ -190,7 +192,8 @@
         "icon_id": "2680",
         "focus": "",
         "effect": "",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 163804,
@@ -228,7 +231,8 @@
         "icon_id": "2682",
         "focus": "",
         "effect": "Faerune",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 163805,
@@ -266,7 +270,8 @@
         "icon_id": "2684",
         "focus": "",
         "effect": "Cleave IX - 51",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 163806,
@@ -304,7 +309,8 @@
         "icon_id": "2685",
         "focus": "",
         "effect": "Ferocity XIII",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 163807,
@@ -342,7 +348,8 @@
         "icon_id": "2686",
         "focus": "Fortitude Discipline Duration",
         "effect": "Roaring Shield",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 163808,
@@ -381,7 +388,8 @@
         "icon_id": "2678",
         "focus": "Thurgadin's Anathema",
         "effect": "",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 163809,
@@ -420,7 +428,8 @@
         "icon_id": "2679",
         "focus": "",
         "effect": "",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 163810,
@@ -459,7 +468,8 @@
         "icon_id": "2680",
         "focus": "Warm Tendons",
         "effect": "",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 163811,
@@ -498,7 +508,8 @@
         "icon_id": "2682",
         "focus": "Velketor's Smite",
         "effect": "Faerune",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 163812,
@@ -537,7 +548,8 @@
         "icon_id": "2684",
         "focus": "",
         "effect": "Cleave IX - 51",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 163813,
@@ -576,7 +588,8 @@
         "icon_id": "2685",
         "focus": "Hypothermic Hold",
         "effect": "Ferocity XIII",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 163814,
@@ -615,7 +628,8 @@
         "icon_id": "2686",
         "focus": "Merciful Remedy Healing",
         "effect": "Merciful Shield",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 163815,
@@ -655,7 +669,8 @@
         "icon_id": "2678",
         "focus": "",
         "effect": "",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 163816,
@@ -695,7 +710,8 @@
         "icon_id": "2679",
         "focus": "",
         "effect": "",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 163817,
@@ -735,7 +751,8 @@
         "icon_id": "2680",
         "focus": "Warm Tendons",
         "effect": "",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 163818,
@@ -775,7 +792,8 @@
         "icon_id": "2682",
         "focus": "Velketor's Smite",
         "effect": "Faerune",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 163819,
@@ -815,7 +833,8 @@
         "icon_id": "2684",
         "focus": "",
         "effect": "Cleave IX - 51",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 163820,
@@ -855,7 +874,8 @@
         "icon_id": "2685",
         "focus": "Hypothermic Hold",
         "effect": "Ferocity XIII",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 163821,
@@ -895,7 +915,8 @@
         "icon_id": "2686",
         "focus": "Deflection Discipline Duration",
         "effect": "Rousing Zeal",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 163822,
@@ -935,7 +956,8 @@
         "icon_id": "5538",
         "focus": "",
         "effect": "",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 163823,
@@ -975,7 +997,8 @@
         "icon_id": "5537",
         "focus": "Scream of Restless Ice",
         "effect": "",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 163824,
@@ -1015,7 +1038,8 @@
         "icon_id": "5539",
         "focus": "Warm Tendons",
         "effect": "",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 163825,
@@ -1055,7 +1079,8 @@
         "icon_id": "5536",
         "focus": "Velketor's Smite",
         "effect": "Faerune",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 163826,
@@ -1095,7 +1120,8 @@
         "icon_id": "5541",
         "focus": "Cauterization of Velious",
         "effect": "Cleave IX - 51",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 163827,
@@ -1135,7 +1161,8 @@
         "icon_id": "5535",
         "focus": "Hypothermic Hold",
         "effect": "Ferocity XIII",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 163828,
@@ -1175,7 +1202,8 @@
         "icon_id": "5540",
         "focus": "Focused Arrowgale Damage",
         "effect": "Natural Alignment",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 163829,
@@ -1215,7 +1243,8 @@
         "icon_id": "2678",
         "focus": "Thurgadin's Anathema",
         "effect": "",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 163830,
@@ -1255,7 +1284,8 @@
         "icon_id": "2679",
         "focus": "",
         "effect": "",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 163831,
@@ -1295,7 +1325,8 @@
         "icon_id": "2680",
         "focus": "Warm Tendons",
         "effect": "",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 163832,
@@ -1335,7 +1366,8 @@
         "icon_id": "2682",
         "focus": "Velketor's Smite",
         "effect": "Faerune",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 163833,
@@ -1375,7 +1407,8 @@
         "icon_id": "2684",
         "focus": "",
         "effect": "Cleave IX - 51",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 163834,
@@ -1415,7 +1448,8 @@
         "icon_id": "2685",
         "focus": "Hypothermic Hold",
         "effect": "Ferocity XIII",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 163835,
@@ -1455,7 +1489,8 @@
         "icon_id": "2686",
         "focus": "Executioner Discipline Reuse Time",
         "effect": "Rousing Consumption",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 163836,
@@ -1494,7 +1529,8 @@
         "icon_id": "5538",
         "focus": "",
         "effect": "",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 163837,
@@ -1533,7 +1569,8 @@
         "icon_id": "5537",
         "focus": "Cold Damage 85-125 L120",
         "effect": "",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 163838,
@@ -1572,7 +1609,8 @@
         "icon_id": "5539",
         "focus": "Warm Tendons",
         "effect": "",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 163839,
@@ -1611,7 +1649,8 @@
         "icon_id": "5536",
         "focus": "Velketor's Smite",
         "effect": "Faerune",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 163840,
@@ -1650,7 +1689,8 @@
         "icon_id": "5541",
         "focus": "Fire Damage 85-125 L120",
         "effect": "",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 163841,
@@ -1689,7 +1729,8 @@
         "icon_id": "5535",
         "focus": "Hypothermic Hold",
         "effect": "",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 163842,
@@ -1728,7 +1769,8 @@
         "icon_id": "5540",
         "focus": "Remote Sunblaze Reuse Time",
         "effect": "Nature's Will",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 163843,
@@ -1766,7 +1808,8 @@
         "icon_id": "5538",
         "focus": "",
         "effect": "",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 163844,
@@ -1804,7 +1847,8 @@
         "icon_id": "5537",
         "focus": "",
         "effect": "",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 163845,
@@ -1842,7 +1886,8 @@
         "icon_id": "5539",
         "focus": "",
         "effect": "",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 163846,
@@ -1880,7 +1925,8 @@
         "icon_id": "5536",
         "focus": "",
         "effect": "Faerune",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 163847,
@@ -1918,7 +1964,8 @@
         "icon_id": "5541",
         "focus": "",
         "effect": "Cleave IX - 51",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 163848,
@@ -1956,7 +2003,8 @@
         "icon_id": "5535",
         "focus": "",
         "effect": "Ferocity XIII",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 163849,
@@ -1994,7 +2042,8 @@
         "icon_id": "5540",
         "focus": "Earthforce Discipline Reuse Time",
         "effect": "Seven Chakras Heel Technique",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 163850,
@@ -2033,7 +2082,8 @@
         "icon_id": "2678",
         "focus": "",
         "effect": "",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 163851,
@@ -2072,7 +2122,8 @@
         "icon_id": "2679",
         "focus": "Percussion Resonance 35",
         "effect": "",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 163852,
@@ -2111,7 +2162,8 @@
         "icon_id": "2680",
         "focus": "Singing Resonance 35",
         "effect": "",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 163853,
@@ -2150,7 +2202,8 @@
         "icon_id": "2682",
         "focus": "Brass Resonance 35",
         "effect": "Faerune",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 163854,
@@ -2189,7 +2242,8 @@
         "icon_id": "2684",
         "focus": "String Resonance 35",
         "effect": "Cleave IX - 51",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 163855,
@@ -2228,7 +2282,8 @@
         "icon_id": "2685",
         "focus": "Wind Resonance 36",
         "effect": "Ferocity XIII",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 163856,
@@ -2267,7 +2322,8 @@
         "icon_id": "2686",
         "focus": "Thousand Blades Reuse Time",
         "effect": "Mixolydian Arpeggio",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 163857,
@@ -2305,7 +2361,8 @@
         "icon_id": "5538",
         "focus": "",
         "effect": "",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 163858,
@@ -2343,7 +2400,8 @@
         "icon_id": "5537",
         "focus": "",
         "effect": "",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 163859,
@@ -2381,7 +2439,8 @@
         "icon_id": "5539",
         "focus": "",
         "effect": "",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 163860,
@@ -2419,7 +2478,8 @@
         "icon_id": "5536",
         "focus": "",
         "effect": "Faerune",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 163861,
@@ -2457,7 +2517,8 @@
         "icon_id": "5541",
         "focus": "",
         "effect": "Cleave IX - 51",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 163862,
@@ -2495,7 +2556,8 @@
         "icon_id": "5535",
         "focus": "",
         "effect": "Secretion of the Mamba; Ferocity XIII",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 163863,
@@ -2533,7 +2595,8 @@
         "icon_id": "5540",
         "focus": "Executioner Discipline Reuse Time",
         "effect": "Poisoned Bladestorm",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 163864,
@@ -2572,7 +2635,8 @@
         "icon_id": "5538",
         "focus": "Thurgadin's Anathema",
         "effect": "",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 163865,
@@ -2611,7 +2675,8 @@
         "icon_id": "5537",
         "focus": "Scream of Restless Ice",
         "effect": "",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 163866,
@@ -2650,7 +2715,8 @@
         "icon_id": "5539",
         "focus": "Warm Tendons",
         "effect": "",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 163867,
@@ -2689,7 +2755,8 @@
         "icon_id": "5536",
         "focus": "Velketor's Smite",
         "effect": "Faerune",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 163868,
@@ -2728,7 +2795,8 @@
         "icon_id": "5541",
         "focus": "",
         "effect": "Cleave IX - 51",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 163869,
@@ -2767,7 +2835,8 @@
         "icon_id": "5535",
         "focus": "Hypothermic Hold",
         "effect": "Ferocity XIII",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 163870,
@@ -2806,7 +2875,8 @@
         "icon_id": "5540",
         "focus": "Wail Duration",
         "effect": "Rejuvenation of the Ancestors",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 163871,
@@ -2844,7 +2914,8 @@
         "icon_id": "5538",
         "focus": "Thurgadin's Anathema",
         "effect": "",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 163872,
@@ -2882,7 +2953,8 @@
         "icon_id": "5537",
         "focus": "",
         "effect": "",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 163873,
@@ -2920,7 +2992,8 @@
         "icon_id": "5539",
         "focus": "Warm Tendons",
         "effect": "",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 163874,
@@ -2958,7 +3031,8 @@
         "icon_id": "5536",
         "focus": "Velketor's Smite",
         "effect": "Faerune",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 163875,
@@ -2996,7 +3070,8 @@
         "icon_id": "5541",
         "focus": "Cauterization of Velious",
         "effect": "",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 163876,
@@ -3034,7 +3109,8 @@
         "icon_id": "5535",
         "focus": "Hypothermic Hold",
         "effect": "",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 163877,
@@ -3072,7 +3148,8 @@
         "icon_id": "5540",
         "focus": "Earthforce Pyre & Swift Sickness Critical",
         "effect": "Consuming Magic",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 163878,
@@ -3110,7 +3187,8 @@
         "icon_id": "5538",
         "focus": "",
         "effect": "",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 163879,
@@ -3148,7 +3226,8 @@
         "icon_id": "5537",
         "focus": "Scream of Restless Ice",
         "effect": "",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 163880,
@@ -3186,7 +3265,8 @@
         "icon_id": "5539",
         "focus": "Warm Tendons",
         "effect": "",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 163881,
@@ -3224,7 +3304,8 @@
         "icon_id": "5536",
         "focus": "Velketor's Smite",
         "effect": "Faerune",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 163882,
@@ -3262,7 +3343,8 @@
         "icon_id": "5541",
         "focus": "Fire Damage 85-125 L120",
         "effect": "",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 163883,
@@ -3300,7 +3382,8 @@
         "icon_id": "5535",
         "focus": "Hypothermic Hold",
         "effect": "",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 163884,
@@ -3338,7 +3421,8 @@
         "icon_id": "5540",
         "focus": "Ethereal Critical Damage",
         "effect": "Weave of Reclamation",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 163885,
@@ -3376,7 +3460,8 @@
         "icon_id": "5538",
         "focus": "",
         "effect": "",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 163886,
@@ -3414,7 +3499,8 @@
         "icon_id": "5537",
         "focus": "",
         "effect": "",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 163887,
@@ -3452,7 +3538,8 @@
         "icon_id": "5539",
         "focus": "Warm Tendons",
         "effect": "",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 163888,
@@ -3490,7 +3577,8 @@
         "icon_id": "5536",
         "focus": "Velketor's Smite",
         "effect": "Faerune",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 163889,
@@ -3528,7 +3616,8 @@
         "icon_id": "5541",
         "focus": "Cauterization of Velious",
         "effect": "",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 163890,
@@ -3566,7 +3655,8 @@
         "icon_id": "5535",
         "focus": "Hypothermic Hold",
         "effect": "",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 163891,
@@ -3604,7 +3694,8 @@
         "icon_id": "5540",
         "focus": "MAG Spear of Molten Arcronite 9",
         "effect": "Zeal of the Elements VIII",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 163892,
@@ -3642,7 +3733,8 @@
         "icon_id": "5538",
         "focus": "Thurgadin's Anathema",
         "effect": "",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 163893,
@@ -3680,7 +3772,8 @@
         "icon_id": "5537",
         "focus": "",
         "effect": "",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 163894,
@@ -3718,7 +3811,8 @@
         "icon_id": "5539",
         "focus": "Warm Tendons",
         "effect": "",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 163895,
@@ -3756,7 +3850,8 @@
         "icon_id": "5536",
         "focus": "Magic Damage 85-125 L120",
         "effect": "Faerune",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 163896,
@@ -3794,7 +3889,8 @@
         "icon_id": "5541",
         "focus": "",
         "effect": "",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 163897,
@@ -3832,7 +3928,8 @@
         "icon_id": "5535",
         "focus": "Hypothermic Hold",
         "effect": "",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 163898,
@@ -3870,7 +3967,8 @@
         "icon_id": "5540",
         "focus": "ENC Mindslash 9",
         "effect": "Cerebral Assault",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 163899,
@@ -3910,7 +4008,8 @@
         "icon_id": "5538",
         "focus": "Thurgadin's Anathema",
         "effect": "",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 163900,
@@ -3950,7 +4049,8 @@
         "icon_id": "5537",
         "focus": "Scream of Restless Ice",
         "effect": "",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 163901,
@@ -3990,7 +4090,8 @@
         "icon_id": "5539",
         "focus": "Warm Tendons",
         "effect": "",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 163902,
@@ -4030,7 +4131,8 @@
         "icon_id": "5536",
         "focus": "",
         "effect": "Faerune",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 163903,
@@ -4070,7 +4172,8 @@
         "icon_id": "5541",
         "focus": "",
         "effect": "Cleave IX - 51",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 163904,
@@ -4110,7 +4213,8 @@
         "icon_id": "5535",
         "focus": "Hypothermic Hold",
         "effect": "Ferocity XIII",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 163905,
@@ -4150,7 +4254,8 @@
         "icon_id": "5540",
         "focus": "Frozen Miasma Critical Damage",
         "effect": "Fury of the Beast",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 163906,
@@ -4188,7 +4293,8 @@
         "icon_id": "5538",
         "focus": "",
         "effect": "",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 163907,
@@ -4226,7 +4332,8 @@
         "icon_id": "5537",
         "focus": "",
         "effect": "Battlerager's Strength",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 163908,
@@ -4264,7 +4371,8 @@
         "icon_id": "5539",
         "focus": "",
         "effect": "",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 163909,
@@ -4302,7 +4410,8 @@
         "icon_id": "5536",
         "focus": "",
         "effect": "Faerune",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 163910,
@@ -4340,7 +4449,8 @@
         "icon_id": "5541",
         "focus": "",
         "effect": "Cleave IX - 51",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 163911,
@@ -4378,7 +4488,8 @@
         "icon_id": "5535",
         "focus": "",
         "effect": "Ferocity XIII",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 163912,
@@ -4416,7 +4527,8 @@
         "icon_id": "5540",
         "focus": "Brutal Discipline Reuse Time",
         "effect": "Shield of Blood",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 164001,
@@ -4454,7 +4566,8 @@
         "icon_id": "2698",
         "focus": "",
         "effect": "",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 164002,
@@ -4492,7 +4605,8 @@
         "icon_id": "2699",
         "focus": "",
         "effect": "",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 164003,
@@ -4530,7 +4644,8 @@
         "icon_id": "2700",
         "focus": "",
         "effect": "",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 164004,
@@ -4568,7 +4683,8 @@
         "icon_id": "2702",
         "focus": "",
         "effect": "Faerune",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 164005,
@@ -4606,7 +4722,8 @@
         "icon_id": "2704",
         "focus": "",
         "effect": "Cleave IX - 51",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 164006,
@@ -4644,7 +4761,8 @@
         "icon_id": "2705",
         "focus": "",
         "effect": "Ferocity XIII",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 164007,
@@ -4682,7 +4800,8 @@
         "icon_id": "2706",
         "focus": "Fortitude Discipline Duration",
         "effect": "Roaring Shield",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 164008,
@@ -4721,7 +4840,8 @@
         "icon_id": "2698",
         "focus": "Thurgadin's Anathema",
         "effect": "",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 164009,
@@ -4760,7 +4880,8 @@
         "icon_id": "2699",
         "focus": "",
         "effect": "",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 164010,
@@ -4799,7 +4920,8 @@
         "icon_id": "2700",
         "focus": "Warm Tendons",
         "effect": "",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 164011,
@@ -4838,7 +4960,8 @@
         "icon_id": "2702",
         "focus": "Velketor's Smite",
         "effect": "Faerune",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 164012,
@@ -4877,7 +5000,8 @@
         "icon_id": "2704",
         "focus": "",
         "effect": "Cleave IX - 51",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 164013,
@@ -4916,7 +5040,8 @@
         "icon_id": "2705",
         "focus": "Hypothermic Hold",
         "effect": "Ferocity XIII",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 164014,
@@ -4955,7 +5080,8 @@
         "icon_id": "2706",
         "focus": "Merciful Remedy Healing",
         "effect": "Merciful Shield",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 164015,
@@ -4995,7 +5121,8 @@
         "icon_id": "2698",
         "focus": "",
         "effect": "",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 164016,
@@ -5035,7 +5162,8 @@
         "icon_id": "2699",
         "focus": "",
         "effect": "",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 164017,
@@ -5075,7 +5203,8 @@
         "icon_id": "2700",
         "focus": "Warm Tendons",
         "effect": "",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 164018,
@@ -5115,7 +5244,8 @@
         "icon_id": "2702",
         "focus": "Velketor's Smite",
         "effect": "Faerune",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 164019,
@@ -5155,7 +5285,8 @@
         "icon_id": "2704",
         "focus": "",
         "effect": "Cleave IX - 51",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 164020,
@@ -5195,7 +5326,8 @@
         "icon_id": "2705",
         "focus": "Hypothermic Hold",
         "effect": "Ferocity XIII",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 164021,
@@ -5235,7 +5367,8 @@
         "icon_id": "2706",
         "focus": "Deflection Discipline Duration",
         "effect": "Rousing Zeal",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 164022,
@@ -5275,7 +5408,8 @@
         "icon_id": "5096",
         "focus": "",
         "effect": "",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 164023,
@@ -5315,7 +5449,8 @@
         "icon_id": "5097",
         "focus": "Scream of Restless Ice",
         "effect": "",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 164024,
@@ -5355,7 +5490,8 @@
         "icon_id": "5095",
         "focus": "Warm Tendons",
         "effect": "",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 164025,
@@ -5395,7 +5531,8 @@
         "icon_id": "5098",
         "focus": "Velketor's Smite",
         "effect": "Faerune",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 164026,
@@ -5435,7 +5572,8 @@
         "icon_id": "5093",
         "focus": "Cauterization of Velious",
         "effect": "Cleave IX - 51",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 164027,
@@ -5475,7 +5613,8 @@
         "icon_id": "5092",
         "focus": "Hypothermic Hold",
         "effect": "Ferocity XIII",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 164028,
@@ -5515,7 +5654,8 @@
         "icon_id": "5094",
         "focus": "Focused Arrowgale Damage",
         "effect": "Natural Alignment",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 164029,
@@ -5555,7 +5695,8 @@
         "icon_id": "2698",
         "focus": "Thurgadin's Anathema",
         "effect": "",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 164030,
@@ -5595,7 +5736,8 @@
         "icon_id": "2699",
         "focus": "",
         "effect": "",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 164031,
@@ -5635,7 +5777,8 @@
         "icon_id": "2700",
         "focus": "Warm Tendons",
         "effect": "",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 164032,
@@ -5675,7 +5818,8 @@
         "icon_id": "2702",
         "focus": "Velketor's Smite",
         "effect": "Faerune",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 164033,
@@ -5715,7 +5859,8 @@
         "icon_id": "2704",
         "focus": "",
         "effect": "Cleave IX - 51",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 164034,
@@ -5755,7 +5900,8 @@
         "icon_id": "2705",
         "focus": "Hypothermic Hold",
         "effect": "Ferocity XIII",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 164035,
@@ -5795,7 +5941,8 @@
         "icon_id": "2706",
         "focus": "Executioner Discipline Reuse Time",
         "effect": "Rousing Consumption",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 164036,
@@ -5834,7 +5981,8 @@
         "icon_id": "5531",
         "focus": "",
         "effect": "",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 164037,
@@ -5873,7 +6021,8 @@
         "icon_id": "5530",
         "focus": "Scream of Restless Ice",
         "effect": "",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 164038,
@@ -5912,7 +6061,8 @@
         "icon_id": "5532",
         "focus": "Warm Tendons",
         "effect": "",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 164039,
@@ -5951,7 +6101,8 @@
         "icon_id": "5529",
         "focus": "Velketor's Smite",
         "effect": "Faerune",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 164040,
@@ -5990,7 +6141,8 @@
         "icon_id": "5534",
         "focus": "Cauterization of Velious",
         "effect": "",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 164041,
@@ -6029,7 +6181,8 @@
         "icon_id": "5528",
         "focus": "Hypothermic Hold",
         "effect": "",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 164042,
@@ -6068,7 +6221,8 @@
         "icon_id": "5533",
         "focus": "Remote Sunblaze Reuse Time",
         "effect": "Nature's Will",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 164043,
@@ -6106,7 +6260,8 @@
         "icon_id": "5531",
         "focus": "",
         "effect": "",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 164044,
@@ -6144,7 +6299,8 @@
         "icon_id": "5530",
         "focus": "",
         "effect": "",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 164045,
@@ -6182,7 +6338,8 @@
         "icon_id": "5532",
         "focus": "",
         "effect": "",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 164046,
@@ -6220,7 +6377,8 @@
         "icon_id": "5529",
         "focus": "",
         "effect": "Faerune",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 164047,
@@ -6258,7 +6416,8 @@
         "icon_id": "5534",
         "focus": "",
         "effect": "Cleave IX - 51",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 164048,
@@ -6296,7 +6455,8 @@
         "icon_id": "5528",
         "focus": "",
         "effect": "Ferocity XIII",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 164049,
@@ -6334,7 +6494,8 @@
         "icon_id": "5533",
         "focus": "Earthforce Discipline Reuse Time",
         "effect": "Seven Chakras Heel Technique",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 164050,
@@ -6373,7 +6534,8 @@
         "icon_id": "2698",
         "focus": "",
         "effect": "",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 164051,
@@ -6412,7 +6574,8 @@
         "icon_id": "2699",
         "focus": "Percussion Resonance 35",
         "effect": "",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 164052,
@@ -6451,7 +6614,8 @@
         "icon_id": "2700",
         "focus": "Singing Resonance 35",
         "effect": "",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 164053,
@@ -6490,7 +6654,8 @@
         "icon_id": "2702",
         "focus": "Brass Resonance 35",
         "effect": "Faerune",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 164054,
@@ -6529,7 +6694,8 @@
         "icon_id": "2704",
         "focus": "String Resonance 35",
         "effect": "Cleave IX - 51",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 164055,
@@ -6568,7 +6734,8 @@
         "icon_id": "2705",
         "focus": "Wind Resonance 36",
         "effect": "Ferocity XIII",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 164056,
@@ -6607,7 +6774,8 @@
         "icon_id": "2706",
         "focus": "Thousand Blades Reuse Time",
         "effect": "Mixolydian Arpeggio",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 164057,
@@ -6645,7 +6813,8 @@
         "icon_id": "5096",
         "focus": "",
         "effect": "",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 164058,
@@ -6683,7 +6852,8 @@
         "icon_id": "5097",
         "focus": "",
         "effect": "",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 164059,
@@ -6721,7 +6891,8 @@
         "icon_id": "5095",
         "focus": "",
         "effect": "",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 164060,
@@ -6759,7 +6930,8 @@
         "icon_id": "5098",
         "focus": "",
         "effect": "Faerune",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 164061,
@@ -6797,7 +6969,8 @@
         "icon_id": "5093",
         "focus": "",
         "effect": "Cleave IX - 51",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 164062,
@@ -6835,7 +7008,8 @@
         "icon_id": "5092",
         "focus": "",
         "effect": "Secretion of the Mamba; Ferocity XIII",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 164063,
@@ -6873,7 +7047,8 @@
         "icon_id": "5094",
         "focus": "Executioner Discipline Reuse Time",
         "effect": "Poisoned Bladestorm",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 164064,
@@ -6912,7 +7087,8 @@
         "icon_id": "5096",
         "focus": "Thurgadin's Anathema",
         "effect": "",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 164065,
@@ -6951,7 +7127,8 @@
         "icon_id": "5097",
         "focus": "Scream of Restless Ice",
         "effect": "",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 164066,
@@ -6990,7 +7167,8 @@
         "icon_id": "5095",
         "focus": "Warm Tendons",
         "effect": "",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 164067,
@@ -7029,7 +7207,8 @@
         "icon_id": "5098",
         "focus": "Velketor's Smite",
         "effect": "Faerune",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 164068,
@@ -7068,7 +7247,8 @@
         "icon_id": "5093",
         "focus": "",
         "effect": "Cleave IX - 51",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 164069,
@@ -7107,7 +7287,8 @@
         "icon_id": "5092",
         "focus": "Hypothermic Hold",
         "effect": "Ferocity XIII",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 164070,
@@ -7146,7 +7327,8 @@
         "icon_id": "5094",
         "focus": "Wail Duration",
         "effect": "Rejuvenation of the Ancestors",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 164071,
@@ -7184,7 +7366,8 @@
         "icon_id": "5531",
         "focus": "Thurgadin's Anathema",
         "effect": "",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 164072,
@@ -7222,7 +7405,8 @@
         "icon_id": "5530",
         "focus": "",
         "effect": "",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 164073,
@@ -7260,7 +7444,8 @@
         "icon_id": "5532",
         "focus": "Warm Tendons",
         "effect": "",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 164074,
@@ -7298,7 +7483,8 @@
         "icon_id": "5529",
         "focus": "Velketor's Smite",
         "effect": "Faerune",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 164075,
@@ -7336,7 +7522,8 @@
         "icon_id": "5534",
         "focus": "Cauterization of Velious",
         "effect": "",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 164076,
@@ -7374,7 +7561,8 @@
         "icon_id": "5528",
         "focus": "Hypothermic Hold",
         "effect": "",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 164077,
@@ -7412,7 +7600,8 @@
         "icon_id": "5533",
         "focus": "Earthforce Pyre & Swift Sickness Critical",
         "effect": "Consuming Magic",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 164078,
@@ -7450,7 +7639,8 @@
         "icon_id": "5531",
         "focus": "",
         "effect": "",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 164079,
@@ -7488,7 +7678,8 @@
         "icon_id": "5530",
         "focus": "Scream of Restless Ice",
         "effect": "",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 164080,
@@ -7526,7 +7717,8 @@
         "icon_id": "5532",
         "focus": "Warm Tendons",
         "effect": "",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 164081,
@@ -7564,7 +7756,8 @@
         "icon_id": "5529",
         "focus": "Velketor's Smite",
         "effect": "Faerune",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 164082,
@@ -7602,7 +7795,8 @@
         "icon_id": "5534",
         "focus": "Cauterization of Velious",
         "effect": "",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 164083,
@@ -7640,7 +7834,8 @@
         "icon_id": "5528",
         "focus": "Hypothermic Hold",
         "effect": "",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 164084,
@@ -7678,7 +7873,8 @@
         "icon_id": "5533",
         "focus": "Ethereal Critical Damage",
         "effect": "Weave of Reclamation",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 164085,
@@ -7716,7 +7912,8 @@
         "icon_id": "5531",
         "focus": "",
         "effect": "",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 164086,
@@ -7754,7 +7951,8 @@
         "icon_id": "5530",
         "focus": "",
         "effect": "",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 164087,
@@ -7792,7 +7990,8 @@
         "icon_id": "5532",
         "focus": "Warm Tendons",
         "effect": "",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 164088,
@@ -7830,7 +8029,8 @@
         "icon_id": "5529",
         "focus": "Velketor's Smite",
         "effect": "Faerune",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 164089,
@@ -7868,7 +8068,8 @@
         "icon_id": "5534",
         "focus": "Cauterization of Velious",
         "effect": "",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 164090,
@@ -7906,7 +8107,8 @@
         "icon_id": "5528",
         "focus": "Hypothermic Hold",
         "effect": "",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 164091,
@@ -7944,7 +8146,8 @@
         "icon_id": "5533",
         "focus": "Spear of Molten Arcronite Critical Damage",
         "effect": "Zeal of the Elements VIII",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 164092,
@@ -7982,7 +8185,8 @@
         "icon_id": "5531",
         "focus": "Thurgadin's Anathema",
         "effect": "",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 164093,
@@ -8020,7 +8224,8 @@
         "icon_id": "5530",
         "focus": "",
         "effect": "",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 164094,
@@ -8058,7 +8263,8 @@
         "icon_id": "5532",
         "focus": "Warm Tendons",
         "effect": "",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 164095,
@@ -8096,7 +8302,8 @@
         "icon_id": "5529",
         "focus": "Velketor's Smite",
         "effect": "Faerune",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 164096,
@@ -8134,7 +8341,8 @@
         "icon_id": "5534",
         "focus": "",
         "effect": "",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 164097,
@@ -8172,7 +8380,8 @@
         "icon_id": "5528",
         "focus": "Hypothermic Hold",
         "effect": "",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 164098,
@@ -8210,7 +8419,8 @@
         "icon_id": "5533",
         "focus": "Mindslash Critical Damage",
         "effect": "Cerebral Assault",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 164099,
@@ -8250,7 +8460,8 @@
         "icon_id": "5531",
         "focus": "Thurgadin's Anathema",
         "effect": "",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 164100,
@@ -8290,7 +8501,8 @@
         "icon_id": "5530",
         "focus": "Scream of Restless Ice",
         "effect": "",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 164101,
@@ -8330,7 +8542,8 @@
         "icon_id": "5532",
         "focus": "Warm Tendons",
         "effect": "",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 164102,
@@ -8370,7 +8583,8 @@
         "icon_id": "5529",
         "focus": "",
         "effect": "Faerune",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 164103,
@@ -8410,7 +8624,8 @@
         "icon_id": "5534",
         "focus": "",
         "effect": "Cleave IX - 51",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 164104,
@@ -8450,7 +8665,8 @@
         "icon_id": "5528",
         "focus": "Hypothermic Hold",
         "effect": "Ferocity XIII",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 164105,
@@ -8490,7 +8706,8 @@
         "icon_id": "5533",
         "focus": "Frozen Miasma Critical Damage",
         "effect": "Fury of the Beast",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 164106,
@@ -8528,7 +8745,8 @@
         "icon_id": "5096",
         "focus": "",
         "effect": "",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 164107,
@@ -8566,7 +8784,8 @@
         "icon_id": "5097",
         "focus": "",
         "effect": "Battlerager's Strength",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 164108,
@@ -8604,7 +8823,8 @@
         "icon_id": "5095",
         "focus": "",
         "effect": "",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 164109,
@@ -8642,7 +8862,8 @@
         "icon_id": "5098",
         "focus": "",
         "effect": "Faerune",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 164110,
@@ -8680,7 +8901,8 @@
         "icon_id": "5093",
         "focus": "",
         "effect": "Cleave IX - 51",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 164111,
@@ -8718,7 +8940,8 @@
         "icon_id": "5092",
         "focus": "",
         "effect": "Ferocity XIII",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 164112,
@@ -8756,765 +8979,8 @@
         "icon_id": "5094",
         "focus": "Brutal Discipline Reuse Time",
         "effect": "Shield of Blood",
-        "source": "EQ Resource raidarmor"
-      },
-      {
-        "item_id": 163914,
-        "name": "Dark Droplet",
-        "stats": {
-          "ac": 365,
-          "hp": 8850,
-          "mana": 8696,
-          "endurance": 8696,
-          "hstr": 34,
-          "hsta": 34,
-          "hint": 31,
-          "hwis": 28,
-          "hagi": 28,
-          "hdex": 28,
-          "hcha": 71,
-          "atk": 64,
-          "heal_amount": 85,
-          "spell_damage": 85,
-          "clairvoyance": 110,
-          "str": 60,
-          "sta": 72,
-          "int": 72,
-          "wis": 66,
-          "agi": 84,
-          "dex": 72,
-          "cha": 79
-        },
-        "classes": [
-          "BER",
-          "BRD",
-          "BST",
-          "CLR",
-          "DRU",
-          "ENC",
-          "MAG",
-          "MNK",
-          "NEC",
-          "PAL",
-          "RNG",
-          "ROG",
-          "SHD",
-          "SHM",
-          "WAR",
-          "WIZ"
-        ],
-        "class_all": true,
-        "slots": [
-          "Ear"
-        ],
-        "tier": "T1",
-        "lore_group": null,
-        "icon_id": "1642",
-        "focus": "",
-        "effect": "Might of Stone XIV; Sharpshooting IX",
-        "source": "EQ Resource raidgear"
-      },
-      {
-        "item_id": 163915,
-        "name": "Shaded Bauble",
-        "stats": {
-          "ac": 365,
-          "hp": 8850,
-          "mana": 8763,
-          "endurance": 8763,
-          "hstr": 34,
-          "hsta": 31,
-          "hint": 28,
-          "hwis": 31,
-          "hagi": 34,
-          "hdex": 34,
-          "hcha": 71,
-          "atk": 64,
-          "heal_amount": 73,
-          "spell_damage": 83,
-          "clairvoyance": 110,
-          "str": 72,
-          "sta": 72,
-          "int": 62,
-          "wis": 84,
-          "agi": 72,
-          "dex": 67,
-          "cha": 75
-        },
-        "classes": [
-          "BER",
-          "BRD",
-          "BST",
-          "CLR",
-          "DRU",
-          "ENC",
-          "MAG",
-          "MNK",
-          "NEC",
-          "PAL",
-          "RNG",
-          "ROG",
-          "SHD",
-          "SHM",
-          "WAR",
-          "WIZ"
-        ],
-        "class_all": true,
-        "slots": [
-          "Ear"
-        ],
-        "tier": "T1",
-        "lore_group": null,
-        "icon_id": "1048",
-        "focus": "",
-        "effect": "Might of Stone XIV; Sharpshooting IX",
-        "source": "EQ Resource raidgear"
-      },
-      {
-        "item_id": 163916,
-        "name": "Bloodrage",
-        "stats": {
-          "ac": 365,
-          "hp": 8833,
-          "mana": 8728,
-          "endurance": 8728,
-          "hstr": 29,
-          "hsta": 28,
-          "hint": 34,
-          "hwis": 34,
-          "hagi": 29,
-          "hdex": 31,
-          "hcha": 71,
-          "atk": 64,
-          "heal_amount": 87,
-          "spell_damage": 97,
-          "clairvoyance": 110,
-          "str": 87,
-          "sta": 72,
-          "int": 79,
-          "wis": 67,
-          "agi": 60,
-          "dex": 77,
-          "cha": 62
-        },
-        "classes": [
-          "BER",
-          "BRD",
-          "BST",
-          "CLR",
-          "DRU",
-          "ENC",
-          "MAG",
-          "MNK",
-          "NEC",
-          "PAL",
-          "RNG",
-          "ROG",
-          "SHD",
-          "SHM",
-          "WAR",
-          "WIZ"
-        ],
-        "class_all": true,
-        "slots": [
-          "Ear"
-        ],
-        "tier": "T1",
-        "lore_group": null,
-        "icon_id": "1643",
-        "focus": "",
-        "effect": "Soothing Breath XXIII; Sharpshooting IX",
-        "source": "EQ Resource raidgear"
-      },
-      {
-        "item_id": 163913,
-        "name": "Tormentor's Sparkling Ice Spike of Dominance",
-        "stats": {
-          "ac": 319,
-          "hp": 8282,
-          "mana": 9066,
-          "endurance": 9066,
-          "hstr": 28,
-          "hsta": 31,
-          "hint": 71,
-          "hwis": 71,
-          "hagi": 34,
-          "hdex": 31,
-          "hcha": 31,
-          "atk": 64,
-          "heal_amount": 95,
-          "spell_damage": 75,
-          "clairvoyance": 110,
-          "str": 62,
-          "sta": 72,
-          "int": 75,
-          "wis": 65,
-          "agi": 72,
-          "dex": 72,
-          "cha": 65
-        },
-        "classes": [
-          "BST",
-          "MAG",
-          "NEC"
-        ],
-        "class_all": false,
-        "slots": [
-          "Ear"
-        ],
-        "tier": "T1",
-        "lore_group": null,
-        "icon_id": "2236",
-        "focus": "Enhanced Minion XXVIII",
-        "effect": "Tiny Companion; Sharpshooting IX",
-        "source": "EQ Resource raidgear"
-      },
-      {
-        "item_id": 164114,
-        "name": "Velium Enhanced Earring of Vigor",
-        "stats": {
-          "ac": 376,
-          "hp": 9518,
-          "mana": 9585,
-          "endurance": 9585,
-          "hstr": 34,
-          "hsta": 35,
-          "hint": 30,
-          "hwis": 32,
-          "hagi": 32,
-          "hdex": 32,
-          "hcha": 71,
-          "atk": 66,
-          "heal_amount": 88,
-          "spell_damage": 88,
-          "clairvoyance": 113,
-          "str": 52,
-          "sta": 95,
-          "int": 67,
-          "wis": 56,
-          "agi": 79,
-          "dex": 89,
-          "cha": 73
-        },
-        "classes": [
-          "BER",
-          "BRD",
-          "BST",
-          "CLR",
-          "DRU",
-          "ENC",
-          "MAG",
-          "MNK",
-          "NEC",
-          "PAL",
-          "RNG",
-          "ROG",
-          "SHD",
-          "SHM",
-          "WAR",
-          "WIZ"
-        ],
-        "class_all": true,
-        "slots": [
-          "Ear"
-        ],
-        "tier": "T2",
-        "lore_group": null,
-        "icon_id": "2528",
-        "focus": "",
-        "effect": "Might of Stone XIV; Sharpshooting IX",
-        "source": "EQ Resource raidgear"
-      },
-      {
-        "item_id": 164115,
-        "name": "Velium Enhanced Earring of Adroitness",
-        "stats": {
-          "ac": 376,
-          "hp": 9460,
-          "mana": 9460,
-          "endurance": 9460,
-          "hstr": 30,
-          "hsta": 34,
-          "hint": 33,
-          "hwis": 32,
-          "hagi": 32,
-          "hdex": 34,
-          "hcha": 71,
-          "atk": 66,
-          "heal_amount": 88,
-          "spell_damage": 88,
-          "clairvoyance": 113,
-          "str": 90,
-          "sta": 61,
-          "int": 85,
-          "wis": 74,
-          "agi": 73,
-          "dex": 73,
-          "cha": 56
-        },
-        "classes": [
-          "BER",
-          "BRD",
-          "BST",
-          "CLR",
-          "DRU",
-          "ENC",
-          "MAG",
-          "MNK",
-          "NEC",
-          "PAL",
-          "RNG",
-          "ROG",
-          "SHD",
-          "SHM",
-          "WAR",
-          "WIZ"
-        ],
-        "class_all": true,
-        "slots": [
-          "Ear"
-        ],
-        "tier": "T2",
-        "lore_group": null,
-        "icon_id": "2483",
-        "focus": "",
-        "effect": "Might of Stone XIV; Sharpshooting IX",
-        "source": "EQ Resource raidgear"
-      },
-      {
-        "item_id": 164116,
-        "name": "Velium Enhanced Earring of Brilliance",
-        "stats": {
-          "ac": 376,
-          "hp": 9521,
-          "mana": 9498,
-          "endurance": 9498,
-          "hstr": 32,
-          "hsta": 29,
-          "hint": 34,
-          "hwis": 34,
-          "hagi": 32,
-          "hdex": 32,
-          "hcha": 71,
-          "atk": 66,
-          "heal_amount": 88,
-          "spell_damage": 88,
-          "clairvoyance": 113,
-          "str": 94,
-          "sta": 52,
-          "int": 75,
-          "wis": 89,
-          "agi": 71,
-          "dex": 57,
-          "cha": 73
-        },
-        "classes": [
-          "BER",
-          "BRD",
-          "BST",
-          "CLR",
-          "DRU",
-          "ENC",
-          "MAG",
-          "MNK",
-          "NEC",
-          "PAL",
-          "RNG",
-          "ROG",
-          "SHD",
-          "SHM",
-          "WAR",
-          "WIZ"
-        ],
-        "class_all": true,
-        "slots": [
-          "Ear"
-        ],
-        "tier": "T2",
-        "lore_group": null,
-        "icon_id": "2543",
-        "focus": "",
-        "effect": "Soothing Breath XXIII; Sharpshooting IX",
-        "source": "EQ Resource raidgear"
-      },
-      {
-        "item_id": 164113,
-        "name": "Summoner's Velium Enhanced Earring",
-        "stats": {
-          "ac": 329,
-          "hp": 8926,
-          "mana": 10000,
-          "endurance": 10000,
-          "hstr": 32,
-          "hsta": 30,
-          "hint": 71,
-          "hwis": 71,
-          "hagi": 32,
-          "hdex": 30,
-          "hcha": 32,
-          "atk": 66,
-          "heal_amount": 88,
-          "spell_damage": 88,
-          "clairvoyance": 113,
-          "str": 51,
-          "sta": 85,
-          "int": 65,
-          "wis": 66,
-          "agi": 69,
-          "dex": 73,
-          "cha": 81
-        },
-        "classes": [
-          "BST",
-          "MAG",
-          "NEC"
-        ],
-        "class_all": false,
-        "slots": [
-          "Ear"
-        ],
-        "tier": "T2",
-        "lore_group": null,
-        "icon_id": "2573",
-        "focus": "Enhanced Minion XXVIII",
-        "effect": "Tiny Companion; Sharpshooting IX",
-        "source": "EQ Resource raidgear"
-      },
-      {
-        "item_id": 163940,
-        "name": "The Sorcerer's Bauble",
-        "stats": {
-          "ac": 460,
-          "hp": 9126,
-          "mana": 8871,
-          "endurance": 8871,
-          "hstr": 31,
-          "hsta": 30,
-          "hint": 29,
-          "hwis": 31,
-          "hagi": 34,
-          "hdex": 31,
-          "hcha": 71,
-          "atk": 64,
-          "heal_amount": 85,
-          "spell_damage": 85,
-          "clairvoyance": 110,
-          "str": 80,
-          "sta": 72,
-          "int": 72,
-          "wis": 82,
-          "agi": 62,
-          "dex": 64,
-          "cha": 72
-        },
-        "classes": [
-          "BER",
-          "BRD",
-          "BST",
-          "CLR",
-          "DRU",
-          "ENC",
-          "MAG",
-          "MNK",
-          "NEC",
-          "PAL",
-          "RNG",
-          "ROG",
-          "SHD",
-          "SHM",
-          "WAR",
-          "WIZ"
-        ],
-        "class_all": true,
-        "slots": [
-          "Charm"
-        ],
-        "tier": "T1",
-        "lore_group": null,
-        "icon_id": "3331",
-        "focus": "",
-        "effect": "Geomantra XXIV",
-        "source": "EQ Resource raidgear"
-      },
-      {
-        "item_id": 163938,
-        "name": "Derakor's Dirge",
-        "stats": {
-          "ac": 368,
-          "hp": 9012,
-          "mana": 8901,
-          "endurance": 8901,
-          "hstr": 31,
-          "hsta": 34,
-          "hint": 32,
-          "hwis": 31,
-          "hagi": 29,
-          "hdex": 31,
-          "hcha": 71,
-          "atk": 64,
-          "heal_amount": 79,
-          "spell_damage": 79,
-          "clairvoyance": 110,
-          "str": 54,
-          "sta": 51,
-          "int": 93,
-          "wis": 72,
-          "agi": 72,
-          "dex": 79,
-          "cha": 83
-        },
-        "classes": [
-          "BER",
-          "BRD",
-          "BST",
-          "CLR",
-          "DRU",
-          "ENC",
-          "MAG",
-          "MNK",
-          "NEC",
-          "PAL",
-          "RNG",
-          "ROG",
-          "SHD",
-          "SHM",
-          "WAR",
-          "WIZ"
-        ],
-        "class_all": true,
-        "slots": [
-          "Charm"
-        ],
-        "tier": "T1",
-        "lore_group": null,
-        "icon_id": "6841",
-        "focus": "",
-        "effect": "Geomantra XXIV",
-        "source": "EQ Resource raidgear"
-      },
-      {
-        "item_id": 163939,
-        "name": "Frigid Gryphon Plume",
-        "stats": {
-          "ac": 368,
-          "hp": 9102,
-          "mana": 8779,
-          "endurance": 8779,
-          "hstr": 31,
-          "hsta": 30,
-          "hint": 33,
-          "hwis": 31,
-          "hagi": 31,
-          "hdex": 31,
-          "hcha": 71,
-          "atk": 64,
-          "heal_amount": 92,
-          "spell_damage": 91,
-          "clairvoyance": 110,
-          "str": 82,
-          "sta": 93,
-          "int": 51,
-          "wis": 62,
-          "agi": 82,
-          "dex": 74,
-          "cha": 61
-        },
-        "classes": [
-          "BER",
-          "BRD",
-          "BST",
-          "CLR",
-          "DRU",
-          "ENC",
-          "MAG",
-          "MNK",
-          "NEC",
-          "PAL",
-          "RNG",
-          "ROG",
-          "SHD",
-          "SHM",
-          "WAR",
-          "WIZ"
-        ],
-        "class_all": true,
-        "slots": [
-          "Charm"
-        ],
-        "tier": "T1",
-        "lore_group": null,
-        "icon_id": "8138",
-        "focus": "",
-        "effect": "Geomantra XXIV",
-        "source": "EQ Resource raidgear"
-      },
-      {
-        "item_id": 164140,
-        "name": "Velium Enhanced Charm of Security",
-        "stats": {
-          "ac": 475,
-          "hp": 9739,
-          "mana": 9517,
-          "endurance": 9517,
-          "hstr": 32,
-          "hsta": 30,
-          "hint": 32,
-          "hwis": 32,
-          "hagi": 32,
-          "hdex": 32,
-          "hcha": 71,
-          "atk": 66,
-          "heal_amount": 88,
-          "spell_damage": 88,
-          "clairvoyance": 113,
-          "str": 73,
-          "sta": 80,
-          "int": 73,
-          "wis": 78,
-          "agi": 82,
-          "dex": 66,
-          "cha": 59
-        },
-        "classes": [
-          "BER",
-          "BRD",
-          "BST",
-          "CLR",
-          "DRU",
-          "ENC",
-          "MAG",
-          "MNK",
-          "NEC",
-          "PAL",
-          "RNG",
-          "ROG",
-          "SHD",
-          "SHM",
-          "WAR",
-          "WIZ"
-        ],
-        "class_all": true,
-        "slots": [
-          "Charm"
-        ],
-        "tier": "T2",
-        "lore_group": null,
-        "icon_id": "6225",
-        "focus": "",
-        "effect": "Geomantra XXIV",
-        "source": "EQ Resource raidgear"
-      },
-      {
-        "item_id": 164138,
-        "name": "Velium Enhanced Charm of Vigor",
-        "stats": {
-          "ac": 380,
-          "hp": 9613,
-          "mana": 9442,
-          "endurance": 9442,
-          "hstr": 34,
-          "hsta": 34,
-          "hint": 31,
-          "hwis": 30,
-          "hagi": 32,
-          "hdex": 32,
-          "hcha": 71,
-          "atk": 66,
-          "heal_amount": 88,
-          "spell_damage": 88,
-          "clairvoyance": 113,
-          "str": 93,
-          "sta": 53,
-          "int": 55,
-          "wis": 59,
-          "agi": 73,
-          "dex": 91,
-          "cha": 87
-        },
-        "classes": [
-          "BER",
-          "BRD",
-          "BST",
-          "CLR",
-          "DRU",
-          "ENC",
-          "MAG",
-          "MNK",
-          "NEC",
-          "PAL",
-          "RNG",
-          "ROG",
-          "SHD",
-          "SHM",
-          "WAR",
-          "WIZ"
-        ],
-        "class_all": true,
-        "slots": [
-          "Charm"
-        ],
-        "tier": "T2",
-        "lore_group": null,
-        "icon_id": "6223",
-        "focus": "",
-        "effect": "Geomantra XXIV",
-        "source": "EQ Resource raidgear"
-      },
-      {
-        "item_id": 164139,
-        "name": "Velium Enhanced Charm of Brilliance",
-        "stats": {
-          "ac": 380,
-          "hp": 9759,
-          "mana": 9391,
-          "endurance": 9391,
-          "hstr": 30,
-          "hsta": 32,
-          "hint": 34,
-          "hwis": 34,
-          "hagi": 32,
-          "hdex": 32,
-          "hcha": 71,
-          "atk": 66,
-          "heal_amount": 88,
-          "spell_damage": 88,
-          "clairvoyance": 113,
-          "str": 53,
-          "sta": 87,
-          "int": 91,
-          "wis": 82,
-          "agi": 64,
-          "dex": 62,
-          "cha": 73
-        },
-        "classes": [
-          "BER",
-          "BRD",
-          "BST",
-          "CLR",
-          "DRU",
-          "ENC",
-          "MAG",
-          "MNK",
-          "NEC",
-          "PAL",
-          "RNG",
-          "ROG",
-          "SHD",
-          "SHM",
-          "WAR",
-          "WIZ"
-        ],
-        "class_all": true,
-        "slots": [
-          "Charm"
-        ],
-        "tier": "T2",
-        "lore_group": null,
-        "icon_id": "6226",
-        "focus": "",
-        "effect": "Geomantra XXIV",
-        "source": "EQ Resource raidgear"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 163917,
@@ -9558,7 +9024,8 @@
         "icon_id": "8172",
         "focus": "Roar of the Hearth",
         "effect": "Form of Endurance XXVIII; Echo of Anger V",
-        "source": "EQ Resource raidgear"
+        "source": "EQ Resource raidgear",
+        "prestige": true
       },
       {
         "item_id": 163918,
@@ -9614,7 +9081,8 @@
         "icon_id": "10256",
         "focus": "Roar of the Hearth",
         "effect": "Form of Endurance XXVIII",
-        "source": "EQ Resource raidgear"
+        "source": "EQ Resource raidgear",
+        "prestige": true
       },
       {
         "item_id": 163919,
@@ -9670,7 +9138,8 @@
         "icon_id": "1063",
         "focus": "Roar of the Hearth",
         "effect": "Form of Endurance XXVIII",
-        "source": "EQ Resource raidgear"
+        "source": "EQ Resource raidgear",
+        "prestige": true
       },
       {
         "item_id": 164117,
@@ -9714,7 +9183,8 @@
         "icon_id": "772",
         "focus": "Roar of the Hearth",
         "effect": "Form of Endurance XXVIII; Echo of Anger V",
-        "source": "EQ Resource raidgear"
+        "source": "EQ Resource raidgear",
+        "prestige": true
       },
       {
         "item_id": 164118,
@@ -9770,7 +9240,8 @@
         "icon_id": "3682",
         "focus": "Roar of the Hearth",
         "effect": "Form of Endurance XXVIII",
-        "source": "EQ Resource raidgear"
+        "source": "EQ Resource raidgear",
+        "prestige": true
       },
       {
         "item_id": 164119,
@@ -9826,343 +9297,8 @@
         "icon_id": "2595",
         "focus": "Roar of the Hearth",
         "effect": "Form of Endurance XXVIII",
-        "source": "EQ Resource raidgear"
-      },
-      {
-        "item_id": 163928,
-        "name": "Shade's Final Breath",
-        "stats": {
-          "ac": 556,
-          "hp": 9206,
-          "mana": 8989,
-          "endurance": 8989,
-          "hstr": 33,
-          "hsta": 32,
-          "hint": 29,
-          "hwis": 28,
-          "hagi": 31,
-          "hdex": 32,
-          "hcha": 71,
-          "atk": 64,
-          "heal_amount": 85,
-          "spell_damage": 85,
-          "clairvoyance": 110,
-          "str": 72,
-          "sta": 52,
-          "int": 78,
-          "wis": 69,
-          "agi": 90,
-          "dex": 72,
-          "cha": 72
-        },
-        "classes": [
-          "BER",
-          "BRD",
-          "BST",
-          "CLR",
-          "DRU",
-          "ENC",
-          "MAG",
-          "MNK",
-          "NEC",
-          "PAL",
-          "RNG",
-          "ROG",
-          "SHD",
-          "SHM",
-          "WAR",
-          "WIZ"
-        ],
-        "class_all": true,
-        "slots": [
-          "Back"
-        ],
-        "tier": "T1",
-        "lore_group": null,
-        "icon_id": "5066",
-        "focus": "Dreams of Velious",
-        "effect": "Illusionary Spikes XXV",
-        "source": "EQ Resource raidgear"
-      },
-      {
-        "item_id": 163926,
-        "name": "Hunter's Cloak",
-        "stats": {
-          "ac": 445,
-          "hp": 9212,
-          "mana": 8958,
-          "endurance": 8958,
-          "hstr": 29,
-          "hsta": 30,
-          "hint": 34,
-          "hwis": 34,
-          "hagi": 28,
-          "hdex": 28,
-          "hcha": 71,
-          "atk": 64,
-          "heal_amount": 85,
-          "spell_damage": 85,
-          "clairvoyance": 110,
-          "str": 72,
-          "sta": 72,
-          "int": 66,
-          "wis": 90,
-          "agi": 54,
-          "dex": 72,
-          "cha": 78
-        },
-        "classes": [
-          "BER",
-          "BRD",
-          "BST",
-          "CLR",
-          "DRU",
-          "ENC",
-          "MAG",
-          "MNK",
-          "NEC",
-          "PAL",
-          "RNG",
-          "ROG",
-          "SHD",
-          "SHM",
-          "WAR",
-          "WIZ"
-        ],
-        "class_all": true,
-        "slots": [
-          "Back"
-        ],
-        "tier": "T1",
-        "lore_group": null,
-        "icon_id": "839",
-        "focus": "Dreams of Velious",
-        "effect": "Illusionary Spikes XXV",
-        "source": "EQ Resource raidgear"
-      },
-      {
-        "item_id": 163927,
-        "name": "Flayed Barbarian Skin Cloak",
-        "stats": {
-          "ac": 445,
-          "hp": 9221,
-          "mana": 8929,
-          "endurance": 8929,
-          "hstr": 31,
-          "hsta": 31,
-          "hint": 31,
-          "hwis": 31,
-          "hagi": 34,
-          "hdex": 33,
-          "hcha": 71,
-          "atk": 64,
-          "heal_amount": 85,
-          "spell_damage": 85,
-          "clairvoyance": 110,
-          "str": 72,
-          "sta": 92,
-          "int": 72,
-          "wis": 58,
-          "agi": 72,
-          "dex": 72,
-          "cha": 66
-        },
-        "classes": [
-          "BER",
-          "BRD",
-          "BST",
-          "CLR",
-          "DRU",
-          "ENC",
-          "MAG",
-          "MNK",
-          "NEC",
-          "PAL",
-          "RNG",
-          "ROG",
-          "SHD",
-          "SHM",
-          "WAR",
-          "WIZ"
-        ],
-        "class_all": true,
-        "slots": [
-          "Back"
-        ],
-        "tier": "T1",
-        "lore_group": null,
-        "icon_id": "10245",
-        "focus": "Dreams of Velious",
-        "effect": "Illusionary Spikes XXV",
-        "source": "EQ Resource raidgear"
-      },
-      {
-        "item_id": 164128,
-        "name": "Velium Enhanced Cloak of Security",
-        "stats": {
-          "ac": 574,
-          "hp": 9799,
-          "mana": 9607,
-          "endurance": 9607,
-          "hstr": 33,
-          "hsta": 34,
-          "hint": 30,
-          "hwis": 30,
-          "hagi": 32,
-          "hdex": 31,
-          "hcha": 71,
-          "atk": 66,
-          "heal_amount": 88,
-          "spell_damage": 88,
-          "clairvoyance": 113,
-          "str": 92,
-          "sta": 73,
-          "int": 90,
-          "wis": 73,
-          "agi": 54,
-          "dex": 73,
-          "cha": 56
-        },
-        "classes": [
-          "BER",
-          "BRD",
-          "BST",
-          "CLR",
-          "DRU",
-          "ENC",
-          "MAG",
-          "MNK",
-          "NEC",
-          "PAL",
-          "RNG",
-          "ROG",
-          "SHD",
-          "SHM",
-          "WAR",
-          "WIZ"
-        ],
-        "class_all": true,
-        "slots": [
-          "Back"
-        ],
-        "tier": "T2",
-        "lore_group": null,
-        "icon_id": "659",
-        "focus": "Dreams of Velious",
-        "effect": "Illusionary Spikes XXV",
-        "source": "EQ Resource raidgear"
-      },
-      {
-        "item_id": 164126,
-        "name": "Velium Enhanced Cloak of Brilliance",
-        "stats": {
-          "ac": 459,
-          "hp": 9905,
-          "mana": 9719,
-          "endurance": 9719,
-          "hstr": 31,
-          "hsta": 32,
-          "hint": 35,
-          "hwis": 35,
-          "hagi": 29,
-          "hdex": 32,
-          "hcha": 71,
-          "atk": 66,
-          "heal_amount": 94,
-          "spell_damage": 94,
-          "clairvoyance": 113,
-          "str": 73,
-          "sta": 73,
-          "int": 72,
-          "wis": 54,
-          "agi": 73,
-          "dex": 73,
-          "cha": 94
-        },
-        "classes": [
-          "BER",
-          "BRD",
-          "BST",
-          "CLR",
-          "DRU",
-          "ENC",
-          "MAG",
-          "MNK",
-          "NEC",
-          "PAL",
-          "RNG",
-          "ROG",
-          "SHD",
-          "SHM",
-          "WAR",
-          "WIZ"
-        ],
-        "class_all": true,
-        "slots": [
-          "Back"
-        ],
-        "tier": "T2",
-        "lore_group": null,
-        "icon_id": "839",
-        "focus": "Dreams of Velious",
-        "effect": "Illusionary Spikes XXV",
-        "source": "EQ Resource raidgear"
-      },
-      {
-        "item_id": 164127,
-        "name": "Velium Enhanced Cloak of Adroitness",
-        "stats": {
-          "ac": 459,
-          "hp": 9817,
-          "mana": 9577,
-          "endurance": 9577,
-          "hstr": 32,
-          "hsta": 30,
-          "hint": 32,
-          "hwis": 32,
-          "hagi": 35,
-          "hdex": 33,
-          "hcha": 71,
-          "atk": 66,
-          "heal_amount": 82,
-          "spell_damage": 82,
-          "clairvoyance": 113,
-          "str": 54,
-          "sta": 73,
-          "int": 58,
-          "wis": 92,
-          "agi": 92,
-          "dex": 73,
-          "cha": 69
-        },
-        "classes": [
-          "BER",
-          "BRD",
-          "BST",
-          "CLR",
-          "DRU",
-          "ENC",
-          "MAG",
-          "MNK",
-          "NEC",
-          "PAL",
-          "RNG",
-          "ROG",
-          "SHD",
-          "SHM",
-          "WAR",
-          "WIZ"
-        ],
-        "class_all": true,
-        "slots": [
-          "Back"
-        ],
-        "tier": "T2",
-        "lore_group": null,
-        "icon_id": "2312",
-        "focus": "Dreams of Velious",
-        "effect": "Illusionary Spikes XXV",
-        "source": "EQ Resource raidgear"
+        "source": "EQ Resource raidgear",
+        "prestige": true
       },
       {
         "item_id": 163932,
@@ -10218,7 +9354,8 @@
         "icon_id": "6559",
         "focus": "Comfort of the Content",
         "effect": "Form of Defense XXIX",
-        "source": "EQ Resource raidgear"
+        "source": "EQ Resource raidgear",
+        "prestige": true
       },
       {
         "item_id": 163933,
@@ -10274,7 +9411,8 @@
         "icon_id": "6602",
         "focus": "Comfort of the Content",
         "effect": "Form of Defense XXIX",
-        "source": "EQ Resource raidgear"
+        "source": "EQ Resource raidgear",
+        "prestige": true
       },
       {
         "item_id": 163934,
@@ -10330,7 +9468,8 @@
         "icon_id": "6556",
         "focus": "Comfort of the Content",
         "effect": "Knowledge of the Past XXVI",
-        "source": "EQ Resource raidgear"
+        "source": "EQ Resource raidgear",
+        "prestige": true
       },
       {
         "item_id": 164132,
@@ -10386,7 +9525,8 @@
         "icon_id": "2537",
         "focus": "Comfort of the Content",
         "effect": "Form of Defense XXIX",
-        "source": "EQ Resource raidgear"
+        "source": "EQ Resource raidgear",
+        "prestige": true
       },
       {
         "item_id": 164133,
@@ -10442,7 +9582,8 @@
         "icon_id": "2553",
         "focus": "Comfort of the Content",
         "effect": "Form of Defense XXIX",
-        "source": "EQ Resource raidgear"
+        "source": "EQ Resource raidgear",
+        "prestige": true
       },
       {
         "item_id": 164134,
@@ -10498,7 +9639,780 @@
         "icon_id": "2522",
         "focus": "Comfort of the Content",
         "effect": "Knowledge of the Past XXVI",
-        "source": "EQ Resource raidgear"
+        "source": "EQ Resource raidgear",
+        "prestige": true
+      },
+      {
+        "item_id": 163940,
+        "name": "The Sorcerer's Bauble",
+        "stats": {
+          "ac": 460,
+          "hp": 9126,
+          "mana": 8871,
+          "endurance": 8871,
+          "hstr": 31,
+          "hsta": 30,
+          "hint": 29,
+          "hwis": 31,
+          "hagi": 34,
+          "hdex": 31,
+          "hcha": 71,
+          "atk": 64,
+          "heal_amount": 85,
+          "spell_damage": 85,
+          "clairvoyance": 110,
+          "str": 80,
+          "sta": 72,
+          "int": 72,
+          "wis": 82,
+          "agi": 62,
+          "dex": 64,
+          "cha": 72
+        },
+        "classes": [
+          "BER",
+          "BRD",
+          "BST",
+          "CLR",
+          "DRU",
+          "ENC",
+          "MAG",
+          "MNK",
+          "NEC",
+          "PAL",
+          "RNG",
+          "ROG",
+          "SHD",
+          "SHM",
+          "WAR",
+          "WIZ"
+        ],
+        "class_all": true,
+        "slots": [
+          "Charm"
+        ],
+        "tier": "T1",
+        "lore_group": null,
+        "icon_id": "3331",
+        "focus": "",
+        "effect": "Geomantra XXIV",
+        "source": "EQ Resource raidgear",
+        "prestige": true
+      },
+      {
+        "item_id": 163938,
+        "name": "Derakor's Dirge",
+        "stats": {
+          "ac": 368,
+          "hp": 9012,
+          "mana": 8901,
+          "endurance": 8901,
+          "hstr": 31,
+          "hsta": 34,
+          "hint": 32,
+          "hwis": 31,
+          "hagi": 29,
+          "hdex": 31,
+          "hcha": 71,
+          "atk": 64,
+          "heal_amount": 79,
+          "spell_damage": 79,
+          "clairvoyance": 110,
+          "str": 54,
+          "sta": 51,
+          "int": 93,
+          "wis": 72,
+          "agi": 72,
+          "dex": 79,
+          "cha": 83
+        },
+        "classes": [
+          "BER",
+          "BRD",
+          "BST",
+          "CLR",
+          "DRU",
+          "ENC",
+          "MAG",
+          "MNK",
+          "NEC",
+          "PAL",
+          "RNG",
+          "ROG",
+          "SHD",
+          "SHM",
+          "WAR",
+          "WIZ"
+        ],
+        "class_all": true,
+        "slots": [
+          "Charm"
+        ],
+        "tier": "T1",
+        "lore_group": null,
+        "icon_id": "6841",
+        "focus": "",
+        "effect": "Geomantra XXIV",
+        "source": "EQ Resource raidgear",
+        "prestige": true
+      },
+      {
+        "item_id": 163939,
+        "name": "Frigid Gryphon Plume",
+        "stats": {
+          "ac": 368,
+          "hp": 9102,
+          "mana": 8779,
+          "endurance": 8779,
+          "hstr": 31,
+          "hsta": 30,
+          "hint": 33,
+          "hwis": 31,
+          "hagi": 31,
+          "hdex": 31,
+          "hcha": 71,
+          "atk": 64,
+          "heal_amount": 92,
+          "spell_damage": 91,
+          "clairvoyance": 110,
+          "str": 82,
+          "sta": 93,
+          "int": 51,
+          "wis": 62,
+          "agi": 82,
+          "dex": 74,
+          "cha": 61
+        },
+        "classes": [
+          "BER",
+          "BRD",
+          "BST",
+          "CLR",
+          "DRU",
+          "ENC",
+          "MAG",
+          "MNK",
+          "NEC",
+          "PAL",
+          "RNG",
+          "ROG",
+          "SHD",
+          "SHM",
+          "WAR",
+          "WIZ"
+        ],
+        "class_all": true,
+        "slots": [
+          "Charm"
+        ],
+        "tier": "T1",
+        "lore_group": null,
+        "icon_id": "8138",
+        "focus": "",
+        "effect": "Geomantra XXIV",
+        "source": "EQ Resource raidgear",
+        "prestige": true
+      },
+      {
+        "item_id": 164140,
+        "name": "Velium Enhanced Charm of Security",
+        "stats": {
+          "ac": 475,
+          "hp": 9739,
+          "mana": 9517,
+          "endurance": 9517,
+          "hstr": 32,
+          "hsta": 30,
+          "hint": 32,
+          "hwis": 32,
+          "hagi": 32,
+          "hdex": 32,
+          "hcha": 71,
+          "atk": 66,
+          "heal_amount": 88,
+          "spell_damage": 88,
+          "clairvoyance": 113,
+          "str": 73,
+          "sta": 80,
+          "int": 73,
+          "wis": 78,
+          "agi": 82,
+          "dex": 66,
+          "cha": 59
+        },
+        "classes": [
+          "BER",
+          "BRD",
+          "BST",
+          "CLR",
+          "DRU",
+          "ENC",
+          "MAG",
+          "MNK",
+          "NEC",
+          "PAL",
+          "RNG",
+          "ROG",
+          "SHD",
+          "SHM",
+          "WAR",
+          "WIZ"
+        ],
+        "class_all": true,
+        "slots": [
+          "Charm"
+        ],
+        "tier": "T2",
+        "lore_group": null,
+        "icon_id": "6225",
+        "focus": "",
+        "effect": "Geomantra XXIV",
+        "source": "EQ Resource raidgear",
+        "prestige": true
+      },
+      {
+        "item_id": 164138,
+        "name": "Velium Enhanced Charm of Vigor",
+        "stats": {
+          "ac": 380,
+          "hp": 9613,
+          "mana": 9442,
+          "endurance": 9442,
+          "hstr": 34,
+          "hsta": 34,
+          "hint": 31,
+          "hwis": 30,
+          "hagi": 32,
+          "hdex": 32,
+          "hcha": 71,
+          "atk": 66,
+          "heal_amount": 88,
+          "spell_damage": 88,
+          "clairvoyance": 113,
+          "str": 93,
+          "sta": 53,
+          "int": 55,
+          "wis": 59,
+          "agi": 73,
+          "dex": 91,
+          "cha": 87
+        },
+        "classes": [
+          "BER",
+          "BRD",
+          "BST",
+          "CLR",
+          "DRU",
+          "ENC",
+          "MAG",
+          "MNK",
+          "NEC",
+          "PAL",
+          "RNG",
+          "ROG",
+          "SHD",
+          "SHM",
+          "WAR",
+          "WIZ"
+        ],
+        "class_all": true,
+        "slots": [
+          "Charm"
+        ],
+        "tier": "T2",
+        "lore_group": null,
+        "icon_id": "6223",
+        "focus": "",
+        "effect": "Geomantra XXIV",
+        "source": "EQ Resource raidgear",
+        "prestige": true
+      },
+      {
+        "item_id": 164139,
+        "name": "Velium Enhanced Charm of Brilliance",
+        "stats": {
+          "ac": 380,
+          "hp": 9759,
+          "mana": 9391,
+          "endurance": 9391,
+          "hstr": 30,
+          "hsta": 32,
+          "hint": 34,
+          "hwis": 34,
+          "hagi": 32,
+          "hdex": 32,
+          "hcha": 71,
+          "atk": 66,
+          "heal_amount": 88,
+          "spell_damage": 88,
+          "clairvoyance": 113,
+          "str": 53,
+          "sta": 87,
+          "int": 91,
+          "wis": 82,
+          "agi": 64,
+          "dex": 62,
+          "cha": 73
+        },
+        "classes": [
+          "BER",
+          "BRD",
+          "BST",
+          "CLR",
+          "DRU",
+          "ENC",
+          "MAG",
+          "MNK",
+          "NEC",
+          "PAL",
+          "RNG",
+          "ROG",
+          "SHD",
+          "SHM",
+          "WAR",
+          "WIZ"
+        ],
+        "class_all": true,
+        "slots": [
+          "Charm"
+        ],
+        "tier": "T2",
+        "lore_group": null,
+        "icon_id": "6226",
+        "focus": "",
+        "effect": "Geomantra XXIV",
+        "source": "EQ Resource raidgear",
+        "prestige": true
+      },
+      {
+        "item_id": 163914,
+        "name": "Dark Droplet",
+        "stats": {
+          "ac": 365,
+          "hp": 8850,
+          "mana": 8696,
+          "endurance": 8696,
+          "hstr": 34,
+          "hsta": 34,
+          "hint": 31,
+          "hwis": 28,
+          "hagi": 28,
+          "hdex": 28,
+          "hcha": 71,
+          "atk": 64,
+          "heal_amount": 85,
+          "spell_damage": 85,
+          "clairvoyance": 110,
+          "str": 60,
+          "sta": 72,
+          "int": 72,
+          "wis": 66,
+          "agi": 84,
+          "dex": 72,
+          "cha": 79
+        },
+        "classes": [
+          "BER",
+          "BRD",
+          "BST",
+          "CLR",
+          "DRU",
+          "ENC",
+          "MAG",
+          "MNK",
+          "NEC",
+          "PAL",
+          "RNG",
+          "ROG",
+          "SHD",
+          "SHM",
+          "WAR",
+          "WIZ"
+        ],
+        "class_all": true,
+        "slots": [
+          "Ear"
+        ],
+        "tier": "T1",
+        "lore_group": null,
+        "icon_id": "1642",
+        "focus": "",
+        "effect": "Might of Stone XIV; Sharpshooting IX",
+        "source": "EQ Resource raidgear",
+        "prestige": true
+      },
+      {
+        "item_id": 163915,
+        "name": "Shaded Bauble",
+        "stats": {
+          "ac": 365,
+          "hp": 8850,
+          "mana": 8763,
+          "endurance": 8763,
+          "hstr": 34,
+          "hsta": 31,
+          "hint": 28,
+          "hwis": 31,
+          "hagi": 34,
+          "hdex": 34,
+          "hcha": 71,
+          "atk": 64,
+          "heal_amount": 73,
+          "spell_damage": 83,
+          "clairvoyance": 110,
+          "str": 72,
+          "sta": 72,
+          "int": 62,
+          "wis": 84,
+          "agi": 72,
+          "dex": 67,
+          "cha": 75
+        },
+        "classes": [
+          "BER",
+          "BRD",
+          "BST",
+          "CLR",
+          "DRU",
+          "ENC",
+          "MAG",
+          "MNK",
+          "NEC",
+          "PAL",
+          "RNG",
+          "ROG",
+          "SHD",
+          "SHM",
+          "WAR",
+          "WIZ"
+        ],
+        "class_all": true,
+        "slots": [
+          "Ear"
+        ],
+        "tier": "T1",
+        "lore_group": null,
+        "icon_id": "1048",
+        "focus": "",
+        "effect": "Might of Stone XIV; Sharpshooting IX",
+        "source": "EQ Resource raidgear",
+        "prestige": true
+      },
+      {
+        "item_id": 163916,
+        "name": "Bloodrage",
+        "stats": {
+          "ac": 365,
+          "hp": 8833,
+          "mana": 8728,
+          "endurance": 8728,
+          "hstr": 29,
+          "hsta": 28,
+          "hint": 34,
+          "hwis": 34,
+          "hagi": 29,
+          "hdex": 31,
+          "hcha": 71,
+          "atk": 64,
+          "heal_amount": 87,
+          "spell_damage": 97,
+          "clairvoyance": 110,
+          "str": 87,
+          "sta": 72,
+          "int": 79,
+          "wis": 67,
+          "agi": 60,
+          "dex": 77,
+          "cha": 62
+        },
+        "classes": [
+          "BER",
+          "BRD",
+          "BST",
+          "CLR",
+          "DRU",
+          "ENC",
+          "MAG",
+          "MNK",
+          "NEC",
+          "PAL",
+          "RNG",
+          "ROG",
+          "SHD",
+          "SHM",
+          "WAR",
+          "WIZ"
+        ],
+        "class_all": true,
+        "slots": [
+          "Ear"
+        ],
+        "tier": "T1",
+        "lore_group": null,
+        "icon_id": "1643",
+        "focus": "",
+        "effect": "Soothing Breath XXIII; Sharpshooting IX",
+        "source": "EQ Resource raidgear",
+        "prestige": true
+      },
+      {
+        "item_id": 163913,
+        "name": "Tormentor's Sparkling Ice Spike of Dominance",
+        "stats": {
+          "ac": 319,
+          "hp": 8282,
+          "mana": 9066,
+          "endurance": 9066,
+          "hstr": 28,
+          "hsta": 31,
+          "hint": 71,
+          "hwis": 71,
+          "hagi": 34,
+          "hdex": 31,
+          "hcha": 31,
+          "atk": 64,
+          "heal_amount": 95,
+          "spell_damage": 75,
+          "clairvoyance": 110,
+          "str": 62,
+          "sta": 72,
+          "int": 75,
+          "wis": 65,
+          "agi": 72,
+          "dex": 72,
+          "cha": 65
+        },
+        "classes": [
+          "BST",
+          "MAG",
+          "NEC"
+        ],
+        "class_all": false,
+        "slots": [
+          "Ear"
+        ],
+        "tier": "T1",
+        "lore_group": null,
+        "icon_id": "2236",
+        "focus": "Enhanced Minion XXVIII",
+        "effect": "Tiny Companion; Sharpshooting IX",
+        "source": "EQ Resource raidgear",
+        "prestige": true
+      },
+      {
+        "item_id": 164114,
+        "name": "Velium Enhanced Earring of Vigor",
+        "stats": {
+          "ac": 376,
+          "hp": 9518,
+          "mana": 9585,
+          "endurance": 9585,
+          "hstr": 34,
+          "hsta": 35,
+          "hint": 30,
+          "hwis": 32,
+          "hagi": 32,
+          "hdex": 32,
+          "hcha": 71,
+          "atk": 66,
+          "heal_amount": 88,
+          "spell_damage": 88,
+          "clairvoyance": 113,
+          "str": 52,
+          "sta": 95,
+          "int": 67,
+          "wis": 56,
+          "agi": 79,
+          "dex": 89,
+          "cha": 73
+        },
+        "classes": [
+          "BER",
+          "BRD",
+          "BST",
+          "CLR",
+          "DRU",
+          "ENC",
+          "MAG",
+          "MNK",
+          "NEC",
+          "PAL",
+          "RNG",
+          "ROG",
+          "SHD",
+          "SHM",
+          "WAR",
+          "WIZ"
+        ],
+        "class_all": true,
+        "slots": [
+          "Ear"
+        ],
+        "tier": "T2",
+        "lore_group": null,
+        "icon_id": "2528",
+        "focus": "",
+        "effect": "Might of Stone XIV; Sharpshooting IX",
+        "source": "EQ Resource raidgear",
+        "prestige": true
+      },
+      {
+        "item_id": 164115,
+        "name": "Velium Enhanced Earring of Adroitness",
+        "stats": {
+          "ac": 376,
+          "hp": 9460,
+          "mana": 9460,
+          "endurance": 9460,
+          "hstr": 30,
+          "hsta": 34,
+          "hint": 33,
+          "hwis": 32,
+          "hagi": 32,
+          "hdex": 34,
+          "hcha": 71,
+          "atk": 66,
+          "heal_amount": 88,
+          "spell_damage": 88,
+          "clairvoyance": 113,
+          "str": 90,
+          "sta": 61,
+          "int": 85,
+          "wis": 74,
+          "agi": 73,
+          "dex": 73,
+          "cha": 56
+        },
+        "classes": [
+          "BER",
+          "BRD",
+          "BST",
+          "CLR",
+          "DRU",
+          "ENC",
+          "MAG",
+          "MNK",
+          "NEC",
+          "PAL",
+          "RNG",
+          "ROG",
+          "SHD",
+          "SHM",
+          "WAR",
+          "WIZ"
+        ],
+        "class_all": true,
+        "slots": [
+          "Ear"
+        ],
+        "tier": "T2",
+        "lore_group": null,
+        "icon_id": "2483",
+        "focus": "",
+        "effect": "Might of Stone XIV; Sharpshooting IX",
+        "source": "EQ Resource raidgear",
+        "prestige": true
+      },
+      {
+        "item_id": 164116,
+        "name": "Velium Enhanced Earring of Brilliance",
+        "stats": {
+          "ac": 376,
+          "hp": 9521,
+          "mana": 9498,
+          "endurance": 9498,
+          "hstr": 32,
+          "hsta": 29,
+          "hint": 34,
+          "hwis": 34,
+          "hagi": 32,
+          "hdex": 32,
+          "hcha": 71,
+          "atk": 66,
+          "heal_amount": 88,
+          "spell_damage": 88,
+          "clairvoyance": 113,
+          "str": 94,
+          "sta": 52,
+          "int": 75,
+          "wis": 89,
+          "agi": 71,
+          "dex": 57,
+          "cha": 73
+        },
+        "classes": [
+          "BER",
+          "BRD",
+          "BST",
+          "CLR",
+          "DRU",
+          "ENC",
+          "MAG",
+          "MNK",
+          "NEC",
+          "PAL",
+          "RNG",
+          "ROG",
+          "SHD",
+          "SHM",
+          "WAR",
+          "WIZ"
+        ],
+        "class_all": true,
+        "slots": [
+          "Ear"
+        ],
+        "tier": "T2",
+        "lore_group": null,
+        "icon_id": "2543",
+        "focus": "",
+        "effect": "Soothing Breath XXIII; Sharpshooting IX",
+        "source": "EQ Resource raidgear",
+        "prestige": true
+      },
+      {
+        "item_id": 164113,
+        "name": "Summoner's Velium Enhanced Earring",
+        "stats": {
+          "ac": 329,
+          "hp": 8926,
+          "mana": 10000,
+          "endurance": 10000,
+          "hstr": 32,
+          "hsta": 30,
+          "hint": 71,
+          "hwis": 71,
+          "hagi": 32,
+          "hdex": 30,
+          "hcha": 32,
+          "atk": 66,
+          "heal_amount": 88,
+          "spell_damage": 88,
+          "clairvoyance": 113,
+          "str": 51,
+          "sta": 85,
+          "int": 65,
+          "wis": 66,
+          "agi": 69,
+          "dex": 73,
+          "cha": 81
+        },
+        "classes": [
+          "BST",
+          "MAG",
+          "NEC"
+        ],
+        "class_all": false,
+        "slots": [
+          "Ear"
+        ],
+        "tier": "T2",
+        "lore_group": null,
+        "icon_id": "2573",
+        "focus": "Enhanced Minion XXVIII",
+        "effect": "Tiny Companion; Sharpshooting IX",
+        "source": "EQ Resource raidgear",
+        "prestige": true
       },
       {
         "item_id": 163920,
@@ -10554,7 +10468,8 @@
         "icon_id": "6643",
         "focus": "Restorative Pyrexia",
         "effect": "Ancestral Memories III; Enhanced Finesse",
-        "source": "EQ Resource raidgear"
+        "source": "EQ Resource raidgear",
+        "prestige": true
       },
       {
         "item_id": 163921,
@@ -10610,7 +10525,8 @@
         "icon_id": "6586",
         "focus": "Restorative Pyrexia",
         "effect": "Ancestral Memories III; Enhanced Finesse",
-        "source": "EQ Resource raidgear"
+        "source": "EQ Resource raidgear",
+        "prestige": true
       },
       {
         "item_id": 163922,
@@ -10666,7 +10582,8 @@
         "icon_id": "1649",
         "focus": "Restorative Pyrexia",
         "effect": "Ancestral Memories III; Enhanced Finesse",
-        "source": "EQ Resource raidgear"
+        "source": "EQ Resource raidgear",
+        "prestige": true
       },
       {
         "item_id": 164120,
@@ -10722,7 +10639,8 @@
         "icon_id": "2576",
         "focus": "Restorative Pyrexia",
         "effect": "Ancestral Memories III; Enhanced Finesse",
-        "source": "EQ Resource raidgear"
+        "source": "EQ Resource raidgear",
+        "prestige": true
       },
       {
         "item_id": 164121,
@@ -10778,7 +10696,8 @@
         "icon_id": "2561",
         "focus": "Restorative Pyrexia",
         "effect": "Ancestral Memories III; Enhanced Finesse",
-        "source": "EQ Resource raidgear"
+        "source": "EQ Resource raidgear",
+        "prestige": true
       },
       {
         "item_id": 164122,
@@ -10834,144 +10753,33 @@
         "icon_id": "2531",
         "focus": "Restorative Pyrexia",
         "effect": "Ancestral Memories III; Enhanced Finesse",
-        "source": "EQ Resource raidgear"
+        "source": "EQ Resource raidgear",
+        "prestige": true
       },
       {
-        "item_id": 163923,
-        "name": "Cold Steel Pauldrons",
+        "item_id": 163928,
+        "name": "Shade's Final Breath",
         "stats": {
-          "ac": 538,
-          "hp": 8999,
-          "mana": 8884,
-          "endurance": 8884,
-          "hstr": 31,
-          "hsta": 29,
-          "hint": 30,
-          "hwis": 29,
-          "hagi": 33,
-          "hdex": 33,
+          "ac": 556,
+          "hp": 9206,
+          "mana": 8989,
+          "endurance": 8989,
+          "hstr": 33,
+          "hsta": 32,
+          "hint": 29,
+          "hwis": 28,
+          "hagi": 31,
+          "hdex": 32,
           "hcha": 71,
           "atk": 64,
           "heal_amount": 85,
           "spell_damage": 85,
           "clairvoyance": 110,
           "str": 72,
-          "sta": 87,
-          "int": 69,
-          "wis": 72,
-          "agi": 75,
-          "dex": 72,
-          "cha": 57
-        },
-        "classes": [
-          "BER",
-          "BRD",
-          "BST",
-          "CLR",
-          "DRU",
-          "ENC",
-          "MAG",
-          "MNK",
-          "NEC",
-          "PAL",
-          "RNG",
-          "ROG",
-          "SHD",
-          "SHM",
-          "WAR",
-          "WIZ"
-        ],
-        "class_all": true,
-        "slots": [
-          "Shoulders"
-        ],
-        "tier": "T1",
-        "lore_group": null,
-        "icon_id": "798",
-        "focus": "",
-        "effect": "Myrmidon's Skill XIV",
-        "source": "EQ Resource raidgear"
-      },
-      {
-        "item_id": 163924,
-        "name": "Spaulders of Vindication",
-        "stats": {
-          "ac": 538,
-          "hp": 8990,
-          "mana": 8893,
-          "endurance": 8893,
-          "hstr": 31,
-          "hsta": 33,
-          "hint": 31,
-          "hwis": 31,
-          "hagi": 30,
-          "hdex": 29,
-          "hcha": 71,
-          "atk": 64,
-          "heal_amount": 85,
-          "spell_damage": 85,
-          "clairvoyance": 110,
-          "str": 72,
-          "sta": 57,
-          "int": 75,
-          "wis": 72,
-          "agi": 70,
-          "dex": 72,
-          "cha": 87
-        },
-        "classes": [
-          "BER",
-          "BRD",
-          "BST",
-          "CLR",
-          "DRU",
-          "ENC",
-          "MAG",
-          "MNK",
-          "NEC",
-          "PAL",
-          "RNG",
-          "ROG",
-          "SHD",
-          "SHM",
-          "WAR",
-          "WIZ"
-        ],
-        "class_all": true,
-        "slots": [
-          "Shoulders"
-        ],
-        "tier": "T1",
-        "lore_group": null,
-        "icon_id": "10239",
-        "focus": "",
-        "effect": "Myrmidon's Skill XIV",
-        "source": "EQ Resource raidgear"
-      },
-      {
-        "item_id": 163925,
-        "name": "Dusk Shroud",
-        "stats": {
-          "ac": 538,
-          "hp": 9038,
-          "mana": 8883,
-          "endurance": 8883,
-          "hstr": 31,
-          "hsta": 31,
-          "hint": 33,
-          "hwis": 33,
-          "hagi": 30,
-          "hdex": 31,
-          "hcha": 71,
-          "atk": 64,
-          "heal_amount": 85,
-          "spell_damage": 85,
-          "clairvoyance": 110,
-          "str": 72,
-          "sta": 72,
-          "int": 72,
-          "wis": 72,
-          "agi": 72,
+          "sta": 52,
+          "int": 78,
+          "wis": 69,
+          "agi": 90,
           "dex": 72,
           "cha": 72
         },
@@ -10995,488 +10803,41 @@
         ],
         "class_all": true,
         "slots": [
-          "Shoulders"
+          "Back"
         ],
         "tier": "T1",
         "lore_group": null,
-        "icon_id": "664",
-        "focus": "",
-        "effect": "Myrmidon's Skill XIV",
-        "source": "EQ Resource raidgear"
+        "icon_id": "5066",
+        "focus": "Dreams of Velious",
+        "effect": "Illusionary Spikes XXV",
+        "source": "EQ Resource raidgear",
+        "prestige": true
       },
       {
-        "item_id": 164123,
-        "name": "Velium Enhanced Amice of Adroitness",
+        "item_id": 163926,
+        "name": "Hunter's Cloak",
         "stats": {
-          "ac": 555,
-          "hp": 9715,
-          "mana": 9601,
-          "endurance": 9601,
+          "ac": 445,
+          "hp": 9212,
+          "mana": 8958,
+          "endurance": 8958,
           "hstr": 29,
-          "hsta": 32,
-          "hint": 30,
-          "hwis": 31,
-          "hagi": 35,
-          "hdex": 34,
-          "hcha": 71,
-          "atk": 66,
-          "heal_amount": 88,
-          "spell_damage": 88,
-          "clairvoyance": 113,
-          "str": 68,
-          "sta": 58,
-          "int": 53,
-          "wis": 78,
-          "agi": 73,
-          "dex": 88,
-          "cha": 93
-        },
-        "classes": [
-          "BER",
-          "BRD",
-          "BST",
-          "CLR",
-          "DRU",
-          "ENC",
-          "MAG",
-          "MNK",
-          "NEC",
-          "PAL",
-          "RNG",
-          "ROG",
-          "SHD",
-          "SHM",
-          "WAR",
-          "WIZ"
-        ],
-        "class_all": true,
-        "slots": [
-          "Shoulders"
-        ],
-        "tier": "T2",
-        "lore_group": null,
-        "icon_id": "3213",
-        "focus": "",
-        "effect": "Myrmidon's Skill XIV",
-        "source": "EQ Resource raidgear"
-      },
-      {
-        "item_id": 164124,
-        "name": "Velium Enhanced Amice of Vigor",
-        "stats": {
-          "ac": 555,
-          "hp": 9679,
-          "mana": 9596,
-          "endurance": 9596,
-          "hstr": 34,
-          "hsta": 35,
-          "hint": 31,
-          "hwis": 31,
-          "hagi": 31,
-          "hdex": 32,
-          "hcha": 71,
-          "atk": 66,
-          "heal_amount": 84,
-          "spell_damage": 84,
-          "clairvoyance": 113,
-          "str": 73,
-          "sta": 73,
-          "int": 93,
-          "wis": 73,
-          "agi": 73,
-          "dex": 73,
-          "cha": 53
-        },
-        "classes": [
-          "BER",
-          "BRD",
-          "BST",
-          "CLR",
-          "DRU",
-          "ENC",
-          "MAG",
-          "MNK",
-          "NEC",
-          "PAL",
-          "RNG",
-          "ROG",
-          "SHD",
-          "SHM",
-          "WAR",
-          "WIZ"
-        ],
-        "class_all": true,
-        "slots": [
-          "Shoulders"
-        ],
-        "tier": "T2",
-        "lore_group": null,
-        "icon_id": "798",
-        "focus": "",
-        "effect": "Myrmidon's Skill XIV",
-        "source": "EQ Resource raidgear"
-      },
-      {
-        "item_id": 164125,
-        "name": "Velium Enhanced Amice of Brilliance",
-        "stats": {
-          "ac": 555,
-          "hp": 9664,
-          "mana": 9618,
-          "endurance": 9618,
-          "hstr": 34,
-          "hsta": 29,
-          "hint": 35,
-          "hwis": 35,
-          "hagi": 30,
-          "hdex": 30,
-          "hcha": 71,
-          "atk": 66,
-          "heal_amount": 92,
-          "spell_damage": 92,
-          "clairvoyance": 113,
-          "str": 78,
-          "sta": 88,
-          "int": 73,
-          "wis": 68,
-          "agi": 73,
-          "dex": 58,
-          "cha": 73
-        },
-        "classes": [
-          "BER",
-          "BRD",
-          "BST",
-          "CLR",
-          "DRU",
-          "ENC",
-          "MAG",
-          "MNK",
-          "NEC",
-          "PAL",
-          "RNG",
-          "ROG",
-          "SHD",
-          "SHM",
-          "WAR",
-          "WIZ"
-        ],
-        "class_all": true,
-        "slots": [
-          "Shoulders"
-        ],
-        "tier": "T2",
-        "lore_group": null,
-        "icon_id": "3206",
-        "focus": "",
-        "effect": "Myrmidon's Skill XIV",
-        "source": "EQ Resource raidgear"
-      },
-      {
-        "item_id": 163935,
-        "name": "Cincture of Crippling Malice",
-        "stats": {
-          "ac": 452,
-          "hp": 9205,
-          "mana": 8993,
-          "endurance": 8993,
-          "hstr": 32,
-          "hsta": 31,
-          "hint": 31,
-          "hwis": 31,
-          "hagi": 31,
-          "hdex": 30,
-          "hcha": 71,
-          "atk": 64,
-          "heal_amount": 97,
-          "spell_damage": 97,
-          "clairvoyance": 110,
-          "str": 86,
-          "sta": 82,
-          "int": 58,
-          "wis": 72,
-          "agi": 62,
-          "dex": 58,
-          "cha": 86
-        },
-        "classes": [
-          "BER",
-          "BRD",
-          "BST",
-          "CLR",
-          "DRU",
-          "ENC",
-          "MAG",
-          "MNK",
-          "NEC",
-          "PAL",
-          "RNG",
-          "ROG",
-          "SHD",
-          "SHM",
-          "WAR",
-          "WIZ"
-        ],
-        "class_all": true,
-        "slots": [
-          "Waist"
-        ],
-        "tier": "T1",
-        "lore_group": null,
-        "icon_id": "10243",
-        "focus": "",
-        "effect": "Expanding Mind XXIII; Crippling Slicer",
-        "source": "EQ Resource raidgear"
-      },
-      {
-        "item_id": 163936,
-        "name": "Velium Threaded Girdle",
-        "stats": {
-          "ac": 452,
-          "hp": 9178,
-          "mana": 9013,
-          "endurance": 9013,
-          "hstr": 31,
-          "hsta": 31,
+          "hsta": 30,
           "hint": 34,
           "hwis": 34,
           "hagi": 28,
-          "hdex": 31,
-          "hcha": 71,
-          "atk": 64,
-          "heal_amount": 73,
-          "spell_damage": 73,
-          "clairvoyance": 110,
-          "str": 58,
-          "sta": 72,
-          "int": 86,
-          "wis": 65,
-          "agi": 80,
-          "dex": 75,
-          "cha": 69
-        },
-        "classes": [
-          "BER",
-          "BRD",
-          "BST",
-          "CLR",
-          "DRU",
-          "ENC",
-          "MAG",
-          "MNK",
-          "NEC",
-          "PAL",
-          "RNG",
-          "ROG",
-          "SHD",
-          "SHM",
-          "WAR",
-          "WIZ"
-        ],
-        "class_all": true,
-        "slots": [
-          "Waist"
-        ],
-        "tier": "T1",
-        "lore_group": null,
-        "icon_id": "8171",
-        "focus": "Treaded Boon of Potential",
-        "effect": "Expanding Mind XXIII",
-        "source": "EQ Resource raidgear"
-      },
-      {
-        "item_id": 163937,
-        "name": "Crystalline Buckle of the Servant",
-        "stats": {
-          "ac": 452,
-          "hp": 9143,
-          "mana": 9014,
-          "endurance": 9014,
-          "hstr": 30,
-          "hsta": 31,
-          "hint": 28,
-          "hwis": 29,
-          "hagi": 34,
-          "hdex": 32,
+          "hdex": 28,
           "hcha": 71,
           "atk": 64,
           "heal_amount": 85,
           "spell_damage": 85,
           "clairvoyance": 110,
           "str": 72,
-          "sta": 62,
-          "int": 72,
-          "wis": 80,
-          "agi": 74,
-          "dex": 83,
-          "cha": 61
-        },
-        "classes": [
-          "BER",
-          "BRD",
-          "BST",
-          "CLR",
-          "DRU",
-          "ENC",
-          "MAG",
-          "MNK",
-          "NEC",
-          "PAL",
-          "RNG",
-          "ROG",
-          "SHD",
-          "SHM",
-          "WAR",
-          "WIZ"
-        ],
-        "class_all": true,
-        "slots": [
-          "Waist"
-        ],
-        "tier": "T1",
-        "lore_group": null,
-        "icon_id": "5063",
-        "focus": "Boon of the Seeress",
-        "effect": "Expanding Mind XXIII; Overdrive Punch",
-        "source": "EQ Resource raidgear"
-      },
-      {
-        "item_id": 164135,
-        "name": "Velium Enhanced Belt of Vigor",
-        "stats": {
-          "ac": 466,
-          "hp": 9895,
-          "mana": 9676,
-          "endurance": 9676,
-          "hstr": 34,
-          "hsta": 35,
-          "hint": 32,
-          "hwis": 32,
-          "hagi": 30,
-          "hdex": 32,
-          "hcha": 71,
-          "atk": 66,
-          "heal_amount": 86,
-          "spell_damage": 88,
-          "clairvoyance": 113,
-          "str": 63,
-          "sta": 83,
-          "int": 57,
-          "wis": 83,
-          "agi": 75,
-          "dex": 71,
-          "cha": 79
-        },
-        "classes": [
-          "BER",
-          "BRD",
-          "BST",
-          "CLR",
-          "DRU",
-          "ENC",
-          "MAG",
-          "MNK",
-          "NEC",
-          "PAL",
-          "RNG",
-          "ROG",
-          "SHD",
-          "SHM",
-          "WAR",
-          "WIZ"
-        ],
-        "class_all": true,
-        "slots": [
-          "Waist"
-        ],
-        "tier": "T2",
-        "lore_group": null,
-        "icon_id": "718",
-        "focus": "",
-        "effect": "Expanding Mind XXIII; Crippling Slicer",
-        "source": "EQ Resource raidgear"
-      },
-      {
-        "item_id": 164136,
-        "name": "Velium Enhanced Belt of Brilliance",
-        "stats": {
-          "ac": 466,
-          "hp": 9887,
-          "mana": 9659,
-          "endurance": 9659,
-          "hstr": 32,
-          "hsta": 32,
-          "hint": 35,
-          "hwis": 35,
-          "hagi": 32,
-          "hdex": 32,
-          "hcha": 71,
-          "atk": 66,
-          "heal_amount": 90,
-          "spell_damage": 90,
-          "clairvoyance": 113,
-          "str": 73,
-          "sta": 63,
-          "int": 89,
-          "wis": 83,
-          "agi": 68,
-          "dex": 73,
-          "cha": 62
-        },
-        "classes": [
-          "BER",
-          "BRD",
-          "BST",
-          "CLR",
-          "DRU",
-          "ENC",
-          "MAG",
-          "MNK",
-          "NEC",
-          "PAL",
-          "RNG",
-          "ROG",
-          "SHD",
-          "SHM",
-          "WAR",
-          "WIZ"
-        ],
-        "class_all": true,
-        "slots": [
-          "Waist"
-        ],
-        "tier": "T2",
-        "lore_group": null,
-        "icon_id": "5076",
-        "focus": "Treaded Boon of Potential",
-        "effect": "Expanding Mind XXIII",
-        "source": "EQ Resource raidgear"
-      },
-      {
-        "item_id": 164137,
-        "name": "Velium Enhanced Belt of Adroitness",
-        "stats": {
-          "ac": 466,
-          "hp": 9848,
-          "mana": 9727,
-          "endurance": 9727,
-          "hstr": 30,
-          "hsta": 29,
-          "hint": 30,
-          "hwis": 29,
-          "hagi": 34,
-          "hdex": 32,
-          "hcha": 71,
-          "atk": 66,
-          "heal_amount": 88,
-          "spell_damage": 86,
-          "clairvoyance": 113,
-          "str": 83,
-          "sta": 73,
-          "int": 73,
-          "wis": 53,
-          "agi": 75,
-          "dex": 75,
+          "sta": 72,
+          "int": 66,
+          "wis": 90,
+          "agi": 54,
+          "dex": 72,
           "cha": 78
         },
         "classes": [
@@ -11499,14 +10860,243 @@
         ],
         "class_all": true,
         "slots": [
-          "Waist"
+          "Back"
+        ],
+        "tier": "T1",
+        "lore_group": null,
+        "icon_id": "839",
+        "focus": "Dreams of Velious",
+        "effect": "Illusionary Spikes XXV",
+        "source": "EQ Resource raidgear",
+        "prestige": true
+      },
+      {
+        "item_id": 163927,
+        "name": "Flayed Barbarian Skin Cloak",
+        "stats": {
+          "ac": 445,
+          "hp": 9221,
+          "mana": 8929,
+          "endurance": 8929,
+          "hstr": 31,
+          "hsta": 31,
+          "hint": 31,
+          "hwis": 31,
+          "hagi": 34,
+          "hdex": 33,
+          "hcha": 71,
+          "atk": 64,
+          "heal_amount": 85,
+          "spell_damage": 85,
+          "clairvoyance": 110,
+          "str": 72,
+          "sta": 92,
+          "int": 72,
+          "wis": 58,
+          "agi": 72,
+          "dex": 72,
+          "cha": 66
+        },
+        "classes": [
+          "BER",
+          "BRD",
+          "BST",
+          "CLR",
+          "DRU",
+          "ENC",
+          "MAG",
+          "MNK",
+          "NEC",
+          "PAL",
+          "RNG",
+          "ROG",
+          "SHD",
+          "SHM",
+          "WAR",
+          "WIZ"
+        ],
+        "class_all": true,
+        "slots": [
+          "Back"
+        ],
+        "tier": "T1",
+        "lore_group": null,
+        "icon_id": "10245",
+        "focus": "Dreams of Velious",
+        "effect": "Illusionary Spikes XXV",
+        "source": "EQ Resource raidgear",
+        "prestige": true
+      },
+      {
+        "item_id": 164128,
+        "name": "Velium Enhanced Cloak of Security",
+        "stats": {
+          "ac": 574,
+          "hp": 9799,
+          "mana": 9607,
+          "endurance": 9607,
+          "hstr": 33,
+          "hsta": 34,
+          "hint": 30,
+          "hwis": 30,
+          "hagi": 32,
+          "hdex": 31,
+          "hcha": 71,
+          "atk": 66,
+          "heal_amount": 88,
+          "spell_damage": 88,
+          "clairvoyance": 113,
+          "str": 92,
+          "sta": 73,
+          "int": 90,
+          "wis": 73,
+          "agi": 54,
+          "dex": 73,
+          "cha": 56
+        },
+        "classes": [
+          "BER",
+          "BRD",
+          "BST",
+          "CLR",
+          "DRU",
+          "ENC",
+          "MAG",
+          "MNK",
+          "NEC",
+          "PAL",
+          "RNG",
+          "ROG",
+          "SHD",
+          "SHM",
+          "WAR",
+          "WIZ"
+        ],
+        "class_all": true,
+        "slots": [
+          "Back"
         ],
         "tier": "T2",
         "lore_group": null,
-        "icon_id": "5059",
-        "focus": "Boon of the Seeress",
-        "effect": "Expanding Mind XXIII; Overdrive Punch",
-        "source": "EQ Resource raidgear"
+        "icon_id": "659",
+        "focus": "Dreams of Velious",
+        "effect": "Illusionary Spikes XXV",
+        "source": "EQ Resource raidgear",
+        "prestige": true
+      },
+      {
+        "item_id": 164126,
+        "name": "Velium Enhanced Cloak of Brilliance",
+        "stats": {
+          "ac": 459,
+          "hp": 9905,
+          "mana": 9719,
+          "endurance": 9719,
+          "hstr": 31,
+          "hsta": 32,
+          "hint": 35,
+          "hwis": 35,
+          "hagi": 29,
+          "hdex": 32,
+          "hcha": 71,
+          "atk": 66,
+          "heal_amount": 94,
+          "spell_damage": 94,
+          "clairvoyance": 113,
+          "str": 73,
+          "sta": 73,
+          "int": 72,
+          "wis": 54,
+          "agi": 73,
+          "dex": 73,
+          "cha": 94
+        },
+        "classes": [
+          "BER",
+          "BRD",
+          "BST",
+          "CLR",
+          "DRU",
+          "ENC",
+          "MAG",
+          "MNK",
+          "NEC",
+          "PAL",
+          "RNG",
+          "ROG",
+          "SHD",
+          "SHM",
+          "WAR",
+          "WIZ"
+        ],
+        "class_all": true,
+        "slots": [
+          "Back"
+        ],
+        "tier": "T2",
+        "lore_group": null,
+        "icon_id": "839",
+        "focus": "Dreams of Velious",
+        "effect": "Illusionary Spikes XXV",
+        "source": "EQ Resource raidgear",
+        "prestige": true
+      },
+      {
+        "item_id": 164127,
+        "name": "Velium Enhanced Cloak of Adroitness",
+        "stats": {
+          "ac": 459,
+          "hp": 9817,
+          "mana": 9577,
+          "endurance": 9577,
+          "hstr": 32,
+          "hsta": 30,
+          "hint": 32,
+          "hwis": 32,
+          "hagi": 35,
+          "hdex": 33,
+          "hcha": 71,
+          "atk": 66,
+          "heal_amount": 82,
+          "spell_damage": 82,
+          "clairvoyance": 113,
+          "str": 54,
+          "sta": 73,
+          "int": 58,
+          "wis": 92,
+          "agi": 92,
+          "dex": 73,
+          "cha": 69
+        },
+        "classes": [
+          "BER",
+          "BRD",
+          "BST",
+          "CLR",
+          "DRU",
+          "ENC",
+          "MAG",
+          "MNK",
+          "NEC",
+          "PAL",
+          "RNG",
+          "ROG",
+          "SHD",
+          "SHM",
+          "WAR",
+          "WIZ"
+        ],
+        "class_all": true,
+        "slots": [
+          "Back"
+        ],
+        "tier": "T2",
+        "lore_group": null,
+        "icon_id": "2312",
+        "focus": "Dreams of Velious",
+        "effect": "Illusionary Spikes XXV",
+        "source": "EQ Resource raidgear",
+        "prestige": true
       },
       {
         "item_id": 163966,
@@ -11546,7 +11136,8 @@
         "icon_id": "10042",
         "focus": "",
         "effect": "Prismatic Ward XXVI; Strike of the Archer VII; Improved Dodge VII",
-        "source": "EQ Resource raidgear"
+        "source": "EQ Resource raidgear",
+        "prestige": true
       },
       {
         "item_id": 163967,
@@ -11590,7 +11181,8 @@
         "icon_id": "10043",
         "focus": "Dracnia's Benediction",
         "effect": "Prismatic Ward XXVI; Spike of Magic; Improved Dodge VII",
-        "source": "EQ Resource raidgear"
+        "source": "EQ Resource raidgear",
+        "prestige": true
       },
       {
         "item_id": 163929,
@@ -11646,7 +11238,8 @@
         "icon_id": "10044",
         "focus": "Dracnia's Benediction",
         "effect": "Prismatic Ward XXVI; Improved Dodge VII",
-        "source": "EQ Resource raidgear"
+        "source": "EQ Resource raidgear",
+        "prestige": true
       },
       {
         "item_id": 163930,
@@ -11702,7 +11295,8 @@
         "icon_id": "10046",
         "focus": "Dracnia's Benediction",
         "effect": "Prismatic Ward XXVI; Improved Dodge VII",
-        "source": "EQ Resource raidgear"
+        "source": "EQ Resource raidgear",
+        "prestige": true
       },
       {
         "item_id": 163931,
@@ -11758,7 +11352,8 @@
         "icon_id": "10045",
         "focus": "Dracnia's Benediction",
         "effect": "Prismatic Ward XXVI; Improved Dodge VII",
-        "source": "EQ Resource raidgear"
+        "source": "EQ Resource raidgear",
+        "prestige": true
       },
       {
         "item_id": 164168,
@@ -11798,7 +11393,8 @@
         "icon_id": "10106",
         "focus": "",
         "effect": "Prismatic Ward XXVI; Strike of the Archer VII; Improved Dodge VII",
-        "source": "EQ Resource raidgear"
+        "source": "EQ Resource raidgear",
+        "prestige": true
       },
       {
         "item_id": 164169,
@@ -11842,7 +11438,8 @@
         "icon_id": "10107",
         "focus": "Dracnia's Benediction",
         "effect": "Prismatic Ward XXVI; Spike of Magic; Improved Dodge VII",
-        "source": "EQ Resource raidgear"
+        "source": "EQ Resource raidgear",
+        "prestige": true
       },
       {
         "item_id": 164129,
@@ -11898,7 +11495,8 @@
         "icon_id": "10108",
         "focus": "Dracnia's Benediction",
         "effect": "Prismatic Ward XXVI; Improved Dodge VII",
-        "source": "EQ Resource raidgear"
+        "source": "EQ Resource raidgear",
+        "prestige": true
       },
       {
         "item_id": 164130,
@@ -11954,7 +11552,8 @@
         "icon_id": "10110",
         "focus": "Dracnia's Benediction",
         "effect": "Prismatic Ward XXVI; Improved Dodge VII",
-        "source": "EQ Resource raidgear"
+        "source": "EQ Resource raidgear",
+        "prestige": true
       },
       {
         "item_id": 164131,
@@ -12010,7 +11609,350 @@
         "icon_id": "10109",
         "focus": "Dracnia's Benediction",
         "effect": "Prismatic Ward XXVI; Improved Dodge VII",
-        "source": "EQ Resource raidgear"
+        "source": "EQ Resource raidgear",
+        "prestige": true
+      },
+      {
+        "item_id": 163935,
+        "name": "Cincture of Crippling Malice",
+        "stats": {
+          "ac": 452,
+          "hp": 9205,
+          "mana": 8993,
+          "endurance": 8993,
+          "hstr": 32,
+          "hsta": 31,
+          "hint": 31,
+          "hwis": 31,
+          "hagi": 31,
+          "hdex": 30,
+          "hcha": 71,
+          "atk": 64,
+          "heal_amount": 97,
+          "spell_damage": 97,
+          "clairvoyance": 110,
+          "str": 86,
+          "sta": 82,
+          "int": 58,
+          "wis": 72,
+          "agi": 62,
+          "dex": 58,
+          "cha": 86
+        },
+        "classes": [
+          "BER",
+          "BRD",
+          "BST",
+          "CLR",
+          "DRU",
+          "ENC",
+          "MAG",
+          "MNK",
+          "NEC",
+          "PAL",
+          "RNG",
+          "ROG",
+          "SHD",
+          "SHM",
+          "WAR",
+          "WIZ"
+        ],
+        "class_all": true,
+        "slots": [
+          "Waist"
+        ],
+        "tier": "T1",
+        "lore_group": null,
+        "icon_id": "10243",
+        "focus": "",
+        "effect": "Expanding Mind XXIII; Crippling Slicer",
+        "source": "EQ Resource raidgear",
+        "prestige": true
+      },
+      {
+        "item_id": 163936,
+        "name": "Velium Threaded Girdle",
+        "stats": {
+          "ac": 452,
+          "hp": 9178,
+          "mana": 9013,
+          "endurance": 9013,
+          "hstr": 31,
+          "hsta": 31,
+          "hint": 34,
+          "hwis": 34,
+          "hagi": 28,
+          "hdex": 31,
+          "hcha": 71,
+          "atk": 64,
+          "heal_amount": 73,
+          "spell_damage": 73,
+          "clairvoyance": 110,
+          "str": 58,
+          "sta": 72,
+          "int": 86,
+          "wis": 65,
+          "agi": 80,
+          "dex": 75,
+          "cha": 69
+        },
+        "classes": [
+          "BER",
+          "BRD",
+          "BST",
+          "CLR",
+          "DRU",
+          "ENC",
+          "MAG",
+          "MNK",
+          "NEC",
+          "PAL",
+          "RNG",
+          "ROG",
+          "SHD",
+          "SHM",
+          "WAR",
+          "WIZ"
+        ],
+        "class_all": true,
+        "slots": [
+          "Waist"
+        ],
+        "tier": "T1",
+        "lore_group": null,
+        "icon_id": "8171",
+        "focus": "Treaded Boon of Potential",
+        "effect": "Expanding Mind XXIII",
+        "source": "EQ Resource raidgear",
+        "prestige": true
+      },
+      {
+        "item_id": 163937,
+        "name": "Crystalline Buckle of the Servant",
+        "stats": {
+          "ac": 452,
+          "hp": 9143,
+          "mana": 9014,
+          "endurance": 9014,
+          "hstr": 30,
+          "hsta": 31,
+          "hint": 28,
+          "hwis": 29,
+          "hagi": 34,
+          "hdex": 32,
+          "hcha": 71,
+          "atk": 64,
+          "heal_amount": 85,
+          "spell_damage": 85,
+          "clairvoyance": 110,
+          "str": 72,
+          "sta": 62,
+          "int": 72,
+          "wis": 80,
+          "agi": 74,
+          "dex": 83,
+          "cha": 61
+        },
+        "classes": [
+          "BER",
+          "BRD",
+          "BST",
+          "CLR",
+          "DRU",
+          "ENC",
+          "MAG",
+          "MNK",
+          "NEC",
+          "PAL",
+          "RNG",
+          "ROG",
+          "SHD",
+          "SHM",
+          "WAR",
+          "WIZ"
+        ],
+        "class_all": true,
+        "slots": [
+          "Waist"
+        ],
+        "tier": "T1",
+        "lore_group": null,
+        "icon_id": "5063",
+        "focus": "Boon of the Seeress",
+        "effect": "Expanding Mind XXIII; Overdrive Punch",
+        "source": "EQ Resource raidgear",
+        "prestige": true
+      },
+      {
+        "item_id": 164135,
+        "name": "Velium Enhanced Belt of Vigor",
+        "stats": {
+          "ac": 466,
+          "hp": 9895,
+          "mana": 9676,
+          "endurance": 9676,
+          "hstr": 34,
+          "hsta": 35,
+          "hint": 32,
+          "hwis": 32,
+          "hagi": 30,
+          "hdex": 32,
+          "hcha": 71,
+          "atk": 66,
+          "heal_amount": 86,
+          "spell_damage": 88,
+          "clairvoyance": 113,
+          "str": 63,
+          "sta": 83,
+          "int": 57,
+          "wis": 83,
+          "agi": 75,
+          "dex": 71,
+          "cha": 79
+        },
+        "classes": [
+          "BER",
+          "BRD",
+          "BST",
+          "CLR",
+          "DRU",
+          "ENC",
+          "MAG",
+          "MNK",
+          "NEC",
+          "PAL",
+          "RNG",
+          "ROG",
+          "SHD",
+          "SHM",
+          "WAR",
+          "WIZ"
+        ],
+        "class_all": true,
+        "slots": [
+          "Waist"
+        ],
+        "tier": "T2",
+        "lore_group": null,
+        "icon_id": "718",
+        "focus": "",
+        "effect": "Expanding Mind XXIII; Crippling Slicer",
+        "source": "EQ Resource raidgear",
+        "prestige": true
+      },
+      {
+        "item_id": 164136,
+        "name": "Velium Enhanced Belt of Brilliance",
+        "stats": {
+          "ac": 466,
+          "hp": 9887,
+          "mana": 9659,
+          "endurance": 9659,
+          "hstr": 32,
+          "hsta": 32,
+          "hint": 35,
+          "hwis": 35,
+          "hagi": 32,
+          "hdex": 32,
+          "hcha": 71,
+          "atk": 66,
+          "heal_amount": 90,
+          "spell_damage": 90,
+          "clairvoyance": 113,
+          "str": 73,
+          "sta": 63,
+          "int": 89,
+          "wis": 83,
+          "agi": 68,
+          "dex": 73,
+          "cha": 62
+        },
+        "classes": [
+          "BER",
+          "BRD",
+          "BST",
+          "CLR",
+          "DRU",
+          "ENC",
+          "MAG",
+          "MNK",
+          "NEC",
+          "PAL",
+          "RNG",
+          "ROG",
+          "SHD",
+          "SHM",
+          "WAR",
+          "WIZ"
+        ],
+        "class_all": true,
+        "slots": [
+          "Waist"
+        ],
+        "tier": "T2",
+        "lore_group": null,
+        "icon_id": "5076",
+        "focus": "Treaded Boon of Potential",
+        "effect": "Expanding Mind XXIII",
+        "source": "EQ Resource raidgear",
+        "prestige": true
+      },
+      {
+        "item_id": 164137,
+        "name": "Velium Enhanced Belt of Adroitness",
+        "stats": {
+          "ac": 466,
+          "hp": 9848,
+          "mana": 9727,
+          "endurance": 9727,
+          "hstr": 30,
+          "hsta": 29,
+          "hint": 30,
+          "hwis": 29,
+          "hagi": 34,
+          "hdex": 32,
+          "hcha": 71,
+          "atk": 66,
+          "heal_amount": 88,
+          "spell_damage": 86,
+          "clairvoyance": 113,
+          "str": 83,
+          "sta": 73,
+          "int": 73,
+          "wis": 53,
+          "agi": 75,
+          "dex": 75,
+          "cha": 78
+        },
+        "classes": [
+          "BER",
+          "BRD",
+          "BST",
+          "CLR",
+          "DRU",
+          "ENC",
+          "MAG",
+          "MNK",
+          "NEC",
+          "PAL",
+          "RNG",
+          "ROG",
+          "SHD",
+          "SHM",
+          "WAR",
+          "WIZ"
+        ],
+        "class_all": true,
+        "slots": [
+          "Waist"
+        ],
+        "tier": "T2",
+        "lore_group": null,
+        "icon_id": "5059",
+        "focus": "Boon of the Seeress",
+        "effect": "Expanding Mind XXIII; Overdrive Punch",
+        "source": "EQ Resource raidgear",
+        "prestige": true
       },
       {
         "item_id": 163941,
@@ -12054,7 +11996,8 @@
         "icon_id": "10017",
         "focus": "",
         "effect": "Vector of Health",
-        "source": "EQ Resource raidgear weapon"
+        "source": "EQ Resource raidgear weapon",
+        "prestige": true
       },
       {
         "item_id": 163942,
@@ -12102,7 +12045,8 @@
         "icon_id": "10018",
         "focus": "",
         "effect": "",
-        "source": "EQ Resource raidgear weapon"
+        "source": "EQ Resource raidgear weapon",
+        "prestige": true
       },
       {
         "item_id": 163943,
@@ -12148,7 +12092,8 @@
         "icon_id": "10019",
         "focus": "",
         "effect": "",
-        "source": "EQ Resource raidgear weapon"
+        "source": "EQ Resource raidgear weapon",
+        "prestige": true
       },
       {
         "item_id": 164141,
@@ -12192,7 +12137,8 @@
         "icon_id": "10081",
         "focus": "",
         "effect": "Vector of Health",
-        "source": "EQ Resource raidgear weapon"
+        "source": "EQ Resource raidgear weapon",
+        "prestige": true
       },
       {
         "item_id": 164142,
@@ -12240,7 +12186,8 @@
         "icon_id": "10082",
         "focus": "",
         "effect": "",
-        "source": "EQ Resource raidgear weapon"
+        "source": "EQ Resource raidgear weapon",
+        "prestige": true
       },
       {
         "item_id": 164143,
@@ -12286,7 +12233,350 @@
         "icon_id": "10083",
         "focus": "",
         "effect": "",
-        "source": "EQ Resource raidgear weapon"
+        "source": "EQ Resource raidgear weapon",
+        "prestige": true
+      },
+      {
+        "item_id": 163923,
+        "name": "Cold Steel Pauldrons",
+        "stats": {
+          "ac": 538,
+          "hp": 8999,
+          "mana": 8884,
+          "endurance": 8884,
+          "hstr": 31,
+          "hsta": 29,
+          "hint": 30,
+          "hwis": 29,
+          "hagi": 33,
+          "hdex": 33,
+          "hcha": 71,
+          "atk": 64,
+          "heal_amount": 85,
+          "spell_damage": 85,
+          "clairvoyance": 110,
+          "str": 72,
+          "sta": 87,
+          "int": 69,
+          "wis": 72,
+          "agi": 75,
+          "dex": 72,
+          "cha": 57
+        },
+        "classes": [
+          "BER",
+          "BRD",
+          "BST",
+          "CLR",
+          "DRU",
+          "ENC",
+          "MAG",
+          "MNK",
+          "NEC",
+          "PAL",
+          "RNG",
+          "ROG",
+          "SHD",
+          "SHM",
+          "WAR",
+          "WIZ"
+        ],
+        "class_all": true,
+        "slots": [
+          "Shoulders"
+        ],
+        "tier": "T1",
+        "lore_group": null,
+        "icon_id": "798",
+        "focus": "",
+        "effect": "Myrmidon's Skill XIV",
+        "source": "EQ Resource raidgear",
+        "prestige": true
+      },
+      {
+        "item_id": 163924,
+        "name": "Spaulders of Vindication",
+        "stats": {
+          "ac": 538,
+          "hp": 8990,
+          "mana": 8893,
+          "endurance": 8893,
+          "hstr": 31,
+          "hsta": 33,
+          "hint": 31,
+          "hwis": 31,
+          "hagi": 30,
+          "hdex": 29,
+          "hcha": 71,
+          "atk": 64,
+          "heal_amount": 85,
+          "spell_damage": 85,
+          "clairvoyance": 110,
+          "str": 72,
+          "sta": 57,
+          "int": 75,
+          "wis": 72,
+          "agi": 70,
+          "dex": 72,
+          "cha": 87
+        },
+        "classes": [
+          "BER",
+          "BRD",
+          "BST",
+          "CLR",
+          "DRU",
+          "ENC",
+          "MAG",
+          "MNK",
+          "NEC",
+          "PAL",
+          "RNG",
+          "ROG",
+          "SHD",
+          "SHM",
+          "WAR",
+          "WIZ"
+        ],
+        "class_all": true,
+        "slots": [
+          "Shoulders"
+        ],
+        "tier": "T1",
+        "lore_group": null,
+        "icon_id": "10239",
+        "focus": "",
+        "effect": "Myrmidon's Skill XIV",
+        "source": "EQ Resource raidgear",
+        "prestige": true
+      },
+      {
+        "item_id": 163925,
+        "name": "Dusk Shroud",
+        "stats": {
+          "ac": 538,
+          "hp": 9038,
+          "mana": 8883,
+          "endurance": 8883,
+          "hstr": 31,
+          "hsta": 31,
+          "hint": 33,
+          "hwis": 33,
+          "hagi": 30,
+          "hdex": 31,
+          "hcha": 71,
+          "atk": 64,
+          "heal_amount": 85,
+          "spell_damage": 85,
+          "clairvoyance": 110,
+          "str": 72,
+          "sta": 72,
+          "int": 72,
+          "wis": 72,
+          "agi": 72,
+          "dex": 72,
+          "cha": 72
+        },
+        "classes": [
+          "BER",
+          "BRD",
+          "BST",
+          "CLR",
+          "DRU",
+          "ENC",
+          "MAG",
+          "MNK",
+          "NEC",
+          "PAL",
+          "RNG",
+          "ROG",
+          "SHD",
+          "SHM",
+          "WAR",
+          "WIZ"
+        ],
+        "class_all": true,
+        "slots": [
+          "Shoulders"
+        ],
+        "tier": "T1",
+        "lore_group": null,
+        "icon_id": "664",
+        "focus": "",
+        "effect": "Myrmidon's Skill XIV",
+        "source": "EQ Resource raidgear",
+        "prestige": true
+      },
+      {
+        "item_id": 164123,
+        "name": "Velium Enhanced Amice of Adroitness",
+        "stats": {
+          "ac": 555,
+          "hp": 9715,
+          "mana": 9601,
+          "endurance": 9601,
+          "hstr": 29,
+          "hsta": 32,
+          "hint": 30,
+          "hwis": 31,
+          "hagi": 35,
+          "hdex": 34,
+          "hcha": 71,
+          "atk": 66,
+          "heal_amount": 88,
+          "spell_damage": 88,
+          "clairvoyance": 113,
+          "str": 68,
+          "sta": 58,
+          "int": 53,
+          "wis": 78,
+          "agi": 73,
+          "dex": 88,
+          "cha": 93
+        },
+        "classes": [
+          "BER",
+          "BRD",
+          "BST",
+          "CLR",
+          "DRU",
+          "ENC",
+          "MAG",
+          "MNK",
+          "NEC",
+          "PAL",
+          "RNG",
+          "ROG",
+          "SHD",
+          "SHM",
+          "WAR",
+          "WIZ"
+        ],
+        "class_all": true,
+        "slots": [
+          "Shoulders"
+        ],
+        "tier": "T2",
+        "lore_group": null,
+        "icon_id": "3213",
+        "focus": "",
+        "effect": "Myrmidon's Skill XIV",
+        "source": "EQ Resource raidgear",
+        "prestige": true
+      },
+      {
+        "item_id": 164124,
+        "name": "Velium Enhanced Amice of Vigor",
+        "stats": {
+          "ac": 555,
+          "hp": 9679,
+          "mana": 9596,
+          "endurance": 9596,
+          "hstr": 34,
+          "hsta": 35,
+          "hint": 31,
+          "hwis": 31,
+          "hagi": 31,
+          "hdex": 32,
+          "hcha": 71,
+          "atk": 66,
+          "heal_amount": 84,
+          "spell_damage": 84,
+          "clairvoyance": 113,
+          "str": 73,
+          "sta": 73,
+          "int": 93,
+          "wis": 73,
+          "agi": 73,
+          "dex": 73,
+          "cha": 53
+        },
+        "classes": [
+          "BER",
+          "BRD",
+          "BST",
+          "CLR",
+          "DRU",
+          "ENC",
+          "MAG",
+          "MNK",
+          "NEC",
+          "PAL",
+          "RNG",
+          "ROG",
+          "SHD",
+          "SHM",
+          "WAR",
+          "WIZ"
+        ],
+        "class_all": true,
+        "slots": [
+          "Shoulders"
+        ],
+        "tier": "T2",
+        "lore_group": null,
+        "icon_id": "798",
+        "focus": "",
+        "effect": "Myrmidon's Skill XIV",
+        "source": "EQ Resource raidgear",
+        "prestige": true
+      },
+      {
+        "item_id": 164125,
+        "name": "Velium Enhanced Amice of Brilliance",
+        "stats": {
+          "ac": 555,
+          "hp": 9664,
+          "mana": 9618,
+          "endurance": 9618,
+          "hstr": 34,
+          "hsta": 29,
+          "hint": 35,
+          "hwis": 35,
+          "hagi": 30,
+          "hdex": 30,
+          "hcha": 71,
+          "atk": 66,
+          "heal_amount": 92,
+          "spell_damage": 92,
+          "clairvoyance": 113,
+          "str": 78,
+          "sta": 88,
+          "int": 73,
+          "wis": 68,
+          "agi": 73,
+          "dex": 58,
+          "cha": 73
+        },
+        "classes": [
+          "BER",
+          "BRD",
+          "BST",
+          "CLR",
+          "DRU",
+          "ENC",
+          "MAG",
+          "MNK",
+          "NEC",
+          "PAL",
+          "RNG",
+          "ROG",
+          "SHD",
+          "SHM",
+          "WAR",
+          "WIZ"
+        ],
+        "class_all": true,
+        "slots": [
+          "Shoulders"
+        ],
+        "tier": "T2",
+        "lore_group": null,
+        "icon_id": "3206",
+        "focus": "",
+        "effect": "Myrmidon's Skill XIV",
+        "source": "EQ Resource raidgear",
+        "prestige": true
       },
       {
         "item_id": 163952,
@@ -12328,7 +12618,8 @@
         "icon_id": "10028",
         "focus": "Sympathetic Vampiric Draw",
         "effect": "Vampiric Draw",
-        "source": "EQ Resource raidgear weapon"
+        "source": "EQ Resource raidgear weapon",
+        "prestige": true
       },
       {
         "item_id": 164152,
@@ -12370,478 +12661,8 @@
         "icon_id": "10092",
         "focus": "Sympathetic Vampiric Draw",
         "effect": "Vampiric Draw",
-        "source": "EQ Resource raidgear weapon"
-      },
-      {
-        "item_id": 163944,
-        "name": "Agatar, Griklor's Swordbreaker",
-        "stats": {
-          "ac": 334,
-          "hp": 9158,
-          "mana": 8784,
-          "endurance": 8784,
-          "hstr": 31,
-          "hsta": 31,
-          "hint": 32,
-          "hwis": 28,
-          "hagi": 34,
-          "hdex": 31,
-          "hcha": 31,
-          "atk": 64,
-          "heal_amount": 68,
-          "spell_damage": 85,
-          "clairvoyance": 110,
-          "str": 53,
-          "sta": 59,
-          "int": 27,
-          "wis": 63,
-          "agi": 80,
-          "dex": 91,
-          "cha": 79
-        },
-        "classes": [
-          "BRD",
-          "RNG",
-          "ROG",
-          "WAR"
-        ],
-        "class_all": false,
-        "slots": [
-          "Primary",
-          "Secondary"
-        ],
-        "tier": "T1",
-        "lore_group": null,
-        "icon_id": "10020",
-        "focus": "Sympathetic Vampiric Draw",
-        "effect": "Vampiric Draw",
-        "source": "EQ Resource raidgear weapon"
-      },
-      {
-        "item_id": 163945,
-        "name": "Restless Axe of Carnage",
-        "stats": {
-          "ac": 334,
-          "hp": 9282,
-          "mana": 8846,
-          "endurance": 8846,
-          "hstr": 32,
-          "hsta": 29,
-          "hint": 31,
-          "hwis": 32,
-          "hagi": 33,
-          "hdex": 31,
-          "hcha": 29,
-          "atk": 64,
-          "heal_amount": 70,
-          "spell_damage": 83,
-          "clairvoyance": 110,
-          "str": 76,
-          "sta": 57,
-          "int": 42,
-          "wis": 48,
-          "agi": 80,
-          "dex": 72,
-          "cha": 69
-        },
-        "classes": [
-          "BRD",
-          "RNG",
-          "ROG",
-          "WAR"
-        ],
-        "class_all": false,
-        "slots": [
-          "Primary",
-          "Secondary"
-        ],
-        "tier": "T1",
-        "lore_group": null,
-        "icon_id": "10021",
-        "focus": "Sympathetic Burst of Flames",
-        "effect": "Burst of Flames",
-        "source": "EQ Resource raidgear weapon"
-      },
-      {
-        "item_id": 163950,
-        "name": "Heartsplitter",
-        "stats": {
-          "ac": 334,
-          "hp": 9364,
-          "endurance": 8429,
-          "hstr": 30,
-          "hsta": 34,
-          "hwis": 26,
-          "hagi": 33,
-          "hdex": 29,
-          "hcha": 31,
-          "atk": 64,
-          "heal_amount": 43,
-          "spell_damage": 42,
-          "str": 78,
-          "sta": 70,
-          "int": 33,
-          "wis": 34,
-          "agi": 84,
-          "dex": 65,
-          "cha": 66
-        },
-        "classes": [
-          "WAR"
-        ],
-        "class_all": false,
-        "slots": [
-          "Primary",
-          "Secondary"
-        ],
-        "tier": "T1",
-        "lore_group": null,
-        "icon_id": "10026",
-        "focus": "",
-        "effect": "Spike of Anger",
-        "source": "EQ Resource raidgear weapon"
-      },
-      {
-        "item_id": 164144,
-        "name": "Velium Enhanced Sword",
-        "stats": {
-          "ac": 345,
-          "hp": 10011,
-          "mana": 9603,
-          "endurance": 9603,
-          "hstr": 33,
-          "hsta": 31,
-          "hint": 33,
-          "hwis": 32,
-          "hagi": 30,
-          "hdex": 34,
-          "hcha": 33,
-          "atk": 66,
-          "heal_amount": 70,
-          "spell_damage": 88,
-          "clairvoyance": 113,
-          "str": 83,
-          "sta": 55,
-          "int": 44,
-          "wis": 51,
-          "agi": 74,
-          "dex": 82,
-          "cha": 59
-        },
-        "classes": [
-          "BRD",
-          "RNG",
-          "ROG",
-          "WAR"
-        ],
-        "class_all": false,
-        "slots": [
-          "Primary",
-          "Secondary"
-        ],
-        "tier": "T2",
-        "lore_group": null,
-        "icon_id": "10084",
-        "focus": "Sympathetic Vampiric Draw",
-        "effect": "Vampiric Draw",
-        "source": "EQ Resource raidgear weapon"
-      },
-      {
-        "item_id": 164145,
-        "name": "Velium Enhanced Axe",
-        "stats": {
-          "ac": 345,
-          "hp": 9904,
-          "mana": 9531,
-          "endurance": 9531,
-          "hstr": 33,
-          "hsta": 33,
-          "hint": 31,
-          "hwis": 32,
-          "hagi": 31,
-          "hdex": 33,
-          "hcha": 31,
-          "atk": 66,
-          "heal_amount": 70,
-          "spell_damage": 88,
-          "clairvoyance": 113,
-          "str": 55,
-          "sta": 88,
-          "int": 39,
-          "wis": 68,
-          "agi": 76,
-          "dex": 64,
-          "cha": 60
-        },
-        "classes": [
-          "BRD",
-          "RNG",
-          "ROG",
-          "WAR"
-        ],
-        "class_all": false,
-        "slots": [
-          "Primary",
-          "Secondary"
-        ],
-        "tier": "T2",
-        "lore_group": null,
-        "icon_id": "10085",
-        "focus": "Sympathetic Burst of Flames",
-        "effect": "Burst of Flames",
-        "source": "EQ Resource raidgear weapon"
-      },
-      {
-        "item_id": 164150,
-        "name": "Velium Enhanced War Axe",
-        "stats": {
-          "ac": 345,
-          "hp": 10026,
-          "endurance": 9091,
-          "hstr": 30,
-          "hsta": 32,
-          "hwis": 28,
-          "hagi": 32,
-          "hdex": 32,
-          "hcha": 34,
-          "atk": 66,
-          "heal_amount": 44,
-          "spell_damage": 44,
-          "str": 74,
-          "sta": 78,
-          "int": 31,
-          "wis": 27,
-          "agi": 79,
-          "dex": 95,
-          "cha": 64
-        },
-        "classes": [
-          "WAR"
-        ],
-        "class_all": false,
-        "slots": [
-          "Primary",
-          "Secondary"
-        ],
-        "tier": "T2",
-        "lore_group": null,
-        "icon_id": "10090",
-        "focus": "",
-        "effect": "Spike of Anger",
-        "source": "EQ Resource raidgear weapon"
-      },
-      {
-        "item_id": 164159,
-        "name": "Velium Enhanced Scimitar",
-        "stats": {
-          "ac": 345,
-          "hp": 9499,
-          "mana": 9679,
-          "endurance": 9679,
-          "hstr": 27,
-          "hsta": 32,
-          "hwis": 71,
-          "hagi": 25,
-          "hcha": 32,
-          "atk": 33,
-          "heal_amount": 99,
-          "spell_damage": 82,
-          "clairvoyance": 113,
-          "str": 60,
-          "sta": 75,
-          "int": 39,
-          "wis": 76,
-          "agi": 82,
-          "dex": 74,
-          "cha": 48
-        },
-        "classes": [
-          "DRU"
-        ],
-        "class_all": false,
-        "slots": [
-          "Primary"
-        ],
-        "tier": "T2",
-        "lore_group": null,
-        "icon_id": "10111",
-        "focus": "Sympathetic Invigorating Hand XIV",
-        "effect": "Alleviating Burst XV",
-        "source": "EQ Resource raidgear weapon"
-      },
-      {
-        "item_id": 163959,
-        "name": "Rage of Rallos, Cleaving Edge",
-        "stats": {
-          "ac": 506,
-          "hp": 16777,
-          "mana": 15783,
-          "endurance": 15783,
-          "hstr": 52,
-          "hsta": 60,
-          "hint": 57,
-          "hwis": 56,
-          "hagi": 60,
-          "hdex": 54,
-          "hcha": 52,
-          "atk": 115,
-          "heal_amount": 112,
-          "spell_damage": 166,
-          "clairvoyance": 198,
-          "str": 127,
-          "sta": 108,
-          "int": 127,
-          "wis": 127,
-          "agi": 95,
-          "dex": 127,
-          "cha": 127
-        },
-        "classes": [
-          "BER",
-          "PAL",
-          "RNG",
-          "SHD",
-          "WAR"
-        ],
-        "class_all": false,
-        "slots": [
-          "Primary"
-        ],
-        "tier": "T1",
-        "lore_group": null,
-        "icon_id": "10035",
-        "focus": "Sympathetic Vampiric Consumption",
-        "effect": "Vampiric Consumption",
-        "source": "EQ Resource raidgear weapon"
-      },
-      {
-        "item_id": 163962,
-        "name": "The Final Say",
-        "stats": {
-          "ac": 506,
-          "hp": 16677,
-          "mana": 15328,
-          "endurance": 15328,
-          "hstr": 52,
-          "hsta": 137,
-          "hint": 55,
-          "hwis": 57,
-          "hagi": 57,
-          "hdex": 58,
-          "hcha": 56,
-          "atk": 115,
-          "heal_amount": 109,
-          "spell_damage": 163,
-          "clairvoyance": 198,
-          "str": 127,
-          "sta": 127,
-          "int": 127,
-          "wis": 113,
-          "agi": 116,
-          "dex": 127,
-          "cha": 83
-        },
-        "classes": [
-          "PAL",
-          "SHD"
-        ],
-        "class_all": false,
-        "slots": [
-          "Primary"
-        ],
-        "tier": "T1",
-        "lore_group": null,
-        "icon_id": "10038",
-        "focus": "Sympathetic Hammer of Magic",
-        "effect": "Hammer of Magic",
-        "source": "EQ Resource raidgear weapon"
-      },
-      {
-        "item_id": 164161,
-        "name": "Velium Enhanced Great Axe",
-        "stats": {
-          "ac": 522,
-          "hp": 17993,
-          "mana": 16988,
-          "endurance": 16988,
-          "hstr": 52,
-          "hsta": 60,
-          "hint": 56,
-          "hwis": 59,
-          "hagi": 58,
-          "hdex": 60,
-          "hcha": 59,
-          "atk": 119,
-          "heal_amount": 127,
-          "spell_damage": 158,
-          "clairvoyance": 203,
-          "str": 122,
-          "sta": 110,
-          "int": 127,
-          "wis": 127,
-          "agi": 127,
-          "dex": 115,
-          "cha": 114
-        },
-        "classes": [
-          "BER",
-          "PAL",
-          "RNG",
-          "SHD",
-          "WAR"
-        ],
-        "class_all": false,
-        "slots": [
-          "Primary"
-        ],
-        "tier": "T2",
-        "lore_group": null,
-        "icon_id": "10099",
-        "focus": "Sympathetic Vampiric Consumption",
-        "effect": "Vampiric Consumption",
-        "source": "EQ Resource raidgear weapon"
-      },
-      {
-        "item_id": 164164,
-        "name": "Velium Enhanced Great Sword",
-        "stats": {
-          "ac": 522,
-          "hp": 17931,
-          "mana": 16647,
-          "endurance": 16647,
-          "hstr": 57,
-          "hsta": 137,
-          "hint": 54,
-          "hwis": 59,
-          "hagi": 56,
-          "hdex": 57,
-          "hcha": 60,
-          "atk": 119,
-          "heal_amount": 139,
-          "spell_damage": 144,
-          "clairvoyance": 203,
-          "str": 127,
-          "sta": 126,
-          "int": 127,
-          "wis": 127,
-          "agi": 113,
-          "dex": 103,
-          "cha": 121
-        },
-        "classes": [
-          "PAL",
-          "SHD"
-        ],
-        "class_all": false,
-        "slots": [
-          "Primary"
-        ],
-        "tier": "T2",
-        "lore_group": null,
-        "icon_id": "10102",
-        "focus": "Sympathetic Hammer of Magic",
-        "effect": "Hammer of Magic",
-        "source": "EQ Resource raidgear weapon"
+        "source": "EQ Resource raidgear weapon",
+        "prestige": true
       },
       {
         "item_id": 163946,
@@ -12888,7 +12709,8 @@
         "icon_id": "10022",
         "focus": "Sympathetic Remote Healing Blessing",
         "effect": "Remote Healing Blessing",
-        "source": "EQ Resource raidgear weapon"
+        "source": "EQ Resource raidgear weapon",
+        "prestige": true
       },
       {
         "item_id": 163947,
@@ -12935,7 +12757,8 @@
         "icon_id": "10023",
         "focus": "Sympathetic Spike of Ice",
         "effect": "Spike of Ice",
-        "source": "EQ Resource raidgear weapon"
+        "source": "EQ Resource raidgear weapon",
+        "prestige": true
       },
       {
         "item_id": 163951,
@@ -12977,7 +12800,8 @@
         "icon_id": "10027",
         "focus": "",
         "effect": "Devout Rune",
-        "source": "EQ Resource raidgear weapon"
+        "source": "EQ Resource raidgear weapon",
+        "prestige": true
       },
       {
         "item_id": 163955,
@@ -13018,7 +12842,8 @@
         "icon_id": "10031",
         "focus": "Sympathetic Hand of Holy Wrath VII",
         "effect": "Hand of Holy Wrath VII",
-        "source": "EQ Resource raidgear weapon"
+        "source": "EQ Resource raidgear weapon",
+        "prestige": true
       },
       {
         "item_id": 163956,
@@ -13059,7 +12884,8 @@
         "icon_id": "10032",
         "focus": "Sympathetic Invigorating Hand XIV",
         "effect": "Alleviating Burst XV",
-        "source": "EQ Resource raidgear weapon"
+        "source": "EQ Resource raidgear weapon",
+        "prestige": true
       },
       {
         "item_id": 163958,
@@ -13100,7 +12926,8 @@
         "icon_id": "10034",
         "focus": "Sympathetic Spike of Magic",
         "effect": "Spike of Magic",
-        "source": "EQ Resource raidgear weapon"
+        "source": "EQ Resource raidgear weapon",
+        "prestige": true
       },
       {
         "item_id": 163953,
@@ -13142,7 +12969,8 @@
         "icon_id": "10029",
         "focus": "Sympathetic Vector of Sickness",
         "effect": "Vector of Sickness",
-        "source": "EQ Resource raidgear weapon"
+        "source": "EQ Resource raidgear weapon",
+        "prestige": true
       },
       {
         "item_id": 164146,
@@ -13189,7 +13017,8 @@
         "icon_id": "10086",
         "focus": "Sympathetic Remote Healing Blessing",
         "effect": "Remote Healing Blessing",
-        "source": "EQ Resource raidgear weapon"
+        "source": "EQ Resource raidgear weapon",
+        "prestige": true
       },
       {
         "item_id": 164147,
@@ -13236,7 +13065,8 @@
         "icon_id": "10087",
         "focus": "Sympathetic Spike of Ice",
         "effect": "Spike of Ice",
-        "source": "EQ Resource raidgear weapon"
+        "source": "EQ Resource raidgear weapon",
+        "prestige": true
       },
       {
         "item_id": 164151,
@@ -13278,7 +13108,8 @@
         "icon_id": "10091",
         "focus": "",
         "effect": "Devout Rune",
-        "source": "EQ Resource raidgear weapon"
+        "source": "EQ Resource raidgear weapon",
+        "prestige": true
       },
       {
         "item_id": 164155,
@@ -13319,7 +13150,8 @@
         "icon_id": "10095",
         "focus": "Sympathetic Hand of Holy Wrath VII",
         "effect": "Hand of Holy Wrath VII",
-        "source": "EQ Resource raidgear weapon"
+        "source": "EQ Resource raidgear weapon",
+        "prestige": true
       },
       {
         "item_id": 164156,
@@ -13360,7 +13192,8 @@
         "icon_id": "10096",
         "focus": "Sympathetic Invigorating Hand XIV",
         "effect": "Alleviating Burst XV",
-        "source": "EQ Resource raidgear weapon"
+        "source": "EQ Resource raidgear weapon",
+        "prestige": true
       },
       {
         "item_id": 164158,
@@ -13401,7 +13234,8 @@
         "icon_id": "10098",
         "focus": "Sympathetic Spike of Magic",
         "effect": "Spike of Magic",
-        "source": "EQ Resource raidgear weapon"
+        "source": "EQ Resource raidgear weapon",
+        "prestige": true
       },
       {
         "item_id": 164153,
@@ -13443,7 +13277,490 @@
         "icon_id": "10093",
         "focus": "Sympathetic Vector of Sickness",
         "effect": "Vector of Sickness",
-        "source": "EQ Resource raidgear weapon"
+        "source": "EQ Resource raidgear weapon",
+        "prestige": true
+      },
+      {
+        "item_id": 163944,
+        "name": "Agatar, Griklor's Swordbreaker",
+        "stats": {
+          "ac": 334,
+          "hp": 9158,
+          "mana": 8784,
+          "endurance": 8784,
+          "hstr": 31,
+          "hsta": 31,
+          "hint": 32,
+          "hwis": 28,
+          "hagi": 34,
+          "hdex": 31,
+          "hcha": 31,
+          "atk": 64,
+          "heal_amount": 68,
+          "spell_damage": 85,
+          "clairvoyance": 110,
+          "str": 53,
+          "sta": 59,
+          "int": 27,
+          "wis": 63,
+          "agi": 80,
+          "dex": 91,
+          "cha": 79
+        },
+        "classes": [
+          "BRD",
+          "RNG",
+          "ROG",
+          "WAR"
+        ],
+        "class_all": false,
+        "slots": [
+          "Primary",
+          "Secondary"
+        ],
+        "tier": "T1",
+        "lore_group": null,
+        "icon_id": "10020",
+        "focus": "Sympathetic Vampiric Draw",
+        "effect": "Vampiric Draw",
+        "source": "EQ Resource raidgear weapon",
+        "prestige": true
+      },
+      {
+        "item_id": 163945,
+        "name": "Restless Axe of Carnage",
+        "stats": {
+          "ac": 334,
+          "hp": 9282,
+          "mana": 8846,
+          "endurance": 8846,
+          "hstr": 32,
+          "hsta": 29,
+          "hint": 31,
+          "hwis": 32,
+          "hagi": 33,
+          "hdex": 31,
+          "hcha": 29,
+          "atk": 64,
+          "heal_amount": 70,
+          "spell_damage": 83,
+          "clairvoyance": 110,
+          "str": 76,
+          "sta": 57,
+          "int": 42,
+          "wis": 48,
+          "agi": 80,
+          "dex": 72,
+          "cha": 69
+        },
+        "classes": [
+          "BRD",
+          "RNG",
+          "ROG",
+          "WAR"
+        ],
+        "class_all": false,
+        "slots": [
+          "Primary",
+          "Secondary"
+        ],
+        "tier": "T1",
+        "lore_group": null,
+        "icon_id": "10021",
+        "focus": "Sympathetic Burst of Flames",
+        "effect": "Burst of Flames",
+        "source": "EQ Resource raidgear weapon",
+        "prestige": true
+      },
+      {
+        "item_id": 163950,
+        "name": "Heartsplitter",
+        "stats": {
+          "ac": 334,
+          "hp": 9364,
+          "endurance": 8429,
+          "hstr": 30,
+          "hsta": 34,
+          "hwis": 26,
+          "hagi": 33,
+          "hdex": 29,
+          "hcha": 31,
+          "atk": 64,
+          "heal_amount": 43,
+          "spell_damage": 42,
+          "str": 78,
+          "sta": 70,
+          "int": 33,
+          "wis": 34,
+          "agi": 84,
+          "dex": 65,
+          "cha": 66
+        },
+        "classes": [
+          "WAR"
+        ],
+        "class_all": false,
+        "slots": [
+          "Primary",
+          "Secondary"
+        ],
+        "tier": "T1",
+        "lore_group": null,
+        "icon_id": "10026",
+        "focus": "",
+        "effect": "Spike of Anger",
+        "source": "EQ Resource raidgear weapon",
+        "prestige": true
+      },
+      {
+        "item_id": 164144,
+        "name": "Velium Enhanced Sword",
+        "stats": {
+          "ac": 345,
+          "hp": 10011,
+          "mana": 9603,
+          "endurance": 9603,
+          "hstr": 33,
+          "hsta": 31,
+          "hint": 33,
+          "hwis": 32,
+          "hagi": 30,
+          "hdex": 34,
+          "hcha": 33,
+          "atk": 66,
+          "heal_amount": 70,
+          "spell_damage": 88,
+          "clairvoyance": 113,
+          "str": 83,
+          "sta": 55,
+          "int": 44,
+          "wis": 51,
+          "agi": 74,
+          "dex": 82,
+          "cha": 59
+        },
+        "classes": [
+          "BRD",
+          "RNG",
+          "ROG",
+          "WAR"
+        ],
+        "class_all": false,
+        "slots": [
+          "Primary",
+          "Secondary"
+        ],
+        "tier": "T2",
+        "lore_group": null,
+        "icon_id": "10084",
+        "focus": "Sympathetic Vampiric Draw",
+        "effect": "Vampiric Draw",
+        "source": "EQ Resource raidgear weapon",
+        "prestige": true
+      },
+      {
+        "item_id": 164145,
+        "name": "Velium Enhanced Axe",
+        "stats": {
+          "ac": 345,
+          "hp": 9904,
+          "mana": 9531,
+          "endurance": 9531,
+          "hstr": 33,
+          "hsta": 33,
+          "hint": 31,
+          "hwis": 32,
+          "hagi": 31,
+          "hdex": 33,
+          "hcha": 31,
+          "atk": 66,
+          "heal_amount": 70,
+          "spell_damage": 88,
+          "clairvoyance": 113,
+          "str": 55,
+          "sta": 88,
+          "int": 39,
+          "wis": 68,
+          "agi": 76,
+          "dex": 64,
+          "cha": 60
+        },
+        "classes": [
+          "BRD",
+          "RNG",
+          "ROG",
+          "WAR"
+        ],
+        "class_all": false,
+        "slots": [
+          "Primary",
+          "Secondary"
+        ],
+        "tier": "T2",
+        "lore_group": null,
+        "icon_id": "10085",
+        "focus": "Sympathetic Burst of Flames",
+        "effect": "Burst of Flames",
+        "source": "EQ Resource raidgear weapon",
+        "prestige": true
+      },
+      {
+        "item_id": 164150,
+        "name": "Velium Enhanced War Axe",
+        "stats": {
+          "ac": 345,
+          "hp": 10026,
+          "endurance": 9091,
+          "hstr": 30,
+          "hsta": 32,
+          "hwis": 28,
+          "hagi": 32,
+          "hdex": 32,
+          "hcha": 34,
+          "atk": 66,
+          "heal_amount": 44,
+          "spell_damage": 44,
+          "str": 74,
+          "sta": 78,
+          "int": 31,
+          "wis": 27,
+          "agi": 79,
+          "dex": 95,
+          "cha": 64
+        },
+        "classes": [
+          "WAR"
+        ],
+        "class_all": false,
+        "slots": [
+          "Primary",
+          "Secondary"
+        ],
+        "tier": "T2",
+        "lore_group": null,
+        "icon_id": "10090",
+        "focus": "",
+        "effect": "Spike of Anger",
+        "source": "EQ Resource raidgear weapon",
+        "prestige": true
+      },
+      {
+        "item_id": 164159,
+        "name": "Velium Enhanced Scimitar",
+        "stats": {
+          "ac": 345,
+          "hp": 9499,
+          "mana": 9679,
+          "endurance": 9679,
+          "hstr": 27,
+          "hsta": 32,
+          "hwis": 71,
+          "hagi": 25,
+          "hcha": 32,
+          "atk": 33,
+          "heal_amount": 99,
+          "spell_damage": 82,
+          "clairvoyance": 113,
+          "str": 60,
+          "sta": 75,
+          "int": 39,
+          "wis": 76,
+          "agi": 82,
+          "dex": 74,
+          "cha": 48
+        },
+        "classes": [
+          "DRU"
+        ],
+        "class_all": false,
+        "slots": [
+          "Primary"
+        ],
+        "tier": "T2",
+        "lore_group": null,
+        "icon_id": "10111",
+        "focus": "Sympathetic Invigorating Hand XIV",
+        "effect": "Alleviating Burst XV",
+        "source": "EQ Resource raidgear weapon",
+        "prestige": true
+      },
+      {
+        "item_id": 163959,
+        "name": "Rage of Rallos, Cleaving Edge",
+        "stats": {
+          "ac": 506,
+          "hp": 16777,
+          "mana": 15783,
+          "endurance": 15783,
+          "hstr": 52,
+          "hsta": 60,
+          "hint": 57,
+          "hwis": 56,
+          "hagi": 60,
+          "hdex": 54,
+          "hcha": 52,
+          "atk": 115,
+          "heal_amount": 112,
+          "spell_damage": 166,
+          "clairvoyance": 198,
+          "str": 127,
+          "sta": 108,
+          "int": 127,
+          "wis": 127,
+          "agi": 95,
+          "dex": 127,
+          "cha": 127
+        },
+        "classes": [
+          "BER",
+          "PAL",
+          "RNG",
+          "SHD",
+          "WAR"
+        ],
+        "class_all": false,
+        "slots": [
+          "Primary"
+        ],
+        "tier": "T1",
+        "lore_group": null,
+        "icon_id": "10035",
+        "focus": "Sympathetic Vampiric Consumption",
+        "effect": "Vampiric Consumption",
+        "source": "EQ Resource raidgear weapon",
+        "prestige": true
+      },
+      {
+        "item_id": 163962,
+        "name": "The Final Say",
+        "stats": {
+          "ac": 506,
+          "hp": 16677,
+          "mana": 15328,
+          "endurance": 15328,
+          "hstr": 52,
+          "hsta": 137,
+          "hint": 55,
+          "hwis": 57,
+          "hagi": 57,
+          "hdex": 58,
+          "hcha": 56,
+          "atk": 115,
+          "heal_amount": 109,
+          "spell_damage": 163,
+          "clairvoyance": 198,
+          "str": 127,
+          "sta": 127,
+          "int": 127,
+          "wis": 113,
+          "agi": 116,
+          "dex": 127,
+          "cha": 83
+        },
+        "classes": [
+          "PAL",
+          "SHD"
+        ],
+        "class_all": false,
+        "slots": [
+          "Primary"
+        ],
+        "tier": "T1",
+        "lore_group": null,
+        "icon_id": "10038",
+        "focus": "Sympathetic Hammer of Magic",
+        "effect": "Hammer of Magic",
+        "source": "EQ Resource raidgear weapon",
+        "prestige": true
+      },
+      {
+        "item_id": 164161,
+        "name": "Velium Enhanced Great Axe",
+        "stats": {
+          "ac": 522,
+          "hp": 17993,
+          "mana": 16988,
+          "endurance": 16988,
+          "hstr": 52,
+          "hsta": 60,
+          "hint": 56,
+          "hwis": 59,
+          "hagi": 58,
+          "hdex": 60,
+          "hcha": 59,
+          "atk": 119,
+          "heal_amount": 127,
+          "spell_damage": 158,
+          "clairvoyance": 203,
+          "str": 122,
+          "sta": 110,
+          "int": 127,
+          "wis": 127,
+          "agi": 127,
+          "dex": 115,
+          "cha": 114
+        },
+        "classes": [
+          "BER",
+          "PAL",
+          "RNG",
+          "SHD",
+          "WAR"
+        ],
+        "class_all": false,
+        "slots": [
+          "Primary"
+        ],
+        "tier": "T2",
+        "lore_group": null,
+        "icon_id": "10099",
+        "focus": "Sympathetic Vampiric Consumption",
+        "effect": "Vampiric Consumption",
+        "source": "EQ Resource raidgear weapon",
+        "prestige": true
+      },
+      {
+        "item_id": 164164,
+        "name": "Velium Enhanced Great Sword",
+        "stats": {
+          "ac": 522,
+          "hp": 17931,
+          "mana": 16647,
+          "endurance": 16647,
+          "hstr": 57,
+          "hsta": 137,
+          "hint": 54,
+          "hwis": 59,
+          "hagi": 56,
+          "hdex": 57,
+          "hcha": 60,
+          "atk": 119,
+          "heal_amount": 139,
+          "spell_damage": 144,
+          "clairvoyance": 203,
+          "str": 127,
+          "sta": 126,
+          "int": 127,
+          "wis": 127,
+          "agi": 113,
+          "dex": 103,
+          "cha": 121
+        },
+        "classes": [
+          "PAL",
+          "SHD"
+        ],
+        "class_all": false,
+        "slots": [
+          "Primary"
+        ],
+        "tier": "T2",
+        "lore_group": null,
+        "icon_id": "10102",
+        "focus": "Sympathetic Hammer of Magic",
+        "effect": "Hammer of Magic",
+        "source": "EQ Resource raidgear weapon",
+        "prestige": true
       },
       {
         "item_id": 163948,
@@ -13489,7 +13806,8 @@
         "icon_id": "10024",
         "focus": "",
         "effect": "Stunning Snap",
-        "source": "EQ Resource raidgear weapon"
+        "source": "EQ Resource raidgear weapon",
+        "prestige": true
       },
       {
         "item_id": 163949,
@@ -13535,7 +13853,8 @@
         "icon_id": "10025",
         "focus": "Sympathetic Vector of Sickness",
         "effect": "Vector of Sickness",
-        "source": "EQ Resource raidgear weapon"
+        "source": "EQ Resource raidgear weapon",
+        "prestige": true
       },
       {
         "item_id": 163954,
@@ -13574,7 +13893,8 @@
         "icon_id": "10030",
         "focus": "Sympathetic Injection of Poison",
         "effect": "Injection of Poison",
-        "source": "EQ Resource raidgear weapon"
+        "source": "EQ Resource raidgear weapon",
+        "prestige": true
       },
       {
         "item_id": 163957,
@@ -13615,7 +13935,8 @@
         "icon_id": "10033",
         "focus": "Sympathetic Alleviating Burst XV",
         "effect": "Alleviating Burst XV",
-        "source": "EQ Resource raidgear weapon"
+        "source": "EQ Resource raidgear weapon",
+        "prestige": true
       },
       {
         "item_id": 164148,
@@ -13661,7 +13982,8 @@
         "icon_id": "10088",
         "focus": "",
         "effect": "Stunning Snap",
-        "source": "EQ Resource raidgear weapon"
+        "source": "EQ Resource raidgear weapon",
+        "prestige": true
       },
       {
         "item_id": 164149,
@@ -13707,7 +14029,8 @@
         "icon_id": "10089",
         "focus": "Sympathetic Vector of Sickness",
         "effect": "Vector of Sickness",
-        "source": "EQ Resource raidgear weapon"
+        "source": "EQ Resource raidgear weapon",
+        "prestige": true
       },
       {
         "item_id": 164154,
@@ -13746,7 +14069,8 @@
         "icon_id": "10094",
         "focus": "",
         "effect": "Injection of Poison",
-        "source": "EQ Resource raidgear weapon"
+        "source": "EQ Resource raidgear weapon",
+        "prestige": true
       },
       {
         "item_id": 164157,
@@ -13787,7 +14111,8 @@
         "icon_id": "10097",
         "focus": "Sympathetic Alleviating Burst XV",
         "effect": "Alleviating Burst XV",
-        "source": "EQ Resource raidgear weapon"
+        "source": "EQ Resource raidgear weapon",
+        "prestige": true
       },
       {
         "item_id": 164160,
@@ -13826,97 +14151,8 @@
         "icon_id": "10112",
         "focus": "Sympathetic Invigorating Hand XIV",
         "effect": "Alleviating Burst XV",
-        "source": "EQ Resource raidgear weapon"
-      },
-      {
-        "item_id": 163961,
-        "name": "Jibbity Jabber",
-        "stats": {
-          "ac": 506,
-          "hp": 16698,
-          "mana": 15678,
-          "endurance": 15678,
-          "hstr": 53,
-          "hsta": 60,
-          "hint": 59,
-          "hwis": 56,
-          "hagi": 54,
-          "hdex": 54,
-          "hcha": 55,
-          "atk": 115,
-          "heal_amount": 130,
-          "spell_damage": 144,
-          "clairvoyance": 198,
-          "str": 127,
-          "sta": 91,
-          "int": 97,
-          "wis": 123,
-          "agi": 127,
-          "dex": 127,
-          "cha": 125
-        },
-        "classes": [
-          "BER",
-          "PAL",
-          "RNG",
-          "SHD",
-          "WAR"
-        ],
-        "class_all": false,
-        "slots": [
-          "Primary"
-        ],
-        "tier": "T1",
-        "lore_group": null,
-        "icon_id": "10037",
-        "focus": "Sympathetic Wave of Poison",
-        "effect": "Wave of Poison",
-        "source": "EQ Resource raidgear weapon"
-      },
-      {
-        "item_id": 164163,
-        "name": "Velium Enhanced Spear",
-        "stats": {
-          "ac": 522,
-          "hp": 17879,
-          "mana": 16977,
-          "endurance": 16977,
-          "hstr": 58,
-          "hsta": 54,
-          "hint": 63,
-          "hwis": 54,
-          "hagi": 62,
-          "hdex": 52,
-          "hcha": 59,
-          "atk": 119,
-          "heal_amount": 130,
-          "spell_damage": 155,
-          "clairvoyance": 203,
-          "str": 127,
-          "sta": 127,
-          "int": 104,
-          "wis": 124,
-          "agi": 119,
-          "dex": 127,
-          "cha": 98
-        },
-        "classes": [
-          "BER",
-          "PAL",
-          "RNG",
-          "SHD",
-          "WAR"
-        ],
-        "class_all": false,
-        "slots": [
-          "Primary"
-        ],
-        "tier": "T2",
-        "lore_group": null,
-        "icon_id": "10101",
-        "focus": "Sympathetic Wave of Poison",
-        "effect": "Wave of Poison",
-        "source": "EQ Resource raidgear weapon"
+        "source": "EQ Resource raidgear weapon",
+        "prestige": true
       },
       {
         "item_id": 163960,
@@ -13963,7 +14199,8 @@
         "icon_id": "10036",
         "focus": "Sympathetic Wave of Corruption",
         "effect": "Wave of Corruption",
-        "source": "EQ Resource raidgear weapon"
+        "source": "EQ Resource raidgear weapon",
+        "prestige": true
       },
       {
         "item_id": 163963,
@@ -14004,7 +14241,8 @@
         "icon_id": "10039",
         "focus": "Sympathetic Blaze of Fire",
         "effect": "Blaze of Fire",
-        "source": "EQ Resource raidgear weapon"
+        "source": "EQ Resource raidgear weapon",
+        "prestige": true
       },
       {
         "item_id": 163964,
@@ -14045,7 +14283,8 @@
         "icon_id": "10040",
         "focus": "Sympathetic Arms of Holy Wrath VII",
         "effect": "Arms of Holy Wrath VII",
-        "source": "EQ Resource raidgear weapon"
+        "source": "EQ Resource raidgear weapon",
+        "prestige": true
       },
       {
         "item_id": 163965,
@@ -14086,7 +14325,8 @@
         "icon_id": "10041",
         "focus": "Sympathetic Surge of Ice",
         "effect": "Strike of Ice",
-        "source": "EQ Resource raidgear weapon"
+        "source": "EQ Resource raidgear weapon",
+        "prestige": true
       },
       {
         "item_id": 164162,
@@ -14133,7 +14373,8 @@
         "icon_id": "10100",
         "focus": "Sympathetic Wave of Corruption",
         "effect": "Wave of Corruption",
-        "source": "EQ Resource raidgear weapon"
+        "source": "EQ Resource raidgear weapon",
+        "prestige": true
       },
       {
         "item_id": 164165,
@@ -14174,7 +14415,8 @@
         "icon_id": "10103",
         "focus": "Sympathetic Blaze of Fire",
         "effect": "Blaze of Fire",
-        "source": "EQ Resource raidgear weapon"
+        "source": "EQ Resource raidgear weapon",
+        "prestige": true
       },
       {
         "item_id": 164166,
@@ -14215,7 +14457,8 @@
         "icon_id": "10104",
         "focus": "Sympathetic Arms of Holy Wrath VII",
         "effect": "Arms of Holy Wrath VII",
-        "source": "EQ Resource raidgear weapon"
+        "source": "EQ Resource raidgear weapon",
+        "prestige": true
       },
       {
         "item_id": 164167,
@@ -14256,7 +14499,100 @@
         "icon_id": "10105",
         "focus": "Sympathetic Surge of Ice",
         "effect": "Surge of Ice",
-        "source": "EQ Resource raidgear weapon"
+        "source": "EQ Resource raidgear weapon",
+        "prestige": true
+      },
+      {
+        "item_id": 163961,
+        "name": "Jibbity Jabber",
+        "stats": {
+          "ac": 506,
+          "hp": 16698,
+          "mana": 15678,
+          "endurance": 15678,
+          "hstr": 53,
+          "hsta": 60,
+          "hint": 59,
+          "hwis": 56,
+          "hagi": 54,
+          "hdex": 54,
+          "hcha": 55,
+          "atk": 115,
+          "heal_amount": 130,
+          "spell_damage": 144,
+          "clairvoyance": 198,
+          "str": 127,
+          "sta": 91,
+          "int": 97,
+          "wis": 123,
+          "agi": 127,
+          "dex": 127,
+          "cha": 125
+        },
+        "classes": [
+          "BER",
+          "PAL",
+          "RNG",
+          "SHD",
+          "WAR"
+        ],
+        "class_all": false,
+        "slots": [
+          "Primary"
+        ],
+        "tier": "T1",
+        "lore_group": null,
+        "icon_id": "10037",
+        "focus": "Sympathetic Wave of Poison",
+        "effect": "Wave of Poison",
+        "source": "EQ Resource raidgear weapon",
+        "prestige": true
+      },
+      {
+        "item_id": 164163,
+        "name": "Velium Enhanced Spear",
+        "stats": {
+          "ac": 522,
+          "hp": 17879,
+          "mana": 16977,
+          "endurance": 16977,
+          "hstr": 58,
+          "hsta": 54,
+          "hint": 63,
+          "hwis": 54,
+          "hagi": 62,
+          "hdex": 52,
+          "hcha": 59,
+          "atk": 119,
+          "heal_amount": 130,
+          "spell_damage": 155,
+          "clairvoyance": 203,
+          "str": 127,
+          "sta": 127,
+          "int": 104,
+          "wis": 124,
+          "agi": 119,
+          "dex": 127,
+          "cha": 98
+        },
+        "classes": [
+          "BER",
+          "PAL",
+          "RNG",
+          "SHD",
+          "WAR"
+        ],
+        "class_all": false,
+        "slots": [
+          "Primary"
+        ],
+        "tier": "T2",
+        "lore_group": null,
+        "icon_id": "10101",
+        "focus": "Sympathetic Wave of Poison",
+        "effect": "Wave of Poison",
+        "source": "EQ Resource raidgear weapon",
+        "prestige": true
       }
     ]
   },
@@ -14682,6 +15018,6 @@
         "isOre": false
       }
     ],
-    "fetched_at": "2026-12-12T20:52:14.255223+00:00"
+    "fetched_at": "2026-12-14T02:48:36.547631+00:00"
   }
 }

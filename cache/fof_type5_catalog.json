@@ -1,7 +1,7 @@
 {
   "version": 1,
   "source": "https://items.eqresource.com/itemsearch.php?searchid=519280",
-  "fetched_at": "2026-12-12T20:53:35.338439+00:00",
+  "fetched_at": "2026-12-14T03:25:44.812782+00:00",
   "augs": [
     {
       "item_id": 178175,
@@ -16,7 +16,8 @@
         "hcha": 72
       },
       "lore": false,
-      "lore_group": null
+      "lore_group": null,
+      "prestige": true
     },
     {
       "item_id": 178577,
@@ -31,7 +32,8 @@
         "hcha": 96
       },
       "lore": true,
-      "lore_group": null
+      "lore_group": null,
+      "prestige": true
     },
     {
       "item_id": 178582,
@@ -46,7 +48,8 @@
         "hcha": 75
       },
       "lore": true,
-      "lore_group": null
+      "lore_group": null,
+      "prestige": true
     },
     {
       "item_id": 178374,
@@ -61,7 +64,8 @@
         "hcha": 93
       },
       "lore": true,
-      "lore_group": null
+      "lore_group": null,
+      "prestige": true
     },
     {
       "item_id": 178583,
@@ -76,7 +80,8 @@
         "hcha": 75
       },
       "lore": true,
-      "lore_group": null
+      "lore_group": null,
+      "prestige": true
     },
     {
       "item_id": 178580,
@@ -91,7 +96,8 @@
         "hcha": 75
       },
       "lore": true,
-      "lore_group": null
+      "lore_group": null,
+      "prestige": true
     },
     {
       "item_id": 178377,
@@ -106,7 +112,8 @@
         "hcha": 75
       },
       "lore": true,
-      "lore_group": null
+      "lore_group": null,
+      "prestige": true
     },
     {
       "item_id": 178375,
@@ -121,7 +128,8 @@
         "hcha": 75
       },
       "lore": true,
-      "lore_group": null
+      "lore_group": null,
+      "prestige": true
     },
     {
       "item_id": 178173,
@@ -136,7 +144,8 @@
         "hcha": 72
       },
       "lore": false,
-      "lore_group": null
+      "lore_group": null,
+      "prestige": true
     },
     {
       "item_id": 178378,
@@ -151,7 +160,8 @@
         "hcha": 75
       },
       "lore": true,
-      "lore_group": null
+      "lore_group": null,
+      "prestige": true
     },
     {
       "item_id": 178379,
@@ -166,7 +176,8 @@
         "hcha": 75
       },
       "lore": true,
-      "lore_group": null
+      "lore_group": null,
+      "prestige": true
     },
     {
       "item_id": 178177,
@@ -181,7 +192,8 @@
         "hcha": 72
       },
       "lore": false,
-      "lore_group": null
+      "lore_group": null,
+      "prestige": true
     },
     {
       "item_id": 178376,
@@ -196,7 +208,8 @@
         "hcha": 75
       },
       "lore": true,
-      "lore_group": null
+      "lore_group": null,
+      "prestige": true
     },
     {
       "item_id": 178578,
@@ -211,7 +224,8 @@
         "hcha": 75
       },
       "lore": true,
-      "lore_group": null
+      "lore_group": null,
+      "prestige": true
     },
     {
       "item_id": 178579,
@@ -226,7 +240,8 @@
         "hcha": 75
       },
       "lore": true,
-      "lore_group": null
+      "lore_group": null,
+      "prestige": true
     },
     {
       "item_id": 178178,
@@ -241,7 +256,8 @@
         "hcha": 72
       },
       "lore": false,
-      "lore_group": null
+      "lore_group": null,
+      "prestige": true
     },
     {
       "item_id": 178176,
@@ -256,7 +272,8 @@
         "hcha": 72
       },
       "lore": false,
-      "lore_group": null
+      "lore_group": null,
+      "prestige": true
     },
     {
       "item_id": 178581,
@@ -271,7 +288,8 @@
         "hcha": 75
       },
       "lore": true,
-      "lore_group": null
+      "lore_group": null,
+      "prestige": true
     },
     {
       "item_id": 178380,
@@ -286,7 +304,8 @@
         "hcha": 75
       },
       "lore": true,
-      "lore_group": null
+      "lore_group": null,
+      "prestige": true
     },
     {
       "item_id": 178174,
@@ -301,7 +320,8 @@
         "hcha": 72
       },
       "lore": false,
-      "lore_group": null
+      "lore_group": null,
+      "prestige": true
     },
     {
       "item_id": 178172,
@@ -316,7 +336,8 @@
         "hcha": 90
       },
       "lore": false,
-      "lore_group": null
+      "lore_group": null,
+      "prestige": true
     }
   ]
 }

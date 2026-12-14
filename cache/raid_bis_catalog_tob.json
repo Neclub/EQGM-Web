@@ -1,6 +1,6 @@
 {
   "catalog": {
-    "fetched_at": "2026-12-12T20:51:58.250594+00:00",
+    "fetched_at": "2026-12-14T02:33:45.225689+00:00",
     "urls": [
       "https://tob.eqresource.com/raidarmor.php",
       "https://tob.eqresource.com/raidvendor.php",
@@ -8,10 +8,6 @@
       "https://tob.eqresource.com/raidgear.php?class=&type=charm&stat=ac&Submit=Submit&tier=2",
       "https://tob.eqresource.com/raidgear.php?class=&type=charm&stat=ac&Submit=Submit&tier=3",
       "https://tob.eqresource.com/raidgear.php?class=&type=charm&stat=ac&Submit=Submit&tier=4",
-      "https://tob.eqresource.com/raidgear.php?class=&type=ear&stat=ac&Submit=Submit&tier=1",
-      "https://tob.eqresource.com/raidgear.php?class=&type=ear&stat=ac&Submit=Submit&tier=2",
-      "https://tob.eqresource.com/raidgear.php?class=&type=ear&stat=ac&Submit=Submit&tier=3",
-      "https://tob.eqresource.com/raidgear.php?class=&type=ear&stat=ac&Submit=Submit&tier=4",
       "https://tob.eqresource.com/raidgear.php?class=&type=neck&stat=ac&Submit=Submit&tier=1",
       "https://tob.eqresource.com/raidgear.php?class=&type=neck&stat=ac&Submit=Submit&tier=2",
       "https://tob.eqresource.com/raidgear.php?class=&type=neck&stat=ac&Submit=Submit&tier=3",
@@ -20,6 +16,10 @@
       "https://tob.eqresource.com/raidgear.php?class=&type=back&stat=ac&Submit=Submit&tier=2",
       "https://tob.eqresource.com/raidgear.php?class=&type=back&stat=ac&Submit=Submit&tier=3",
       "https://tob.eqresource.com/raidgear.php?class=&type=back&stat=ac&Submit=Submit&tier=4",
+      "https://tob.eqresource.com/raidgear.php?class=&type=ear&stat=ac&Submit=Submit&tier=1",
+      "https://tob.eqresource.com/raidgear.php?class=&type=ear&stat=ac&Submit=Submit&tier=2",
+      "https://tob.eqresource.com/raidgear.php?class=&type=ear&stat=ac&Submit=Submit&tier=3",
+      "https://tob.eqresource.com/raidgear.php?class=&type=ear&stat=ac&Submit=Submit&tier=4",
       "https://tob.eqresource.com/raidgear.php?class=&type=finger&stat=ac&Submit=Submit&tier=1",
       "https://tob.eqresource.com/raidgear.php?class=&type=finger&stat=ac&Submit=Submit&tier=2",
       "https://tob.eqresource.com/raidgear.php?class=&type=finger&stat=ac&Submit=Submit&tier=3",
@@ -28,10 +28,6 @@
       "https://tob.eqresource.com/raidgear.php?class=&type=face&stat=ac&Submit=Submit&tier=2",
       "https://tob.eqresource.com/raidgear.php?class=&type=face&stat=ac&Submit=Submit&tier=3",
       "https://tob.eqresource.com/raidgear.php?class=&type=face&stat=ac&Submit=Submit&tier=4",
-      "https://tob.eqresource.com/raidgear.php?class=&type=shoulder&stat=ac&Submit=Submit&tier=1",
-      "https://tob.eqresource.com/raidgear.php?class=&type=shoulder&stat=ac&Submit=Submit&tier=2",
-      "https://tob.eqresource.com/raidgear.php?class=&type=shoulder&stat=ac&Submit=Submit&tier=3",
-      "https://tob.eqresource.com/raidgear.php?class=&type=shoulder&stat=ac&Submit=Submit&tier=4",
       "https://tob.eqresource.com/raidgear.php?class=&type=shield&stat=damage&Submit=Submit&tier=1",
       "https://tob.eqresource.com/raidgear.php?class=&type=shield&stat=damage&Submit=Submit&tier=2",
       "https://tob.eqresource.com/raidgear.php?class=&type=shield&stat=damage&Submit=Submit&tier=3",
@@ -40,22 +36,22 @@
       "https://tob.eqresource.com/raidgear.php?class=&type=rangex&stat=ac&Submit=Submit&tier=2",
       "https://tob.eqresource.com/raidgear.php?class=&type=rangex&stat=ac&Submit=Submit&tier=3",
       "https://tob.eqresource.com/raidgear.php?class=&type=rangex&stat=ac&Submit=Submit&tier=4",
-      "https://tob.eqresource.com/raidgear.php?class=&type=waist&stat=ac&Submit=Submit&tier=1",
-      "https://tob.eqresource.com/raidgear.php?class=&type=waist&stat=ac&Submit=Submit&tier=2",
-      "https://tob.eqresource.com/raidgear.php?class=&type=waist&stat=ac&Submit=Submit&tier=3",
-      "https://tob.eqresource.com/raidgear.php?class=&type=waist&stat=ac&Submit=Submit&tier=4",
-      "https://tob.eqresource.com/raidgear.php?class=&type=hth&stat=damage&Submit=Submit&tier=1",
-      "https://tob.eqresource.com/raidgear.php?class=&type=hth&stat=damage&Submit=Submit&tier=2",
-      "https://tob.eqresource.com/raidgear.php?class=&type=hth&stat=damage&Submit=Submit&tier=3",
-      "https://tob.eqresource.com/raidgear.php?class=&type=hth&stat=damage&Submit=Submit&tier=4",
       "https://tob.eqresource.com/raidgear.php?class=&type=bow&stat=damage&Submit=Submit&tier=1",
       "https://tob.eqresource.com/raidgear.php?class=&type=bow&stat=damage&Submit=Submit&tier=2",
       "https://tob.eqresource.com/raidgear.php?class=&type=bow&stat=damage&Submit=Submit&tier=3",
       "https://tob.eqresource.com/raidgear.php?class=&type=bow&stat=damage&Submit=Submit&tier=4",
-      "https://tob.eqresource.com/raidgear.php?class=&type=1hs&stat=damage&Submit=Submit&tier=1",
-      "https://tob.eqresource.com/raidgear.php?class=&type=1hs&stat=damage&Submit=Submit&tier=2",
-      "https://tob.eqresource.com/raidgear.php?class=&type=1hs&stat=damage&Submit=Submit&tier=3",
-      "https://tob.eqresource.com/raidgear.php?class=&type=1hs&stat=damage&Submit=Submit&tier=4",
+      "https://tob.eqresource.com/raidgear.php?class=&type=shoulder&stat=ac&Submit=Submit&tier=1",
+      "https://tob.eqresource.com/raidgear.php?class=&type=shoulder&stat=ac&Submit=Submit&tier=2",
+      "https://tob.eqresource.com/raidgear.php?class=&type=shoulder&stat=ac&Submit=Submit&tier=3",
+      "https://tob.eqresource.com/raidgear.php?class=&type=shoulder&stat=ac&Submit=Submit&tier=4",
+      "https://tob.eqresource.com/raidgear.php?class=&type=hth&stat=damage&Submit=Submit&tier=1",
+      "https://tob.eqresource.com/raidgear.php?class=&type=hth&stat=damage&Submit=Submit&tier=2",
+      "https://tob.eqresource.com/raidgear.php?class=&type=hth&stat=damage&Submit=Submit&tier=3",
+      "https://tob.eqresource.com/raidgear.php?class=&type=hth&stat=damage&Submit=Submit&tier=4",
+      "https://tob.eqresource.com/raidgear.php?class=&type=waist&stat=ac&Submit=Submit&tier=1",
+      "https://tob.eqresource.com/raidgear.php?class=&type=waist&stat=ac&Submit=Submit&tier=2",
+      "https://tob.eqresource.com/raidgear.php?class=&type=waist&stat=ac&Submit=Submit&tier=3",
+      "https://tob.eqresource.com/raidgear.php?class=&type=waist&stat=ac&Submit=Submit&tier=4",
       "https://tob.eqresource.com/raidgear.php?class=&type=1hb&stat=damage&Submit=Submit&tier=1",
       "https://tob.eqresource.com/raidgear.php?class=&type=1hb&stat=damage&Submit=Submit&tier=2",
       "https://tob.eqresource.com/raidgear.php?class=&type=1hb&stat=damage&Submit=Submit&tier=3",
@@ -64,18 +60,22 @@
       "https://tob.eqresource.com/raidgear.php?class=&type=1hp&stat=damage&Submit=Submit&tier=2",
       "https://tob.eqresource.com/raidgear.php?class=&type=1hp&stat=damage&Submit=Submit&tier=3",
       "https://tob.eqresource.com/raidgear.php?class=&type=1hp&stat=damage&Submit=Submit&tier=4",
+      "https://tob.eqresource.com/raidgear.php?class=&type=1hs&stat=damage&Submit=Submit&tier=1",
+      "https://tob.eqresource.com/raidgear.php?class=&type=1hs&stat=damage&Submit=Submit&tier=2",
+      "https://tob.eqresource.com/raidgear.php?class=&type=1hs&stat=damage&Submit=Submit&tier=3",
+      "https://tob.eqresource.com/raidgear.php?class=&type=1hs&stat=damage&Submit=Submit&tier=4",
       "https://tob.eqresource.com/raidgear.php?class=&type=2hs&stat=damage&Submit=Submit&tier=1",
       "https://tob.eqresource.com/raidgear.php?class=&type=2hs&stat=damage&Submit=Submit&tier=2",
       "https://tob.eqresource.com/raidgear.php?class=&type=2hs&stat=damage&Submit=Submit&tier=3",
       "https://tob.eqresource.com/raidgear.php?class=&type=2hs&stat=damage&Submit=Submit&tier=4",
-      "https://tob.eqresource.com/raidgear.php?class=&type=2hb&stat=damage&Submit=Submit&tier=1",
-      "https://tob.eqresource.com/raidgear.php?class=&type=2hb&stat=damage&Submit=Submit&tier=2",
-      "https://tob.eqresource.com/raidgear.php?class=&type=2hb&stat=damage&Submit=Submit&tier=3",
-      "https://tob.eqresource.com/raidgear.php?class=&type=2hb&stat=damage&Submit=Submit&tier=4",
       "https://tob.eqresource.com/raidgear.php?class=&type=2hp&stat=damage&Submit=Submit&tier=1",
       "https://tob.eqresource.com/raidgear.php?class=&type=2hp&stat=damage&Submit=Submit&tier=2",
       "https://tob.eqresource.com/raidgear.php?class=&type=2hp&stat=damage&Submit=Submit&tier=3",
-      "https://tob.eqresource.com/raidgear.php?class=&type=2hp&stat=damage&Submit=Submit&tier=4"
+      "https://tob.eqresource.com/raidgear.php?class=&type=2hp&stat=damage&Submit=Submit&tier=4",
+      "https://tob.eqresource.com/raidgear.php?class=&type=2hb&stat=damage&Submit=Submit&tier=1",
+      "https://tob.eqresource.com/raidgear.php?class=&type=2hb&stat=damage&Submit=Submit&tier=2",
+      "https://tob.eqresource.com/raidgear.php?class=&type=2hb&stat=damage&Submit=Submit&tier=3",
+      "https://tob.eqresource.com/raidgear.php?class=&type=2hb&stat=damage&Submit=Submit&tier=4"
     ],
     "items": [
       {
@@ -114,7 +114,8 @@
         "icon_id": "5474",
         "focus": "",
         "effect": "",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 173602,
@@ -152,7 +153,8 @@
         "icon_id": "5475",
         "focus": "",
         "effect": "",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 173603,
@@ -190,7 +192,8 @@
         "icon_id": "5473",
         "focus": "",
         "effect": "",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 173604,
@@ -228,7 +231,8 @@
         "icon_id": "5476",
         "focus": "",
         "effect": "Faerune",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 173605,
@@ -266,7 +270,8 @@
         "icon_id": "5478",
         "focus": "",
         "effect": "Cleave IX - 51",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 173606,
@@ -304,7 +309,8 @@
         "icon_id": "5477",
         "focus": "",
         "effect": "Ferocity XIII",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 173607,
@@ -342,7 +348,8 @@
         "icon_id": "5472",
         "focus": "Fortitude Discipline Duration",
         "effect": "Roaring Shield",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 173608,
@@ -381,7 +388,8 @@
         "icon_id": "5474",
         "focus": "Venomous Embrace",
         "effect": "",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 173609,
@@ -420,7 +428,8 @@
         "icon_id": "5475",
         "focus": "",
         "effect": "",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 173610,
@@ -459,7 +468,8 @@
         "icon_id": "5473",
         "focus": "Reverent Tempo",
         "effect": "",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 173611,
@@ -498,7 +508,8 @@
         "icon_id": "5476",
         "focus": "Arcane Embrace",
         "effect": "Faerune",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 173612,
@@ -537,7 +548,8 @@
         "icon_id": "5478",
         "focus": "",
         "effect": "Cleave IX - 51",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 173613,
@@ -576,7 +588,8 @@
         "icon_id": "5477",
         "focus": "Pestilent Alacrity",
         "effect": "Ferocity XIII",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 173614,
@@ -615,7 +628,8 @@
         "icon_id": "5472",
         "focus": "Merciful Remedy",
         "effect": "Merciful Shield",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 173615,
@@ -655,7 +669,8 @@
         "icon_id": "5474",
         "focus": "",
         "effect": "",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 173616,
@@ -695,7 +710,8 @@
         "icon_id": "5475",
         "focus": "",
         "effect": "",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 173617,
@@ -735,7 +751,8 @@
         "icon_id": "5473",
         "focus": "Reverent Tempo",
         "effect": "",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 173618,
@@ -775,7 +792,8 @@
         "icon_id": "5476",
         "focus": "Arcane Embrace",
         "effect": "Faerune",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 173619,
@@ -815,7 +833,8 @@
         "icon_id": "5478",
         "focus": "",
         "effect": "Cleave IX - 51",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 173620,
@@ -855,7 +874,8 @@
         "icon_id": "5477",
         "focus": "Pestilent Alacrity",
         "effect": "Ferocity XIII",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 173621,
@@ -895,7 +915,8 @@
         "icon_id": "5472",
         "focus": "Deflection Discipline Duration",
         "effect": "Rousing Zeal",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 173622,
@@ -935,7 +956,8 @@
         "icon_id": "5453",
         "focus": "",
         "effect": "",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 173623,
@@ -975,7 +997,8 @@
         "icon_id": "5454",
         "focus": "Chilling Embrace",
         "effect": "",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 173624,
@@ -1015,7 +1038,8 @@
         "icon_id": "5452",
         "focus": "Reverent Tempo",
         "effect": "",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 173625,
@@ -1055,7 +1079,8 @@
         "icon_id": "5455",
         "focus": "Arcane Embrace",
         "effect": "Faerune",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 173626,
@@ -1095,7 +1120,8 @@
         "icon_id": "5457",
         "focus": "Smoldering Embrace",
         "effect": "Cleave IX - 51",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 173627,
@@ -1135,7 +1161,8 @@
         "icon_id": "5456",
         "focus": "Pestilent Alacrity",
         "effect": "Ferocity XIII",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 173628,
@@ -1175,7 +1202,8 @@
         "icon_id": "5451",
         "focus": "Focused Arrowgale Damage",
         "effect": "Natural Alignment",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 173629,
@@ -1215,7 +1243,8 @@
         "icon_id": "5474",
         "focus": "Venomous Embrace",
         "effect": "",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 173630,
@@ -1255,7 +1284,8 @@
         "icon_id": "5475",
         "focus": "",
         "effect": "",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 173631,
@@ -1295,7 +1325,8 @@
         "icon_id": "5473",
         "focus": "Reverent Tempo",
         "effect": "",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 173632,
@@ -1335,7 +1366,8 @@
         "icon_id": "5476",
         "focus": "Arcane Embrace",
         "effect": "Faerune",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 173633,
@@ -1375,7 +1407,8 @@
         "icon_id": "5478",
         "focus": "",
         "effect": "Cleave IX - 51",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 173634,
@@ -1415,7 +1448,8 @@
         "icon_id": "5477",
         "focus": "Pestilent Alacrity",
         "effect": "Ferocity XIII",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 173635,
@@ -1455,7 +1489,8 @@
         "icon_id": "5472",
         "focus": "Deflection Discipline Duration",
         "effect": "Rousing Consumption",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 173636,
@@ -1494,7 +1529,8 @@
         "icon_id": "5327",
         "focus": "",
         "effect": "",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 173637,
@@ -1533,7 +1569,8 @@
         "icon_id": "5328",
         "focus": "Chilling Embrace",
         "effect": "",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 173638,
@@ -1572,7 +1609,8 @@
         "icon_id": "5326",
         "focus": "Reverent Tempo",
         "effect": "",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 173639,
@@ -1611,7 +1649,8 @@
         "icon_id": "5329",
         "focus": "Arcane Embrace",
         "effect": "Faerune",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 173640,
@@ -1650,7 +1689,8 @@
         "icon_id": "5331",
         "focus": "Smoldering Embrace",
         "effect": "",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 173641,
@@ -1689,7 +1729,8 @@
         "icon_id": "5330",
         "focus": "Pestilent Alacrity",
         "effect": "",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 173642,
@@ -1728,7 +1769,8 @@
         "icon_id": "5325",
         "focus": "Remote Sunblaze Reuse Time",
         "effect": "Nature's Will",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 173643,
@@ -1766,7 +1808,8 @@
         "icon_id": "5327",
         "focus": "",
         "effect": "",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 173644,
@@ -1804,7 +1847,8 @@
         "icon_id": "5328",
         "focus": "",
         "effect": "",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 173645,
@@ -1842,7 +1886,8 @@
         "icon_id": "5326",
         "focus": "",
         "effect": "",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 173646,
@@ -1880,7 +1925,8 @@
         "icon_id": "5329",
         "focus": "",
         "effect": "Faerune",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 173647,
@@ -1918,7 +1964,8 @@
         "icon_id": "5331",
         "focus": "",
         "effect": "Cleave IX - 51",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 173648,
@@ -1956,7 +2003,8 @@
         "icon_id": "5330",
         "focus": "",
         "effect": "Ferocity XIII",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 173649,
@@ -1994,7 +2042,8 @@
         "icon_id": "5325",
         "focus": "Earthforce Discipline Reuse Time",
         "effect": "Seven Chakras Heel Technique",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 173650,
@@ -2033,7 +2082,8 @@
         "icon_id": "5474",
         "focus": "",
         "effect": "",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 173651,
@@ -2072,7 +2122,8 @@
         "icon_id": "5475",
         "focus": "Percussion Resonance 35",
         "effect": "",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 173652,
@@ -2111,7 +2162,8 @@
         "icon_id": "5473",
         "focus": "Singing Resonance 35",
         "effect": "",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 173653,
@@ -2150,7 +2202,8 @@
         "icon_id": "5476",
         "focus": "Brass Resonance 35",
         "effect": "Faerune",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 173654,
@@ -2189,7 +2242,8 @@
         "icon_id": "5478",
         "focus": "String Resonance 35",
         "effect": "Cleave IX - 51",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 173655,
@@ -2228,7 +2282,8 @@
         "icon_id": "5477",
         "focus": "Wind Resonance 36",
         "effect": "Ferocity XIII",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 173656,
@@ -2267,7 +2322,8 @@
         "icon_id": "5472",
         "focus": "Thousand Blades Reuse Time",
         "effect": "Mixolydian Arpeggio",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 173657,
@@ -2305,7 +2361,8 @@
         "icon_id": "5453",
         "focus": "",
         "effect": "",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 173658,
@@ -2343,7 +2400,8 @@
         "icon_id": "5454",
         "focus": "",
         "effect": "",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 173659,
@@ -2381,7 +2439,8 @@
         "icon_id": "5452",
         "focus": "",
         "effect": "",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 173660,
@@ -2419,7 +2478,8 @@
         "icon_id": "5455",
         "focus": "",
         "effect": "Faerune",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 173661,
@@ -2457,7 +2517,8 @@
         "icon_id": "5457",
         "focus": "",
         "effect": "Cleave IX - 51",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 173662,
@@ -2495,7 +2556,8 @@
         "icon_id": "5456",
         "focus": "",
         "effect": "Secretion of the Mamba; Ferocity XIII",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 173663,
@@ -2533,7 +2595,8 @@
         "icon_id": "5451",
         "focus": "Executioner Discipline Reuse Time",
         "effect": "Poisoned Bladestorm",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 173664,
@@ -2572,7 +2635,8 @@
         "icon_id": "5453",
         "focus": "Venomous Embrace",
         "effect": "",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 173665,
@@ -2611,7 +2675,8 @@
         "icon_id": "5454",
         "focus": "Chilling Embrace",
         "effect": "",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 173666,
@@ -2650,7 +2715,8 @@
         "icon_id": "5452",
         "focus": "Reverent Tempo",
         "effect": "",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 173667,
@@ -2689,7 +2755,8 @@
         "icon_id": "5455",
         "focus": "Arcane Embrace",
         "effect": "Faerune",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 173668,
@@ -2728,7 +2795,8 @@
         "icon_id": "5457",
         "focus": "",
         "effect": "Cleave IX - 51",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 173669,
@@ -2767,7 +2835,8 @@
         "icon_id": "5456",
         "focus": "Pestilent Alacrity",
         "effect": "Ferocity XIII",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 173670,
@@ -2806,7 +2875,8 @@
         "icon_id": "5451",
         "focus": "Roar Duration",
         "effect": "Rejuvenation of the Ancestors",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 173671,
@@ -2844,7 +2914,8 @@
         "icon_id": "5327",
         "focus": "Venomous Embrace",
         "effect": "",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 173672,
@@ -2882,7 +2953,8 @@
         "icon_id": "5328",
         "focus": "",
         "effect": "",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 173673,
@@ -2920,7 +2992,8 @@
         "icon_id": "5326",
         "focus": "Reverent Tempo",
         "effect": "",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 173674,
@@ -2958,7 +3031,8 @@
         "icon_id": "5329",
         "focus": "Arcane Embrace",
         "effect": "Faerune",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 173675,
@@ -2996,7 +3070,8 @@
         "icon_id": "5331",
         "focus": "Smoldering Embrace",
         "effect": "",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 173676,
@@ -3034,7 +3109,8 @@
         "icon_id": "5330",
         "focus": "Pestilent Alacrity",
         "effect": "",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 173677,
@@ -3072,7 +3148,8 @@
         "icon_id": "2717",
         "focus": "Pyre & Swift Sickness Critical",
         "effect": "Consuming Magic",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 173678,
@@ -3110,7 +3187,8 @@
         "icon_id": "5327",
         "focus": "",
         "effect": "",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 173679,
@@ -3148,7 +3226,8 @@
         "icon_id": "5328",
         "focus": "Chilling Embrace",
         "effect": "",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 173680,
@@ -3186,7 +3265,8 @@
         "icon_id": "5326",
         "focus": "Reverent Tempo",
         "effect": "",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 173681,
@@ -3224,7 +3304,8 @@
         "icon_id": "5329",
         "focus": "Arcane Embrace",
         "effect": "Faerune",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 173682,
@@ -3262,7 +3343,8 @@
         "icon_id": "5331",
         "focus": "Smoldering Embrace",
         "effect": "",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 173683,
@@ -3300,7 +3382,8 @@
         "icon_id": "5330",
         "focus": "Pestilent Alacrity",
         "effect": "",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 173684,
@@ -3338,7 +3421,8 @@
         "icon_id": "2717",
         "focus": "Ethereal Critical Damage",
         "effect": "Weave of Reclamation",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 173685,
@@ -3376,7 +3460,8 @@
         "icon_id": "5327",
         "focus": "",
         "effect": "",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 173686,
@@ -3414,7 +3499,8 @@
         "icon_id": "5328",
         "focus": "",
         "effect": "",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 173687,
@@ -3452,7 +3538,8 @@
         "icon_id": "5326",
         "focus": "Reverent Tempo",
         "effect": "",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 173688,
@@ -3490,7 +3577,8 @@
         "icon_id": "5329",
         "focus": "Arcane Embrace",
         "effect": "Faerune",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 173689,
@@ -3528,7 +3616,8 @@
         "icon_id": "5331",
         "focus": "Smoldering Embrace",
         "effect": "",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 173690,
@@ -3566,7 +3655,8 @@
         "icon_id": "5330",
         "focus": "Pestilent Alacrity",
         "effect": "",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 173691,
@@ -3604,7 +3694,8 @@
         "icon_id": "2717",
         "focus": "Spear of Molten Arcronite Critical Damage",
         "effect": "Zeal of the Elements XIII",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 173692,
@@ -3642,7 +3733,8 @@
         "icon_id": "5327",
         "focus": "Venomous Embrace",
         "effect": "",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 173693,
@@ -3680,7 +3772,8 @@
         "icon_id": "5328",
         "focus": "",
         "effect": "",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 173694,
@@ -3718,7 +3811,8 @@
         "icon_id": "5326",
         "focus": "Reverent Tempo",
         "effect": "",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 173695,
@@ -3756,7 +3850,8 @@
         "icon_id": "5329",
         "focus": "Arcane Embrace",
         "effect": "Faerune",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 173696,
@@ -3794,7 +3889,8 @@
         "icon_id": "5331",
         "focus": "",
         "effect": "",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 173697,
@@ -3832,7 +3928,8 @@
         "icon_id": "5330",
         "focus": "Pestilent Alacrity",
         "effect": "",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 173698,
@@ -3870,7 +3967,8 @@
         "icon_id": "2717",
         "focus": "Mindslash Critical Damage",
         "effect": "Cerebral Assault",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 173699,
@@ -3910,7 +4008,8 @@
         "icon_id": "5327",
         "focus": "Venomous Embrace",
         "effect": "",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 173700,
@@ -3950,7 +4049,8 @@
         "icon_id": "5328",
         "focus": "Chilling Embrace",
         "effect": "",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 173701,
@@ -3990,7 +4090,8 @@
         "icon_id": "5326",
         "focus": "Reverent Tempo",
         "effect": "",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 173702,
@@ -4030,7 +4131,8 @@
         "icon_id": "5329",
         "focus": "",
         "effect": "Faerune",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 173703,
@@ -4070,7 +4172,8 @@
         "icon_id": "5331",
         "focus": "",
         "effect": "Cleave IX - 51",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 173704,
@@ -4110,7 +4213,8 @@
         "icon_id": "5330",
         "focus": "Pestilent Alacrity",
         "effect": "Ferocity XIII",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 173705,
@@ -4150,7 +4254,8 @@
         "icon_id": "5325",
         "focus": "Frozen Miasma Critical Damage",
         "effect": "Fury of the Beast",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 173706,
@@ -4188,7 +4293,8 @@
         "icon_id": "5453",
         "focus": "",
         "effect": "",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 173707,
@@ -4226,7 +4332,8 @@
         "icon_id": "5454",
         "focus": "",
         "effect": "Battlerager's Strength",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 173708,
@@ -4264,7 +4371,8 @@
         "icon_id": "5452",
         "focus": "",
         "effect": "",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 173709,
@@ -4302,7 +4410,8 @@
         "icon_id": "5455",
         "focus": "",
         "effect": "Faerune",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 173710,
@@ -4340,7 +4449,8 @@
         "icon_id": "5457",
         "focus": "",
         "effect": "Cleave IX - 51",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 173711,
@@ -4378,7 +4488,8 @@
         "icon_id": "5456",
         "focus": "",
         "effect": "Ferocity XIII",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 173712,
@@ -4416,7 +4527,8 @@
         "icon_id": "5451",
         "focus": "Brutal Discipline Reuse Time",
         "effect": "Shield of Blood",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 173801,
@@ -4454,7 +4566,8 @@
         "icon_id": "5089",
         "focus": "",
         "effect": "",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 173802,
@@ -4492,7 +4605,8 @@
         "icon_id": "5090",
         "focus": "",
         "effect": "",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 173803,
@@ -4530,7 +4644,8 @@
         "icon_id": "5088",
         "focus": "",
         "effect": "",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 173804,
@@ -4568,7 +4683,8 @@
         "icon_id": "5091",
         "focus": "",
         "effect": "Faerune",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 173805,
@@ -4606,7 +4722,8 @@
         "icon_id": "5093",
         "focus": "",
         "effect": "Cleave IX - 51",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 173806,
@@ -4644,7 +4761,8 @@
         "icon_id": "5092",
         "focus": "",
         "effect": "Ferocity XIII",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 173807,
@@ -4682,7 +4800,8 @@
         "icon_id": "5087",
         "focus": "Fortitude Discipline Duration",
         "effect": "Roaring Shield",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 173808,
@@ -4721,7 +4840,8 @@
         "icon_id": "5089",
         "focus": "Venomous Embrace",
         "effect": "",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 173809,
@@ -4760,7 +4880,8 @@
         "icon_id": "5090",
         "focus": "",
         "effect": "",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 173810,
@@ -4799,7 +4920,8 @@
         "icon_id": "5088",
         "focus": "Reverent Tempo",
         "effect": "",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 173811,
@@ -4838,7 +4960,8 @@
         "icon_id": "5091",
         "focus": "Arcane Embrace",
         "effect": "Faerune",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 173812,
@@ -4877,7 +5000,8 @@
         "icon_id": "5093",
         "focus": "",
         "effect": "Cleave IX - 51",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 173813,
@@ -4916,7 +5040,8 @@
         "icon_id": "5092",
         "focus": "Pestilent Alacrity",
         "effect": "Ferocity XIII",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 173814,
@@ -4955,7 +5080,8 @@
         "icon_id": "5087",
         "focus": "Merciful Remedy",
         "effect": "Merciful Shield",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 173815,
@@ -4995,7 +5121,8 @@
         "icon_id": "5089",
         "focus": "",
         "effect": "",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 173816,
@@ -5035,7 +5162,8 @@
         "icon_id": "5090",
         "focus": "",
         "effect": "",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 173817,
@@ -5075,7 +5203,8 @@
         "icon_id": "5088",
         "focus": "Reverent Tempo",
         "effect": "",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 173818,
@@ -5115,7 +5244,8 @@
         "icon_id": "5091",
         "focus": "Arcane Embrace",
         "effect": "Faerune",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 173819,
@@ -5155,7 +5285,8 @@
         "icon_id": "5093",
         "focus": "",
         "effect": "Cleave IX - 51",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 173820,
@@ -5195,7 +5326,8 @@
         "icon_id": "5092",
         "focus": "Pestilent Alacrity",
         "effect": "Ferocity XIII",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 173821,
@@ -5235,7 +5367,8 @@
         "icon_id": "5087",
         "focus": "Deflection Discipline Duration",
         "effect": "Rousing Zeal",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 173822,
@@ -5275,7 +5408,8 @@
         "icon_id": "5201",
         "focus": "",
         "effect": "",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 173823,
@@ -5315,7 +5449,8 @@
         "icon_id": "5202",
         "focus": "Chilling Embrace",
         "effect": "",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 173824,
@@ -5355,7 +5490,8 @@
         "icon_id": "5200",
         "focus": "Reverent Tempo",
         "effect": "",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 173825,
@@ -5395,7 +5531,8 @@
         "icon_id": "5203",
         "focus": "Arcane Embrace",
         "effect": "Faerune",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 173826,
@@ -5435,7 +5572,8 @@
         "icon_id": "5205",
         "focus": "Smoldering Embrace",
         "effect": "Cleave IX - 51",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 173827,
@@ -5475,7 +5613,8 @@
         "icon_id": "5204",
         "focus": "Pestilent Alacrity",
         "effect": "Ferocity XIII",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 173828,
@@ -5515,7 +5654,8 @@
         "icon_id": "5199",
         "focus": "Focused Arrowgale Damage",
         "effect": "Natural Alignment",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 173829,
@@ -5555,7 +5695,8 @@
         "icon_id": "5089",
         "focus": "Venomous Embrace",
         "effect": "",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 173830,
@@ -5595,7 +5736,8 @@
         "icon_id": "5090",
         "focus": "",
         "effect": "",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 173831,
@@ -5635,7 +5777,8 @@
         "icon_id": "5088",
         "focus": "Reverent Tempo",
         "effect": "",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 173832,
@@ -5675,7 +5818,8 @@
         "icon_id": "5091",
         "focus": "Arcane Embrace",
         "effect": "Faerune",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 173833,
@@ -5715,7 +5859,8 @@
         "icon_id": "5093",
         "focus": "",
         "effect": "Cleave IX - 51",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 173834,
@@ -5755,7 +5900,8 @@
         "icon_id": "5092",
         "focus": "Pestilent Alacrity",
         "effect": "Ferocity XIII",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 173835,
@@ -5795,7 +5941,8 @@
         "icon_id": "5087",
         "focus": "Deflection Discipline Duration",
         "effect": "Rousing Consumption",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 173836,
@@ -5834,7 +5981,8 @@
         "icon_id": "5292",
         "focus": "",
         "effect": "",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 173837,
@@ -5873,7 +6021,8 @@
         "icon_id": "5293",
         "focus": "Chilling Embrace",
         "effect": "",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 173838,
@@ -5912,7 +6061,8 @@
         "icon_id": "5291",
         "focus": "Reverent Tempo",
         "effect": "",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 173839,
@@ -5951,7 +6101,8 @@
         "icon_id": "5294",
         "focus": "Arcane Embrace",
         "effect": "Faerune",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 173840,
@@ -5990,7 +6141,8 @@
         "icon_id": "5296",
         "focus": "Smoldering Embrace",
         "effect": "",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 173841,
@@ -6029,7 +6181,8 @@
         "icon_id": "5295",
         "focus": "Pestilent Alacrity",
         "effect": "",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 173842,
@@ -6068,7 +6221,8 @@
         "icon_id": "5290",
         "focus": "Remote Sunblaze Reuse Time",
         "effect": "Nature's Will",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 173843,
@@ -6106,7 +6260,8 @@
         "icon_id": "5292",
         "focus": "",
         "effect": "",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 173844,
@@ -6144,7 +6299,8 @@
         "icon_id": "5293",
         "focus": "",
         "effect": "",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 173845,
@@ -6182,7 +6338,8 @@
         "icon_id": "5291",
         "focus": "",
         "effect": "",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 173846,
@@ -6220,7 +6377,8 @@
         "icon_id": "5294",
         "focus": "",
         "effect": "Faerune",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 173847,
@@ -6258,7 +6416,8 @@
         "icon_id": "5296",
         "focus": "",
         "effect": "Cleave IX - 51",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 173848,
@@ -6296,7 +6455,8 @@
         "icon_id": "5295",
         "focus": "",
         "effect": "Ferocity XIII",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 173849,
@@ -6334,7 +6494,8 @@
         "icon_id": "5290",
         "focus": "Earthforce Discipline Reuse Time",
         "effect": "Seven Chakras Heel Technique",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 173850,
@@ -6373,7 +6534,8 @@
         "icon_id": "5089",
         "focus": "",
         "effect": "",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 173851,
@@ -6412,7 +6574,8 @@
         "icon_id": "5090",
         "focus": "Percussion Resonance 35",
         "effect": "",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 173852,
@@ -6451,7 +6614,8 @@
         "icon_id": "5088",
         "focus": "Singing Resonance 35",
         "effect": "",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 173853,
@@ -6490,7 +6654,8 @@
         "icon_id": "5091",
         "focus": "Brass Resonance 35",
         "effect": "Faerune",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 173854,
@@ -6529,7 +6694,8 @@
         "icon_id": "5093",
         "focus": "String Resonance 35",
         "effect": "Cleave IX - 51",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 173855,
@@ -6568,7 +6734,8 @@
         "icon_id": "5092",
         "focus": "Wind Resonance 36",
         "effect": "Ferocity XIII",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 173856,
@@ -6607,7 +6774,8 @@
         "icon_id": "5087",
         "focus": "Thousand Blades Reuse Time",
         "effect": "Mixolydian Arpeggio",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 173857,
@@ -6645,7 +6813,8 @@
         "icon_id": "5201",
         "focus": "",
         "effect": "",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 173858,
@@ -6683,7 +6852,8 @@
         "icon_id": "5202",
         "focus": "",
         "effect": "",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 173859,
@@ -6721,7 +6891,8 @@
         "icon_id": "5200",
         "focus": "",
         "effect": "",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 173860,
@@ -6759,7 +6930,8 @@
         "icon_id": "5203",
         "focus": "",
         "effect": "Faerune",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 173861,
@@ -6797,7 +6969,8 @@
         "icon_id": "5205",
         "focus": "",
         "effect": "Cleave IX - 51",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 173862,
@@ -6835,7 +7008,8 @@
         "icon_id": "5204",
         "focus": "",
         "effect": "Secretion of the Mamba; Ferocity XIII",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 173863,
@@ -6873,7 +7047,8 @@
         "icon_id": "5199",
         "focus": "Executioner Discipline Reuse Time",
         "effect": "Poisoned Bladestorm",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 173864,
@@ -6912,7 +7087,8 @@
         "icon_id": "5201",
         "focus": "Venomous Embrace",
         "effect": "",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 173865,
@@ -6951,7 +7127,8 @@
         "icon_id": "5202",
         "focus": "Chilling Embrace",
         "effect": "",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 173866,
@@ -6990,7 +7167,8 @@
         "icon_id": "5200",
         "focus": "Reverent Tempo",
         "effect": "",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 173867,
@@ -7029,7 +7207,8 @@
         "icon_id": "5203",
         "focus": "Arcane Embrace",
         "effect": "Faerune",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 173868,
@@ -7068,7 +7247,8 @@
         "icon_id": "5205",
         "focus": "",
         "effect": "Cleave IX - 51",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 173869,
@@ -7107,7 +7287,8 @@
         "icon_id": "5204",
         "focus": "Pestilent Alacrity",
         "effect": "Ferocity XIII",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 173870,
@@ -7146,7 +7327,8 @@
         "icon_id": "5199",
         "focus": "Roar Duration",
         "effect": "Rejuvenation of the Ancestors",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 173871,
@@ -7184,7 +7366,8 @@
         "icon_id": "5292",
         "focus": "Venomous Embrace",
         "effect": "",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 173872,
@@ -7222,7 +7405,8 @@
         "icon_id": "5293",
         "focus": "",
         "effect": "",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 173873,
@@ -7260,7 +7444,8 @@
         "icon_id": "5291",
         "focus": "Reverent Tempo",
         "effect": "",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 173874,
@@ -7298,7 +7483,8 @@
         "icon_id": "5294",
         "focus": "Arcane Embrace",
         "effect": "Faerune",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 173875,
@@ -7336,7 +7522,8 @@
         "icon_id": "5296",
         "focus": "Smoldering Embrace",
         "effect": "",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 173876,
@@ -7374,7 +7561,8 @@
         "icon_id": "5295",
         "focus": "Pestilent Alacrity",
         "effect": "",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 173877,
@@ -7412,7 +7600,8 @@
         "icon_id": "2767",
         "focus": "Pyre & Swift Sickness Critical",
         "effect": "Consuming Magic",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 173878,
@@ -7450,7 +7639,8 @@
         "icon_id": "5292",
         "focus": "",
         "effect": "",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 173879,
@@ -7488,7 +7678,8 @@
         "icon_id": "5293",
         "focus": "Chilling Embrace",
         "effect": "",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 173880,
@@ -7526,7 +7717,8 @@
         "icon_id": "5291",
         "focus": "Reverent Tempo",
         "effect": "",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 173881,
@@ -7564,7 +7756,8 @@
         "icon_id": "5294",
         "focus": "Arcane Embrace",
         "effect": "Faerune",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 173882,
@@ -7602,7 +7795,8 @@
         "icon_id": "5296",
         "focus": "Smoldering Embrace",
         "effect": "",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 173883,
@@ -7640,7 +7834,8 @@
         "icon_id": "5295",
         "focus": "Pestilent Alacrity",
         "effect": "",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 173884,
@@ -7678,7 +7873,8 @@
         "icon_id": "2767",
         "focus": "Ethereal Critical Damage",
         "effect": "Weave of Reclamation",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 173885,
@@ -7716,7 +7912,8 @@
         "icon_id": "5292",
         "focus": "",
         "effect": "",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 173886,
@@ -7754,7 +7951,8 @@
         "icon_id": "5293",
         "focus": "",
         "effect": "",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 173887,
@@ -7792,7 +7990,8 @@
         "icon_id": "5291",
         "focus": "Reverent Tempo",
         "effect": "",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 173888,
@@ -7830,7 +8029,8 @@
         "icon_id": "5294",
         "focus": "Arcane Embrace",
         "effect": "Faerune",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 173889,
@@ -7868,7 +8068,8 @@
         "icon_id": "5296",
         "focus": "Smoldering Embrace",
         "effect": "",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 173890,
@@ -7906,7 +8107,8 @@
         "icon_id": "5295",
         "focus": "Pestilent Alacrity",
         "effect": "",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 173891,
@@ -7944,7 +8146,8 @@
         "icon_id": "2767",
         "focus": "Spear of Molten Arcronite Critical Damage",
         "effect": "Zeal of the Elements XIII",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 173892,
@@ -7982,7 +8185,8 @@
         "icon_id": "5292",
         "focus": "Venomous Embrace",
         "effect": "",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 173893,
@@ -8020,7 +8224,8 @@
         "icon_id": "5293",
         "focus": "",
         "effect": "",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 173894,
@@ -8058,7 +8263,8 @@
         "icon_id": "5291",
         "focus": "Reverent Tempo",
         "effect": "",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 173895,
@@ -8096,7 +8302,8 @@
         "icon_id": "5294",
         "focus": "Arcane Embrace",
         "effect": "Faerune",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 173896,
@@ -8134,7 +8341,8 @@
         "icon_id": "5296",
         "focus": "",
         "effect": "",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 173897,
@@ -8172,7 +8380,8 @@
         "icon_id": "5295",
         "focus": "Pestilent Alacrity",
         "effect": "",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 173898,
@@ -8210,7 +8419,8 @@
         "icon_id": "2767",
         "focus": "Mindslash Critical Damage",
         "effect": "Cerebral Assault",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 173899,
@@ -8250,7 +8460,8 @@
         "icon_id": "5292",
         "focus": "Venomous Embrace",
         "effect": "",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 173900,
@@ -8290,7 +8501,8 @@
         "icon_id": "5293",
         "focus": "Chilling Embrace",
         "effect": "",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 173901,
@@ -8330,7 +8542,8 @@
         "icon_id": "5291",
         "focus": "Reverent Tempo",
         "effect": "",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 173902,
@@ -8370,7 +8583,8 @@
         "icon_id": "5294",
         "focus": "",
         "effect": "Faerune",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 173903,
@@ -8410,7 +8624,8 @@
         "icon_id": "5296",
         "focus": "",
         "effect": "Cleave IX - 51",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 173904,
@@ -8450,7 +8665,8 @@
         "icon_id": "5295",
         "focus": "Pestilent Alacrity",
         "effect": "Ferocity XIII",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 173905,
@@ -8490,7 +8706,8 @@
         "icon_id": "5290",
         "focus": "Frozen Miasma Critical Damage",
         "effect": "Fury of the Beast",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 173906,
@@ -8528,7 +8745,8 @@
         "icon_id": "5201",
         "focus": "",
         "effect": "",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 173907,
@@ -8566,7 +8784,8 @@
         "icon_id": "5202",
         "focus": "",
         "effect": "Battlerager's Strength",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 173908,
@@ -8604,7 +8823,8 @@
         "icon_id": "5200",
         "focus": "",
         "effect": "",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 173909,
@@ -8642,7 +8862,8 @@
         "icon_id": "5203",
         "focus": "",
         "effect": "Faerune",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 173910,
@@ -8680,7 +8901,8 @@
         "icon_id": "5205",
         "focus": "",
         "effect": "Cleave IX - 51",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 173911,
@@ -8718,7 +8940,8 @@
         "icon_id": "5204",
         "focus": "",
         "effect": "Ferocity XIII",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 173912,
@@ -8756,7 +8979,8 @@
         "icon_id": "5199",
         "focus": "Brutal Discipline Reuse Time",
         "effect": "Shield of Blood",
-        "source": "EQ Resource raidarmor"
+        "source": "EQ Resource raidarmor",
+        "prestige": true
       },
       {
         "item_id": 173740,
@@ -8812,7 +9036,8 @@
         "icon_id": "2464",
         "focus": "",
         "effect": "Geomantra XXIX",
-        "source": "EQ Resource raidgear"
+        "source": "EQ Resource raidgear",
+        "prestige": true
       },
       {
         "item_id": 173738,
@@ -8868,7 +9093,8 @@
         "icon_id": "2889",
         "focus": "",
         "effect": "Geomantra XXIX",
-        "source": "EQ Resource raidgear"
+        "source": "EQ Resource raidgear",
+        "prestige": true
       },
       {
         "item_id": 173940,
@@ -8924,7 +9150,8 @@
         "icon_id": "6206",
         "focus": "",
         "effect": "Geomantra XXIX",
-        "source": "EQ Resource raidgear"
+        "source": "EQ Resource raidgear",
+        "prestige": true
       },
       {
         "item_id": 173938,
@@ -8980,7 +9207,8 @@
         "icon_id": "6210",
         "focus": "",
         "effect": "Geomantra XXIX",
-        "source": "EQ Resource raidgear"
+        "source": "EQ Resource raidgear",
+        "prestige": true
       },
       {
         "item_id": 173939,
@@ -9036,429 +9264,8 @@
         "icon_id": "6207",
         "focus": "",
         "effect": "Geomantra XXIX",
-        "source": "EQ Resource raidgear"
-      },
-      {
-        "item_id": 173714,
-        "name": "Ritual Master's Bauble",
-        "stats": {
-          "ac": 542,
-          "hp": 18048,
-          "mana": 17895,
-          "endurance": 17895,
-          "hstr": 45,
-          "hsta": 45,
-          "hint": 37,
-          "hwis": 39,
-          "hagi": 41,
-          "hdex": 37,
-          "hcha": 71,
-          "atk": 84,
-          "heal_amount": 131,
-          "spell_damage": 139,
-          "clairvoyance": 170,
-          "str": 108,
-          "sta": 89,
-          "int": 90,
-          "wis": 81,
-          "agi": 73,
-          "dex": 80,
-          "cha": 74
-        },
-        "classes": [
-          "BER",
-          "BRD",
-          "BST",
-          "CLR",
-          "DRU",
-          "ENC",
-          "MAG",
-          "MNK",
-          "NEC",
-          "PAL",
-          "RNG",
-          "ROG",
-          "SHD",
-          "SHM",
-          "WAR",
-          "WIZ"
-        ],
-        "class_all": true,
-        "slots": [
-          "Ear"
-        ],
-        "tier": "T1",
-        "lore_group": null,
-        "icon_id": "6549",
-        "focus": "",
-        "effect": "Might of Stone XIX; Sharpshooting IX",
-        "source": "EQ Resource raidgear"
-      },
-      {
-        "item_id": 173715,
-        "name": "Runic Stud of the Aureate",
-        "stats": {
-          "ac": 542,
-          "hp": 17968,
-          "mana": 18173,
-          "endurance": 18173,
-          "hstr": 41,
-          "hsta": 41,
-          "hint": 43,
-          "hwis": 43,
-          "hagi": 41,
-          "hdex": 41,
-          "hcha": 71,
-          "atk": 84,
-          "heal_amount": 120,
-          "spell_damage": 150,
-          "clairvoyance": 170,
-          "str": 89,
-          "sta": 64,
-          "int": 96,
-          "wis": 80,
-          "agi": 60,
-          "dex": 106,
-          "cha": 101
-        },
-        "classes": [
-          "BER",
-          "BRD",
-          "BST",
-          "CLR",
-          "DRU",
-          "ENC",
-          "MAG",
-          "MNK",
-          "NEC",
-          "PAL",
-          "RNG",
-          "ROG",
-          "SHD",
-          "SHM",
-          "WAR",
-          "WIZ"
-        ],
-        "class_all": true,
-        "slots": [
-          "Ear"
-        ],
-        "tier": "T1",
-        "lore_group": null,
-        "icon_id": "2484",
-        "focus": "",
-        "effect": "Soothing Breath XXVIII; Sharpshooting IX",
-        "source": "EQ Resource raidgear"
-      },
-      {
-        "item_id": 173716,
-        "name": "Yaran's Ear Spike",
-        "stats": {
-          "ac": 542,
-          "hp": 18011,
-          "mana": 17922,
-          "endurance": 17922,
-          "hstr": 37,
-          "hsta": 41,
-          "hint": 41,
-          "hwis": 41,
-          "hagi": 45,
-          "hdex": 42,
-          "hcha": 71,
-          "atk": 84,
-          "heal_amount": 139,
-          "spell_damage": 131,
-          "clairvoyance": 170,
-          "str": 74,
-          "sta": 102,
-          "int": 63,
-          "wis": 101,
-          "agi": 105,
-          "dex": 69,
-          "cha": 80
-        },
-        "classes": [
-          "BER",
-          "BRD",
-          "BST",
-          "CLR",
-          "DRU",
-          "ENC",
-          "MAG",
-          "MNK",
-          "NEC",
-          "PAL",
-          "RNG",
-          "ROG",
-          "SHD",
-          "SHM",
-          "WAR",
-          "WIZ"
-        ],
-        "class_all": true,
-        "slots": [
-          "Ear"
-        ],
-        "tier": "T1",
-        "lore_group": null,
-        "icon_id": "753",
-        "focus": "",
-        "effect": "Might of Stone XIX; Sharpshooting IX",
-        "source": "EQ Resource raidgear"
-      },
-      {
-        "item_id": 173713,
-        "name": "Skyguard Summoner's Earring",
-        "stats": {
-          "ac": 474,
-          "hp": 17037,
-          "mana": 18913,
-          "endurance": 18913,
-          "hstr": 41,
-          "hsta": 37,
-          "hint": 71,
-          "hwis": 71,
-          "hagi": 37,
-          "hdex": 45,
-          "hcha": 41,
-          "atk": 84,
-          "heal_amount": 150,
-          "spell_damage": 120,
-          "clairvoyance": 170,
-          "str": 61,
-          "sta": 85,
-          "int": 92,
-          "wis": 70,
-          "agi": 102,
-          "dex": 85,
-          "cha": 77
-        },
-        "classes": [
-          "BST",
-          "MAG",
-          "NEC"
-        ],
-        "class_all": false,
-        "slots": [
-          "Ear"
-        ],
-        "tier": "T1",
-        "lore_group": null,
-        "icon_id": "8157",
-        "focus": "Enhanced Minion XXXIII",
-        "effect": "Tiny Companion; Sharpshooting IX",
-        "source": "EQ Resource raidgear"
-      },
-      {
-        "item_id": 173914,
-        "name": "Defender's Earring of Rebellion",
-        "stats": {
-          "ac": 553,
-          "hp": 19322,
-          "mana": 19214,
-          "endurance": 19214,
-          "hstr": 44,
-          "hsta": 42,
-          "hint": 39,
-          "hwis": 39,
-          "hagi": 42,
-          "hdex": 43,
-          "hcha": 71,
-          "atk": 86,
-          "heal_amount": 138,
-          "spell_damage": 138,
-          "clairvoyance": 173,
-          "str": 77,
-          "sta": 77,
-          "int": 85,
-          "wis": 105,
-          "agi": 85,
-          "dex": 93,
-          "cha": 73
-        },
-        "classes": [
-          "BER",
-          "BRD",
-          "BST",
-          "CLR",
-          "DRU",
-          "ENC",
-          "MAG",
-          "MNK",
-          "NEC",
-          "PAL",
-          "RNG",
-          "ROG",
-          "SHD",
-          "SHM",
-          "WAR",
-          "WIZ"
-        ],
-        "class_all": true,
-        "slots": [
-          "Ear"
-        ],
-        "tier": "T2",
-        "lore_group": null,
-        "icon_id": "2573",
-        "focus": "",
-        "effect": "Might of Stone XIX; Sharpshooting IX",
-        "source": "EQ Resource raidgear"
-      },
-      {
-        "item_id": 173915,
-        "name": "Mystic's Earring of Rebellion",
-        "stats": {
-          "ac": 553,
-          "hp": 19446,
-          "mana": 19268,
-          "endurance": 19268,
-          "hstr": 39,
-          "hsta": 41,
-          "hint": 46,
-          "hwis": 46,
-          "hagi": 38,
-          "hdex": 41,
-          "hcha": 71,
-          "atk": 86,
-          "heal_amount": 120,
-          "spell_damage": 156,
-          "clairvoyance": 173,
-          "str": 93,
-          "sta": 85,
-          "int": 85,
-          "wis": 86,
-          "agi": 85,
-          "dex": 77,
-          "cha": 85
-        },
-        "classes": [
-          "BER",
-          "BRD",
-          "BST",
-          "CLR",
-          "DRU",
-          "ENC",
-          "MAG",
-          "MNK",
-          "NEC",
-          "PAL",
-          "RNG",
-          "ROG",
-          "SHD",
-          "SHM",
-          "WAR",
-          "WIZ"
-        ],
-        "class_all": true,
-        "slots": [
-          "Ear"
-        ],
-        "tier": "T2",
-        "lore_group": null,
-        "icon_id": "2559",
-        "focus": "",
-        "effect": "Soothing Breath XXVIII; Sharpshooting IX",
-        "source": "EQ Resource raidgear"
-      },
-      {
-        "item_id": 173916,
-        "name": "Acrobat's Earring of Rebellion",
-        "stats": {
-          "ac": 553,
-          "hp": 19473,
-          "mana": 19425,
-          "endurance": 19425,
-          "hstr": 43,
-          "hsta": 40,
-          "hint": 44,
-          "hwis": 42,
-          "hagi": 42,
-          "hdex": 43,
-          "hcha": 71,
-          "atk": 86,
-          "heal_amount": 156,
-          "spell_damage": 120,
-          "clairvoyance": 173,
-          "str": 73,
-          "sta": 86,
-          "int": 96,
-          "wis": 74,
-          "agi": 97,
-          "dex": 73,
-          "cha": 97
-        },
-        "classes": [
-          "BER",
-          "BRD",
-          "BST",
-          "CLR",
-          "DRU",
-          "ENC",
-          "MAG",
-          "MNK",
-          "NEC",
-          "PAL",
-          "RNG",
-          "ROG",
-          "SHD",
-          "SHM",
-          "WAR",
-          "WIZ"
-        ],
-        "class_all": true,
-        "slots": [
-          "Ear"
-        ],
-        "tier": "T2",
-        "lore_group": null,
-        "icon_id": "2482",
-        "focus": "",
-        "effect": "Might of Stone XIX; Sharpshooting IX",
-        "source": "EQ Resource raidgear"
-      },
-      {
-        "item_id": 173913,
-        "name": "Summoner's  Earring of Rebellion",
-        "stats": {
-          "ac": 484,
-          "hp": 18182,
-          "mana": 20051,
-          "endurance": 20051,
-          "hstr": 42,
-          "hsta": 45,
-          "hint": 71,
-          "hwis": 71,
-          "hagi": 46,
-          "hdex": 41,
-          "hcha": 39,
-          "atk": 86,
-          "heal_amount": 138,
-          "spell_damage": 138,
-          "clairvoyance": 173,
-          "str": 88,
-          "sta": 93,
-          "int": 74,
-          "wis": 68,
-          "agi": 73,
-          "dex": 98,
-          "cha": 77
-        },
-        "classes": [
-          "BST",
-          "MAG",
-          "NEC"
-        ],
-        "class_all": false,
-        "slots": [
-          "Ear"
-        ],
-        "tier": "T2",
-        "lore_group": null,
-        "icon_id": "6549",
-        "focus": "Enhanced Minion XXXIII",
-        "effect": "Tiny Companion; Sharpshooting IX",
-        "source": "EQ Resource raidgear"
+        "source": "EQ Resource raidgear",
+        "prestige": true
       },
       {
         "item_id": 173721,
@@ -9514,7 +9321,8 @@
         "icon_id": "9618",
         "focus": "Mending Embrace",
         "effect": "Ancestral Memories III; Improved Parry / Block VII",
-        "source": "EQ Resource raidgear"
+        "source": "EQ Resource raidgear",
+        "prestige": true
       },
       {
         "item_id": 173720,
@@ -9570,7 +9378,8 @@
         "icon_id": "1634",
         "focus": "Mending Embrace",
         "effect": "Ancestral Memories III; Improved Parry / Block VII",
-        "source": "EQ Resource raidgear"
+        "source": "EQ Resource raidgear",
+        "prestige": true
       },
       {
         "item_id": 173722,
@@ -9626,7 +9435,8 @@
         "icon_id": "510",
         "focus": "Mending Embrace",
         "effect": "Ancestral Memories III; Improved Parry / Block VII",
-        "source": "EQ Resource raidgear"
+        "source": "EQ Resource raidgear",
+        "prestige": true
       },
       {
         "item_id": 173921,
@@ -9682,7 +9492,8 @@
         "icon_id": "6590",
         "focus": "Mending Embrace",
         "effect": "Ancestral Memories III; Improved Parry / Block VII",
-        "source": "EQ Resource raidgear"
+        "source": "EQ Resource raidgear",
+        "prestige": true
       },
       {
         "item_id": 173920,
@@ -9738,7 +9549,8 @@
         "icon_id": "6589",
         "focus": "Mending Embrace",
         "effect": "Ancestral Memories III; Improved Parry / Block VII",
-        "source": "EQ Resource raidgear"
+        "source": "EQ Resource raidgear",
+        "prestige": true
       },
       {
         "item_id": 173922,
@@ -9794,7 +9606,8 @@
         "icon_id": "6548",
         "focus": "Mending Embrace",
         "effect": "Ancestral Memories III; Improved Parry / Block VII",
-        "source": "EQ Resource raidgear"
+        "source": "EQ Resource raidgear",
+        "prestige": true
       },
       {
         "item_id": 173726,
@@ -9850,7 +9663,8 @@
         "icon_id": "658",
         "focus": "Unwavering Persistence",
         "effect": "Illusionary Spikes XXX",
-        "source": "EQ Resource raidgear"
+        "source": "EQ Resource raidgear",
+        "prestige": true
       },
       {
         "item_id": 173727,
@@ -9906,7 +9720,8 @@
         "icon_id": "8163",
         "focus": "Unwavering Persistence",
         "effect": "Illusionary Spikes XXX",
-        "source": "EQ Resource raidgear"
+        "source": "EQ Resource raidgear",
+        "prestige": true
       },
       {
         "item_id": 173728,
@@ -9962,7 +9777,8 @@
         "icon_id": "5067",
         "focus": "Unwavering Persistence",
         "effect": "Illusionary Spikes XXX",
-        "source": "EQ Resource raidgear"
+        "source": "EQ Resource raidgear",
+        "prestige": true
       },
       {
         "item_id": 173926,
@@ -10018,7 +9834,8 @@
         "icon_id": "5067",
         "focus": "Unwavering Persistence",
         "effect": "Illusionary Spikes XXX",
-        "source": "EQ Resource raidgear"
+        "source": "EQ Resource raidgear",
+        "prestige": true
       },
       {
         "item_id": 173927,
@@ -10074,7 +9891,8 @@
         "icon_id": "2311",
         "focus": "Unwavering Persistence",
         "effect": "Illusionary Spikes XXX",
-        "source": "EQ Resource raidgear"
+        "source": "EQ Resource raidgear",
+        "prestige": true
       },
       {
         "item_id": 173928,
@@ -10130,7 +9948,438 @@
         "icon_id": "5070",
         "focus": "Unwavering Persistence",
         "effect": "Illusionary Spikes XXX",
-        "source": "EQ Resource raidgear"
+        "source": "EQ Resource raidgear",
+        "prestige": true
+      },
+      {
+        "item_id": 173714,
+        "name": "Ritual Master's Bauble",
+        "stats": {
+          "ac": 542,
+          "hp": 18048,
+          "mana": 17895,
+          "endurance": 17895,
+          "hstr": 45,
+          "hsta": 45,
+          "hint": 37,
+          "hwis": 39,
+          "hagi": 41,
+          "hdex": 37,
+          "hcha": 71,
+          "atk": 84,
+          "heal_amount": 131,
+          "spell_damage": 139,
+          "clairvoyance": 170,
+          "str": 108,
+          "sta": 89,
+          "int": 90,
+          "wis": 81,
+          "agi": 73,
+          "dex": 80,
+          "cha": 74
+        },
+        "classes": [
+          "BER",
+          "BRD",
+          "BST",
+          "CLR",
+          "DRU",
+          "ENC",
+          "MAG",
+          "MNK",
+          "NEC",
+          "PAL",
+          "RNG",
+          "ROG",
+          "SHD",
+          "SHM",
+          "WAR",
+          "WIZ"
+        ],
+        "class_all": true,
+        "slots": [
+          "Ear"
+        ],
+        "tier": "T1",
+        "lore_group": null,
+        "icon_id": "6549",
+        "focus": "",
+        "effect": "Might of Stone XIX; Sharpshooting IX",
+        "source": "EQ Resource raidgear",
+        "prestige": true
+      },
+      {
+        "item_id": 173715,
+        "name": "Runic Stud of the Aureate",
+        "stats": {
+          "ac": 542,
+          "hp": 17968,
+          "mana": 18173,
+          "endurance": 18173,
+          "hstr": 41,
+          "hsta": 41,
+          "hint": 43,
+          "hwis": 43,
+          "hagi": 41,
+          "hdex": 41,
+          "hcha": 71,
+          "atk": 84,
+          "heal_amount": 120,
+          "spell_damage": 150,
+          "clairvoyance": 170,
+          "str": 89,
+          "sta": 64,
+          "int": 96,
+          "wis": 80,
+          "agi": 60,
+          "dex": 106,
+          "cha": 101
+        },
+        "classes": [
+          "BER",
+          "BRD",
+          "BST",
+          "CLR",
+          "DRU",
+          "ENC",
+          "MAG",
+          "MNK",
+          "NEC",
+          "PAL",
+          "RNG",
+          "ROG",
+          "SHD",
+          "SHM",
+          "WAR",
+          "WIZ"
+        ],
+        "class_all": true,
+        "slots": [
+          "Ear"
+        ],
+        "tier": "T1",
+        "lore_group": null,
+        "icon_id": "2484",
+        "focus": "",
+        "effect": "Soothing Breath XXVIII; Sharpshooting IX",
+        "source": "EQ Resource raidgear",
+        "prestige": true
+      },
+      {
+        "item_id": 173716,
+        "name": "Yaran's Ear Spike",
+        "stats": {
+          "ac": 542,
+          "hp": 18011,
+          "mana": 17922,
+          "endurance": 17922,
+          "hstr": 37,
+          "hsta": 41,
+          "hint": 41,
+          "hwis": 41,
+          "hagi": 45,
+          "hdex": 42,
+          "hcha": 71,
+          "atk": 84,
+          "heal_amount": 139,
+          "spell_damage": 131,
+          "clairvoyance": 170,
+          "str": 74,
+          "sta": 102,
+          "int": 63,
+          "wis": 101,
+          "agi": 105,
+          "dex": 69,
+          "cha": 80
+        },
+        "classes": [
+          "BER",
+          "BRD",
+          "BST",
+          "CLR",
+          "DRU",
+          "ENC",
+          "MAG",
+          "MNK",
+          "NEC",
+          "PAL",
+          "RNG",
+          "ROG",
+          "SHD",
+          "SHM",
+          "WAR",
+          "WIZ"
+        ],
+        "class_all": true,
+        "slots": [
+          "Ear"
+        ],
+        "tier": "T1",
+        "lore_group": null,
+        "icon_id": "753",
+        "focus": "",
+        "effect": "Might of Stone XIX; Sharpshooting IX",
+        "source": "EQ Resource raidgear",
+        "prestige": true
+      },
+      {
+        "item_id": 173713,
+        "name": "Skyguard Summoner's Earring",
+        "stats": {
+          "ac": 474,
+          "hp": 17037,
+          "mana": 18913,
+          "endurance": 18913,
+          "hstr": 41,
+          "hsta": 37,
+          "hint": 71,
+          "hwis": 71,
+          "hagi": 37,
+          "hdex": 45,
+          "hcha": 41,
+          "atk": 84,
+          "heal_amount": 150,
+          "spell_damage": 120,
+          "clairvoyance": 170,
+          "str": 61,
+          "sta": 85,
+          "int": 92,
+          "wis": 70,
+          "agi": 102,
+          "dex": 85,
+          "cha": 77
+        },
+        "classes": [
+          "BST",
+          "MAG",
+          "NEC"
+        ],
+        "class_all": false,
+        "slots": [
+          "Ear"
+        ],
+        "tier": "T1",
+        "lore_group": null,
+        "icon_id": "8157",
+        "focus": "Enhanced Minion XXXIII",
+        "effect": "Tiny Companion; Sharpshooting IX",
+        "source": "EQ Resource raidgear",
+        "prestige": true
+      },
+      {
+        "item_id": 173914,
+        "name": "Defender's Earring of Rebellion",
+        "stats": {
+          "ac": 553,
+          "hp": 19322,
+          "mana": 19214,
+          "endurance": 19214,
+          "hstr": 44,
+          "hsta": 42,
+          "hint": 39,
+          "hwis": 39,
+          "hagi": 42,
+          "hdex": 43,
+          "hcha": 71,
+          "atk": 86,
+          "heal_amount": 138,
+          "spell_damage": 138,
+          "clairvoyance": 173,
+          "str": 77,
+          "sta": 77,
+          "int": 85,
+          "wis": 105,
+          "agi": 85,
+          "dex": 93,
+          "cha": 73
+        },
+        "classes": [
+          "BER",
+          "BRD",
+          "BST",
+          "CLR",
+          "DRU",
+          "ENC",
+          "MAG",
+          "MNK",
+          "NEC",
+          "PAL",
+          "RNG",
+          "ROG",
+          "SHD",
+          "SHM",
+          "WAR",
+          "WIZ"
+        ],
+        "class_all": true,
+        "slots": [
+          "Ear"
+        ],
+        "tier": "T2",
+        "lore_group": null,
+        "icon_id": "2573",
+        "focus": "",
+        "effect": "Might of Stone XIX; Sharpshooting IX",
+        "source": "EQ Resource raidgear",
+        "prestige": true
+      },
+      {
+        "item_id": 173915,
+        "name": "Mystic's Earring of Rebellion",
+        "stats": {
+          "ac": 553,
+          "hp": 19446,
+          "mana": 19268,
+          "endurance": 19268,
+          "hstr": 39,
+          "hsta": 41,
+          "hint": 46,
+          "hwis": 46,
+          "hagi": 38,
+          "hdex": 41,
+          "hcha": 71,
+          "atk": 86,
+          "heal_amount": 120,
+          "spell_damage": 156,
+          "clairvoyance": 173,
+          "str": 93,
+          "sta": 85,
+          "int": 85,
+          "wis": 86,
+          "agi": 85,
+          "dex": 77,
+          "cha": 85
+        },
+        "classes": [
+          "BER",
+          "BRD",
+          "BST",
+          "CLR",
+          "DRU",
+          "ENC",
+          "MAG",
+          "MNK",
+          "NEC",
+          "PAL",
+          "RNG",
+          "ROG",
+          "SHD",
+          "SHM",
+          "WAR",
+          "WIZ"
+        ],
+        "class_all": true,
+        "slots": [
+          "Ear"
+        ],
+        "tier": "T2",
+        "lore_group": null,
+        "icon_id": "2559",
+        "focus": "",
+        "effect": "Soothing Breath XXVIII; Sharpshooting IX",
+        "source": "EQ Resource raidgear",
+        "prestige": true
+      },
+      {
+        "item_id": 173916,
+        "name": "Acrobat's Earring of Rebellion",
+        "stats": {
+          "ac": 553,
+          "hp": 19473,
+          "mana": 19425,
+          "endurance": 19425,
+          "hstr": 43,
+          "hsta": 40,
+          "hint": 44,
+          "hwis": 42,
+          "hagi": 42,
+          "hdex": 43,
+          "hcha": 71,
+          "atk": 86,
+          "heal_amount": 156,
+          "spell_damage": 120,
+          "clairvoyance": 173,
+          "str": 73,
+          "sta": 86,
+          "int": 96,
+          "wis": 74,
+          "agi": 97,
+          "dex": 73,
+          "cha": 97
+        },
+        "classes": [
+          "BER",
+          "BRD",
+          "BST",
+          "CLR",
+          "DRU",
+          "ENC",
+          "MAG",
+          "MNK",
+          "NEC",
+          "PAL",
+          "RNG",
+          "ROG",
+          "SHD",
+          "SHM",
+          "WAR",
+          "WIZ"
+        ],
+        "class_all": true,
+        "slots": [
+          "Ear"
+        ],
+        "tier": "T2",
+        "lore_group": null,
+        "icon_id": "2482",
+        "focus": "",
+        "effect": "Might of Stone XIX; Sharpshooting IX",
+        "source": "EQ Resource raidgear",
+        "prestige": true
+      },
+      {
+        "item_id": 173913,
+        "name": "Summoner's  Earring of Rebellion",
+        "stats": {
+          "ac": 484,
+          "hp": 18182,
+          "mana": 20051,
+          "endurance": 20051,
+          "hstr": 42,
+          "hsta": 45,
+          "hint": 71,
+          "hwis": 71,
+          "hagi": 46,
+          "hdex": 41,
+          "hcha": 39,
+          "atk": 86,
+          "heal_amount": 138,
+          "spell_damage": 138,
+          "clairvoyance": 173,
+          "str": 88,
+          "sta": 93,
+          "int": 74,
+          "wis": 68,
+          "agi": 73,
+          "dex": 98,
+          "cha": 77
+        },
+        "classes": [
+          "BST",
+          "MAG",
+          "NEC"
+        ],
+        "class_all": false,
+        "slots": [
+          "Ear"
+        ],
+        "tier": "T2",
+        "lore_group": null,
+        "icon_id": "6549",
+        "focus": "Enhanced Minion XXXIII",
+        "effect": "Tiny Companion; Sharpshooting IX",
+        "source": "EQ Resource raidgear",
+        "prestige": true
       },
       {
         "item_id": 173732,
@@ -10186,7 +10435,8 @@
         "icon_id": "6557",
         "focus": "Ephemeral Manaflow",
         "effect": "Form of Defense XXXIV",
-        "source": "EQ Resource raidgear"
+        "source": "EQ Resource raidgear",
+        "prestige": true
       },
       {
         "item_id": 173733,
@@ -10242,7 +10492,8 @@
         "icon_id": "6628",
         "focus": "Ephemeral Manaflow",
         "effect": "Knowledge of the Past XXXI",
-        "source": "EQ Resource raidgear"
+        "source": "EQ Resource raidgear",
+        "prestige": true
       },
       {
         "item_id": 173734,
@@ -10298,7 +10549,8 @@
         "icon_id": "6617",
         "focus": "Ephemeral Manaflow",
         "effect": "Form of Defense XXXIV",
-        "source": "EQ Resource raidgear"
+        "source": "EQ Resource raidgear",
+        "prestige": true
       },
       {
         "item_id": 173932,
@@ -10354,7 +10606,8 @@
         "icon_id": "2783",
         "focus": "Ephemeral Manaflow",
         "effect": "Form of Defense XXXIV",
-        "source": "EQ Resource raidgear"
+        "source": "EQ Resource raidgear",
+        "prestige": true
       },
       {
         "item_id": 173933,
@@ -10410,7 +10663,8 @@
         "icon_id": "2493",
         "focus": "Ephemeral Manaflow",
         "effect": "Knowledge of the Past XXXI",
-        "source": "EQ Resource raidgear"
+        "source": "EQ Resource raidgear",
+        "prestige": true
       },
       {
         "item_id": 173934,
@@ -10466,7 +10720,8 @@
         "icon_id": "2496",
         "focus": "Ephemeral Manaflow",
         "effect": "Form of Defense XXXIV",
-        "source": "EQ Resource raidgear"
+        "source": "EQ Resource raidgear",
+        "prestige": true
       },
       {
         "item_id": 173717,
@@ -10510,7 +10765,8 @@
         "icon_id": "771",
         "focus": "Amplified Reach",
         "effect": "Form of Endurance XXXIII; Echo of Anger V",
-        "source": "EQ Resource raidgear"
+        "source": "EQ Resource raidgear",
+        "prestige": true
       },
       {
         "item_id": 173718,
@@ -10566,7 +10822,8 @@
         "icon_id": "8172",
         "focus": "Amplified Reach",
         "effect": "Form of Endurance XXXIII",
-        "source": "EQ Resource raidgear"
+        "source": "EQ Resource raidgear",
+        "prestige": true
       },
       {
         "item_id": 173719,
@@ -10622,7 +10879,8 @@
         "icon_id": "1651",
         "focus": "Amplified Reach",
         "effect": "Form of Endurance XXXIII",
-        "source": "EQ Resource raidgear"
+        "source": "EQ Resource raidgear",
+        "prestige": true
       },
       {
         "item_id": 173917,
@@ -10666,7 +10924,8 @@
         "icon_id": "3677",
         "focus": "Amplified Reach",
         "effect": "Form of Endurance XXXIII; Echo of Anger V",
-        "source": "EQ Resource raidgear"
+        "source": "EQ Resource raidgear",
+        "prestige": true
       },
       {
         "item_id": 173918,
@@ -10722,7 +10981,8 @@
         "icon_id": "3679",
         "focus": "Amplified Reach",
         "effect": "Form of Endurance XXXIII",
-        "source": "EQ Resource raidgear"
+        "source": "EQ Resource raidgear",
+        "prestige": true
       },
       {
         "item_id": 173919,
@@ -10778,343 +11038,8 @@
         "icon_id": "3678",
         "focus": "Amplified Reach",
         "effect": "Form of Endurance XXXIII",
-        "source": "EQ Resource raidgear"
-      },
-      {
-        "item_id": 173723,
-        "name": "Usira's Jousting Cap",
-        "stats": {
-          "ac": 798,
-          "hp": 18384,
-          "mana": 18277,
-          "endurance": 18277,
-          "hstr": 44,
-          "hsta": 42,
-          "hint": 41,
-          "hwis": 41,
-          "hagi": 40,
-          "hdex": 37,
-          "hcha": 71,
-          "atk": 84,
-          "heal_amount": 135,
-          "spell_damage": 135,
-          "clairvoyance": 170,
-          "str": 85,
-          "sta": 94,
-          "int": 85,
-          "wis": 96,
-          "agi": 90,
-          "dex": 85,
-          "cha": 60
-        },
-        "classes": [
-          "BER",
-          "BRD",
-          "BST",
-          "CLR",
-          "DRU",
-          "ENC",
-          "MAG",
-          "MNK",
-          "NEC",
-          "PAL",
-          "RNG",
-          "ROG",
-          "SHD",
-          "SHM",
-          "WAR",
-          "WIZ"
-        ],
-        "class_all": true,
-        "slots": [
-          "Shoulders"
-        ],
-        "tier": "T1",
-        "lore_group": null,
-        "icon_id": "3215",
-        "focus": "",
-        "effect": "Myrmidon's Skill XIX",
-        "source": "EQ Resource raidgear"
-      },
-      {
-        "item_id": 173724,
-        "name": "Kiff's Polar Pelt Shawl",
-        "stats": {
-          "ac": 798,
-          "hp": 18456,
-          "mana": 18321,
-          "endurance": 18321,
-          "hstr": 41,
-          "hsta": 41,
-          "hint": 43,
-          "hwis": 43,
-          "hagi": 41,
-          "hdex": 41,
-          "hcha": 71,
-          "atk": 84,
-          "heal_amount": 135,
-          "spell_damage": 135,
-          "clairvoyance": 170,
-          "str": 89,
-          "sta": 96,
-          "int": 85,
-          "wis": 60,
-          "agi": 90,
-          "dex": 85,
-          "cha": 90
-        },
-        "classes": [
-          "BER",
-          "BRD",
-          "BST",
-          "CLR",
-          "DRU",
-          "ENC",
-          "MAG",
-          "MNK",
-          "NEC",
-          "PAL",
-          "RNG",
-          "ROG",
-          "SHD",
-          "SHM",
-          "WAR",
-          "WIZ"
-        ],
-        "class_all": true,
-        "slots": [
-          "Shoulders"
-        ],
-        "tier": "T1",
-        "lore_group": null,
-        "icon_id": "3230",
-        "focus": "",
-        "effect": "Myrmidon's Skill XIX",
-        "source": "EQ Resource raidgear"
-      },
-      {
-        "item_id": 173725,
-        "name": "Aureate Skin Spaulders",
-        "stats": {
-          "ac": 798,
-          "hp": 18450,
-          "mana": 18273,
-          "endurance": 18273,
-          "hstr": 38,
-          "hsta": 40,
-          "hint": 41,
-          "hwis": 41,
-          "hagi": 42,
-          "hdex": 45,
-          "hcha": 71,
-          "atk": 84,
-          "heal_amount": 135,
-          "spell_damage": 135,
-          "clairvoyance": 170,
-          "str": 81,
-          "sta": 65,
-          "int": 85,
-          "wis": 99,
-          "agi": 75,
-          "dex": 85,
-          "cha": 106
-        },
-        "classes": [
-          "BER",
-          "BRD",
-          "BST",
-          "CLR",
-          "DRU",
-          "ENC",
-          "MAG",
-          "MNK",
-          "NEC",
-          "PAL",
-          "RNG",
-          "ROG",
-          "SHD",
-          "SHM",
-          "WAR",
-          "WIZ"
-        ],
-        "class_all": true,
-        "slots": [
-          "Shoulders"
-        ],
-        "tier": "T1",
-        "lore_group": null,
-        "icon_id": "3210",
-        "focus": "",
-        "effect": "Myrmidon's Skill XIX",
-        "source": "EQ Resource raidgear"
-      },
-      {
-        "item_id": 173923,
-        "name": "Guardian's Pauldrons of Rebellion",
-        "stats": {
-          "ac": 815,
-          "hp": 19736,
-          "mana": 19566,
-          "endurance": 19566,
-          "hstr": 44,
-          "hsta": 46,
-          "hint": 38,
-          "hwis": 42,
-          "hagi": 40,
-          "hdex": 41,
-          "hcha": 71,
-          "atk": 86,
-          "heal_amount": 127,
-          "spell_damage": 149,
-          "clairvoyance": 173,
-          "str": 67,
-          "sta": 71,
-          "int": 85,
-          "wis": 99,
-          "agi": 85,
-          "dex": 78,
-          "cha": 110
-        },
-        "classes": [
-          "BER",
-          "BRD",
-          "BST",
-          "CLR",
-          "DRU",
-          "ENC",
-          "MAG",
-          "MNK",
-          "NEC",
-          "PAL",
-          "RNG",
-          "ROG",
-          "SHD",
-          "SHM",
-          "WAR",
-          "WIZ"
-        ],
-        "class_all": true,
-        "slots": [
-          "Shoulders"
-        ],
-        "tier": "T2",
-        "lore_group": null,
-        "icon_id": "3216",
-        "focus": "",
-        "effect": "Myrmidon's Skill XIX",
-        "source": "EQ Resource raidgear"
-      },
-      {
-        "item_id": 173924,
-        "name": "Sage's Amice of Rebellion",
-        "stats": {
-          "ac": 815,
-          "hp": 19823,
-          "mana": 19660,
-          "endurance": 19660,
-          "hstr": 41,
-          "hsta": 42,
-          "hint": 45,
-          "hwis": 45,
-          "hagi": 42,
-          "hdex": 42,
-          "hcha": 71,
-          "atk": 86,
-          "heal_amount": 138,
-          "spell_damage": 138,
-          "clairvoyance": 173,
-          "str": 85,
-          "sta": 99,
-          "int": 85,
-          "wis": 71,
-          "agi": 85,
-          "dex": 87,
-          "cha": 83
-        },
-        "classes": [
-          "BER",
-          "BRD",
-          "BST",
-          "CLR",
-          "DRU",
-          "ENC",
-          "MAG",
-          "MNK",
-          "NEC",
-          "PAL",
-          "RNG",
-          "ROG",
-          "SHD",
-          "SHM",
-          "WAR",
-          "WIZ"
-        ],
-        "class_all": true,
-        "slots": [
-          "Shoulders"
-        ],
-        "tier": "T2",
-        "lore_group": null,
-        "icon_id": "3231",
-        "focus": "",
-        "effect": "Myrmidon's Skill XIX",
-        "source": "EQ Resource raidgear"
-      },
-      {
-        "item_id": 173925,
-        "name": "Duelist's Spaulders of Rebellion",
-        "stats": {
-          "ac": 815,
-          "hp": 19855,
-          "mana": 19668,
-          "endurance": 19668,
-          "hstr": 42,
-          "hsta": 38,
-          "hint": 43,
-          "hwis": 42,
-          "hagi": 43,
-          "hdex": 43,
-          "hcha": 71,
-          "atk": 86,
-          "heal_amount": 149,
-          "spell_damage": 127,
-          "clairvoyance": 173,
-          "str": 104,
-          "sta": 85,
-          "int": 85,
-          "wis": 85,
-          "agi": 85,
-          "dex": 90,
-          "cha": 62
-        },
-        "classes": [
-          "BER",
-          "BRD",
-          "BST",
-          "CLR",
-          "DRU",
-          "ENC",
-          "MAG",
-          "MNK",
-          "NEC",
-          "PAL",
-          "RNG",
-          "ROG",
-          "SHD",
-          "SHM",
-          "WAR",
-          "WIZ"
-        ],
-        "class_all": true,
-        "slots": [
-          "Shoulders"
-        ],
-        "tier": "T2",
-        "lore_group": null,
-        "icon_id": "3211",
-        "focus": "",
-        "effect": "Myrmidon's Skill XIX",
-        "source": "EQ Resource raidgear"
+        "source": "EQ Resource raidgear",
+        "prestige": true
       },
       {
         "item_id": 173741,
@@ -11158,7 +11083,8 @@
         "icon_id": "12708",
         "focus": "",
         "effect": "Vector of Health",
-        "source": "EQ Resource raidgear weapon"
+        "source": "EQ Resource raidgear weapon",
+        "prestige": true
       },
       {
         "item_id": 173742,
@@ -11206,7 +11132,8 @@
         "icon_id": "12707",
         "focus": "",
         "effect": "",
-        "source": "EQ Resource raidgear weapon"
+        "source": "EQ Resource raidgear weapon",
+        "prestige": true
       },
       {
         "item_id": 173743,
@@ -11252,7 +11179,8 @@
         "icon_id": "12706",
         "focus": "",
         "effect": "",
-        "source": "EQ Resource raidgear weapon"
+        "source": "EQ Resource raidgear weapon",
+        "prestige": true
       },
       {
         "item_id": 173941,
@@ -11296,7 +11224,8 @@
         "icon_id": "12840",
         "focus": "",
         "effect": "Vector of Health",
-        "source": "EQ Resource raidgear weapon"
+        "source": "EQ Resource raidgear weapon",
+        "prestige": true
       },
       {
         "item_id": 173942,
@@ -11344,7 +11273,8 @@
         "icon_id": "12839",
         "focus": "",
         "effect": "",
-        "source": "EQ Resource raidgear weapon"
+        "source": "EQ Resource raidgear weapon",
+        "prestige": true
       },
       {
         "item_id": 173943,
@@ -11390,7 +11320,8 @@
         "icon_id": "12838",
         "focus": "",
         "effect": "",
-        "source": "EQ Resource raidgear weapon"
+        "source": "EQ Resource raidgear weapon",
+        "prestige": true
       },
       {
         "item_id": 173766,
@@ -11430,7 +11361,8 @@
         "icon_id": "12702",
         "focus": "",
         "effect": "Prismatic Ward XXXI; Strike of the Archer XIV; Improved Dodge VII",
-        "source": "EQ Resource raidgear"
+        "source": "EQ Resource raidgear",
+        "prestige": true
       },
       {
         "item_id": 173767,
@@ -11474,7 +11406,8 @@
         "icon_id": "12703",
         "focus": "Corrupting Embrace",
         "effect": "Prismatic Ward XXXI; Burst of Flames; Improved Dodge VII",
-        "source": "EQ Resource raidgear"
+        "source": "EQ Resource raidgear",
+        "prestige": true
       },
       {
         "item_id": 173729,
@@ -11530,7 +11463,8 @@
         "icon_id": "12705",
         "focus": "Corrupting Embrace",
         "effect": "Prismatic Ward XXXI; Improved Dodge VII",
-        "source": "EQ Resource raidgear"
+        "source": "EQ Resource raidgear",
+        "prestige": true
       },
       {
         "item_id": 173730,
@@ -11586,7 +11520,8 @@
         "icon_id": "12704",
         "focus": "Corrupting Embrace",
         "effect": "Prismatic Ward XXXI; Improved Dodge VII",
-        "source": "EQ Resource raidgear"
+        "source": "EQ Resource raidgear",
+        "prestige": true
       },
       {
         "item_id": 173731,
@@ -11642,7 +11577,8 @@
         "icon_id": "12705",
         "focus": "Corrupting Embrace",
         "effect": "Prismatic Ward XXXI; Improved Dodge VII",
-        "source": "EQ Resource raidgear"
+        "source": "EQ Resource raidgear",
+        "prestige": true
       },
       {
         "item_id": 173969,
@@ -11682,7 +11618,8 @@
         "icon_id": "12834",
         "focus": "",
         "effect": "Prismatic Ward XXXI; Strike of the Archer XIV; Improved Dodge VII",
-        "source": "EQ Resource raidgear"
+        "source": "EQ Resource raidgear",
+        "prestige": true
       },
       {
         "item_id": 173970,
@@ -11726,7 +11663,8 @@
         "icon_id": "12835",
         "focus": "Corrupting Embrace",
         "effect": "Prismatic Ward XXXI; Burst of Flames; Improved Dodge VII",
-        "source": "EQ Resource raidgear"
+        "source": "EQ Resource raidgear",
+        "prestige": true
       },
       {
         "item_id": 173929,
@@ -11782,7 +11720,8 @@
         "icon_id": "12837",
         "focus": "Corrupting Embrace",
         "effect": "Prismatic Ward XXXI; Improved Dodge VII",
-        "source": "EQ Resource raidgear"
+        "source": "EQ Resource raidgear",
+        "prestige": true
       },
       {
         "item_id": 173930,
@@ -11838,7 +11777,8 @@
         "icon_id": "12836",
         "focus": "Corrupting Embrace",
         "effect": "Prismatic Ward XXXI; Improved Dodge VII",
-        "source": "EQ Resource raidgear"
+        "source": "EQ Resource raidgear",
+        "prestige": true
       },
       {
         "item_id": 173931,
@@ -11894,7 +11834,436 @@
         "icon_id": "12837",
         "focus": "Corrupting Embrace",
         "effect": "Prismatic Ward XXXI; Improved Dodge VII",
-        "source": "EQ Resource raidgear"
+        "source": "EQ Resource raidgear",
+        "prestige": true
+      },
+      {
+        "item_id": 173723,
+        "name": "Usira's Jousting Cap",
+        "stats": {
+          "ac": 798,
+          "hp": 18384,
+          "mana": 18277,
+          "endurance": 18277,
+          "hstr": 44,
+          "hsta": 42,
+          "hint": 41,
+          "hwis": 41,
+          "hagi": 40,
+          "hdex": 37,
+          "hcha": 71,
+          "atk": 84,
+          "heal_amount": 135,
+          "spell_damage": 135,
+          "clairvoyance": 170,
+          "str": 85,
+          "sta": 94,
+          "int": 85,
+          "wis": 96,
+          "agi": 90,
+          "dex": 85,
+          "cha": 60
+        },
+        "classes": [
+          "BER",
+          "BRD",
+          "BST",
+          "CLR",
+          "DRU",
+          "ENC",
+          "MAG",
+          "MNK",
+          "NEC",
+          "PAL",
+          "RNG",
+          "ROG",
+          "SHD",
+          "SHM",
+          "WAR",
+          "WIZ"
+        ],
+        "class_all": true,
+        "slots": [
+          "Shoulders"
+        ],
+        "tier": "T1",
+        "lore_group": null,
+        "icon_id": "3215",
+        "focus": "",
+        "effect": "Myrmidon's Skill XIX",
+        "source": "EQ Resource raidgear",
+        "prestige": true
+      },
+      {
+        "item_id": 173724,
+        "name": "Kiff's Polar Pelt Shawl",
+        "stats": {
+          "ac": 798,
+          "hp": 18456,
+          "mana": 18321,
+          "endurance": 18321,
+          "hstr": 41,
+          "hsta": 41,
+          "hint": 43,
+          "hwis": 43,
+          "hagi": 41,
+          "hdex": 41,
+          "hcha": 71,
+          "atk": 84,
+          "heal_amount": 135,
+          "spell_damage": 135,
+          "clairvoyance": 170,
+          "str": 89,
+          "sta": 96,
+          "int": 85,
+          "wis": 60,
+          "agi": 90,
+          "dex": 85,
+          "cha": 90
+        },
+        "classes": [
+          "BER",
+          "BRD",
+          "BST",
+          "CLR",
+          "DRU",
+          "ENC",
+          "MAG",
+          "MNK",
+          "NEC",
+          "PAL",
+          "RNG",
+          "ROG",
+          "SHD",
+          "SHM",
+          "WAR",
+          "WIZ"
+        ],
+        "class_all": true,
+        "slots": [
+          "Shoulders"
+        ],
+        "tier": "T1",
+        "lore_group": null,
+        "icon_id": "3230",
+        "focus": "",
+        "effect": "Myrmidon's Skill XIX",
+        "source": "EQ Resource raidgear",
+        "prestige": true
+      },
+      {
+        "item_id": 173725,
+        "name": "Aureate Skin Spaulders",
+        "stats": {
+          "ac": 798,
+          "hp": 18450,
+          "mana": 18273,
+          "endurance": 18273,
+          "hstr": 38,
+          "hsta": 40,
+          "hint": 41,
+          "hwis": 41,
+          "hagi": 42,
+          "hdex": 45,
+          "hcha": 71,
+          "atk": 84,
+          "heal_amount": 135,
+          "spell_damage": 135,
+          "clairvoyance": 170,
+          "str": 81,
+          "sta": 65,
+          "int": 85,
+          "wis": 99,
+          "agi": 75,
+          "dex": 85,
+          "cha": 106
+        },
+        "classes": [
+          "BER",
+          "BRD",
+          "BST",
+          "CLR",
+          "DRU",
+          "ENC",
+          "MAG",
+          "MNK",
+          "NEC",
+          "PAL",
+          "RNG",
+          "ROG",
+          "SHD",
+          "SHM",
+          "WAR",
+          "WIZ"
+        ],
+        "class_all": true,
+        "slots": [
+          "Shoulders"
+        ],
+        "tier": "T1",
+        "lore_group": null,
+        "icon_id": "3210",
+        "focus": "",
+        "effect": "Myrmidon's Skill XIX",
+        "source": "EQ Resource raidgear",
+        "prestige": true
+      },
+      {
+        "item_id": 173923,
+        "name": "Guardian's Pauldrons of Rebellion",
+        "stats": {
+          "ac": 815,
+          "hp": 19736,
+          "mana": 19566,
+          "endurance": 19566,
+          "hstr": 44,
+          "hsta": 46,
+          "hint": 38,
+          "hwis": 42,
+          "hagi": 40,
+          "hdex": 41,
+          "hcha": 71,
+          "atk": 86,
+          "heal_amount": 127,
+          "spell_damage": 149,
+          "clairvoyance": 173,
+          "str": 67,
+          "sta": 71,
+          "int": 85,
+          "wis": 99,
+          "agi": 85,
+          "dex": 78,
+          "cha": 110
+        },
+        "classes": [
+          "BER",
+          "BRD",
+          "BST",
+          "CLR",
+          "DRU",
+          "ENC",
+          "MAG",
+          "MNK",
+          "NEC",
+          "PAL",
+          "RNG",
+          "ROG",
+          "SHD",
+          "SHM",
+          "WAR",
+          "WIZ"
+        ],
+        "class_all": true,
+        "slots": [
+          "Shoulders"
+        ],
+        "tier": "T2",
+        "lore_group": null,
+        "icon_id": "3216",
+        "focus": "",
+        "effect": "Myrmidon's Skill XIX",
+        "source": "EQ Resource raidgear",
+        "prestige": true
+      },
+      {
+        "item_id": 173924,
+        "name": "Sage's Amice of Rebellion",
+        "stats": {
+          "ac": 815,
+          "hp": 19823,
+          "mana": 19660,
+          "endurance": 19660,
+          "hstr": 41,
+          "hsta": 42,
+          "hint": 45,
+          "hwis": 45,
+          "hagi": 42,
+          "hdex": 42,
+          "hcha": 71,
+          "atk": 86,
+          "heal_amount": 138,
+          "spell_damage": 138,
+          "clairvoyance": 173,
+          "str": 85,
+          "sta": 99,
+          "int": 85,
+          "wis": 71,
+          "agi": 85,
+          "dex": 87,
+          "cha": 83
+        },
+        "classes": [
+          "BER",
+          "BRD",
+          "BST",
+          "CLR",
+          "DRU",
+          "ENC",
+          "MAG",
+          "MNK",
+          "NEC",
+          "PAL",
+          "RNG",
+          "ROG",
+          "SHD",
+          "SHM",
+          "WAR",
+          "WIZ"
+        ],
+        "class_all": true,
+        "slots": [
+          "Shoulders"
+        ],
+        "tier": "T2",
+        "lore_group": null,
+        "icon_id": "3231",
+        "focus": "",
+        "effect": "Myrmidon's Skill XIX",
+        "source": "EQ Resource raidgear",
+        "prestige": true
+      },
+      {
+        "item_id": 173925,
+        "name": "Duelist's Spaulders of Rebellion",
+        "stats": {
+          "ac": 815,
+          "hp": 19855,
+          "mana": 19668,
+          "endurance": 19668,
+          "hstr": 42,
+          "hsta": 38,
+          "hint": 43,
+          "hwis": 42,
+          "hagi": 43,
+          "hdex": 43,
+          "hcha": 71,
+          "atk": 86,
+          "heal_amount": 149,
+          "spell_damage": 127,
+          "clairvoyance": 173,
+          "str": 104,
+          "sta": 85,
+          "int": 85,
+          "wis": 85,
+          "agi": 85,
+          "dex": 90,
+          "cha": 62
+        },
+        "classes": [
+          "BER",
+          "BRD",
+          "BST",
+          "CLR",
+          "DRU",
+          "ENC",
+          "MAG",
+          "MNK",
+          "NEC",
+          "PAL",
+          "RNG",
+          "ROG",
+          "SHD",
+          "SHM",
+          "WAR",
+          "WIZ"
+        ],
+        "class_all": true,
+        "slots": [
+          "Shoulders"
+        ],
+        "tier": "T2",
+        "lore_group": null,
+        "icon_id": "3211",
+        "focus": "",
+        "effect": "Myrmidon's Skill XIX",
+        "source": "EQ Resource raidgear",
+        "prestige": true
+      },
+      {
+        "item_id": 173752,
+        "name": "War Trainer Scales",
+        "stats": {
+          "ac": 406,
+          "hp": 18532,
+          "mana": 17978,
+          "endurance": 17978,
+          "hstr": 44,
+          "hsta": 43,
+          "hwis": 43,
+          "hagi": 38,
+          "hdex": 42,
+          "hcha": 39,
+          "atk": 84,
+          "heal_amount": 123,
+          "spell_damage": 145,
+          "clairvoyance": 172,
+          "str": 82,
+          "sta": 98,
+          "int": 38,
+          "wis": 86,
+          "agi": 74,
+          "dex": 75,
+          "cha": 85
+        },
+        "classes": [
+          "BST",
+          "MNK"
+        ],
+        "class_all": false,
+        "slots": [
+          "Primary",
+          "Secondary"
+        ],
+        "tier": "T1",
+        "lore_group": null,
+        "icon_id": "12692",
+        "focus": "Sympathetic Vampiric Draw",
+        "effect": "Vampiric Draw",
+        "source": "EQ Resource raidgear weapon",
+        "prestige": true
+      },
+      {
+        "item_id": 173952,
+        "name": "Knuckles of Rebellion",
+        "stats": {
+          "ac": 414,
+          "hp": 20050,
+          "mana": 19120,
+          "endurance": 19120,
+          "hstr": 41,
+          "hsta": 40,
+          "hwis": 45,
+          "hagi": 42,
+          "hdex": 39,
+          "hcha": 45,
+          "atk": 86,
+          "heal_amount": 145,
+          "spell_damage": 131,
+          "clairvoyance": 173,
+          "str": 95,
+          "sta": 84,
+          "int": 53,
+          "wis": 75,
+          "agi": 94,
+          "dex": 69,
+          "cha": 57
+        },
+        "classes": [
+          "BST",
+          "MNK"
+        ],
+        "class_all": false,
+        "slots": [
+          "Primary",
+          "Secondary"
+        ],
+        "tier": "T2",
+        "lore_group": null,
+        "icon_id": "12824",
+        "focus": "Sympathetic Vampiric Draw",
+        "effect": "Vampiric Draw",
+        "source": "EQ Resource raidgear weapon",
+        "prestige": true
       },
       {
         "item_id": 173735,
@@ -11950,7 +12319,8 @@
         "icon_id": "8169",
         "focus": "",
         "effect": "Expanding Mind XXVIII; Crippling Slicer",
-        "source": "EQ Resource raidgear"
+        "source": "EQ Resource raidgear",
+        "prestige": true
       },
       {
         "item_id": 173736,
@@ -12006,7 +12376,8 @@
         "icon_id": "5063",
         "focus": "Treaded Boon of Potential",
         "effect": "Expanding Mind XXVIII",
-        "source": "EQ Resource raidgear"
+        "source": "EQ Resource raidgear",
+        "prestige": true
       },
       {
         "item_id": 173737,
@@ -12062,7 +12433,8 @@
         "icon_id": "5061",
         "focus": "Boon of the Seeress",
         "effect": "Expanding Mind XXVIII; Overdrive Punch",
-        "source": "EQ Resource raidgear"
+        "source": "EQ Resource raidgear",
+        "prestige": true
       },
       {
         "item_id": 173935,
@@ -12118,7 +12490,8 @@
         "icon_id": "5056",
         "focus": "",
         "effect": "Expanding Mind XXVIII; Crippling Slicer",
-        "source": "EQ Resource raidgear"
+        "source": "EQ Resource raidgear",
+        "prestige": true
       },
       {
         "item_id": 173936,
@@ -12174,7 +12547,8 @@
         "icon_id": "3687",
         "focus": "Treaded Boon of Potential",
         "effect": "Expanding Mind XXVIII",
-        "source": "EQ Resource raidgear"
+        "source": "EQ Resource raidgear",
+        "prestige": true
       },
       {
         "item_id": 173937,
@@ -12230,472 +12604,8 @@
         "icon_id": "5060",
         "focus": "Boon of the Seeress",
         "effect": "Expanding Mind XXVIII; Overdrive Punch",
-        "source": "EQ Resource raidgear"
-      },
-      {
-        "item_id": 173752,
-        "name": "War Trainer Scales",
-        "stats": {
-          "ac": 406,
-          "hp": 18532,
-          "mana": 17978,
-          "endurance": 17978,
-          "hstr": 44,
-          "hsta": 43,
-          "hwis": 43,
-          "hagi": 38,
-          "hdex": 42,
-          "hcha": 39,
-          "atk": 84,
-          "heal_amount": 123,
-          "spell_damage": 145,
-          "clairvoyance": 172,
-          "str": 82,
-          "sta": 98,
-          "int": 38,
-          "wis": 86,
-          "agi": 74,
-          "dex": 75,
-          "cha": 85
-        },
-        "classes": [
-          "BST",
-          "MNK"
-        ],
-        "class_all": false,
-        "slots": [
-          "Primary",
-          "Secondary"
-        ],
-        "tier": "T1",
-        "lore_group": null,
-        "icon_id": "12692",
-        "focus": "Sympathetic Vampiric Draw",
-        "effect": "Vampiric Draw",
-        "source": "EQ Resource raidgear weapon"
-      },
-      {
-        "item_id": 173952,
-        "name": "Knuckles of Rebellion",
-        "stats": {
-          "ac": 414,
-          "hp": 20050,
-          "mana": 19120,
-          "endurance": 19120,
-          "hstr": 41,
-          "hsta": 40,
-          "hwis": 45,
-          "hagi": 42,
-          "hdex": 39,
-          "hcha": 45,
-          "atk": 86,
-          "heal_amount": 145,
-          "spell_damage": 131,
-          "clairvoyance": 173,
-          "str": 95,
-          "sta": 84,
-          "int": 53,
-          "wis": 75,
-          "agi": 94,
-          "dex": 69,
-          "cha": 57
-        },
-        "classes": [
-          "BST",
-          "MNK"
-        ],
-        "class_all": false,
-        "slots": [
-          "Primary",
-          "Secondary"
-        ],
-        "tier": "T2",
-        "lore_group": null,
-        "icon_id": "12824",
-        "focus": "Sympathetic Vampiric Draw",
-        "effect": "Vampiric Draw",
-        "source": "EQ Resource raidgear weapon"
-      },
-      {
-        "item_id": 173744,
-        "name": "Veeshan's Fang",
-        "stats": {
-          "ac": 496,
-          "hp": 18991,
-          "mana": 17980,
-          "endurance": 17980,
-          "hstr": 37,
-          "hsta": 40,
-          "hint": 43,
-          "hwis": 44,
-          "hagi": 43,
-          "hdex": 40,
-          "hcha": 41,
-          "atk": 84,
-          "heal_amount": 105,
-          "spell_damage": 139,
-          "clairvoyance": 170,
-          "str": 77,
-          "sta": 97,
-          "int": 45,
-          "wis": 67,
-          "agi": 63,
-          "dex": 98,
-          "cha": 78
-        },
-        "classes": [
-          "BRD",
-          "RNG",
-          "ROG",
-          "WAR"
-        ],
-        "class_all": false,
-        "slots": [
-          "Primary",
-          "Secondary"
-        ],
-        "tier": "T1",
-        "lore_group": null,
-        "icon_id": "12676",
-        "focus": "Sympathetic Vampiric Draw",
-        "effect": "Vampiric Draw",
-        "source": "EQ Resource raidgear weapon"
-      },
-      {
-        "item_id": 173745,
-        "name": "Reverent Scalewrought Cleaver",
-        "stats": {
-          "ac": 496,
-          "hp": 18832,
-          "mana": 18155,
-          "endurance": 18155,
-          "hstr": 44,
-          "hsta": 41,
-          "hint": 41,
-          "hwis": 40,
-          "hagi": 42,
-          "hdex": 40,
-          "hcha": 38,
-          "atk": 84,
-          "heal_amount": 111,
-          "spell_damage": 131,
-          "clairvoyance": 170,
-          "str": 103,
-          "sta": 93,
-          "int": 37,
-          "wis": 65,
-          "agi": 73,
-          "dex": 88,
-          "cha": 75
-        },
-        "classes": [
-          "BRD",
-          "RNG",
-          "ROG",
-          "WAR"
-        ],
-        "class_all": false,
-        "slots": [
-          "Primary",
-          "Secondary"
-        ],
-        "tier": "T1",
-        "lore_group": null,
-        "icon_id": "12677",
-        "focus": "Sympathetic Spike of Magic",
-        "effect": "Spike of Magic",
-        "source": "EQ Resource raidgear weapon"
-      },
-      {
-        "item_id": 173750,
-        "name": "Bone Saw",
-        "stats": {
-          "ac": 496,
-          "hp": 19066,
-          "endurance": 17463,
-          "hstr": 41,
-          "hsta": 41,
-          "hwis": 33,
-          "hagi": 42,
-          "hdex": 41,
-          "hcha": 38,
-          "atk": 84,
-          "heal_amount": 70,
-          "spell_damage": 66,
-          "str": 100,
-          "sta": 69,
-          "int": 50,
-          "wis": 43,
-          "agi": 103,
-          "dex": 70,
-          "cha": 60
-        },
-        "classes": [
-          "WAR"
-        ],
-        "class_all": false,
-        "slots": [
-          "Primary",
-          "Secondary"
-        ],
-        "tier": "T1",
-        "lore_group": null,
-        "icon_id": "12679",
-        "focus": "",
-        "effect": "Spike of Anger",
-        "source": "EQ Resource raidgear weapon"
-      },
-      {
-        "item_id": 173751,
-        "name": "Bright Blade of the Herald",
-        "stats": {
-          "ac": 496,
-          "hp": 18896,
-          "mana": 17515,
-          "endurance": 17515,
-          "hstr": 39,
-          "hsta": 75,
-          "hint": 40,
-          "hwis": 42,
-          "hagi": 44,
-          "hdex": 38,
-          "hcha": 44,
-          "atk": 84,
-          "heal_amount": 108,
-          "spell_damage": 130,
-          "clairvoyance": 175,
-          "str": 75,
-          "sta": 83,
-          "int": 99,
-          "wis": 80,
-          "agi": 91,
-          "dex": 73,
-          "cha": 85
-        },
-        "classes": [
-          "PAL",
-          "SHD"
-        ],
-        "class_all": false,
-        "slots": [
-          "Primary"
-        ],
-        "tier": "T1",
-        "lore_group": null,
-        "icon_id": "12678",
-        "focus": "",
-        "effect": "Devout Rune",
-        "source": "EQ Resource raidgear weapon"
-      },
-      {
-        "item_id": 173944,
-        "name": "Longsword of Rebellion",
-        "stats": {
-          "ac": 506,
-          "hp": 20132,
-          "mana": 19484,
-          "endurance": 19484,
-          "hstr": 39,
-          "hsta": 42,
-          "hint": 42,
-          "hwis": 42,
-          "hagi": 43,
-          "hdex": 44,
-          "hcha": 43,
-          "atk": 86,
-          "heal_amount": 116,
-          "spell_damage": 131,
-          "clairvoyance": 173,
-          "str": 72,
-          "sta": 85,
-          "int": 34,
-          "wis": 85,
-          "agi": 85,
-          "dex": 98,
-          "cha": 73
-        },
-        "classes": [
-          "BRD",
-          "RNG",
-          "ROG",
-          "WAR"
-        ],
-        "class_all": false,
-        "slots": [
-          "Primary",
-          "Secondary"
-        ],
-        "tier": "T2",
-        "lore_group": null,
-        "icon_id": "12808",
-        "focus": "Sympathetic Vampiric Draw",
-        "effect": "Vampiric Draw",
-        "source": "EQ Resource raidgear weapon"
-      },
-      {
-        "item_id": 173945,
-        "name": "Axe of Rebellion",
-        "stats": {
-          "ac": 506,
-          "hp": 20441,
-          "mana": 19675,
-          "endurance": 19675,
-          "hstr": 39,
-          "hsta": 44,
-          "hint": 44,
-          "hwis": 42,
-          "hagi": 38,
-          "hdex": 43,
-          "hcha": 43,
-          "atk": 86,
-          "heal_amount": 110,
-          "spell_damage": 138,
-          "clairvoyance": 173,
-          "str": 67,
-          "sta": 64,
-          "int": 50,
-          "wis": 67,
-          "agi": 89,
-          "dex": 90,
-          "cha": 92
-        },
-        "classes": [
-          "BRD",
-          "RNG",
-          "ROG",
-          "WAR"
-        ],
-        "class_all": false,
-        "slots": [
-          "Primary",
-          "Secondary"
-        ],
-        "tier": "T2",
-        "lore_group": null,
-        "icon_id": "12809",
-        "focus": "Sympathetic Spike of Magic",
-        "effect": "Spike of Magic",
-        "source": "EQ Resource raidgear weapon"
-      },
-      {
-        "item_id": 173950,
-        "name": "Sword Breaker of Rebellion",
-        "stats": {
-          "ac": 506,
-          "hp": 20795,
-          "endurance": 18713,
-          "hstr": 46,
-          "hsta": 44,
-          "hwis": 31,
-          "hagi": 40,
-          "hdex": 42,
-          "hcha": 43,
-          "atk": 86,
-          "heal_amount": 69,
-          "spell_damage": 69,
-          "str": 78,
-          "sta": 63,
-          "int": 43,
-          "wis": 51,
-          "agi": 83,
-          "dex": 90,
-          "cha": 83
-        },
-        "classes": [
-          "WAR"
-        ],
-        "class_all": false,
-        "slots": [
-          "Primary",
-          "Secondary"
-        ],
-        "tier": "T2",
-        "lore_group": null,
-        "icon_id": "12811",
-        "focus": "",
-        "effect": "Spike of Anger",
-        "source": "EQ Resource raidgear weapon"
-      },
-      {
-        "item_id": 173951,
-        "name": "Broadsword of Rebellion",
-        "stats": {
-          "ac": 506,
-          "hp": 20342,
-          "mana": 18808,
-          "endurance": 18808,
-          "hstr": 45,
-          "hsta": 75,
-          "hint": 39,
-          "hwis": 45,
-          "hagi": 40,
-          "hdex": 38,
-          "hcha": 41,
-          "atk": 86,
-          "heal_amount": 102,
-          "spell_damage": 149,
-          "clairvoyance": 173,
-          "str": 91,
-          "sta": 77,
-          "int": 77,
-          "wis": 89,
-          "agi": 85,
-          "dex": 107,
-          "cha": 63
-        },
-        "classes": [
-          "PAL",
-          "SHD"
-        ],
-        "class_all": false,
-        "slots": [
-          "Primary"
-        ],
-        "tier": "T2",
-        "lore_group": null,
-        "icon_id": "12810",
-        "focus": "",
-        "effect": "Devout Rune",
-        "source": "EQ Resource raidgear weapon"
-      },
-      {
-        "item_id": 173959,
-        "name": "Scimitar of Rebellion",
-        "stats": {
-          "ac": 506,
-          "hp": 19209,
-          "mana": 19940,
-          "endurance": 19940,
-          "hstr": 37,
-          "hsta": 42,
-          "hwis": 41,
-          "hagi": 31,
-          "hcha": 44,
-          "atk": 43,
-          "heal_amount": 155,
-          "spell_damage": 121,
-          "clairvoyance": 173,
-          "str": 58,
-          "sta": 106,
-          "int": 41,
-          "wis": 63,
-          "agi": 103,
-          "dex": 85,
-          "cha": 77
-        },
-        "classes": [
-          "DRU"
-        ],
-        "class_all": false,
-        "slots": [
-          "Primary"
-        ],
-        "tier": "T2",
-        "lore_group": null,
-        "icon_id": "12812",
-        "focus": "Sympathetic Invigorating Hand XIX",
-        "effect": "Alleviating Burst XIX",
-        "source": "EQ Resource raidgear weapon"
+        "source": "EQ Resource raidgear",
+        "prestige": true
       },
       {
         "item_id": 173746,
@@ -12742,7 +12652,8 @@
         "icon_id": "12684",
         "focus": "Sympathetic Remote Healing Blessing",
         "effect": "Remote Healing Blessing",
-        "source": "EQ Resource raidgear weapon"
+        "source": "EQ Resource raidgear weapon",
+        "prestige": true
       },
       {
         "item_id": 173747,
@@ -12789,7 +12700,8 @@
         "icon_id": "12685",
         "focus": "Sympathetic Burst of Flames",
         "effect": "Burst of Flames",
-        "source": "EQ Resource raidgear weapon"
+        "source": "EQ Resource raidgear weapon",
+        "prestige": true
       },
       {
         "item_id": 173753,
@@ -12831,7 +12743,8 @@
         "icon_id": "12688",
         "focus": "Sympathetic Vector of Sickness",
         "effect": "Vector of Sickness",
-        "source": "EQ Resource raidgear weapon"
+        "source": "EQ Resource raidgear weapon",
+        "prestige": true
       },
       {
         "item_id": 173755,
@@ -12872,7 +12785,8 @@
         "icon_id": "12687",
         "focus": "Sympathetic Invigorating Hand XIX",
         "effect": "Alleviating Burst XIX",
-        "source": "EQ Resource raidgear weapon"
+        "source": "EQ Resource raidgear weapon",
+        "prestige": true
       },
       {
         "item_id": 173756,
@@ -12913,7 +12827,8 @@
         "icon_id": "12689",
         "focus": "Sympathetic Hand of Holy Wrath XII",
         "effect": "Hand of Holy Wrath XII",
-        "source": "EQ Resource raidgear weapon"
+        "source": "EQ Resource raidgear weapon",
+        "prestige": true
       },
       {
         "item_id": 173758,
@@ -12954,7 +12869,8 @@
         "icon_id": "12686",
         "focus": "Sympathetic Spike of Ice",
         "effect": "Spike of Ice",
-        "source": "EQ Resource raidgear weapon"
+        "source": "EQ Resource raidgear weapon",
+        "prestige": true
       },
       {
         "item_id": 173946,
@@ -13001,7 +12917,8 @@
         "icon_id": "12816",
         "focus": "Sympathetic Remote Healing Blessing",
         "effect": "Remote Healing Blessing",
-        "source": "EQ Resource raidgear weapon"
+        "source": "EQ Resource raidgear weapon",
+        "prestige": true
       },
       {
         "item_id": 173947,
@@ -13048,7 +12965,8 @@
         "icon_id": "12817",
         "focus": "Sympathetic Burst of Flames",
         "effect": "Burst of Flames",
-        "source": "EQ Resource raidgear weapon"
+        "source": "EQ Resource raidgear weapon",
+        "prestige": true
       },
       {
         "item_id": 173953,
@@ -13090,7 +13008,8 @@
         "icon_id": "12820",
         "focus": "Sympathetic Vector of Sickness",
         "effect": "Vector of Sickness",
-        "source": "EQ Resource raidgear weapon"
+        "source": "EQ Resource raidgear weapon",
+        "prestige": true
       },
       {
         "item_id": 173955,
@@ -13131,7 +13050,8 @@
         "icon_id": "12819",
         "focus": "Sympathetic Invigorating Hand XIX",
         "effect": "Alleviating Burst XIX",
-        "source": "EQ Resource raidgear weapon"
+        "source": "EQ Resource raidgear weapon",
+        "prestige": true
       },
       {
         "item_id": 173956,
@@ -13172,7 +13092,8 @@
         "icon_id": "12821",
         "focus": "Sympathetic Hand of Holy Wrath XII",
         "effect": "Hand of Holy Wrath XII",
-        "source": "EQ Resource raidgear weapon"
+        "source": "EQ Resource raidgear weapon",
+        "prestige": true
       },
       {
         "item_id": 173958,
@@ -13213,7 +13134,8 @@
         "icon_id": "12818",
         "focus": "Sympathetic Spike of Ice",
         "effect": "Spike of Ice",
-        "source": "EQ Resource raidgear weapon"
+        "source": "EQ Resource raidgear weapon",
+        "prestige": true
       },
       {
         "item_id": 173748,
@@ -13259,7 +13181,8 @@
         "icon_id": "12693",
         "focus": "",
         "effect": "Stunning Snap II",
-        "source": "EQ Resource raidgear weapon"
+        "source": "EQ Resource raidgear weapon",
+        "prestige": true
       },
       {
         "item_id": 173749,
@@ -13305,7 +13228,8 @@
         "icon_id": "12694",
         "focus": "Sympathetic Spike of Magic",
         "effect": "Spike of Magic",
-        "source": "EQ Resource raidgear weapon"
+        "source": "EQ Resource raidgear weapon",
+        "prestige": true
       },
       {
         "item_id": 173754,
@@ -13344,7 +13268,8 @@
         "icon_id": "12695",
         "focus": "Sympathetic Injection of Poison",
         "effect": "Injection of Poison",
-        "source": "EQ Resource raidgear weapon"
+        "source": "EQ Resource raidgear weapon",
+        "prestige": true
       },
       {
         "item_id": 173757,
@@ -13385,7 +13310,8 @@
         "icon_id": "12697",
         "focus": "Sympathetic Alleviating Burst XIX",
         "effect": "Alleviating Burst XIX",
-        "source": "EQ Resource raidgear weapon"
+        "source": "EQ Resource raidgear weapon",
+        "prestige": true
       },
       {
         "item_id": 173948,
@@ -13431,7 +13357,8 @@
         "icon_id": "12825",
         "focus": "",
         "effect": "Stunning Snap II",
-        "source": "EQ Resource raidgear weapon"
+        "source": "EQ Resource raidgear weapon",
+        "prestige": true
       },
       {
         "item_id": 173949,
@@ -13477,7 +13404,8 @@
         "icon_id": "12826",
         "focus": "Sympathetic Spike of Magic",
         "effect": "Spike of Magic",
-        "source": "EQ Resource raidgear weapon"
+        "source": "EQ Resource raidgear weapon",
+        "prestige": true
       },
       {
         "item_id": 173954,
@@ -13516,7 +13444,8 @@
         "icon_id": "12827",
         "focus": "Sympathetic Injection of Poison",
         "effect": "Injection of Poison",
-        "source": "EQ Resource raidgear weapon"
+        "source": "EQ Resource raidgear weapon",
+        "prestige": true
       },
       {
         "item_id": 173957,
@@ -13557,7 +13486,8 @@
         "icon_id": "12829",
         "focus": "Sympathetic Alleviating Burst XIX",
         "effect": "Alleviating Burst XIX",
-        "source": "EQ Resource raidgear weapon"
+        "source": "EQ Resource raidgear weapon",
+        "prestige": true
       },
       {
         "item_id": 173960,
@@ -13596,7 +13526,398 @@
         "icon_id": "12828",
         "focus": "Sympathetic Invigorating Hand XIX",
         "effect": "Alleviating Burst XIX",
-        "source": "EQ Resource raidgear weapon"
+        "source": "EQ Resource raidgear weapon",
+        "prestige": true
+      },
+      {
+        "item_id": 173744,
+        "name": "Veeshan's Fang",
+        "stats": {
+          "ac": 496,
+          "hp": 18991,
+          "mana": 17980,
+          "endurance": 17980,
+          "hstr": 37,
+          "hsta": 40,
+          "hint": 43,
+          "hwis": 44,
+          "hagi": 43,
+          "hdex": 40,
+          "hcha": 41,
+          "atk": 84,
+          "heal_amount": 105,
+          "spell_damage": 139,
+          "clairvoyance": 170,
+          "str": 77,
+          "sta": 97,
+          "int": 45,
+          "wis": 67,
+          "agi": 63,
+          "dex": 98,
+          "cha": 78
+        },
+        "classes": [
+          "BRD",
+          "RNG",
+          "ROG",
+          "WAR"
+        ],
+        "class_all": false,
+        "slots": [
+          "Primary",
+          "Secondary"
+        ],
+        "tier": "T1",
+        "lore_group": null,
+        "icon_id": "12676",
+        "focus": "Sympathetic Vampiric Draw",
+        "effect": "Vampiric Draw",
+        "source": "EQ Resource raidgear weapon",
+        "prestige": true
+      },
+      {
+        "item_id": 173745,
+        "name": "Reverent Scalewrought Cleaver",
+        "stats": {
+          "ac": 496,
+          "hp": 18832,
+          "mana": 18155,
+          "endurance": 18155,
+          "hstr": 44,
+          "hsta": 41,
+          "hint": 41,
+          "hwis": 40,
+          "hagi": 42,
+          "hdex": 40,
+          "hcha": 38,
+          "atk": 84,
+          "heal_amount": 111,
+          "spell_damage": 131,
+          "clairvoyance": 170,
+          "str": 103,
+          "sta": 93,
+          "int": 37,
+          "wis": 65,
+          "agi": 73,
+          "dex": 88,
+          "cha": 75
+        },
+        "classes": [
+          "BRD",
+          "RNG",
+          "ROG",
+          "WAR"
+        ],
+        "class_all": false,
+        "slots": [
+          "Primary",
+          "Secondary"
+        ],
+        "tier": "T1",
+        "lore_group": null,
+        "icon_id": "12677",
+        "focus": "Sympathetic Spike of Magic",
+        "effect": "Spike of Magic",
+        "source": "EQ Resource raidgear weapon",
+        "prestige": true
+      },
+      {
+        "item_id": 173750,
+        "name": "Bone Saw",
+        "stats": {
+          "ac": 496,
+          "hp": 19066,
+          "endurance": 17463,
+          "hstr": 41,
+          "hsta": 41,
+          "hwis": 33,
+          "hagi": 42,
+          "hdex": 41,
+          "hcha": 38,
+          "atk": 84,
+          "heal_amount": 70,
+          "spell_damage": 66,
+          "str": 100,
+          "sta": 69,
+          "int": 50,
+          "wis": 43,
+          "agi": 103,
+          "dex": 70,
+          "cha": 60
+        },
+        "classes": [
+          "WAR"
+        ],
+        "class_all": false,
+        "slots": [
+          "Primary",
+          "Secondary"
+        ],
+        "tier": "T1",
+        "lore_group": null,
+        "icon_id": "12679",
+        "focus": "",
+        "effect": "Spike of Anger",
+        "source": "EQ Resource raidgear weapon",
+        "prestige": true
+      },
+      {
+        "item_id": 173751,
+        "name": "Bright Blade of the Herald",
+        "stats": {
+          "ac": 496,
+          "hp": 18896,
+          "mana": 17515,
+          "endurance": 17515,
+          "hstr": 39,
+          "hsta": 75,
+          "hint": 40,
+          "hwis": 42,
+          "hagi": 44,
+          "hdex": 38,
+          "hcha": 44,
+          "atk": 84,
+          "heal_amount": 108,
+          "spell_damage": 130,
+          "clairvoyance": 175,
+          "str": 75,
+          "sta": 83,
+          "int": 99,
+          "wis": 80,
+          "agi": 91,
+          "dex": 73,
+          "cha": 85
+        },
+        "classes": [
+          "PAL",
+          "SHD"
+        ],
+        "class_all": false,
+        "slots": [
+          "Primary"
+        ],
+        "tier": "T1",
+        "lore_group": null,
+        "icon_id": "12678",
+        "focus": "",
+        "effect": "Devout Rune",
+        "source": "EQ Resource raidgear weapon",
+        "prestige": true
+      },
+      {
+        "item_id": 173944,
+        "name": "Longsword of Rebellion",
+        "stats": {
+          "ac": 506,
+          "hp": 20132,
+          "mana": 19484,
+          "endurance": 19484,
+          "hstr": 39,
+          "hsta": 42,
+          "hint": 42,
+          "hwis": 42,
+          "hagi": 43,
+          "hdex": 44,
+          "hcha": 43,
+          "atk": 86,
+          "heal_amount": 116,
+          "spell_damage": 131,
+          "clairvoyance": 173,
+          "str": 72,
+          "sta": 85,
+          "int": 34,
+          "wis": 85,
+          "agi": 85,
+          "dex": 98,
+          "cha": 73
+        },
+        "classes": [
+          "BRD",
+          "RNG",
+          "ROG",
+          "WAR"
+        ],
+        "class_all": false,
+        "slots": [
+          "Primary",
+          "Secondary"
+        ],
+        "tier": "T2",
+        "lore_group": null,
+        "icon_id": "12808",
+        "focus": "Sympathetic Vampiric Draw",
+        "effect": "Vampiric Draw",
+        "source": "EQ Resource raidgear weapon",
+        "prestige": true
+      },
+      {
+        "item_id": 173945,
+        "name": "Axe of Rebellion",
+        "stats": {
+          "ac": 506,
+          "hp": 20441,
+          "mana": 19675,
+          "endurance": 19675,
+          "hstr": 39,
+          "hsta": 44,
+          "hint": 44,
+          "hwis": 42,
+          "hagi": 38,
+          "hdex": 43,
+          "hcha": 43,
+          "atk": 86,
+          "heal_amount": 110,
+          "spell_damage": 138,
+          "clairvoyance": 173,
+          "str": 67,
+          "sta": 64,
+          "int": 50,
+          "wis": 67,
+          "agi": 89,
+          "dex": 90,
+          "cha": 92
+        },
+        "classes": [
+          "BRD",
+          "RNG",
+          "ROG",
+          "WAR"
+        ],
+        "class_all": false,
+        "slots": [
+          "Primary",
+          "Secondary"
+        ],
+        "tier": "T2",
+        "lore_group": null,
+        "icon_id": "12809",
+        "focus": "Sympathetic Spike of Magic",
+        "effect": "Spike of Magic",
+        "source": "EQ Resource raidgear weapon",
+        "prestige": true
+      },
+      {
+        "item_id": 173950,
+        "name": "Sword Breaker of Rebellion",
+        "stats": {
+          "ac": 506,
+          "hp": 20795,
+          "endurance": 18713,
+          "hstr": 46,
+          "hsta": 44,
+          "hwis": 31,
+          "hagi": 40,
+          "hdex": 42,
+          "hcha": 43,
+          "atk": 86,
+          "heal_amount": 69,
+          "spell_damage": 69,
+          "str": 78,
+          "sta": 63,
+          "int": 43,
+          "wis": 51,
+          "agi": 83,
+          "dex": 90,
+          "cha": 83
+        },
+        "classes": [
+          "WAR"
+        ],
+        "class_all": false,
+        "slots": [
+          "Primary",
+          "Secondary"
+        ],
+        "tier": "T2",
+        "lore_group": null,
+        "icon_id": "12811",
+        "focus": "",
+        "effect": "Spike of Anger",
+        "source": "EQ Resource raidgear weapon",
+        "prestige": true
+      },
+      {
+        "item_id": 173951,
+        "name": "Broadsword of Rebellion",
+        "stats": {
+          "ac": 506,
+          "hp": 20342,
+          "mana": 18808,
+          "endurance": 18808,
+          "hstr": 45,
+          "hsta": 75,
+          "hint": 39,
+          "hwis": 45,
+          "hagi": 40,
+          "hdex": 38,
+          "hcha": 41,
+          "atk": 86,
+          "heal_amount": 102,
+          "spell_damage": 149,
+          "clairvoyance": 173,
+          "str": 91,
+          "sta": 77,
+          "int": 77,
+          "wis": 89,
+          "agi": 85,
+          "dex": 107,
+          "cha": 63
+        },
+        "classes": [
+          "PAL",
+          "SHD"
+        ],
+        "class_all": false,
+        "slots": [
+          "Primary"
+        ],
+        "tier": "T2",
+        "lore_group": null,
+        "icon_id": "12810",
+        "focus": "",
+        "effect": "Devout Rune",
+        "source": "EQ Resource raidgear weapon",
+        "prestige": true
+      },
+      {
+        "item_id": 173959,
+        "name": "Scimitar of Rebellion",
+        "stats": {
+          "ac": 506,
+          "hp": 19209,
+          "mana": 19940,
+          "endurance": 19940,
+          "hstr": 37,
+          "hsta": 42,
+          "hwis": 41,
+          "hagi": 31,
+          "hcha": 44,
+          "atk": 43,
+          "heal_amount": 155,
+          "spell_damage": 121,
+          "clairvoyance": 173,
+          "str": 58,
+          "sta": 106,
+          "int": 41,
+          "wis": 63,
+          "agi": 103,
+          "dex": 85,
+          "cha": 77
+        },
+        "classes": [
+          "DRU"
+        ],
+        "class_all": false,
+        "slots": [
+          "Primary"
+        ],
+        "tier": "T2",
+        "lore_group": null,
+        "icon_id": "12812",
+        "focus": "Sympathetic Invigorating Hand XIX",
+        "effect": "Alleviating Burst XIX",
+        "source": "EQ Resource raidgear weapon",
+        "prestige": true
       },
       {
         "item_id": 173759,
@@ -13641,7 +13962,8 @@
         "icon_id": "12681",
         "focus": "Sympathetic Vampiric Consumption",
         "effect": "Vampiric Consumption",
-        "source": "EQ Resource raidgear weapon"
+        "source": "EQ Resource raidgear weapon",
+        "prestige": true
       },
       {
         "item_id": 173762,
@@ -13683,7 +14005,8 @@
         "icon_id": "12682",
         "focus": "Sympathetic Surge of Ice",
         "effect": "Strike of Ice",
-        "source": "EQ Resource raidgear weapon"
+        "source": "EQ Resource raidgear weapon",
+        "prestige": true
       },
       {
         "item_id": 173961,
@@ -13728,7 +14051,8 @@
         "icon_id": "12813",
         "focus": "Sympathetic Vampiric Consumption",
         "effect": "Vampiric Consumption",
-        "source": "EQ Resource raidgear weapon"
+        "source": "EQ Resource raidgear weapon",
+        "prestige": true
       },
       {
         "item_id": 173964,
@@ -13770,7 +14094,8 @@
         "icon_id": "12814",
         "focus": "Sympathetic Surge of Ice",
         "effect": "Strike of Ice",
-        "source": "EQ Resource raidgear weapon"
+        "source": "EQ Resource raidgear weapon",
+        "prestige": true
       },
       {
         "item_id": 173966,
@@ -13808,7 +14133,100 @@
         "icon_id": "12815",
         "focus": "Sympathetic Hammer of Magic",
         "effect": "Hammer of Magic",
-        "source": "EQ Resource raidgear weapon"
+        "source": "EQ Resource raidgear weapon",
+        "prestige": true
+      },
+      {
+        "item_id": 173761,
+        "name": "Terrastriker Toothpick",
+        "stats": {
+          "ac": 751,
+          "hp": 34088,
+          "mana": 32048,
+          "endurance": 32048,
+          "hstr": 71,
+          "hsta": 73,
+          "hint": 76,
+          "hwis": 73,
+          "hagi": 69,
+          "hdex": 79,
+          "hcha": 76,
+          "atk": 151,
+          "heal_amount": 204,
+          "spell_damage": 232,
+          "clairvoyance": 306,
+          "str": 127,
+          "sta": 125,
+          "int": 122,
+          "wis": 127,
+          "agi": 127,
+          "dex": 127,
+          "cha": 111
+        },
+        "classes": [
+          "BER",
+          "PAL",
+          "RNG",
+          "SHD",
+          "WAR"
+        ],
+        "class_all": false,
+        "slots": [
+          "Primary"
+        ],
+        "tier": "T1",
+        "lore_group": null,
+        "icon_id": "12699",
+        "focus": "Sympathetic Hammer of Magic",
+        "effect": "Hammer of Magic",
+        "source": "EQ Resource raidgear weapon",
+        "prestige": true
+      },
+      {
+        "item_id": 173963,
+        "name": "Long Spear of Rebellion",
+        "stats": {
+          "ac": 767,
+          "hp": 36827,
+          "mana": 34584,
+          "endurance": 34584,
+          "hstr": 74,
+          "hsta": 77,
+          "hint": 75,
+          "hwis": 70,
+          "hagi": 82,
+          "hdex": 72,
+          "hcha": 81,
+          "atk": 155,
+          "heal_amount": 199,
+          "spell_damage": 248,
+          "clairvoyance": 311,
+          "str": 127,
+          "sta": 115,
+          "int": 127,
+          "wis": 127,
+          "agi": 127,
+          "dex": 127,
+          "cha": 127
+        },
+        "classes": [
+          "BER",
+          "PAL",
+          "RNG",
+          "SHD",
+          "WAR"
+        ],
+        "class_all": false,
+        "slots": [
+          "Primary"
+        ],
+        "tier": "T2",
+        "lore_group": null,
+        "icon_id": "12831",
+        "focus": "Sympathetic Hammer of Magic",
+        "effect": "Hammer of Magic",
+        "source": "EQ Resource raidgear weapon",
+        "prestige": true
       },
       {
         "item_id": 173760,
@@ -13855,7 +14273,8 @@
         "icon_id": "12690",
         "focus": "Sympathetic Hammer of Magic",
         "effect": "Hammer of Magic",
-        "source": "EQ Resource raidgear weapon"
+        "source": "EQ Resource raidgear weapon",
+        "prestige": true
       },
       {
         "item_id": 173763,
@@ -13896,7 +14315,8 @@
         "icon_id": "12701",
         "focus": "Sympathetic Hammer of Magic",
         "effect": "Hammer of Magic",
-        "source": "EQ Resource raidgear weapon"
+        "source": "EQ Resource raidgear weapon",
+        "prestige": true
       },
       {
         "item_id": 173764,
@@ -13937,7 +14357,8 @@
         "icon_id": "12691",
         "focus": "Sympathetic Arms of Holy Wrath XII",
         "effect": "Arms of Holy Wrath XII",
-        "source": "EQ Resource raidgear weapon"
+        "source": "EQ Resource raidgear weapon",
+        "prestige": true
       },
       {
         "item_id": 173765,
@@ -13978,7 +14399,8 @@
         "icon_id": "12700",
         "focus": "Sympathetic Surge of Ice",
         "effect": "Strike of Ice",
-        "source": "EQ Resource raidgear weapon"
+        "source": "EQ Resource raidgear weapon",
+        "prestige": true
       },
       {
         "item_id": 173962,
@@ -14025,7 +14447,8 @@
         "icon_id": "12822",
         "focus": "Sympathetic Hammer of Magic",
         "effect": "Hammer of Magic",
-        "source": "EQ Resource raidgear weapon"
+        "source": "EQ Resource raidgear weapon",
+        "prestige": true
       },
       {
         "item_id": 173965,
@@ -14066,7 +14489,8 @@
         "icon_id": "12833",
         "focus": "Sympathetic Hammer of Magic",
         "effect": "Hammer of Magic",
-        "source": "EQ Resource raidgear weapon"
+        "source": "EQ Resource raidgear weapon",
+        "prestige": true
       },
       {
         "item_id": 173967,
@@ -14107,7 +14531,8 @@
         "icon_id": "12823",
         "focus": "Sympathetic Arms of Holy Wrath XII",
         "effect": "Arms of Holy Wrath XII",
-        "source": "EQ Resource raidgear weapon"
+        "source": "EQ Resource raidgear weapon",
+        "prestige": true
       },
       {
         "item_id": 173968,
@@ -14148,97 +14573,8 @@
         "icon_id": "12832",
         "focus": "Sympathetic Surge of Ice",
         "effect": "Strike of Ice",
-        "source": "EQ Resource raidgear weapon"
-      },
-      {
-        "item_id": 173761,
-        "name": "Terrastriker Toothpick",
-        "stats": {
-          "ac": 751,
-          "hp": 34088,
-          "mana": 32048,
-          "endurance": 32048,
-          "hstr": 71,
-          "hsta": 73,
-          "hint": 76,
-          "hwis": 73,
-          "hagi": 69,
-          "hdex": 79,
-          "hcha": 76,
-          "atk": 151,
-          "heal_amount": 204,
-          "spell_damage": 232,
-          "clairvoyance": 306,
-          "str": 127,
-          "sta": 125,
-          "int": 122,
-          "wis": 127,
-          "agi": 127,
-          "dex": 127,
-          "cha": 111
-        },
-        "classes": [
-          "BER",
-          "PAL",
-          "RNG",
-          "SHD",
-          "WAR"
-        ],
-        "class_all": false,
-        "slots": [
-          "Primary"
-        ],
-        "tier": "T1",
-        "lore_group": null,
-        "icon_id": "12699",
-        "focus": "Sympathetic Hammer of Magic",
-        "effect": "Hammer of Magic",
-        "source": "EQ Resource raidgear weapon"
-      },
-      {
-        "item_id": 173963,
-        "name": "Long Spear of Rebellion",
-        "stats": {
-          "ac": 767,
-          "hp": 36827,
-          "mana": 34584,
-          "endurance": 34584,
-          "hstr": 74,
-          "hsta": 77,
-          "hint": 75,
-          "hwis": 70,
-          "hagi": 82,
-          "hdex": 72,
-          "hcha": 81,
-          "atk": 155,
-          "heal_amount": 199,
-          "spell_damage": 248,
-          "clairvoyance": 311,
-          "str": 127,
-          "sta": 115,
-          "int": 127,
-          "wis": 127,
-          "agi": 127,
-          "dex": 127,
-          "cha": 127
-        },
-        "classes": [
-          "BER",
-          "PAL",
-          "RNG",
-          "SHD",
-          "WAR"
-        ],
-        "class_all": false,
-        "slots": [
-          "Primary"
-        ],
-        "tier": "T2",
-        "lore_group": null,
-        "icon_id": "12831",
-        "focus": "Sympathetic Hammer of Magic",
-        "effect": "Hammer of Magic",
-        "source": "EQ Resource raidgear weapon"
+        "source": "EQ Resource raidgear weapon",
+        "prestige": true
       }
     ]
   },
@@ -14772,6 +15108,6 @@
         "isOre": false
       }
     ],
-    "fetched_at": "2026-12-12T20:51:58.250594+00:00"
+    "fetched_at": "2026-12-14T02:33:45.225689+00:00"
   }
 }

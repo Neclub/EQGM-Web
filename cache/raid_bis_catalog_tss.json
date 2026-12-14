@@ -1,12 +1,20 @@
 {
   "catalog": {
-    "fetched_at": "2026-12-12T20:52:46.806534+00:00",
+    "fetched_at": "2026-12-14T03:22:39.093416+00:00",
     "urls": [
       "https://tss.eqresource.com/raidarmor.php",
+      "https://tss.eqresource.com/raidgear.php?class=&type=neck&stat=ac&Submit=Submit&tier=1",
+      "https://tss.eqresource.com/raidgear.php?class=&type=neck&stat=ac&Submit=Submit&tier=2",
+      "https://tss.eqresource.com/raidgear.php?class=&type=neck&stat=ac&Submit=Submit&tier=3",
+      "https://tss.eqresource.com/raidgear.php?class=&type=neck&stat=ac&Submit=Submit&tier=4",
       "https://tss.eqresource.com/raidgear.php?class=&type=charm&stat=ac&Submit=Submit&tier=1",
       "https://tss.eqresource.com/raidgear.php?class=&type=charm&stat=ac&Submit=Submit&tier=2",
       "https://tss.eqresource.com/raidgear.php?class=&type=charm&stat=ac&Submit=Submit&tier=3",
       "https://tss.eqresource.com/raidgear.php?class=&type=charm&stat=ac&Submit=Submit&tier=4",
+      "https://tss.eqresource.com/raidgear.php?class=&type=face&stat=ac&Submit=Submit&tier=1",
+      "https://tss.eqresource.com/raidgear.php?class=&type=face&stat=ac&Submit=Submit&tier=2",
+      "https://tss.eqresource.com/raidgear.php?class=&type=face&stat=ac&Submit=Submit&tier=3",
+      "https://tss.eqresource.com/raidgear.php?class=&type=face&stat=ac&Submit=Submit&tier=4",
       "https://tss.eqresource.com/raidgear.php?class=&type=back&stat=ac&Submit=Submit&tier=1",
       "https://tss.eqresource.com/raidgear.php?class=&type=back&stat=ac&Submit=Submit&tier=2",
       "https://tss.eqresource.com/raidgear.php?class=&type=back&stat=ac&Submit=Submit&tier=3",
@@ -15,34 +23,26 @@
       "https://tss.eqresource.com/raidgear.php?class=&type=ear&stat=ac&Submit=Submit&tier=2",
       "https://tss.eqresource.com/raidgear.php?class=&type=ear&stat=ac&Submit=Submit&tier=3",
       "https://tss.eqresource.com/raidgear.php?class=&type=ear&stat=ac&Submit=Submit&tier=4",
-      "https://tss.eqresource.com/raidgear.php?class=&type=face&stat=ac&Submit=Submit&tier=1",
-      "https://tss.eqresource.com/raidgear.php?class=&type=face&stat=ac&Submit=Submit&tier=2",
-      "https://tss.eqresource.com/raidgear.php?class=&type=face&stat=ac&Submit=Submit&tier=3",
-      "https://tss.eqresource.com/raidgear.php?class=&type=face&stat=ac&Submit=Submit&tier=4",
-      "https://tss.eqresource.com/raidgear.php?class=&type=neck&stat=ac&Submit=Submit&tier=1",
-      "https://tss.eqresource.com/raidgear.php?class=&type=neck&stat=ac&Submit=Submit&tier=2",
-      "https://tss.eqresource.com/raidgear.php?class=&type=neck&stat=ac&Submit=Submit&tier=3",
-      "https://tss.eqresource.com/raidgear.php?class=&type=neck&stat=ac&Submit=Submit&tier=4",
       "https://tss.eqresource.com/raidgear.php?class=&type=finger&stat=ac&Submit=Submit&tier=1",
       "https://tss.eqresource.com/raidgear.php?class=&type=finger&stat=ac&Submit=Submit&tier=2",
       "https://tss.eqresource.com/raidgear.php?class=&type=finger&stat=ac&Submit=Submit&tier=3",
       "https://tss.eqresource.com/raidgear.php?class=&type=finger&stat=ac&Submit=Submit&tier=4",
-      "https://tss.eqresource.com/raidgear.php?class=&type=rangex&stat=ac&Submit=Submit&tier=1",
-      "https://tss.eqresource.com/raidgear.php?class=&type=rangex&stat=ac&Submit=Submit&tier=2",
-      "https://tss.eqresource.com/raidgear.php?class=&type=rangex&stat=ac&Submit=Submit&tier=3",
-      "https://tss.eqresource.com/raidgear.php?class=&type=rangex&stat=ac&Submit=Submit&tier=4",
-      "https://tss.eqresource.com/raidgear.php?class=&type=shoulder&stat=ac&Submit=Submit&tier=1",
-      "https://tss.eqresource.com/raidgear.php?class=&type=shoulder&stat=ac&Submit=Submit&tier=2",
-      "https://tss.eqresource.com/raidgear.php?class=&type=shoulder&stat=ac&Submit=Submit&tier=3",
-      "https://tss.eqresource.com/raidgear.php?class=&type=shoulder&stat=ac&Submit=Submit&tier=4",
-      "https://tss.eqresource.com/raidgear.php?class=&type=shield&stat=damage&Submit=Submit&tier=1",
-      "https://tss.eqresource.com/raidgear.php?class=&type=shield&stat=damage&Submit=Submit&tier=2",
-      "https://tss.eqresource.com/raidgear.php?class=&type=shield&stat=damage&Submit=Submit&tier=3",
-      "https://tss.eqresource.com/raidgear.php?class=&type=shield&stat=damage&Submit=Submit&tier=4",
       "https://tss.eqresource.com/raidgear.php?class=&type=waist&stat=ac&Submit=Submit&tier=1",
       "https://tss.eqresource.com/raidgear.php?class=&type=waist&stat=ac&Submit=Submit&tier=2",
       "https://tss.eqresource.com/raidgear.php?class=&type=waist&stat=ac&Submit=Submit&tier=3",
       "https://tss.eqresource.com/raidgear.php?class=&type=waist&stat=ac&Submit=Submit&tier=4",
+      "https://tss.eqresource.com/raidgear.php?class=&type=rangex&stat=ac&Submit=Submit&tier=1",
+      "https://tss.eqresource.com/raidgear.php?class=&type=rangex&stat=ac&Submit=Submit&tier=2",
+      "https://tss.eqresource.com/raidgear.php?class=&type=rangex&stat=ac&Submit=Submit&tier=3",
+      "https://tss.eqresource.com/raidgear.php?class=&type=rangex&stat=ac&Submit=Submit&tier=4",
+      "https://tss.eqresource.com/raidgear.php?class=&type=shield&stat=damage&Submit=Submit&tier=1",
+      "https://tss.eqresource.com/raidgear.php?class=&type=shield&stat=damage&Submit=Submit&tier=2",
+      "https://tss.eqresource.com/raidgear.php?class=&type=shield&stat=damage&Submit=Submit&tier=3",
+      "https://tss.eqresource.com/raidgear.php?class=&type=shield&stat=damage&Submit=Submit&tier=4",
+      "https://tss.eqresource.com/raidgear.php?class=&type=shoulder&stat=ac&Submit=Submit&tier=1",
+      "https://tss.eqresource.com/raidgear.php?class=&type=shoulder&stat=ac&Submit=Submit&tier=2",
+      "https://tss.eqresource.com/raidgear.php?class=&type=shoulder&stat=ac&Submit=Submit&tier=3",
+      "https://tss.eqresource.com/raidgear.php?class=&type=shoulder&stat=ac&Submit=Submit&tier=4",
       "https://tss.eqresource.com/raidgear.php?class=&type=bow&stat=damage&Submit=Submit&tier=1",
       "https://tss.eqresource.com/raidgear.php?class=&type=bow&stat=damage&Submit=Submit&tier=2",
       "https://tss.eqresource.com/raidgear.php?class=&type=bow&stat=damage&Submit=Submit&tier=3",
@@ -51,14 +51,18 @@
       "https://tss.eqresource.com/raidgear.php?class=&type=hth&stat=damage&Submit=Submit&tier=2",
       "https://tss.eqresource.com/raidgear.php?class=&type=hth&stat=damage&Submit=Submit&tier=3",
       "https://tss.eqresource.com/raidgear.php?class=&type=hth&stat=damage&Submit=Submit&tier=4",
-      "https://tss.eqresource.com/raidgear.php?class=&type=1hs&stat=damage&Submit=Submit&tier=1",
-      "https://tss.eqresource.com/raidgear.php?class=&type=1hs&stat=damage&Submit=Submit&tier=2",
-      "https://tss.eqresource.com/raidgear.php?class=&type=1hs&stat=damage&Submit=Submit&tier=3",
-      "https://tss.eqresource.com/raidgear.php?class=&type=1hs&stat=damage&Submit=Submit&tier=4",
       "https://tss.eqresource.com/raidgear.php?class=&type=1hb&stat=damage&Submit=Submit&tier=1",
       "https://tss.eqresource.com/raidgear.php?class=&type=1hb&stat=damage&Submit=Submit&tier=2",
       "https://tss.eqresource.com/raidgear.php?class=&type=1hb&stat=damage&Submit=Submit&tier=3",
       "https://tss.eqresource.com/raidgear.php?class=&type=1hb&stat=damage&Submit=Submit&tier=4",
+      "https://tss.eqresource.com/raidgear.php?class=&type=1hs&stat=damage&Submit=Submit&tier=1",
+      "https://tss.eqresource.com/raidgear.php?class=&type=1hs&stat=damage&Submit=Submit&tier=2",
+      "https://tss.eqresource.com/raidgear.php?class=&type=1hs&stat=damage&Submit=Submit&tier=3",
+      "https://tss.eqresource.com/raidgear.php?class=&type=1hs&stat=damage&Submit=Submit&tier=4",
+      "https://tss.eqresource.com/raidgear.php?class=&type=1hp&stat=damage&Submit=Submit&tier=1",
+      "https://tss.eqresource.com/raidgear.php?class=&type=1hp&stat=damage&Submit=Submit&tier=2",
+      "https://tss.eqresource.com/raidgear.php?class=&type=1hp&stat=damage&Submit=Submit&tier=3",
+      "https://tss.eqresource.com/raidgear.php?class=&type=1hp&stat=damage&Submit=Submit&tier=4",
       "https://tss.eqresource.com/raidgear.php?class=&type=2hs&stat=damage&Submit=Submit&tier=1",
       "https://tss.eqresource.com/raidgear.php?class=&type=2hs&stat=damage&Submit=Submit&tier=2",
       "https://tss.eqresource.com/raidgear.php?class=&type=2hs&stat=damage&Submit=Submit&tier=3",
@@ -70,11 +74,7 @@
       "https://tss.eqresource.com/raidgear.php?class=&type=2hp&stat=damage&Submit=Submit&tier=1",
       "https://tss.eqresource.com/raidgear.php?class=&type=2hp&stat=damage&Submit=Submit&tier=2",
       "https://tss.eqresource.com/raidgear.php?class=&type=2hp&stat=damage&Submit=Submit&tier=3",
-      "https://tss.eqresource.com/raidgear.php?class=&type=2hp&stat=damage&Submit=Submit&tier=4",
-      "https://tss.eqresource.com/raidgear.php?class=&type=1hp&stat=damage&Submit=Submit&tier=1",
-      "https://tss.eqresource.com/raidgear.php?class=&type=1hp&stat=damage&Submit=Submit&tier=2",
-      "https://tss.eqresource.com/raidgear.php?class=&type=1hp&stat=damage&Submit=Submit&tier=3",
-      "https://tss.eqresource.com/raidgear.php?class=&type=1hp&stat=damage&Submit=Submit&tier=4"
+      "https://tss.eqresource.com/raidgear.php?class=&type=2hp&stat=damage&Submit=Submit&tier=4"
     ],
     "items": [
       {
@@ -108,7 +108,8 @@
         "icon_id": "637",
         "focus": "Beltron's Vengeance",
         "effect": "",
-        "source": "EQ Resource raidgear"
+        "source": "EQ Resource raidgear",
+        "prestige": false
       },
       {
         "item_id": 46713,
@@ -157,7 +158,8 @@
         "icon_id": "872",
         "focus": "",
         "effect": "",
-        "source": "EQ Resource raidgear"
+        "source": "EQ Resource raidgear",
+        "prestige": false
       },
       {
         "item_id": 46711,
@@ -191,7 +193,8 @@
         "icon_id": "516",
         "focus": "",
         "effect": "",
-        "source": "EQ Resource raidgear"
+        "source": "EQ Resource raidgear",
+        "prestige": false
       },
       {
         "item_id": 46732,
@@ -229,7 +232,8 @@
         "icon_id": "533",
         "focus": "Mysaphar's Preservation",
         "effect": "",
-        "source": "EQ Resource raidgear"
+        "source": "EQ Resource raidgear",
+        "prestige": false
       },
       {
         "item_id": 46733,
@@ -276,7 +280,8 @@
         "icon_id": "1061",
         "focus": "",
         "effect": "",
-        "source": "EQ Resource raidgear"
+        "source": "EQ Resource raidgear",
+        "prestige": false
       },
       {
         "item_id": 46735,
@@ -312,7 +317,8 @@
         "icon_id": "1731",
         "focus": "",
         "effect": "Fiery Strike I",
-        "source": "EQ Resource raidgear"
+        "source": "EQ Resource raidgear",
+        "prestige": false
       },
       {
         "item_id": 46731,
@@ -350,7 +356,8 @@
         "icon_id": "677",
         "focus": "",
         "effect": "Cleave IV",
-        "source": "EQ Resource raidgear"
+        "source": "EQ Resource raidgear",
+        "prestige": false
       },
       {
         "item_id": 46734,
@@ -394,7 +401,8 @@
         "icon_id": "1838",
         "focus": "",
         "effect": "",
-        "source": "EQ Resource raidgear"
+        "source": "EQ Resource raidgear",
+        "prestige": false
       },
       {
         "item_id": 46781,
@@ -430,7 +438,8 @@
         "icon_id": "640",
         "focus": "",
         "effect": "",
-        "source": "EQ Resource raidgear"
+        "source": "EQ Resource raidgear",
+        "prestige": false
       },
       {
         "item_id": 46782,
@@ -464,7 +473,8 @@
         "icon_id": "641",
         "focus": "",
         "effect": "",
-        "source": "EQ Resource raidgear"
+        "source": "EQ Resource raidgear",
+        "prestige": false
       },
       {
         "item_id": 46783,
@@ -499,7 +509,8 @@
         "icon_id": "526",
         "focus": "",
         "effect": "",
-        "source": "EQ Resource raidgear"
+        "source": "EQ Resource raidgear",
+        "prestige": false
       },
       {
         "item_id": 46784,
@@ -532,7 +543,8 @@
         "icon_id": "517",
         "focus": "Draton`ra's Lasting Perpetuation",
         "effect": "",
-        "source": "EQ Resource raidgear"
+        "source": "EQ Resource raidgear",
+        "prestige": false
       },
       {
         "item_id": 46785,
@@ -565,7 +577,8 @@
         "icon_id": "1118",
         "focus": "Mysaphar's Greater Alacrity",
         "effect": "",
-        "source": "EQ Resource raidgear"
+        "source": "EQ Resource raidgear",
+        "prestige": false
       },
       {
         "item_id": 46786,
@@ -600,7 +613,8 @@
         "icon_id": "895",
         "focus": "",
         "effect": "",
-        "source": "EQ Resource raidgear"
+        "source": "EQ Resource raidgear",
+        "prestige": false
       },
       {
         "item_id": 46787,
@@ -649,7 +663,8 @@
         "icon_id": "564",
         "focus": "",
         "effect": "",
-        "source": "EQ Resource raidgear"
+        "source": "EQ Resource raidgear",
+        "prestige": false
       },
       {
         "item_id": 46714,
@@ -683,7 +698,8 @@
         "icon_id": "671",
         "focus": "",
         "effect": "",
-        "source": "EQ Resource raidgear"
+        "source": "EQ Resource raidgear",
+        "prestige": false
       },
       {
         "item_id": 46715,
@@ -717,7 +733,8 @@
         "icon_id": "638",
         "focus": "Sothgar's Vengeance",
         "effect": "",
-        "source": "EQ Resource raidgear"
+        "source": "EQ Resource raidgear",
+        "prestige": false
       },
       {
         "item_id": 46716,
@@ -764,7 +781,8 @@
         "icon_id": "1048",
         "focus": "Pelzia's Bounty",
         "effect": "",
-        "source": "EQ Resource raidgear"
+        "source": "EQ Resource raidgear",
+        "prestige": false
       },
       {
         "item_id": 46736,
@@ -804,7 +822,8 @@
         "icon_id": "627",
         "focus": "",
         "effect": "",
-        "source": "EQ Resource raidgear"
+        "source": "EQ Resource raidgear",
+        "prestige": false
       },
       {
         "item_id": 46737,
@@ -842,7 +861,8 @@
         "icon_id": "662",
         "focus": "Nhyalea's Vengeance",
         "effect": "",
-        "source": "EQ Resource raidgear"
+        "source": "EQ Resource raidgear",
+        "prestige": false
       },
       {
         "item_id": 46738,
@@ -890,7 +910,8 @@
         "icon_id": "753",
         "focus": "",
         "effect": "Improved Dodge II",
-        "source": "EQ Resource raidgear"
+        "source": "EQ Resource raidgear",
+        "prestige": false
       },
       {
         "item_id": 46739,
@@ -925,7 +946,8 @@
         "icon_id": "1280",
         "focus": "Draton`ra's Alacrity",
         "effect": "",
-        "source": "EQ Resource raidgear"
+        "source": "EQ Resource raidgear",
+        "prestige": false
       },
       {
         "item_id": 46740,
@@ -962,7 +984,8 @@
         "icon_id": "1283",
         "focus": "",
         "effect": "Fiery Strike IV",
-        "source": "EQ Resource raidgear"
+        "source": "EQ Resource raidgear",
+        "prestige": false
       },
       {
         "item_id": 46788,
@@ -996,7 +1019,8 @@
         "icon_id": "625",
         "focus": "",
         "effect": "",
-        "source": "EQ Resource raidgear"
+        "source": "EQ Resource raidgear",
+        "prestige": false
       },
       {
         "item_id": 46789,
@@ -1030,7 +1054,8 @@
         "icon_id": "664",
         "focus": "Ritual Summoning",
         "effect": "",
-        "source": "EQ Resource raidgear"
+        "source": "EQ Resource raidgear",
+        "prestige": false
       },
       {
         "item_id": 46790,
@@ -1064,7 +1089,8 @@
         "icon_id": "530",
         "focus": "Mysaphar's Lasting Perpetuation",
         "effect": "",
-        "source": "EQ Resource raidgear"
+        "source": "EQ Resource raidgear",
+        "prestige": false
       },
       {
         "item_id": 46791,
@@ -1099,7 +1125,8 @@
         "icon_id": "636",
         "focus": "",
         "effect": "",
-        "source": "EQ Resource raidgear"
+        "source": "EQ Resource raidgear",
+        "prestige": false
       },
       {
         "item_id": 46792,
@@ -1133,7 +1160,8 @@
         "icon_id": "1071",
         "focus": "",
         "effect": "Improved Parry / Block II",
-        "source": "EQ Resource raidgear"
+        "source": "EQ Resource raidgear",
+        "prestige": false
       },
       {
         "item_id": 46793,
@@ -1164,7 +1192,8 @@
         "icon_id": "734",
         "focus": "",
         "effect": "",
-        "source": "EQ Resource raidgear"
+        "source": "EQ Resource raidgear",
+        "prestige": false
       },
       {
         "item_id": 46794,
@@ -1210,7 +1239,8 @@
         "icon_id": "500",
         "focus": "",
         "effect": "",
-        "source": "EQ Resource raidgear"
+        "source": "EQ Resource raidgear",
+        "prestige": false
       },
       {
         "item_id": 46721,
@@ -1245,7 +1275,8 @@
         "icon_id": "563",
         "focus": "Mysaphar's Greater Reach",
         "effect": "",
-        "source": "EQ Resource raidgear"
+        "source": "EQ Resource raidgear",
+        "prestige": false
       },
       {
         "item_id": 46722,
@@ -1290,7 +1321,8 @@
         "icon_id": "772",
         "focus": "Draton`ra's Sustained Perpetuation",
         "effect": "",
-        "source": "EQ Resource raidgear"
+        "source": "EQ Resource raidgear",
+        "prestige": false
       },
       {
         "item_id": 46802,
@@ -1327,7 +1359,8 @@
         "icon_id": "669",
         "focus": "",
         "effect": "",
-        "source": "EQ Resource raidgear"
+        "source": "EQ Resource raidgear",
+        "prestige": false
       },
       {
         "item_id": 46803,
@@ -1361,7 +1394,8 @@
         "icon_id": "670",
         "focus": "Draton`ra's Greater Preservation",
         "effect": "",
-        "source": "EQ Resource raidgear"
+        "source": "EQ Resource raidgear",
+        "prestige": false
       },
       {
         "item_id": 46804,
@@ -1397,7 +1431,8 @@
         "icon_id": "524",
         "focus": "",
         "effect": "",
-        "source": "EQ Resource raidgear"
+        "source": "EQ Resource raidgear",
+        "prestige": false
       },
       {
         "item_id": 46805,
@@ -1432,7 +1467,8 @@
         "icon_id": "633",
         "focus": "",
         "effect": "",
-        "source": "EQ Resource raidgear"
+        "source": "EQ Resource raidgear",
+        "prestige": false
       },
       {
         "item_id": 46806,
@@ -1465,7 +1501,8 @@
         "icon_id": "1042",
         "focus": "Vergalid's Breath",
         "effect": "",
-        "source": "EQ Resource raidgear"
+        "source": "EQ Resource raidgear",
+        "prestige": false
       },
       {
         "item_id": 46807,
@@ -1500,7 +1537,8 @@
         "icon_id": "1050",
         "focus": "Mysaphar's Sustained Perpetuation",
         "effect": "",
-        "source": "EQ Resource raidgear"
+        "source": "EQ Resource raidgear",
+        "prestige": false
       },
       {
         "item_id": 46808,
@@ -1548,7 +1586,8 @@
         "icon_id": "880",
         "focus": "",
         "effect": "Improved Dodge III",
-        "source": "EQ Resource raidgear"
+        "source": "EQ Resource raidgear",
+        "prestige": false
       },
       {
         "item_id": 46717,
@@ -1586,7 +1625,8 @@
         "icon_id": "626",
         "focus": "",
         "effect": "",
-        "source": "EQ Resource raidgear"
+        "source": "EQ Resource raidgear",
+        "prestige": false
       },
       {
         "item_id": 46718,
@@ -1621,7 +1661,8 @@
         "icon_id": "656",
         "focus": "Beltron's Reprisal",
         "effect": "",
-        "source": "EQ Resource raidgear"
+        "source": "EQ Resource raidgear",
+        "prestige": false
       },
       {
         "item_id": 46719,
@@ -1666,7 +1707,8 @@
         "icon_id": "1388",
         "focus": "Draton`ra's Greater Reach",
         "effect": "",
-        "source": "EQ Resource raidgear"
+        "source": "EQ Resource raidgear",
+        "prestige": false
       },
       {
         "item_id": 46741,
@@ -1702,7 +1744,8 @@
         "icon_id": "642",
         "focus": "",
         "effect": "",
-        "source": "EQ Resource raidgear"
+        "source": "EQ Resource raidgear",
+        "prestige": false
       },
       {
         "item_id": 46742,
@@ -1736,7 +1779,8 @@
         "icon_id": "772",
         "focus": "Pelzia's Boon",
         "effect": "",
-        "source": "EQ Resource raidgear"
+        "source": "EQ Resource raidgear",
+        "prestige": false
       },
       {
         "item_id": 46743,
@@ -1783,7 +1827,8 @@
         "icon_id": "767",
         "focus": "Minion of Discord",
         "effect": "",
-        "source": "EQ Resource raidgear"
+        "source": "EQ Resource raidgear",
+        "prestige": false
       },
       {
         "item_id": 46744,
@@ -1837,7 +1882,8 @@
         "icon_id": "1438",
         "focus": "",
         "effect": "",
-        "source": "EQ Resource raidgear"
+        "source": "EQ Resource raidgear",
+        "prestige": true
       },
       {
         "item_id": 46745,
@@ -1875,7 +1921,8 @@
         "icon_id": "1447",
         "focus": "",
         "effect": "Fiery Strike II",
-        "source": "EQ Resource raidgear"
+        "source": "EQ Resource raidgear",
+        "prestige": false
       },
       {
         "item_id": 46795,
@@ -1911,7 +1958,8 @@
         "icon_id": "623",
         "focus": "",
         "effect": "",
-        "source": "EQ Resource raidgear"
+        "source": "EQ Resource raidgear",
+        "prestige": false
       },
       {
         "item_id": 46796,
@@ -1944,7 +1992,8 @@
         "icon_id": "670",
         "focus": "",
         "effect": "Improved Parry / Block III",
-        "source": "EQ Resource raidgear"
+        "source": "EQ Resource raidgear",
+        "prestige": false
       },
       {
         "item_id": 46797,
@@ -1979,7 +2028,8 @@
         "icon_id": "779",
         "focus": "",
         "effect": "",
-        "source": "EQ Resource raidgear"
+        "source": "EQ Resource raidgear",
+        "prestige": false
       },
       {
         "item_id": 46798,
@@ -2013,7 +2063,8 @@
         "icon_id": "764",
         "focus": "Severan's Rot",
         "effect": "",
-        "source": "EQ Resource raidgear"
+        "source": "EQ Resource raidgear",
+        "prestige": false
       },
       {
         "item_id": 46799,
@@ -2046,7 +2097,8 @@
         "icon_id": "675",
         "focus": "",
         "effect": "Sharpshooting V",
-        "source": "EQ Resource raidgear"
+        "source": "EQ Resource raidgear",
+        "prestige": false
       },
       {
         "item_id": 46800,
@@ -2078,7 +2130,8 @@
         "icon_id": "616",
         "focus": "Pelzia's Bounty",
         "effect": "",
-        "source": "EQ Resource raidgear"
+        "source": "EQ Resource raidgear",
+        "prestige": false
       },
       {
         "item_id": 46801,
@@ -2124,7 +2177,8 @@
         "icon_id": "1050",
         "focus": "Mysaphar's Greater Preservation",
         "effect": "",
-        "source": "EQ Resource raidgear"
+        "source": "EQ Resource raidgear",
+        "prestige": false
       },
       {
         "item_id": 46724,
@@ -2160,7 +2214,8 @@
         "icon_id": "1047",
         "focus": "Mysaphar's Superior Preservation",
         "effect": "",
-        "source": "EQ Resource raidgear"
+        "source": "EQ Resource raidgear",
+        "prestige": false
       },
       {
         "item_id": 46725,
@@ -2214,7 +2269,8 @@
         "icon_id": "1436",
         "focus": "",
         "effect": "",
-        "source": "EQ Resource raidgear"
+        "source": "EQ Resource raidgear",
+        "prestige": true
       },
       {
         "item_id": 46723,
@@ -2248,7 +2304,8 @@
         "icon_id": "514",
         "focus": "",
         "effect": "",
-        "source": "EQ Resource raidgear"
+        "source": "EQ Resource raidgear",
+        "prestige": false
       },
       {
         "item_id": 46815,
@@ -2283,7 +2340,8 @@
         "icon_id": "1383",
         "focus": "",
         "effect": "",
-        "source": "EQ Resource raidgear"
+        "source": "EQ Resource raidgear",
+        "prestige": false
       },
       {
         "item_id": 46809,
@@ -2322,7 +2380,8 @@
         "icon_id": "621",
         "focus": "",
         "effect": "",
-        "source": "EQ Resource raidgear"
+        "source": "EQ Resource raidgear",
+        "prestige": false
       },
       {
         "item_id": 46814,
@@ -2355,7 +2414,8 @@
         "icon_id": "657",
         "focus": "",
         "effect": "Ferocity VI",
-        "source": "EQ Resource raidgear"
+        "source": "EQ Resource raidgear",
+        "prestige": false
       },
       {
         "item_id": 46810,
@@ -2387,7 +2447,8 @@
         "icon_id": "611",
         "focus": "Beltron's Retribution",
         "effect": "",
-        "source": "EQ Resource raidgear"
+        "source": "EQ Resource raidgear",
+        "prestige": false
       },
       {
         "item_id": 46813,
@@ -2419,7 +2480,8 @@
         "icon_id": "665",
         "focus": "Draton`ra's Vast Reach",
         "effect": "",
-        "source": "EQ Resource raidgear"
+        "source": "EQ Resource raidgear",
+        "prestige": false
       },
       {
         "item_id": 46811,
@@ -2473,7 +2535,8 @@
         "icon_id": "1437",
         "focus": "",
         "effect": "",
-        "source": "EQ Resource raidgear"
+        "source": "EQ Resource raidgear",
+        "prestige": true
       },
       {
         "item_id": 46812,
@@ -2521,7 +2584,8 @@
         "icon_id": "564",
         "focus": "",
         "effect": "Improved Dodge IV",
-        "source": "EQ Resource raidgear"
+        "source": "EQ Resource raidgear",
+        "prestige": false
       },
       {
         "item_id": 46753,
@@ -2567,7 +2631,8 @@
         "icon_id": "876",
         "focus": "Vergalid's Defilement",
         "effect": "",
-        "source": "EQ Resource raidgear"
+        "source": "EQ Resource raidgear",
+        "prestige": false
       },
       {
         "item_id": 46751,
@@ -2601,7 +2666,8 @@
         "icon_id": "562",
         "focus": "",
         "effect": "Improved Parry / Block IV",
-        "source": "EQ Resource raidgear"
+        "source": "EQ Resource raidgear",
+        "prestige": false
       },
       {
         "item_id": 46754,
@@ -2655,7 +2721,8 @@
         "icon_id": "1434",
         "focus": "",
         "effect": "",
-        "source": "EQ Resource raidgear"
+        "source": "EQ Resource raidgear",
+        "prestige": true
       },
       {
         "item_id": 46752,
@@ -2689,7 +2756,8 @@
         "icon_id": "1237",
         "focus": "Mysaphar's Hastened Alacrity",
         "effect": "",
-        "source": "EQ Resource raidgear"
+        "source": "EQ Resource raidgear",
+        "prestige": false
       },
       {
         "item_id": 46755,
@@ -2723,7 +2791,8 @@
         "icon_id": "1179",
         "focus": "",
         "effect": "Chaotic Strike I",
-        "source": "EQ Resource raidgear"
+        "source": "EQ Resource raidgear",
+        "prestige": false
       },
       {
         "item_id": 46820,
@@ -2769,7 +2838,8 @@
         "icon_id": "1041",
         "focus": "Severan's Decay",
         "effect": "",
-        "source": "EQ Resource raidgear"
+        "source": "EQ Resource raidgear",
+        "prestige": false
       },
       {
         "item_id": 46817,
@@ -2805,7 +2875,8 @@
         "icon_id": "632",
         "focus": "",
         "effect": "",
-        "source": "EQ Resource raidgear"
+        "source": "EQ Resource raidgear",
+        "prestige": false
       },
       {
         "item_id": 46819,
@@ -2858,7 +2929,8 @@
         "icon_id": "1224",
         "focus": "",
         "effect": "",
-        "source": "EQ Resource raidgear"
+        "source": "EQ Resource raidgear",
+        "prestige": true
       },
       {
         "item_id": 46821,
@@ -2892,7 +2964,8 @@
         "icon_id": "664",
         "focus": "Pelzia's Favor",
         "effect": "",
-        "source": "EQ Resource raidgear"
+        "source": "EQ Resource raidgear",
+        "prestige": false
       },
       {
         "item_id": 46823,
@@ -2929,7 +3002,8 @@
         "icon_id": "1399",
         "focus": "",
         "effect": "Life Sap I",
-        "source": "EQ Resource raidgear"
+        "source": "EQ Resource raidgear",
+        "prestige": false
       },
       {
         "item_id": 46822,
@@ -2965,7 +3039,8 @@
         "icon_id": "663",
         "focus": "",
         "effect": "",
-        "source": "EQ Resource raidgear"
+        "source": "EQ Resource raidgear",
+        "prestige": false
       },
       {
         "item_id": 46818,
@@ -2999,7 +3074,8 @@
         "icon_id": "845",
         "focus": "",
         "effect": "",
-        "source": "EQ Resource raidgear"
+        "source": "EQ Resource raidgear",
+        "prestige": false
       },
       {
         "item_id": 46728,
@@ -3053,7 +3129,8 @@
         "icon_id": "1441",
         "focus": "",
         "effect": "",
-        "source": "EQ Resource raidgear"
+        "source": "EQ Resource raidgear",
+        "prestige": true
       },
       {
         "item_id": 46726,
@@ -3090,7 +3167,8 @@
         "icon_id": "893",
         "focus": "",
         "effect": "Improved Parry / Block IV",
-        "source": "EQ Resource raidgear"
+        "source": "EQ Resource raidgear",
+        "prestige": false
       },
       {
         "item_id": 46727,
@@ -3129,7 +3207,8 @@
         "icon_id": "677",
         "focus": "Sothgar's Retribution",
         "effect": "",
-        "source": "EQ Resource raidgear"
+        "source": "EQ Resource raidgear",
+        "prestige": false
       },
       {
         "item_id": 46827,
@@ -3164,7 +3243,8 @@
         "icon_id": "1058",
         "focus": "",
         "effect": "",
-        "source": "EQ Resource raidgear"
+        "source": "EQ Resource raidgear",
+        "prestige": false
       },
       {
         "item_id": 46829,
@@ -3199,7 +3279,8 @@
         "icon_id": "1540",
         "focus": "",
         "effect": "Freezing Strike IV",
-        "source": "EQ Resource raidgear"
+        "source": "EQ Resource raidgear",
+        "prestige": false
       },
       {
         "item_id": 46831,
@@ -3235,7 +3316,8 @@
         "icon_id": "1772",
         "focus": "",
         "effect": "Freezing Strike IV",
-        "source": "EQ Resource raidgear"
+        "source": "EQ Resource raidgear",
+        "prestige": false
       },
       {
         "item_id": 46825,
@@ -3272,7 +3354,8 @@
         "icon_id": "538",
         "focus": "",
         "effect": "",
-        "source": "EQ Resource raidgear"
+        "source": "EQ Resource raidgear",
+        "prestige": false
       },
       {
         "item_id": 46828,
@@ -3325,7 +3408,8 @@
         "icon_id": "1237",
         "focus": "Nhyalea's Reprisal",
         "effect": "",
-        "source": "EQ Resource raidgear"
+        "source": "EQ Resource raidgear",
+        "prestige": true
       },
       {
         "item_id": 46826,
@@ -3361,7 +3445,8 @@
         "icon_id": "540",
         "focus": "",
         "effect": "",
-        "source": "EQ Resource raidgear"
+        "source": "EQ Resource raidgear",
+        "prestige": false
       },
       {
         "item_id": 46830,
@@ -3396,7 +3481,8 @@
         "icon_id": "1734",
         "focus": "",
         "effect": "Freezing Strike IV",
-        "source": "EQ Resource raidgear"
+        "source": "EQ Resource raidgear",
+        "prestige": false
       },
       {
         "item_id": 46990,
@@ -3429,7 +3515,8 @@
         "icon_id": "1734",
         "focus": "",
         "effect": "Freezing Strike IV",
-        "source": "EQ Resource raidgear"
+        "source": "EQ Resource raidgear",
+        "prestige": false
       },
       {
         "item_id": 46758,
@@ -3474,7 +3561,8 @@
         "icon_id": "1723",
         "focus": "Nhyalea's Retribution",
         "effect": "",
-        "source": "EQ Resource raidgear"
+        "source": "EQ Resource raidgear",
+        "prestige": false
       },
       {
         "item_id": 46756,
@@ -3512,7 +3600,8 @@
         "icon_id": "798",
         "focus": "",
         "effect": "Cleave VI",
-        "source": "EQ Resource raidgear"
+        "source": "EQ Resource raidgear",
+        "prestige": false
       },
       {
         "item_id": 46757,
@@ -3552,7 +3641,8 @@
         "icon_id": "1062",
         "focus": "Draton`ra's Enduring Perpetuation",
         "effect": "",
-        "source": "EQ Resource raidgear"
+        "source": "EQ Resource raidgear",
+        "prestige": false
       },
       {
         "item_id": 46759,
@@ -3607,7 +3697,8 @@
         "icon_id": "945",
         "focus": "",
         "effect": "",
-        "source": "EQ Resource raidgear"
+        "source": "EQ Resource raidgear",
+        "prestige": true
       },
       {
         "item_id": 46760,
@@ -3644,7 +3735,8 @@
         "icon_id": "1743",
         "focus": "",
         "effect": "Freezing Strike IV",
-        "source": "EQ Resource raidgear"
+        "source": "EQ Resource raidgear",
+        "prestige": false
       },
       {
         "item_id": 46838,
@@ -3697,7 +3789,8 @@
         "icon_id": "767",
         "focus": "",
         "effect": "",
-        "source": "EQ Resource raidgear"
+        "source": "EQ Resource raidgear",
+        "prestige": true
       },
       {
         "item_id": 46839,
@@ -3743,7 +3836,8 @@
         "icon_id": "1897",
         "focus": "Mysaphar's Enduring Perpetuation",
         "effect": "",
-        "source": "EQ Resource raidgear"
+        "source": "EQ Resource raidgear",
+        "prestige": false
       },
       {
         "item_id": 46836,
@@ -3775,7 +3869,8 @@
         "icon_id": "718",
         "focus": "",
         "effect": "Improved Parry / Block IV",
-        "source": "EQ Resource raidgear"
+        "source": "EQ Resource raidgear",
+        "prestige": false
       },
       {
         "item_id": 46835,
@@ -3809,7 +3904,8 @@
         "icon_id": "1823",
         "focus": "Mysaphar's Vast Reach",
         "effect": "",
-        "source": "EQ Resource raidgear"
+        "source": "EQ Resource raidgear",
+        "prestige": false
       },
       {
         "item_id": 46837,
@@ -3841,7 +3937,8 @@
         "icon_id": "1319",
         "focus": "String Resonance 27",
         "effect": "",
-        "source": "EQ Resource raidgear"
+        "source": "EQ Resource raidgear",
+        "prestige": false
       },
       {
         "item_id": 46833,
@@ -3876,7 +3973,8 @@
         "icon_id": "713",
         "focus": "",
         "effect": "",
-        "source": "EQ Resource raidgear"
+        "source": "EQ Resource raidgear",
+        "prestige": false
       },
       {
         "item_id": 46834,
@@ -3907,7 +4005,8 @@
         "icon_id": "655",
         "focus": "",
         "effect": "Improved Parry / Block IV",
-        "source": "EQ Resource raidgear"
+        "source": "EQ Resource raidgear",
+        "prestige": false
       },
       {
         "item_id": 46773,
@@ -3961,7 +4060,8 @@
         "icon_id": "1972",
         "focus": "",
         "effect": "",
-        "source": "EQ Resource raidgear"
+        "source": "EQ Resource raidgear",
+        "prestige": true
       },
       {
         "item_id": 46772,
@@ -4016,7 +4116,8 @@
         "icon_id": "1434",
         "focus": "",
         "effect": "",
-        "source": "EQ Resource raidgear"
+        "source": "EQ Resource raidgear",
+        "prestige": true
       },
       {
         "item_id": 46771,
@@ -4070,7 +4171,8 @@
         "icon_id": "910",
         "focus": "",
         "effect": "",
-        "source": "EQ Resource raidgear"
+        "source": "EQ Resource raidgear",
+        "prestige": true
       },
       {
         "item_id": 46775,
@@ -4124,7 +4226,8 @@
         "icon_id": "1943",
         "focus": "",
         "effect": "",
-        "source": "EQ Resource raidgear"
+        "source": "EQ Resource raidgear",
+        "prestige": true
       },
       {
         "item_id": 46774,
@@ -4178,7 +4281,8 @@
         "icon_id": "907",
         "focus": "",
         "effect": "",
-        "source": "EQ Resource raidgear"
+        "source": "EQ Resource raidgear",
+        "prestige": true
       },
       {
         "item_id": 46769,
@@ -4232,7 +4336,8 @@
         "icon_id": "1436",
         "focus": "",
         "effect": "",
-        "source": "EQ Resource raidgear"
+        "source": "EQ Resource raidgear",
+        "prestige": true
       },
       {
         "item_id": 46770,
@@ -4285,7 +4390,8 @@
         "icon_id": "1430",
         "focus": "",
         "effect": "",
-        "source": "EQ Resource raidgear"
+        "source": "EQ Resource raidgear",
+        "prestige": true
       },
       {
         "item_id": 46776,
@@ -4322,7 +4428,8 @@
         "icon_id": "1431",
         "focus": "",
         "effect": "",
-        "source": "EQ Resource raidgear"
+        "source": "EQ Resource raidgear",
+        "prestige": true
       },
       {
         "item_id": 46904,
@@ -4354,7 +4461,8 @@
         "icon_id": "1762",
         "focus": "",
         "effect": "Chaotic Strike VI",
-        "source": "EQ Resource raidgear"
+        "source": "EQ Resource raidgear",
+        "prestige": false
       },
       {
         "item_id": 46891,
@@ -4383,7 +4491,8 @@
         "icon_id": "1786",
         "focus": "Mysaphar's Boundless Preservation",
         "effect": "Hand of Holy Vengeance III",
-        "source": "EQ Resource raidgear"
+        "source": "EQ Resource raidgear",
+        "prestige": false
       },
       {
         "item_id": 46900,
@@ -4414,7 +4523,8 @@
         "icon_id": "1003",
         "focus": "Servitor of Scale",
         "effect": "",
-        "source": "EQ Resource raidgear"
+        "source": "EQ Resource raidgear",
+        "prestige": false
       },
       {
         "item_id": 46903,
@@ -4451,7 +4561,8 @@
         "icon_id": "1828",
         "focus": "Draton`ra's Boundless Alacrity",
         "effect": "",
-        "source": "EQ Resource raidgear"
+        "source": "EQ Resource raidgear",
+        "prestige": false
       },
       {
         "item_id": 46902,
@@ -4497,7 +4608,8 @@
         "icon_id": "1650",
         "focus": "Keikolin's Rancor",
         "effect": "Geomantra III",
-        "source": "EQ Resource raidgear"
+        "source": "EQ Resource raidgear",
+        "prestige": false
       },
       {
         "item_id": 46898,
@@ -4532,7 +4644,8 @@
         "icon_id": "662",
         "focus": "Mysaphar's Boundless Reach",
         "effect": "",
-        "source": "EQ Resource raidgear"
+        "source": "EQ Resource raidgear",
+        "prestige": false
       },
       {
         "item_id": 46895,
@@ -4570,7 +4683,8 @@
         "icon_id": "665",
         "focus": "Nhyalea's Rancor",
         "effect": "",
-        "source": "EQ Resource raidgear"
+        "source": "EQ Resource raidgear",
+        "prestige": false
       },
       {
         "item_id": 46896,
@@ -4608,7 +4722,8 @@
         "icon_id": "769",
         "focus": "",
         "effect": "Improved Parry / Block V",
-        "source": "EQ Resource raidgear"
+        "source": "EQ Resource raidgear",
+        "prestige": false
       },
       {
         "item_id": 46906,
@@ -4641,7 +4756,8 @@
         "icon_id": "1728",
         "focus": "Draton`ra's Boundless Preservation",
         "effect": "Spark of Fire",
-        "source": "EQ Resource raidgear"
+        "source": "EQ Resource raidgear",
+        "prestige": false
       },
       {
         "item_id": 46901,
@@ -4676,7 +4792,8 @@
         "icon_id": "1914",
         "focus": "",
         "effect": "",
-        "source": "EQ Resource raidgear"
+        "source": "EQ Resource raidgear",
+        "prestige": false
       },
       {
         "item_id": 46897,
@@ -4710,7 +4827,8 @@
         "icon_id": "663",
         "focus": "",
         "effect": "Improved Dodge V",
-        "source": "EQ Resource raidgear"
+        "source": "EQ Resource raidgear",
+        "prestige": false
       },
       {
         "item_id": 46894,
@@ -4756,7 +4874,8 @@
         "icon_id": "1899",
         "focus": "Draton`ra's Boundless Reach",
         "effect": "",
-        "source": "EQ Resource raidgear"
+        "source": "EQ Resource raidgear",
+        "prestige": false
       },
       {
         "item_id": 46892,
@@ -4788,7 +4907,8 @@
         "icon_id": "1897",
         "focus": "Mysaphar's Boundless Preservation",
         "effect": "",
-        "source": "EQ Resource raidgear"
+        "source": "EQ Resource raidgear",
+        "prestige": false
       },
       {
         "item_id": 46899,
@@ -4821,7 +4941,8 @@
         "icon_id": "1857",
         "focus": "Mysaphar's Prolonged Perpetuation",
         "effect": "",
-        "source": "EQ Resource raidgear"
+        "source": "EQ Resource raidgear",
+        "prestige": false
       },
       {
         "item_id": 46893,
@@ -4871,7 +4992,8 @@
         "icon_id": "1886",
         "focus": "",
         "effect": "",
-        "source": "EQ Resource raidgear"
+        "source": "EQ Resource raidgear",
+        "prestige": false
       },
       {
         "item_id": 46905,
@@ -4904,7 +5026,8 @@
         "icon_id": "1813",
         "focus": "",
         "effect": "Rune V",
-        "source": "EQ Resource raidgear"
+        "source": "EQ Resource raidgear",
+        "prestige": false
       },
       {
         "item_id": 46912,
@@ -4934,7 +5057,8 @@
         "icon_id": "1889",
         "focus": "Draton`ra's Boundless Preservation",
         "effect": "",
-        "source": "EQ Resource raidgear"
+        "source": "EQ Resource raidgear",
+        "prestige": false
       },
       {
         "item_id": 46919,
@@ -4968,7 +5092,8 @@
         "icon_id": "1624",
         "focus": "",
         "effect": "Improved Dodge V",
-        "source": "EQ Resource raidgear"
+        "source": "EQ Resource raidgear",
+        "prestige": false
       },
       {
         "item_id": 46928,
@@ -5003,7 +5128,8 @@
         "icon_id": "1804",
         "focus": "",
         "effect": "Fiery Strike IV",
-        "source": "EQ Resource raidgear"
+        "source": "EQ Resource raidgear",
+        "prestige": false
       },
       {
         "item_id": 46924,
@@ -5039,7 +5165,8 @@
         "icon_id": "770",
         "focus": "",
         "effect": "Cleave VII",
-        "source": "EQ Resource raidgear"
+        "source": "EQ Resource raidgear",
+        "prestige": false
       },
       {
         "item_id": 46915,
@@ -5071,7 +5198,8 @@
         "icon_id": "505",
         "focus": "Pelzia's Replenishment",
         "effect": "",
-        "source": "EQ Resource raidgear"
+        "source": "EQ Resource raidgear",
+        "prestige": false
       },
       {
         "item_id": 46908,
@@ -5102,7 +5230,8 @@
         "icon_id": "659",
         "focus": "String Resonance 20",
         "effect": "Improved Parry / Block V",
-        "source": "EQ Resource raidgear"
+        "source": "EQ Resource raidgear",
+        "prestige": false
       },
       {
         "item_id": 46916,
@@ -5139,7 +5268,8 @@
         "icon_id": "1619",
         "focus": "",
         "effect": "Improved Dodge V",
-        "source": "EQ Resource raidgear"
+        "source": "EQ Resource raidgear",
+        "prestige": false
       },
       {
         "item_id": 46930,
@@ -5175,7 +5305,8 @@
         "icon_id": "1856",
         "focus": "",
         "effect": "Sharpshooting VII",
-        "source": "EQ Resource raidgear"
+        "source": "EQ Resource raidgear",
+        "prestige": false
       },
       {
         "item_id": 46910,
@@ -5206,7 +5337,8 @@
         "icon_id": "840",
         "focus": "Draton`ra's Boundless Preservation",
         "effect": "",
-        "source": "EQ Resource raidgear"
+        "source": "EQ Resource raidgear",
+        "prestige": false
       },
       {
         "item_id": 46927,
@@ -5240,7 +5372,8 @@
         "icon_id": "1726",
         "focus": "",
         "effect": "Fiery Strike V",
-        "source": "EQ Resource raidgear"
+        "source": "EQ Resource raidgear",
+        "prestige": false
       },
       {
         "item_id": 46918,
@@ -5276,7 +5409,8 @@
         "icon_id": "1648",
         "focus": "",
         "effect": "Ferocity VII",
-        "source": "EQ Resource raidgear"
+        "source": "EQ Resource raidgear",
+        "prestige": false
       },
       {
         "item_id": 46914,
@@ -5314,7 +5448,8 @@
         "icon_id": "520",
         "focus": "Beltron's Rancor",
         "effect": "",
-        "source": "EQ Resource raidgear"
+        "source": "EQ Resource raidgear",
+        "prestige": false
       },
       {
         "item_id": 46907,
@@ -5346,7 +5481,8 @@
         "icon_id": "1888",
         "focus": "Draton`ra's Boundless Preservation",
         "effect": "",
-        "source": "EQ Resource raidgear"
+        "source": "EQ Resource raidgear",
+        "prestige": false
       },
       {
         "item_id": 46923,
@@ -5380,7 +5516,8 @@
         "icon_id": "1651",
         "focus": "Mysaphar's Boundless Alacrity",
         "effect": "",
-        "source": "EQ Resource raidgear"
+        "source": "EQ Resource raidgear",
+        "prestige": false
       },
       {
         "item_id": 46921,
@@ -5415,7 +5552,8 @@
         "icon_id": "1994",
         "focus": "",
         "effect": "",
-        "source": "EQ Resource raidgear"
+        "source": "EQ Resource raidgear",
+        "prestige": false
       },
       {
         "item_id": 46926,
@@ -5445,7 +5583,8 @@
         "icon_id": "1316",
         "focus": "Brass Resonance 28",
         "effect": "Brusco's Boisterous Bellow Rk. III",
-        "source": "EQ Resource raidgear"
+        "source": "EQ Resource raidgear",
+        "prestige": false
       },
       {
         "item_id": 46909,
@@ -5475,7 +5614,8 @@
         "icon_id": "1626",
         "focus": "",
         "effect": "Cleave VII",
-        "source": "EQ Resource raidgear"
+        "source": "EQ Resource raidgear",
+        "prestige": false
       },
       {
         "item_id": 46917,
@@ -5510,7 +5650,8 @@
         "icon_id": "502",
         "focus": "Mysaphar's Prolonged Perpetuation",
         "effect": "",
-        "source": "EQ Resource raidgear"
+        "source": "EQ Resource raidgear",
+        "prestige": false
       },
       {
         "item_id": 46920,
@@ -5546,7 +5687,8 @@
         "icon_id": "1627",
         "focus": "Draton`ra's Boundless Preservation",
         "effect": "",
-        "source": "EQ Resource raidgear"
+        "source": "EQ Resource raidgear",
+        "prestige": false
       },
       {
         "item_id": 46922,
@@ -5584,7 +5726,8 @@
         "icon_id": "1141",
         "focus": "",
         "effect": "",
-        "source": "EQ Resource raidgear"
+        "source": "EQ Resource raidgear",
+        "prestige": false
       },
       {
         "item_id": 46913,
@@ -5620,7 +5763,8 @@
         "icon_id": "514",
         "focus": "",
         "effect": "",
-        "source": "EQ Resource raidgear"
+        "source": "EQ Resource raidgear",
+        "prestige": false
       },
       {
         "item_id": 46911,
@@ -5651,7 +5795,8 @@
         "icon_id": "1625",
         "focus": "Draton`ra's Boundless Preservation",
         "effect": "",
-        "source": "EQ Resource raidgear"
+        "source": "EQ Resource raidgear",
+        "prestige": false
       },
       {
         "item_id": 46925,
@@ -5698,7 +5843,8 @@
         "icon_id": "1831",
         "focus": "",
         "effect": "Improved Parry / Block V",
-        "source": "EQ Resource raidgear"
+        "source": "EQ Resource raidgear",
+        "prestige": false
       },
       {
         "item_id": 46929,
@@ -5733,7 +5879,8 @@
         "icon_id": "1783",
         "focus": "",
         "effect": "Lure of Flame",
-        "source": "EQ Resource raidgear"
+        "source": "EQ Resource raidgear",
+        "prestige": false
       },
       {
         "item_id": 46935,
@@ -5775,7 +5922,8 @@
         "icon_id": "1627",
         "focus": "",
         "effect": "",
-        "source": "EQ Resource raidgear"
+        "source": "EQ Resource raidgear",
+        "prestige": false
       },
       {
         "item_id": 46931,
@@ -5813,7 +5961,8 @@
         "icon_id": "1642",
         "focus": "",
         "effect": "Might of the Giants",
-        "source": "EQ Resource raidgear"
+        "source": "EQ Resource raidgear",
+        "prestige": false
       },
       {
         "item_id": 46938,
@@ -5847,7 +5996,8 @@
         "icon_id": "638",
         "focus": "Draton`ra's Boundless Preservation",
         "effect": "Form of Protection V",
-        "source": "EQ Resource raidgear"
+        "source": "EQ Resource raidgear",
+        "prestige": false
       },
       {
         "item_id": 46940,
@@ -5882,7 +6032,8 @@
         "icon_id": "1784",
         "focus": "",
         "effect": "Life Sap IV",
-        "source": "EQ Resource raidgear"
+        "source": "EQ Resource raidgear",
+        "prestige": false
       },
       {
         "item_id": 46934,
@@ -5929,7 +6080,8 @@
         "icon_id": "1647",
         "focus": "Improved Ruination",
         "effect": "Improved Parry / Block V",
-        "source": "EQ Resource raidgear"
+        "source": "EQ Resource raidgear",
+        "prestige": false
       },
       {
         "item_id": 46933,
@@ -5976,7 +6128,8 @@
         "icon_id": "769",
         "focus": "",
         "effect": "Illusion: High Elf",
-        "source": "EQ Resource raidgear"
+        "source": "EQ Resource raidgear",
+        "prestige": false
       },
       {
         "item_id": 46936,
@@ -6012,7 +6165,8 @@
         "icon_id": "657",
         "focus": "",
         "effect": "Knowledge of the Past I",
-        "source": "EQ Resource raidgear"
+        "source": "EQ Resource raidgear",
+        "prestige": false
       },
       {
         "item_id": 46937,
@@ -6048,7 +6202,8 @@
         "icon_id": "671",
         "focus": "Mysaphar's Boundless Preservation",
         "effect": "Form of Endurance V",
-        "source": "EQ Resource raidgear"
+        "source": "EQ Resource raidgear",
+        "prestige": false
       },
       {
         "item_id": 46939,
@@ -6096,7 +6251,8 @@
         "icon_id": "1800",
         "focus": "Sothgar's Rancor",
         "effect": "Breath of Atathus",
-        "source": "EQ Resource raidgear"
+        "source": "EQ Resource raidgear",
+        "prestige": false
       },
       {
         "item_id": 46932,
@@ -6131,7 +6287,8 @@
         "icon_id": "1620",
         "focus": "Draton`ra's Boundless Alacrity",
         "effect": "",
-        "source": "EQ Resource raidgear"
+        "source": "EQ Resource raidgear",
+        "prestige": false
       },
       {
         "item_id": 46970,
@@ -6187,7 +6344,8 @@
         "icon_id": "1940",
         "focus": "",
         "effect": "",
-        "source": "EQ Resource raidgear"
+        "source": "EQ Resource raidgear",
+        "prestige": true
       },
       {
         "item_id": 46962,
@@ -6226,7 +6384,8 @@
         "icon_id": "532",
         "focus": "",
         "effect": "",
-        "source": "EQ Resource raidgear"
+        "source": "EQ Resource raidgear",
+        "prestige": false
       },
       {
         "item_id": 46966,
@@ -6260,7 +6419,8 @@
         "icon_id": "1881",
         "focus": "Improved Destruction",
         "effect": "",
-        "source": "EQ Resource raidgear"
+        "source": "EQ Resource raidgear",
+        "prestige": false
       },
       {
         "item_id": 46968,
@@ -6298,7 +6458,8 @@
         "icon_id": "1994",
         "focus": "",
         "effect": "",
-        "source": "EQ Resource raidgear"
+        "source": "EQ Resource raidgear",
+        "prestige": false
       },
       {
         "item_id": 46965,
@@ -6335,7 +6496,8 @@
         "icon_id": "1893",
         "focus": "",
         "effect": "Ferocity V",
-        "source": "EQ Resource raidgear"
+        "source": "EQ Resource raidgear",
+        "prestige": false
       },
       {
         "item_id": 46967,
@@ -6381,7 +6543,8 @@
         "icon_id": "657",
         "focus": "",
         "effect": "Improved Parry / Block IV",
-        "source": "EQ Resource raidgear"
+        "source": "EQ Resource raidgear",
+        "prestige": false
       },
       {
         "item_id": 46964,
@@ -6428,7 +6591,8 @@
         "icon_id": "798",
         "focus": "",
         "effect": "Form of Endurance IV",
-        "source": "EQ Resource raidgear"
+        "source": "EQ Resource raidgear",
+        "prestige": false
       },
       {
         "item_id": 46969,
@@ -6464,7 +6628,8 @@
         "icon_id": "1650",
         "focus": "",
         "effect": "",
-        "source": "EQ Resource raidgear"
+        "source": "EQ Resource raidgear",
+        "prestige": false
       },
       {
         "item_id": 46768,
@@ -6503,7 +6668,8 @@
         "icon_id": "1989",
         "focus": "",
         "effect": "",
-        "source": "EQ Resource raidgear"
+        "source": "EQ Resource raidgear",
+        "prestige": true
       },
       {
         "item_id": 46762,
@@ -6557,7 +6723,8 @@
         "icon_id": "968",
         "focus": "",
         "effect": "",
-        "source": "EQ Resource raidgear"
+        "source": "EQ Resource raidgear",
+        "prestige": true
       },
       {
         "item_id": 46761,
@@ -6610,7 +6777,8 @@
         "icon_id": "1945",
         "focus": "",
         "effect": "",
-        "source": "EQ Resource raidgear"
+        "source": "EQ Resource raidgear",
+        "prestige": true
       },
       {
         "item_id": 46765,
@@ -6664,7 +6832,8 @@
         "icon_id": "1129",
         "focus": "",
         "effect": "",
-        "source": "EQ Resource raidgear"
+        "source": "EQ Resource raidgear",
+        "prestige": true
       },
       {
         "item_id": 46766,
@@ -6716,7 +6885,8 @@
         "icon_id": "1962",
         "focus": "Reagent Conservation VI",
         "effect": "",
-        "source": "EQ Resource raidgear"
+        "source": "EQ Resource raidgear",
+        "prestige": true
       },
       {
         "item_id": 46767,
@@ -6755,7 +6925,8 @@
         "icon_id": "1435",
         "focus": "",
         "effect": "",
-        "source": "EQ Resource raidgear"
+        "source": "EQ Resource raidgear",
+        "prestige": true
       },
       {
         "item_id": 46764,
@@ -6810,7 +6981,8 @@
         "icon_id": "1452",
         "focus": "",
         "effect": "",
-        "source": "EQ Resource raidgear"
+        "source": "EQ Resource raidgear",
+        "prestige": true
       },
       {
         "item_id": 46763,
@@ -6864,7 +7036,8 @@
         "icon_id": "1964",
         "focus": "",
         "effect": "",
-        "source": "EQ Resource raidgear"
+        "source": "EQ Resource raidgear",
+        "prestige": true
       },
       {
         "item_id": 46841,
@@ -6894,7 +7067,8 @@
         "icon_id": "1903",
         "focus": "",
         "effect": "Improved Parry / Block V",
-        "source": "EQ Resource raidgear"
+        "source": "EQ Resource raidgear",
+        "prestige": false
       },
       {
         "item_id": 46844,
@@ -6941,7 +7115,8 @@
         "icon_id": "1639",
         "focus": "",
         "effect": "",
-        "source": "EQ Resource raidgear"
+        "source": "EQ Resource raidgear",
+        "prestige": false
       },
       {
         "item_id": 46854,
@@ -6977,7 +7152,8 @@
         "icon_id": "1804",
         "focus": "",
         "effect": "Lure of Ice",
-        "source": "EQ Resource raidgear"
+        "source": "EQ Resource raidgear",
+        "prestige": false
       },
       {
         "item_id": 46852,
@@ -7024,7 +7200,8 @@
         "icon_id": "1652",
         "focus": "Severan's Blight",
         "effect": "Illusionary Spikes I",
-        "source": "EQ Resource raidgear"
+        "source": "EQ Resource raidgear",
+        "prestige": false
       },
       {
         "item_id": 46991,
@@ -7056,7 +7233,8 @@
         "icon_id": "1790",
         "focus": "Mysaphar's Boundless Preservation",
         "effect": "Spark of Ice",
-        "source": "EQ Resource raidgear"
+        "source": "EQ Resource raidgear",
+        "prestige": false
       },
       {
         "item_id": 46849,
@@ -7092,7 +7270,8 @@
         "icon_id": "1877",
         "focus": "",
         "effect": "",
-        "source": "EQ Resource raidgear"
+        "source": "EQ Resource raidgear",
+        "prestige": false
       },
       {
         "item_id": 46848,
@@ -7129,7 +7308,8 @@
         "icon_id": "657",
         "focus": "",
         "effect": "Ferocity VII",
-        "source": "EQ Resource raidgear"
+        "source": "EQ Resource raidgear",
+        "prestige": false
       },
       {
         "item_id": 46846,
@@ -7163,7 +7343,8 @@
         "icon_id": "1118",
         "focus": "Pelzia's Replenishment",
         "effect": "",
-        "source": "EQ Resource raidgear"
+        "source": "EQ Resource raidgear",
+        "prestige": false
       },
       {
         "item_id": 46853,
@@ -7198,7 +7379,8 @@
         "icon_id": "1821",
         "focus": "",
         "effect": "Anger II",
-        "source": "EQ Resource raidgear"
+        "source": "EQ Resource raidgear",
+        "prestige": false
       },
       {
         "item_id": 46842,
@@ -7229,7 +7411,8 @@
         "icon_id": "1957",
         "focus": "Mysaphar's Boundless Alacrity",
         "effect": "",
-        "source": "EQ Resource raidgear"
+        "source": "EQ Resource raidgear",
+        "prestige": false
       },
       {
         "item_id": 46855,
@@ -7258,7 +7441,8 @@
         "icon_id": "1736",
         "focus": "",
         "effect": "Celestial Elixir",
-        "source": "EQ Resource raidgear"
+        "source": "EQ Resource raidgear",
+        "prestige": false
       },
       {
         "item_id": 46843,
@@ -7304,7 +7488,8 @@
         "icon_id": "1616",
         "focus": "",
         "effect": "Cleave VII",
-        "source": "EQ Resource raidgear"
+        "source": "EQ Resource raidgear",
+        "prestige": false
       },
       {
         "item_id": 46851,
@@ -7344,7 +7529,8 @@
         "icon_id": "1026",
         "focus": "",
         "effect": "",
-        "source": "EQ Resource raidgear"
+        "source": "EQ Resource raidgear",
+        "prestige": false
       },
       {
         "item_id": 46847,
@@ -7383,7 +7569,8 @@
         "icon_id": "656",
         "focus": "Sothgar's Rancor",
         "effect": "",
-        "source": "EQ Resource raidgear"
+        "source": "EQ Resource raidgear",
+        "prestige": false
       },
       {
         "item_id": 46850,
@@ -7421,7 +7608,8 @@
         "icon_id": "1862",
         "focus": "",
         "effect": "",
-        "source": "EQ Resource raidgear"
+        "source": "EQ Resource raidgear",
+        "prestige": false
       },
       {
         "item_id": 46845,
@@ -7456,7 +7644,8 @@
         "icon_id": "798",
         "focus": "",
         "effect": "Improved Parry / Block V",
-        "source": "EQ Resource raidgear"
+        "source": "EQ Resource raidgear",
+        "prestige": false
       },
       {
         "item_id": 46878,
@@ -7486,7 +7675,8 @@
         "icon_id": "1878",
         "focus": "",
         "effect": "Freezing Strike IV",
-        "source": "EQ Resource raidgear"
+        "source": "EQ Resource raidgear",
+        "prestige": false
       },
       {
         "item_id": 46868,
@@ -7525,7 +7715,8 @@
         "icon_id": "1648",
         "focus": "Draton`ra's Prolonged Perpetuation",
         "effect": "",
-        "source": "EQ Resource raidgear"
+        "source": "EQ Resource raidgear",
+        "prestige": false
       },
       {
         "item_id": 46871,
@@ -7559,7 +7750,8 @@
         "icon_id": "895",
         "focus": "",
         "effect": "",
-        "source": "EQ Resource raidgear"
+        "source": "EQ Resource raidgear",
+        "prestige": false
       },
       {
         "item_id": 46869,
@@ -7594,7 +7786,8 @@
         "icon_id": "718",
         "focus": "Mysaphar's Boundless Reach",
         "effect": "",
-        "source": "EQ Resource raidgear"
+        "source": "EQ Resource raidgear",
+        "prestige": false
       },
       {
         "item_id": 46863,
@@ -7630,7 +7823,8 @@
         "icon_id": "1621",
         "focus": "",
         "effect": "",
-        "source": "EQ Resource raidgear"
+        "source": "EQ Resource raidgear",
+        "prestige": false
       },
       {
         "item_id": 46875,
@@ -7676,7 +7870,8 @@
         "icon_id": "1819",
         "focus": "Mysaphar's Boundless Preservation",
         "effect": "",
-        "source": "EQ Resource raidgear"
+        "source": "EQ Resource raidgear",
+        "prestige": false
       },
       {
         "item_id": 46860,
@@ -7707,7 +7902,8 @@
         "icon_id": "1647",
         "focus": "Nhyalea's Rancor",
         "effect": "",
-        "source": "EQ Resource raidgear"
+        "source": "EQ Resource raidgear",
+        "prestige": false
       },
       {
         "item_id": 46857,
@@ -7738,7 +7934,8 @@
         "icon_id": "1641",
         "focus": "Pelzia's Replenishment",
         "effect": "",
-        "source": "EQ Resource raidgear"
+        "source": "EQ Resource raidgear",
+        "prestige": false
       },
       {
         "item_id": 46876,
@@ -7769,7 +7966,8 @@
         "icon_id": "1319",
         "focus": "String Resonance 27",
         "effect": "Erollisi's Cantata Rk. III",
-        "source": "EQ Resource raidgear"
+        "source": "EQ Resource raidgear",
+        "prestige": false
       },
       {
         "item_id": 46858,
@@ -7800,7 +7998,8 @@
         "icon_id": "665",
         "focus": "",
         "effect": "Improved Dodge V",
-        "source": "EQ Resource raidgear"
+        "source": "EQ Resource raidgear",
+        "prestige": false
       },
       {
         "item_id": 46867,
@@ -7836,7 +8035,8 @@
         "icon_id": "627",
         "focus": "",
         "effect": "Cleave VII",
-        "source": "EQ Resource raidgear"
+        "source": "EQ Resource raidgear",
+        "prestige": false
       },
       {
         "item_id": 46879,
@@ -7868,7 +8068,8 @@
         "icon_id": "1685",
         "focus": "",
         "effect": "Chaotic Strike VII",
-        "source": "EQ Resource raidgear"
+        "source": "EQ Resource raidgear",
+        "prestige": false
       },
       {
         "item_id": 46864,
@@ -7907,7 +8108,8 @@
         "icon_id": "873",
         "focus": "Vergalid's Miasma",
         "effect": "",
-        "source": "EQ Resource raidgear"
+        "source": "EQ Resource raidgear",
+        "prestige": false
       },
       {
         "item_id": 46870,
@@ -7944,7 +8146,8 @@
         "icon_id": "560",
         "focus": "",
         "effect": "Sharpshooting VII",
-        "source": "EQ Resource raidgear"
+        "source": "EQ Resource raidgear",
+        "prestige": false
       },
       {
         "item_id": 46874,
@@ -7982,7 +8185,8 @@
         "icon_id": "1650",
         "focus": "Beltron's Rancor",
         "effect": "",
-        "source": "EQ Resource raidgear"
+        "source": "EQ Resource raidgear",
+        "prestige": false
       },
       {
         "item_id": 46859,
@@ -8011,7 +8215,8 @@
         "icon_id": "665",
         "focus": "Draton`ra's Boundless Alacrity",
         "effect": "",
-        "source": "EQ Resource raidgear"
+        "source": "EQ Resource raidgear",
+        "prestige": false
       },
       {
         "item_id": 46880,
@@ -8056,7 +8261,8 @@
         "icon_id": "1934",
         "focus": "",
         "effect": "Frozen Tears",
-        "source": "EQ Resource raidgear"
+        "source": "EQ Resource raidgear",
+        "prestige": false
       },
       {
         "item_id": 46866,
@@ -8094,7 +8300,8 @@
         "icon_id": "1638",
         "focus": "",
         "effect": "",
-        "source": "EQ Resource raidgear"
+        "source": "EQ Resource raidgear",
+        "prestige": false
       },
       {
         "item_id": 46873,
@@ -8129,7 +8336,8 @@
         "icon_id": "772",
         "focus": "",
         "effect": "Ferocity VII",
-        "source": "EQ Resource raidgear"
+        "source": "EQ Resource raidgear",
+        "prestige": false
       },
       {
         "item_id": 46865,
@@ -8164,7 +8372,8 @@
         "icon_id": "1639",
         "focus": "",
         "effect": "",
-        "source": "EQ Resource raidgear"
+        "source": "EQ Resource raidgear",
+        "prestige": false
       },
       {
         "item_id": 46877,
@@ -8197,7 +8406,8 @@
         "icon_id": "1738",
         "focus": "",
         "effect": "Fiery Strike III",
-        "source": "EQ Resource raidgear"
+        "source": "EQ Resource raidgear",
+        "prestige": false
       },
       {
         "item_id": 46862,
@@ -8228,7 +8438,8 @@
         "icon_id": "1651",
         "focus": "",
         "effect": "Ferocity VII",
-        "source": "EQ Resource raidgear"
+        "source": "EQ Resource raidgear",
+        "prestige": false
       },
       {
         "item_id": 46861,
@@ -8258,7 +8469,8 @@
         "icon_id": "1650",
         "focus": "Draton`ra's Boundless Preservation",
         "effect": "",
-        "source": "EQ Resource raidgear"
+        "source": "EQ Resource raidgear",
+        "prestige": false
       },
       {
         "item_id": 46872,
@@ -8296,7 +8508,8 @@
         "icon_id": "895",
         "focus": "",
         "effect": "",
-        "source": "EQ Resource raidgear"
+        "source": "EQ Resource raidgear",
+        "prestige": false
       },
       {
         "item_id": 46887,
@@ -8334,7 +8547,8 @@
         "icon_id": "1584",
         "focus": "Mysaphar's Boundless Preservation",
         "effect": "Form of Defense V",
-        "source": "EQ Resource raidgear"
+        "source": "EQ Resource raidgear",
+        "prestige": false
       },
       {
         "item_id": 46889,
@@ -8382,7 +8596,8 @@
         "icon_id": "1877",
         "focus": "Beltron's Rancor",
         "effect": "Prismatic Ward I",
-        "source": "EQ Resource raidgear"
+        "source": "EQ Resource raidgear",
+        "prestige": false
       },
       {
         "item_id": 46883,
@@ -8429,7 +8644,8 @@
         "icon_id": "642",
         "focus": "Nhyalea's Rancor",
         "effect": "Breath of Selay",
-        "source": "EQ Resource raidgear"
+        "source": "EQ Resource raidgear",
+        "prestige": false
       },
       {
         "item_id": 46886,
@@ -8464,7 +8680,8 @@
         "icon_id": "1624",
         "focus": "",
         "effect": "Ellowind's Expansive Mind",
-        "source": "EQ Resource raidgear"
+        "source": "EQ Resource raidgear",
+        "prestige": false
       },
       {
         "item_id": 46882,
@@ -8499,7 +8716,8 @@
         "icon_id": "1641",
         "focus": "Mysaphar's Boundless Alacrity",
         "effect": "",
-        "source": "EQ Resource raidgear"
+        "source": "EQ Resource raidgear",
+        "prestige": false
       },
       {
         "item_id": 46890,
@@ -8534,7 +8752,8 @@
         "icon_id": "1791",
         "focus": "",
         "effect": "Spirit Leech",
-        "source": "EQ Resource raidgear"
+        "source": "EQ Resource raidgear",
+        "prestige": false
       },
       {
         "item_id": 46888,
@@ -8569,7 +8788,8 @@
         "icon_id": "1587",
         "focus": "Draton`ra's Boundless Preservation",
         "effect": "Form of Endurance V",
-        "source": "EQ Resource raidgear"
+        "source": "EQ Resource raidgear",
+        "prestige": false
       },
       {
         "item_id": 46884,
@@ -8617,7 +8837,8 @@
         "icon_id": "1645",
         "focus": "",
         "effect": "Illusion: Violet Sporali",
-        "source": "EQ Resource raidgear"
+        "source": "EQ Resource raidgear",
+        "prestige": false
       },
       {
         "item_id": 46881,
@@ -8657,7 +8878,8 @@
         "icon_id": "1616",
         "focus": "",
         "effect": "Ancestral Memories I",
-        "source": "EQ Resource raidgear"
+        "source": "EQ Resource raidgear",
+        "prestige": false
       },
       {
         "item_id": 46885,
@@ -8699,7 +8921,8 @@
         "icon_id": "663",
         "focus": "",
         "effect": "",
-        "source": "EQ Resource raidgear"
+        "source": "EQ Resource raidgear",
+        "prestige": false
       }
     ]
   }

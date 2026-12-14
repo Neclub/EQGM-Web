@@ -1,8 +1,8 @@
 {
   "109558": {
     "ok": true,
-    "stats_v": 2,
-    "fetched_at": "2026-12-12T20:53:57.995388+00:00",
+    "stats_v": 3,
+    "fetched_at": "2026-12-14T03:26:17.083872+00:00",
     "lore_group": "Acolyte's Combatant Augmentation Group",
     "item_lore": null,
     "aug_types": [
@@ -14,21 +14,23 @@
       "spell_damage": 9,
       "heal_amount": 9,
       "clairvoyance": 13
-    }
+    },
+    "prestige": true
   },
   "52023": {
     "ok": true,
-    "stats_v": 2,
-    "fetched_at": "2026-12-12T20:53:58.070688+00:00",
+    "stats_v": 3,
+    "fetched_at": "2026-12-14T03:26:17.262722+00:00",
     "lore_group": null,
     "item_lore": null,
     "aug_types": [],
-    "extra_stats": {}
+    "extra_stats": {},
+    "prestige": false
   },
   "109559": {
     "ok": true,
-    "stats_v": 2,
-    "fetched_at": "2026-12-12T20:53:57.993903+00:00",
+    "stats_v": 3,
+    "fetched_at": "2026-12-14T03:26:17.189141+00:00",
     "lore_group": "Acolyte's Combatant Augmentation Group",
     "item_lore": null,
     "aug_types": [
@@ -40,12 +42,13 @@
       "spell_damage": 9,
       "heal_amount": 9,
       "clairvoyance": 13
-    }
+    },
+    "prestige": true
   },
   "109560": {
     "ok": true,
-    "stats_v": 2,
-    "fetched_at": "2026-12-12T20:53:57.996029+00:00",
+    "stats_v": 3,
+    "fetched_at": "2026-12-14T03:26:17.131417+00:00",
     "lore_group": "Acolyte's Skill Augmentation Group",
     "item_lore": null,
     "aug_types": [
@@ -57,12 +60,13 @@
       "spell_damage": 9,
       "heal_amount": 9,
       "clairvoyance": 13
-    }
+    },
+    "prestige": true
   },
   "109561": {
     "ok": true,
-    "stats_v": 2,
-    "fetched_at": "2026-12-12T20:53:57.996886+00:00",
+    "stats_v": 3,
+    "fetched_at": "2026-12-14T03:26:17.277695+00:00",
     "lore_group": "Whispering Selenelion Acolyte's Skill",
     "item_lore": null,
     "aug_types": [
@@ -74,12 +78,13 @@
       "spell_damage": 9,
       "heal_amount": 9,
       "clairvoyance": 13
-    }
+    },
+    "prestige": true
   },
   "109562": {
     "ok": true,
-    "stats_v": 2,
-    "fetched_at": "2026-12-12T20:53:57.997900+00:00",
+    "stats_v": 3,
+    "fetched_at": "2026-12-14T03:26:17.137434+00:00",
     "lore_group": "Whispering Selenelion Acolyte's Defense",
     "item_lore": null,
     "aug_types": [
@@ -91,12 +96,13 @@
       "spell_damage": 9,
       "heal_amount": 9,
       "clairvoyance": 13
-    }
+    },
+    "prestige": true
   },
   "109563": {
     "ok": true,
-    "stats_v": 2,
-    "fetched_at": "2026-12-12T20:53:57.997372+00:00",
+    "stats_v": 3,
+    "fetched_at": "2026-12-14T03:26:17.405759+00:00",
     "lore_group": "Whispering Selenelion Acolyte's Defense",
     "item_lore": null,
     "aug_types": [
@@ -108,12 +114,13 @@
       "spell_damage": 9,
       "heal_amount": 9,
       "clairvoyance": 13
-    }
+    },
+    "prestige": true
   },
   "109564": {
     "ok": true,
-    "stats_v": 2,
-    "fetched_at": "2026-12-12T20:53:57.998963+00:00",
+    "stats_v": 3,
+    "fetched_at": "2026-12-14T03:26:17.315192+00:00",
     "lore_group": "Whispering Selenelion Acolyte's Casting",
     "item_lore": null,
     "aug_types": [
@@ -125,12 +132,13 @@
       "spell_damage": 9,
       "heal_amount": 9,
       "clairvoyance": 13
-    }
+    },
+    "prestige": true
   },
   "109565": {
     "ok": true,
-    "stats_v": 2,
-    "fetched_at": "2026-12-12T20:53:57.998481+00:00",
+    "stats_v": 3,
+    "fetched_at": "2026-12-14T03:26:17.328012+00:00",
     "lore_group": "Whispering Selenelion Acolyte's Casting",
     "item_lore": null,
     "aug_types": [
@@ -142,12 +150,13 @@
       "spell_damage": 9,
       "heal_amount": 9,
       "clairvoyance": 13
-    }
+    },
+    "prestige": true
   },
   "109566": {
     "ok": true,
-    "stats_v": 2,
-    "fetched_at": "2026-12-12T20:53:58.000197+00:00",
+    "stats_v": 3,
+    "fetched_at": "2026-12-14T03:26:17.320143+00:00",
     "lore_group": "Acolyte's Warding Augmentation Group",
     "item_lore": null,
     "aug_types": [
@@ -159,12 +168,13 @@
       "spell_damage": 9,
       "heal_amount": 9,
       "clairvoyance": 13
-    }
+    },
+    "prestige": true
   },
   "109570": {
     "ok": true,
-    "stats_v": 2,
-    "fetched_at": "2026-12-12T20:53:58.001215+00:00",
+    "stats_v": 3,
+    "fetched_at": "2026-12-14T03:26:17.602295+00:00",
     "lore_group": "Devotee's Combatant Augmentation Group",
     "item_lore": null,
     "aug_types": [
@@ -175,12 +185,13 @@
       "spell_damage": 10,
       "heal_amount": 10,
       "clairvoyance": 15
-    }
+    },
+    "prestige": true
   },
   "109573": {
     "ok": true,
-    "stats_v": 2,
-    "fetched_at": "2026-12-12T20:53:58.003164+00:00",
+    "stats_v": 3,
+    "fetched_at": "2026-12-14T03:26:17.629870+00:00",
     "lore_group": "Blazing Jubilation Defense",
     "item_lore": null,
     "aug_types": [
@@ -191,12 +202,13 @@
       "spell_damage": 10,
       "heal_amount": 10,
       "clairvoyance": 15
-    }
+    },
+    "prestige": true
   },
   "109574": {
     "ok": true,
-    "stats_v": 2,
-    "fetched_at": "2026-12-12T20:53:58.002364+00:00",
+    "stats_v": 3,
+    "fetched_at": "2026-12-14T03:26:17.669862+00:00",
     "lore_group": "Blazing Jubilation Defense",
     "item_lore": null,
     "aug_types": [
@@ -207,12 +219,13 @@
       "spell_damage": 10,
       "heal_amount": 10,
       "clairvoyance": 15
-    }
+    },
+    "prestige": true
   },
   "109567": {
     "ok": true,
-    "stats_v": 2,
-    "fetched_at": "2026-12-12T20:53:57.999734+00:00",
+    "stats_v": 3,
+    "fetched_at": "2026-12-14T03:26:17.381107+00:00",
     "lore_group": "Whispering Selenelion Acolyte's Warding",
     "item_lore": null,
     "aug_types": [
@@ -224,12 +237,13 @@
       "spell_damage": 9,
       "heal_amount": 9,
       "clairvoyance": 13
-    }
+    },
+    "prestige": true
   },
   "109568": {
     "ok": true,
-    "stats_v": 2,
-    "fetched_at": "2026-12-12T20:53:58.000813+00:00",
+    "stats_v": 3,
+    "fetched_at": "2026-12-14T03:26:17.494593+00:00",
     "lore_group": null,
     "item_lore": null,
     "aug_types": [
@@ -241,12 +255,13 @@
       "spell_damage": 63,
       "heal_amount": 63,
       "clairvoyance": 94
-    }
+    },
+    "prestige": true
   },
   "109577": {
     "ok": true,
-    "stats_v": 2,
-    "fetched_at": "2026-12-12T20:53:58.005227+00:00",
+    "stats_v": 3,
+    "fetched_at": "2026-12-14T03:26:17.815290+00:00",
     "lore_group": "Blazing Jubilation Warding",
     "item_lore": null,
     "aug_types": [
@@ -257,12 +272,13 @@
       "spell_damage": 10,
       "heal_amount": 10,
       "clairvoyance": 15
-    }
+    },
+    "prestige": true
   },
   "109571": {
     "ok": true,
-    "stats_v": 2,
-    "fetched_at": "2026-12-12T20:53:58.002812+00:00",
+    "stats_v": 3,
+    "fetched_at": "2026-12-14T03:26:17.434267+00:00",
     "lore_group": "Devotee's Skill Augmentation Group",
     "item_lore": null,
     "aug_types": [
@@ -273,12 +289,13 @@
       "spell_damage": 10,
       "heal_amount": 10,
       "clairvoyance": 15
-    }
+    },
+    "prestige": true
   },
   "109575": {
     "ok": true,
-    "stats_v": 2,
-    "fetched_at": "2026-12-12T20:53:58.003646+00:00",
+    "stats_v": 3,
+    "fetched_at": "2026-12-14T03:26:17.635914+00:00",
     "lore_group": "Devotee's Casting Augmentation Group",
     "item_lore": null,
     "aug_types": [
@@ -289,23 +306,25 @@
       "spell_damage": 10,
       "heal_amount": 10,
       "clairvoyance": 15
-    }
+    },
+    "prestige": true
   },
   "109580": {
     "ok": true,
-    "stats_v": 2,
-    "fetched_at": "2026-12-12T20:53:58.006443+00:00",
+    "stats_v": 3,
+    "fetched_at": "2026-12-14T03:26:17.835363+00:00",
     "lore_group": null,
     "item_lore": null,
     "aug_types": [],
     "extra_stats": {
       "atk": 10
-    }
+    },
+    "prestige": false
   },
   "138885": {
     "ok": true,
-    "stats_v": 2,
-    "fetched_at": "2026-12-12T20:53:58.067828+00:00",
+    "stats_v": 3,
+    "fetched_at": "2026-12-14T03:26:17.942669+00:00",
     "lore_group": "Devotee's Combatant",
     "item_lore": null,
     "aug_types": [
@@ -316,12 +335,13 @@
       "spell_damage": 14,
       "heal_amount": 14,
       "clairvoyance": 19
-    }
+    },
+    "prestige": true
   },
   "109576": {
     "ok": true,
-    "stats_v": 2,
-    "fetched_at": "2026-12-12T20:53:58.006849+00:00",
+    "stats_v": 3,
+    "fetched_at": "2026-12-14T03:26:17.666835+00:00",
     "lore_group": "Blazing Jubilation Casting",
     "item_lore": null,
     "aug_types": [
@@ -332,12 +352,13 @@
       "spell_damage": 10,
       "heal_amount": 10,
       "clairvoyance": 15
-    }
+    },
+    "prestige": true
   },
   "138886": {
     "ok": true,
-    "stats_v": 2,
-    "fetched_at": "2026-12-12T20:53:58.066513+00:00",
+    "stats_v": 3,
+    "fetched_at": "2026-12-14T03:26:17.993940+00:00",
     "lore_group": "Devotee's Combatant",
     "item_lore": null,
     "aug_types": [
@@ -348,12 +369,13 @@
       "spell_damage": 14,
       "heal_amount": 14,
       "clairvoyance": 19
-    }
+    },
+    "prestige": true
   },
   "138887": {
     "ok": true,
-    "stats_v": 2,
-    "fetched_at": "2026-12-12T20:53:58.062347+00:00",
+    "stats_v": 3,
+    "fetched_at": "2026-12-14T03:26:18.107349+00:00",
     "lore_group": "Devotee's Skill",
     "item_lore": null,
     "aug_types": [
@@ -364,12 +386,13 @@
       "spell_damage": 14,
       "heal_amount": 14,
       "clairvoyance": 19
-    }
+    },
+    "prestige": true
   },
   "138888": {
     "ok": true,
-    "stats_v": 2,
-    "fetched_at": "2026-12-12T20:53:58.066971+00:00",
+    "stats_v": 3,
+    "fetched_at": "2026-12-14T03:26:17.991101+00:00",
     "lore_group": "Devotee's Skill",
     "item_lore": null,
     "aug_types": [
@@ -380,12 +403,13 @@
       "spell_damage": 14,
       "heal_amount": 14,
       "clairvoyance": 19
-    }
+    },
+    "prestige": true
   },
   "138889": {
     "ok": true,
-    "stats_v": 2,
-    "fetched_at": "2026-12-12T20:53:58.064558+00:00",
+    "stats_v": 3,
+    "fetched_at": "2026-12-14T03:26:18.210543+00:00",
     "lore_group": "Devotee's Defense",
     "item_lore": null,
     "aug_types": [
@@ -396,12 +420,13 @@
       "spell_damage": 14,
       "heal_amount": 14,
       "clairvoyance": 19
-    }
+    },
+    "prestige": true
   },
   "138891": {
     "ok": true,
-    "stats_v": 2,
-    "fetched_at": "2026-12-12T20:53:58.128937+00:00",
+    "stats_v": 3,
+    "fetched_at": "2026-12-14T03:26:18.225419+00:00",
     "lore_group": "Devotee's Casting",
     "item_lore": null,
     "aug_types": [
@@ -412,12 +437,13 @@
       "spell_damage": 14,
       "heal_amount": 14,
       "clairvoyance": 19
-    }
+    },
+    "prestige": true
   },
   "138892": {
     "ok": true,
-    "stats_v": 2,
-    "fetched_at": "2026-12-12T20:53:58.130374+00:00",
+    "stats_v": 3,
+    "fetched_at": "2026-12-14T03:26:18.200009+00:00",
     "lore_group": "Devotee's Casting",
     "item_lore": null,
     "aug_types": [
@@ -428,12 +454,13 @@
       "spell_damage": 14,
       "heal_amount": 14,
       "clairvoyance": 19
-    }
+    },
+    "prestige": true
   },
   "138893": {
     "ok": true,
-    "stats_v": 2,
-    "fetched_at": "2026-12-12T20:53:58.122863+00:00",
+    "stats_v": 3,
+    "fetched_at": "2026-12-14T03:26:18.238484+00:00",
     "lore_group": "Devotee's Warding",
     "item_lore": null,
     "aug_types": [
@@ -444,12 +471,13 @@
       "spell_damage": 14,
       "heal_amount": 14,
       "clairvoyance": 19
-    }
+    },
+    "prestige": true
   },
   "138894": {
     "ok": true,
-    "stats_v": 2,
-    "fetched_at": "2026-12-12T20:53:58.138270+00:00",
+    "stats_v": 3,
+    "fetched_at": "2026-12-14T03:26:18.240980+00:00",
     "lore_group": "Devotee's Warding",
     "item_lore": null,
     "aug_types": [
@@ -460,12 +488,13 @@
       "spell_damage": 14,
       "heal_amount": 14,
       "clairvoyance": 19
-    }
+    },
+    "prestige": true
   },
   "109569": {
     "ok": true,
-    "stats_v": 2,
-    "fetched_at": "2026-12-12T20:53:58.001594+00:00",
+    "stats_v": 3,
+    "fetched_at": "2026-12-14T03:26:17.517085+00:00",
     "lore_group": "Blazing Jubilation Combatant",
     "item_lore": null,
     "aug_types": [
@@ -476,12 +505,13 @@
       "spell_damage": 10,
       "heal_amount": 10,
       "clairvoyance": 15
-    }
+    },
+    "prestige": true
   },
   "138895": {
     "ok": true,
-    "stats_v": 2,
-    "fetched_at": "2026-12-12T20:53:58.128354+00:00",
+    "stats_v": 3,
+    "fetched_at": "2026-12-14T03:26:18.527445+00:00",
     "lore_group": null,
     "item_lore": null,
     "aug_types": [
@@ -492,12 +522,13 @@
       "spell_damage": 110,
       "heal_amount": 110,
       "clairvoyance": 157
-    }
+    },
+    "prestige": true
   },
   "109572": {
     "ok": true,
-    "stats_v": 2,
-    "fetched_at": "2026-12-12T20:53:58.004170+00:00",
+    "stats_v": 3,
+    "fetched_at": "2026-12-14T03:26:17.640186+00:00",
     "lore_group": "Blazing Jubilation Skill",
     "item_lore": null,
     "aug_types": [
@@ -508,12 +539,13 @@
       "spell_damage": 10,
       "heal_amount": 10,
       "clairvoyance": 15
-    }
+    },
+    "prestige": true
   },
   "151489": {
     "ok": true,
-    "stats_v": 2,
-    "fetched_at": "2026-12-12T20:53:58.178197+00:00",
+    "stats_v": 3,
+    "fetched_at": "2026-12-14T03:26:18.340344+00:00",
     "lore_group": null,
     "item_lore": null,
     "aug_types": [
@@ -525,12 +557,13 @@
       "spell_damage": 89,
       "heal_amount": 89,
       "clairvoyance": 115
-    }
+    },
+    "prestige": true
   },
   "109578": {
     "ok": true,
-    "stats_v": 2,
-    "fetched_at": "2026-12-12T20:53:58.004765+00:00",
+    "stats_v": 3,
+    "fetched_at": "2026-12-14T03:26:17.842539+00:00",
     "lore_group": "Blazing Jubilation Warding",
     "item_lore": null,
     "aug_types": [
@@ -541,12 +574,13 @@
       "spell_damage": 10,
       "heal_amount": 10,
       "clairvoyance": 15
-    }
+    },
+    "prestige": true
   },
   "151487": {
     "ok": true,
-    "stats_v": 2,
-    "fetched_at": "2026-12-12T20:53:58.190282+00:00",
+    "stats_v": 3,
+    "fetched_at": "2026-12-14T03:26:18.483339+00:00",
     "lore_group": null,
     "item_lore": null,
     "aug_types": [
@@ -558,12 +592,13 @@
       "spell_damage": 34,
       "heal_amount": 34,
       "clairvoyance": 45
-    }
+    },
+    "prestige": true
   },
   "151488": {
     "ok": true,
-    "stats_v": 2,
-    "fetched_at": "2026-12-12T20:53:58.178929+00:00",
+    "stats_v": 3,
+    "fetched_at": "2026-12-14T03:26:18.530883+00:00",
     "lore_group": null,
     "item_lore": null,
     "aug_types": [
@@ -575,12 +610,13 @@
       "spell_damage": 61,
       "heal_amount": 61,
       "clairvoyance": 80
-    }
+    },
+    "prestige": true
   },
   "109579": {
     "ok": true,
-    "stats_v": 2,
-    "fetched_at": "2026-12-12T20:53:58.005780+00:00",
+    "stats_v": 3,
+    "fetched_at": "2026-12-14T03:26:17.773377+00:00",
     "lore_group": null,
     "item_lore": null,
     "aug_types": [
@@ -591,12 +627,13 @@
       "spell_damage": 73,
       "heal_amount": 73,
       "clairvoyance": 105
-    }
+    },
+    "prestige": true
   },
   "151491": {
     "ok": true,
-    "stats_v": 2,
-    "fetched_at": "2026-12-12T20:53:58.186105+00:00",
+    "stats_v": 3,
+    "fetched_at": "2026-12-14T03:26:18.408423+00:00",
     "lore_group": null,
     "item_lore": null,
     "aug_types": [
@@ -607,12 +644,13 @@
       "spell_damage": 37,
       "heal_amount": 37,
       "clairvoyance": 52
-    }
+    },
+    "prestige": true
   },
   "153881": {
     "ok": true,
-    "stats_v": 2,
-    "fetched_at": "2026-12-12T20:53:58.253432+00:00",
+    "stats_v": 3,
+    "fetched_at": "2026-12-14T03:26:18.786335+00:00",
     "lore_group": "Acolyte's Combatant",
     "item_lore": null,
     "aug_types": [
@@ -624,12 +662,13 @@
       "spell_damage": 10,
       "heal_amount": 10,
       "clairvoyance": 15
-    }
+    },
+    "prestige": true
   },
   "153882": {
     "ok": true,
-    "stats_v": 2,
-    "fetched_at": "2026-12-12T20:53:58.251655+00:00",
+    "stats_v": 3,
+    "fetched_at": "2026-12-14T03:26:18.724655+00:00",
     "lore_group": "Acolyte's Combatant",
     "item_lore": null,
     "aug_types": [
@@ -641,12 +680,13 @@
       "spell_damage": 10,
       "heal_amount": 10,
       "clairvoyance": 15
-    }
+    },
+    "prestige": true
   },
   "153883": {
     "ok": true,
-    "stats_v": 2,
-    "fetched_at": "2026-12-12T20:53:58.258529+00:00",
+    "stats_v": 3,
+    "fetched_at": "2026-12-14T03:26:18.654302+00:00",
     "lore_group": "Acolyte's Skill",
     "item_lore": null,
     "aug_types": [
@@ -658,12 +698,13 @@
       "spell_damage": 10,
       "heal_amount": 10,
       "clairvoyance": 15
-    }
+    },
+    "prestige": true
   },
   "153884": {
     "ok": true,
-    "stats_v": 2,
-    "fetched_at": "2026-12-12T20:53:58.277353+00:00",
+    "stats_v": 3,
+    "fetched_at": "2026-12-14T03:26:18.791696+00:00",
     "lore_group": "Acolyte's Skill",
     "item_lore": null,
     "aug_types": [
@@ -675,12 +716,13 @@
       "spell_damage": 10,
       "heal_amount": 10,
       "clairvoyance": 15
-    }
+    },
+    "prestige": true
   },
   "153885": {
     "ok": true,
-    "stats_v": 2,
-    "fetched_at": "2026-12-12T20:53:58.314587+00:00",
+    "stats_v": 3,
+    "fetched_at": "2026-12-14T03:26:18.928440+00:00",
     "lore_group": "Acolyte's Defense",
     "item_lore": null,
     "aug_types": [
@@ -692,12 +734,13 @@
       "spell_damage": 10,
       "heal_amount": 10,
       "clairvoyance": 15
-    }
+    },
+    "prestige": true
   },
   "153886": {
     "ok": true,
-    "stats_v": 2,
-    "fetched_at": "2026-12-12T20:53:58.315108+00:00",
+    "stats_v": 3,
+    "fetched_at": "2026-12-14T03:26:18.884215+00:00",
     "lore_group": "Acolyte's Defense",
     "item_lore": null,
     "aug_types": [
@@ -709,12 +752,13 @@
       "spell_damage": 10,
       "heal_amount": 10,
       "clairvoyance": 15
-    }
+    },
+    "prestige": true
   },
   "151493": {
     "ok": true,
-    "stats_v": 2,
-    "fetched_at": "2026-12-12T20:53:58.246962+00:00",
+    "stats_v": 3,
+    "fetched_at": "2026-12-14T03:26:18.711683+00:00",
     "lore_group": null,
     "item_lore": null,
     "aug_types": [
@@ -725,12 +769,13 @@
       "spell_damage": 90,
       "heal_amount": 90,
       "clairvoyance": 118
-    }
+    },
+    "prestige": true
   },
   "153887": {
     "ok": true,
-    "stats_v": 2,
-    "fetched_at": "2026-12-12T20:53:58.320660+00:00",
+    "stats_v": 3,
+    "fetched_at": "2026-12-14T03:26:18.872398+00:00",
     "lore_group": "Acolyte's Casting",
     "item_lore": null,
     "aug_types": [
@@ -742,12 +787,13 @@
       "spell_damage": 10,
       "heal_amount": 10,
       "clairvoyance": 15
-    }
+    },
+    "prestige": true
   },
   "151490": {
     "ok": true,
-    "stats_v": 2,
-    "fetched_at": "2026-12-12T20:53:58.184777+00:00",
+    "stats_v": 3,
+    "fetched_at": "2026-12-14T03:26:18.537550+00:00",
     "lore_group": null,
     "item_lore": null,
     "aug_types": [
@@ -759,12 +805,13 @@
       "spell_damage": 61,
       "heal_amount": 61,
       "clairvoyance": 80
-    }
+    },
+    "prestige": true
   },
   "153888": {
     "ok": true,
-    "stats_v": 2,
-    "fetched_at": "2026-12-12T20:53:58.321178+00:00",
+    "stats_v": 3,
+    "fetched_at": "2026-12-14T03:26:18.921443+00:00",
     "lore_group": "Acolyte's Casting",
     "item_lore": null,
     "aug_types": [
@@ -776,12 +823,13 @@
       "spell_damage": 10,
       "heal_amount": 10,
       "clairvoyance": 15
-    }
+    },
+    "prestige": true
   },
   "151492": {
     "ok": true,
-    "stats_v": 2,
-    "fetched_at": "2026-12-12T20:53:58.207884+00:00",
+    "stats_v": 3,
+    "fetched_at": "2026-12-14T03:26:18.460851+00:00",
     "lore_group": null,
     "item_lore": null,
     "aug_types": [
@@ -792,12 +840,13 @@
       "spell_damage": 63,
       "heal_amount": 63,
       "clairvoyance": 84
-    }
+    },
+    "prestige": true
   },
   "151494": {
     "ok": true,
-    "stats_v": 2,
-    "fetched_at": "2026-12-12T20:53:58.243996+00:00",
+    "stats_v": 3,
+    "fetched_at": "2026-12-14T03:26:18.743953+00:00",
     "lore_group": null,
     "item_lore": null,
     "aug_types": [
@@ -808,12 +857,13 @@
       "spell_damage": 63,
       "heal_amount": 63,
       "clairvoyance": 84
-    }
+    },
+    "prestige": true
   },
   "153892": {
     "ok": true,
-    "stats_v": 2,
-    "fetched_at": "2026-12-12T20:53:58.384778+00:00",
+    "stats_v": 3,
+    "fetched_at": "2026-12-14T03:26:19.078818+00:00",
     "lore_group": "Devotee's Combatant",
     "item_lore": null,
     "aug_types": [
@@ -824,12 +874,13 @@
       "spell_damage": 12,
       "heal_amount": 12,
       "clairvoyance": 17
-    }
+    },
+    "prestige": true
   },
   "153889": {
     "ok": true,
-    "stats_v": 2,
-    "fetched_at": "2026-12-12T20:53:58.328748+00:00",
+    "stats_v": 3,
+    "fetched_at": "2026-12-14T03:26:19.027340+00:00",
     "lore_group": "Acolyte's Warding",
     "item_lore": null,
     "aug_types": [
@@ -841,12 +892,13 @@
       "spell_damage": 10,
       "heal_amount": 10,
       "clairvoyance": 15
-    }
+    },
+    "prestige": true
   },
   "153893": {
     "ok": true,
-    "stats_v": 2,
-    "fetched_at": "2026-12-12T20:53:58.369980+00:00",
+    "stats_v": 3,
+    "fetched_at": "2026-12-14T03:26:19.077939+00:00",
     "lore_group": "Devotee's Combatant",
     "item_lore": null,
     "aug_types": [
@@ -857,12 +909,13 @@
       "spell_damage": 12,
       "heal_amount": 12,
       "clairvoyance": 17
-    }
+    },
+    "prestige": true
   },
   "153890": {
     "ok": true,
-    "stats_v": 2,
-    "fetched_at": "2026-12-12T20:53:58.347366+00:00",
+    "stats_v": 3,
+    "fetched_at": "2026-12-14T03:26:18.934631+00:00",
     "lore_group": "Acolyte's Warding",
     "item_lore": null,
     "aug_types": [
@@ -874,12 +927,13 @@
       "spell_damage": 10,
       "heal_amount": 10,
       "clairvoyance": 15
-    }
+    },
+    "prestige": true
   },
   "153894": {
     "ok": true,
-    "stats_v": 2,
-    "fetched_at": "2026-12-12T20:53:58.370544+00:00",
+    "stats_v": 3,
+    "fetched_at": "2026-12-14T03:26:19.073226+00:00",
     "lore_group": "Devotee's Skill",
     "item_lore": null,
     "aug_types": [
@@ -890,12 +944,13 @@
       "spell_damage": 12,
       "heal_amount": 12,
       "clairvoyance": 17
-    }
+    },
+    "prestige": true
   },
   "153895": {
     "ok": true,
-    "stats_v": 2,
-    "fetched_at": "2026-12-12T20:53:58.397093+00:00",
+    "stats_v": 3,
+    "fetched_at": "2026-12-14T03:26:19.122679+00:00",
     "lore_group": "Devotee's Skill",
     "item_lore": null,
     "aug_types": [
@@ -906,12 +961,13 @@
       "spell_damage": 12,
       "heal_amount": 12,
       "clairvoyance": 17
-    }
+    },
+    "prestige": true
   },
   "153900": {
     "ok": true,
-    "stats_v": 2,
-    "fetched_at": "2026-12-12T20:53:58.442520+00:00",
+    "stats_v": 3,
+    "fetched_at": "2026-12-14T03:26:19.316267+00:00",
     "lore_group": "Devotee's Warding",
     "item_lore": null,
     "aug_types": [
@@ -922,12 +978,13 @@
       "spell_damage": 12,
       "heal_amount": 12,
       "clairvoyance": 17
-    }
+    },
+    "prestige": true
   },
   "153896": {
     "ok": true,
-    "stats_v": 2,
-    "fetched_at": "2026-12-12T20:53:58.416459+00:00",
+    "stats_v": 3,
+    "fetched_at": "2026-12-14T03:26:19.166454+00:00",
     "lore_group": "Devotee's Defense",
     "item_lore": null,
     "aug_types": [
@@ -938,12 +995,13 @@
       "spell_damage": 12,
       "heal_amount": 12,
       "clairvoyance": 17
-    }
+    },
+    "prestige": true
   },
   "153897": {
     "ok": true,
-    "stats_v": 2,
-    "fetched_at": "2026-12-12T20:53:58.437716+00:00",
+    "stats_v": 3,
+    "fetched_at": "2026-12-14T03:26:19.333268+00:00",
     "lore_group": "Devotee's Defense",
     "item_lore": null,
     "aug_types": [
@@ -954,12 +1012,13 @@
       "spell_damage": 12,
       "heal_amount": 12,
       "clairvoyance": 17
-    }
+    },
+    "prestige": true
   },
   "153898": {
     "ok": true,
-    "stats_v": 2,
-    "fetched_at": "2026-12-12T20:53:58.421353+00:00",
+    "stats_v": 3,
+    "fetched_at": "2026-12-14T03:26:19.330732+00:00",
     "lore_group": "Devotee's Casting",
     "item_lore": null,
     "aug_types": [
@@ -970,12 +1029,13 @@
       "spell_damage": 12,
       "heal_amount": 12,
       "clairvoyance": 17
-    }
+    },
+    "prestige": true
   },
   "153902": {
     "ok": true,
-    "stats_v": 2,
-    "fetched_at": "2026-12-12T20:53:58.453935+00:00",
+    "stats_v": 3,
+    "fetched_at": "2026-12-14T03:26:19.187602+00:00",
     "lore_group": null,
     "item_lore": null,
     "aug_types": [
@@ -986,12 +1046,13 @@
       "spell_damage": 85,
       "heal_amount": 85,
       "clairvoyance": 122
-    }
+    },
+    "prestige": true
   },
   "161611": {
     "ok": true,
-    "stats_v": 2,
-    "fetched_at": "2026-12-12T20:53:58.466390+00:00",
+    "stats_v": 3,
+    "fetched_at": "2026-12-14T03:26:19.238057+00:00",
     "lore_group": null,
     "item_lore": null,
     "aug_types": [
@@ -1003,12 +1064,13 @@
       "spell_damage": 16,
       "heal_amount": 16,
       "clairvoyance": 20
-    }
+    },
+    "prestige": true
   },
   "161613": {
     "ok": true,
-    "stats_v": 2,
-    "fetched_at": "2026-12-12T20:53:58.489212+00:00",
+    "stats_v": 3,
+    "fetched_at": "2026-12-14T03:26:19.292562+00:00",
     "lore_group": null,
     "item_lore": null,
     "aug_types": [
@@ -1020,12 +1082,13 @@
       "spell_damage": 48,
       "heal_amount": 48,
       "clairvoyance": 60
-    }
+    },
+    "prestige": true
   },
   "161612": {
     "ok": true,
-    "stats_v": 2,
-    "fetched_at": "2026-12-12T20:53:58.483824+00:00",
+    "stats_v": 3,
+    "fetched_at": "2026-12-14T03:26:19.342035+00:00",
     "lore_group": null,
     "item_lore": null,
     "aug_types": [
@@ -1037,12 +1100,13 @@
       "spell_damage": 32,
       "heal_amount": 32,
       "clairvoyance": 40
-    }
+    },
+    "prestige": true
   },
   "161614": {
     "ok": true,
-    "stats_v": 2,
-    "fetched_at": "2026-12-12T20:53:58.503114+00:00",
+    "stats_v": 3,
+    "fetched_at": "2026-12-14T03:26:19.341122+00:00",
     "lore_group": null,
     "item_lore": null,
     "aug_types": [
@@ -1054,12 +1118,13 @@
       "spell_damage": 32,
       "heal_amount": 32,
       "clairvoyance": 40
-    }
+    },
+    "prestige": true
   },
   "161616": {
     "ok": true,
-    "stats_v": 2,
-    "fetched_at": "2026-12-12T20:53:58.523195+00:00",
+    "stats_v": 3,
+    "fetched_at": "2026-12-14T03:26:19.472753+00:00",
     "lore_group": null,
     "item_lore": null,
     "aug_types": [
@@ -1071,12 +1136,13 @@
       "spell_damage": 34,
       "heal_amount": 34,
       "clairvoyance": 44
-    }
+    },
+    "prestige": true
   },
   "161618": {
     "ok": true,
-    "stats_v": 2,
-    "fetched_at": "2026-12-12T20:53:58.554369+00:00",
+    "stats_v": 3,
+    "fetched_at": "2026-12-14T03:26:19.566452+00:00",
     "lore_group": null,
     "item_lore": null,
     "aug_types": [
@@ -1088,12 +1154,13 @@
       "spell_damage": 34,
       "heal_amount": 34,
       "clairvoyance": 44
-    }
+    },
+    "prestige": true
   },
   "161620": {
     "ok": true,
-    "stats_v": 2,
-    "fetched_at": "2026-12-12T20:53:58.573294+00:00",
+    "stats_v": 3,
+    "fetched_at": "2026-12-14T03:26:19.480558+00:00",
     "lore_group": "Acolyte's Combatant Augmentation Group",
     "item_lore": null,
     "aug_types": [
@@ -1105,12 +1172,13 @@
       "spell_damage": 6,
       "heal_amount": 6,
       "clairvoyance": 9
-    }
+    },
+    "prestige": true
   },
   "153891": {
     "ok": true,
-    "stats_v": 2,
-    "fetched_at": "2026-12-12T20:53:58.372730+00:00",
+    "stats_v": 3,
+    "fetched_at": "2026-12-14T03:26:19.077031+00:00",
     "lore_group": null,
     "item_lore": null,
     "aug_types": [
@@ -1122,12 +1190,13 @@
       "spell_damage": 73,
       "heal_amount": 73,
       "clairvoyance": 109
-    }
+    },
+    "prestige": true
   },
   "161621": {
     "ok": true,
-    "stats_v": 2,
-    "fetched_at": "2026-12-12T20:53:58.583950+00:00",
+    "stats_v": 3,
+    "fetched_at": "2026-12-14T03:26:19.668811+00:00",
     "lore_group": "Acolyte's Skill Augmentation Group",
     "item_lore": null,
     "aug_types": [
@@ -1139,12 +1208,13 @@
       "spell_damage": 6,
       "heal_amount": 6,
       "clairvoyance": 9
-    }
+    },
+    "prestige": true
   },
   "161622": {
     "ok": true,
-    "stats_v": 2,
-    "fetched_at": "2026-12-12T20:53:58.592640+00:00",
+    "stats_v": 3,
+    "fetched_at": "2026-12-14T03:26:19.643510+00:00",
     "lore_group": "Acolyte's Skill Augmentation Group",
     "item_lore": null,
     "aug_types": [
@@ -1156,12 +1226,13 @@
       "spell_damage": 6,
       "heal_amount": 6,
       "clairvoyance": 9
-    }
+    },
+    "prestige": true
   },
   "161623": {
     "ok": true,
-    "stats_v": 2,
-    "fetched_at": "2026-12-12T20:53:58.608563+00:00",
+    "stats_v": 3,
+    "fetched_at": "2026-12-14T03:26:19.677410+00:00",
     "lore_group": "Acolyte's Skill Augmentation Group",
     "item_lore": null,
     "aug_types": [
@@ -1173,12 +1244,13 @@
       "spell_damage": 6,
       "heal_amount": 6,
       "clairvoyance": 9
-    }
+    },
+    "prestige": true
   },
   "161624": {
     "ok": true,
-    "stats_v": 2,
-    "fetched_at": "2026-12-12T20:53:58.625043+00:00",
+    "stats_v": 3,
+    "fetched_at": "2026-12-14T03:26:19.777441+00:00",
     "lore_group": "Acolyte's Skill Augmentation Group",
     "item_lore": null,
     "aug_types": [
@@ -1190,12 +1262,13 @@
       "spell_damage": 6,
       "heal_amount": 6,
       "clairvoyance": 9
-    }
+    },
+    "prestige": true
   },
   "161626": {
     "ok": true,
-    "stats_v": 2,
-    "fetched_at": "2026-12-12T20:53:58.644645+00:00",
+    "stats_v": 3,
+    "fetched_at": "2026-12-14T03:26:19.852002+00:00",
     "lore_group": "Acolyte's Defense Augmentation Group",
     "item_lore": null,
     "aug_types": [
@@ -1207,12 +1280,13 @@
       "spell_damage": 6,
       "heal_amount": 6,
       "clairvoyance": 9
-    }
+    },
+    "prestige": true
   },
   "161619": {
     "ok": true,
-    "stats_v": 2,
-    "fetched_at": "2026-12-12T20:53:58.558513+00:00",
+    "stats_v": 3,
+    "fetched_at": "2026-12-14T03:26:19.514504+00:00",
     "lore_group": "Acolyte's Combatant Augmentation Group",
     "item_lore": null,
     "aug_types": [
@@ -1224,12 +1298,13 @@
       "spell_damage": 6,
       "heal_amount": 6,
       "clairvoyance": 9
-    }
+    },
+    "prestige": true
   },
   "161628": {
     "ok": true,
-    "stats_v": 2,
-    "fetched_at": "2026-12-12T20:53:58.660615+00:00",
+    "stats_v": 3,
+    "fetched_at": "2026-12-14T03:26:19.866876+00:00",
     "lore_group": "Acolyte's Casting Augmentation Group",
     "item_lore": null,
     "aug_types": [
@@ -1241,12 +1316,13 @@
       "spell_damage": 6,
       "heal_amount": 6,
       "clairvoyance": 9
-    }
+    },
+    "prestige": true
   },
   "161627": {
     "ok": true,
-    "stats_v": 2,
-    "fetched_at": "2026-12-12T20:53:58.655236+00:00",
+    "stats_v": 3,
+    "fetched_at": "2026-12-14T03:26:19.870502+00:00",
     "lore_group": "Acolyte's Casting Augmentation Group",
     "item_lore": null,
     "aug_types": [
@@ -1258,12 +1334,13 @@
       "spell_damage": 6,
       "heal_amount": 6,
       "clairvoyance": 9
-    }
+    },
+    "prestige": true
   },
   "161630": {
     "ok": true,
-    "stats_v": 2,
-    "fetched_at": "2026-12-12T20:53:58.681107+00:00",
+    "stats_v": 3,
+    "fetched_at": "2026-12-14T03:26:19.951144+00:00",
     "lore_group": "Acolyte's Casting Augmentation Group",
     "item_lore": null,
     "aug_types": [
@@ -1275,12 +1352,13 @@
       "spell_damage": 6,
       "heal_amount": 6,
       "clairvoyance": 9
-    }
+    },
+    "prestige": true
   },
   "161629": {
     "ok": true,
-    "stats_v": 2,
-    "fetched_at": "2026-12-12T20:53:58.679373+00:00",
+    "stats_v": 3,
+    "fetched_at": "2026-12-14T03:26:19.861817+00:00",
     "lore_group": "Acolyte's Casting Augmentation Group",
     "item_lore": null,
     "aug_types": [
@@ -1292,12 +1370,13 @@
       "spell_damage": 6,
       "heal_amount": 6,
       "clairvoyance": 9
-    }
+    },
+    "prestige": true
   },
   "161631": {
     "ok": true,
-    "stats_v": 2,
-    "fetched_at": "2026-12-12T20:53:58.696143+00:00",
+    "stats_v": 3,
+    "fetched_at": "2026-12-14T03:26:20.041775+00:00",
     "lore_group": "Acolyte's Warding Augmentation Group",
     "item_lore": null,
     "aug_types": [
@@ -1309,12 +1388,13 @@
       "spell_damage": 6,
       "heal_amount": 6,
       "clairvoyance": 9
-    }
+    },
+    "prestige": true
   },
   "161632": {
     "ok": true,
-    "stats_v": 2,
-    "fetched_at": "2026-12-12T20:53:58.723998+00:00",
+    "stats_v": 3,
+    "fetched_at": "2026-12-14T03:26:20.095887+00:00",
     "lore_group": "Acolyte's Warding Augmentation Group",
     "item_lore": null,
     "aug_types": [
@@ -1326,12 +1406,13 @@
       "spell_damage": 6,
       "heal_amount": 6,
       "clairvoyance": 9
-    }
+    },
+    "prestige": true
   },
   "161633": {
     "ok": true,
-    "stats_v": 2,
-    "fetched_at": "2026-12-12T20:53:58.720230+00:00",
+    "stats_v": 3,
+    "fetched_at": "2026-12-14T03:26:20.007285+00:00",
     "lore_group": "Acolyte's Warding Augmentation Group",
     "item_lore": null,
     "aug_types": [
@@ -1343,12 +1424,13 @@
       "spell_damage": 6,
       "heal_amount": 6,
       "clairvoyance": 9
-    }
+    },
+    "prestige": true
   },
   "161634": {
     "ok": true,
-    "stats_v": 2,
-    "fetched_at": "2026-12-12T20:53:58.727868+00:00",
+    "stats_v": 3,
+    "fetched_at": "2026-12-14T03:26:20.127624+00:00",
     "lore_group": null,
     "item_lore": null,
     "aug_types": [
@@ -1360,12 +1442,13 @@
       "spell_damage": 42,
       "heal_amount": 42,
       "clairvoyance": 63
-    }
+    },
+    "prestige": true
   },
   "161636": {
     "ok": true,
-    "stats_v": 2,
-    "fetched_at": "2026-12-12T20:53:58.753193+00:00",
+    "stats_v": 3,
+    "fetched_at": "2026-12-14T03:26:20.082961+00:00",
     "lore_group": "Devotee's Combatant Augmentation Group",
     "item_lore": null,
     "aug_types": [
@@ -1376,12 +1459,13 @@
       "spell_damage": 7,
       "heal_amount": 7,
       "clairvoyance": 10
-    }
+    },
+    "prestige": true
   },
   "161615": {
     "ok": true,
-    "stats_v": 2,
-    "fetched_at": "2026-12-12T20:53:58.513102+00:00",
+    "stats_v": 3,
+    "fetched_at": "2026-12-14T03:26:19.518019+00:00",
     "lore_group": null,
     "item_lore": null,
     "aug_types": [
@@ -1393,12 +1477,13 @@
       "spell_damage": 18,
       "heal_amount": 18,
       "clairvoyance": 24
-    }
+    },
+    "prestige": true
   },
   "161637": {
     "ok": true,
-    "stats_v": 2,
-    "fetched_at": "2026-12-12T20:53:58.767175+00:00",
+    "stats_v": 3,
+    "fetched_at": "2026-12-14T03:26:20.111201+00:00",
     "lore_group": "Devotee's Skill Augmentation Group",
     "item_lore": null,
     "aug_types": [
@@ -1409,12 +1494,13 @@
       "spell_damage": 7,
       "heal_amount": 7,
       "clairvoyance": 10
-    }
+    },
+    "prestige": true
   },
   "161638": {
     "ok": true,
-    "stats_v": 2,
-    "fetched_at": "2026-12-12T20:53:58.791543+00:00",
+    "stats_v": 3,
+    "fetched_at": "2026-12-14T03:26:20.179076+00:00",
     "lore_group": "Devotee's Skill Augmentation Group",
     "item_lore": null,
     "aug_types": [
@@ -1425,12 +1511,13 @@
       "spell_damage": 7,
       "heal_amount": 7,
       "clairvoyance": 10
-    }
+    },
+    "prestige": true
   },
   "161640": {
     "ok": true,
-    "stats_v": 2,
-    "fetched_at": "2026-12-12T20:53:58.797326+00:00",
+    "stats_v": 3,
+    "fetched_at": "2026-12-14T03:26:20.282356+00:00",
     "lore_group": "Devotee's Skill Augmentation Group",
     "item_lore": null,
     "aug_types": [
@@ -1441,12 +1528,13 @@
       "spell_damage": 7,
       "heal_amount": 7,
       "clairvoyance": 10
-    }
+    },
+    "prestige": true
   },
   "161641": {
     "ok": true,
-    "stats_v": 2,
-    "fetched_at": "2026-12-12T20:53:58.819562+00:00",
+    "stats_v": 3,
+    "fetched_at": "2026-12-14T03:26:20.241705+00:00",
     "lore_group": "Devotee's Defense Augmentation Group",
     "item_lore": null,
     "aug_types": [
@@ -1457,12 +1545,13 @@
       "spell_damage": 7,
       "heal_amount": 7,
       "clairvoyance": 10
-    }
+    },
+    "prestige": true
   },
   "161635": {
     "ok": true,
-    "stats_v": 2,
-    "fetched_at": "2026-12-12T20:53:58.754908+00:00",
+    "stats_v": 3,
+    "fetched_at": "2026-12-14T03:26:20.089644+00:00",
     "lore_group": "Devotee's Combatant Augmentation Group",
     "item_lore": null,
     "aug_types": [
@@ -1473,12 +1562,13 @@
       "spell_damage": 7,
       "heal_amount": 7,
       "clairvoyance": 10
-    }
+    },
+    "prestige": true
   },
   "161643": {
     "ok": true,
-    "stats_v": 2,
-    "fetched_at": "2026-12-12T20:53:58.832987+00:00",
+    "stats_v": 3,
+    "fetched_at": "2026-12-14T03:26:20.303227+00:00",
     "lore_group": "Devotee's Casting Augmentation Group",
     "item_lore": null,
     "aug_types": [
@@ -1489,12 +1579,13 @@
       "spell_damage": 7,
       "heal_amount": 7,
       "clairvoyance": 10
-    }
+    },
+    "prestige": true
   },
   "161644": {
     "ok": true,
-    "stats_v": 2,
-    "fetched_at": "2026-12-12T20:53:58.864008+00:00",
+    "stats_v": 3,
+    "fetched_at": "2026-12-14T03:26:20.378746+00:00",
     "lore_group": "Devotee's Casting Augmentation Group",
     "item_lore": null,
     "aug_types": [
@@ -1505,12 +1596,13 @@
       "spell_damage": 7,
       "heal_amount": 7,
       "clairvoyance": 10
-    }
+    },
+    "prestige": true
   },
   "161639": {
     "ok": true,
-    "stats_v": 2,
-    "fetched_at": "2026-12-12T20:53:58.796124+00:00",
+    "stats_v": 3,
+    "fetched_at": "2026-12-14T03:26:20.279730+00:00",
     "lore_group": "Devotee's Skill Augmentation Group",
     "item_lore": null,
     "aug_types": [
@@ -1521,12 +1613,13 @@
       "spell_damage": 7,
       "heal_amount": 7,
       "clairvoyance": 10
-    }
+    },
+    "prestige": true
   },
   "161645": {
     "ok": true,
-    "stats_v": 2,
-    "fetched_at": "2026-12-12T20:53:58.863102+00:00",
+    "stats_v": 3,
+    "fetched_at": "2026-12-14T03:26:20.399311+00:00",
     "lore_group": "Devotee's Casting Augmentation Group",
     "item_lore": null,
     "aug_types": [
@@ -1537,12 +1630,13 @@
       "spell_damage": 7,
       "heal_amount": 7,
       "clairvoyance": 10
-    }
+    },
+    "prestige": true
   },
   "161642": {
     "ok": true,
-    "stats_v": 2,
-    "fetched_at": "2026-12-12T20:53:58.824415+00:00",
+    "stats_v": 3,
+    "fetched_at": "2026-12-14T03:26:20.314196+00:00",
     "lore_group": "Devotee's Defense Augmentation Group",
     "item_lore": null,
     "aug_types": [
@@ -1553,12 +1647,13 @@
       "spell_damage": 7,
       "heal_amount": 7,
       "clairvoyance": 10
-    }
+    },
+    "prestige": true
   },
   "161648": {
     "ok": true,
-    "stats_v": 2,
-    "fetched_at": "2026-12-12T20:53:58.881232+00:00",
+    "stats_v": 3,
+    "fetched_at": "2026-12-14T03:26:20.574900+00:00",
     "lore_group": "Devotee's Warding Augmentation Group",
     "item_lore": null,
     "aug_types": [
@@ -1569,12 +1664,13 @@
       "spell_damage": 7,
       "heal_amount": 7,
       "clairvoyance": 10
-    }
+    },
+    "prestige": true
   },
   "161649": {
     "ok": true,
-    "stats_v": 2,
-    "fetched_at": "2026-12-12T20:53:58.903588+00:00",
+    "stats_v": 3,
+    "fetched_at": "2026-12-14T03:26:20.420910+00:00",
     "lore_group": "Devotee's Warding Augmentation Group",
     "item_lore": null,
     "aug_types": [
@@ -1585,12 +1681,13 @@
       "spell_damage": 7,
       "heal_amount": 7,
       "clairvoyance": 10
-    }
+    },
+    "prestige": true
   },
   "161650": {
     "ok": true,
-    "stats_v": 2,
-    "fetched_at": "2026-12-12T20:53:58.932313+00:00",
+    "stats_v": 3,
+    "fetched_at": "2026-12-14T03:26:20.579323+00:00",
     "lore_group": null,
     "item_lore": null,
     "aug_types": [
@@ -1601,12 +1698,13 @@
       "spell_damage": 49,
       "heal_amount": 49,
       "clairvoyance": 70
-    }
+    },
+    "prestige": true
   },
   "161646": {
     "ok": true,
-    "stats_v": 2,
-    "fetched_at": "2026-12-12T20:53:58.867115+00:00",
+    "stats_v": 3,
+    "fetched_at": "2026-12-14T03:26:20.570453+00:00",
     "lore_group": "Devotee's Casting Augmentation Group",
     "item_lore": null,
     "aug_types": [
@@ -1617,12 +1715,13 @@
       "spell_damage": 7,
       "heal_amount": 7,
       "clairvoyance": 10
-    }
+    },
+    "prestige": true
   },
   "164522": {
     "ok": true,
-    "stats_v": 2,
-    "fetched_at": "2026-12-12T20:53:58.936291+00:00",
+    "stats_v": 3,
+    "fetched_at": "2026-12-14T03:26:20.593430+00:00",
     "lore_group": null,
     "item_lore": null,
     "aug_types": [
@@ -1634,12 +1733,13 @@
       "spell_damage": 35,
       "heal_amount": 35,
       "clairvoyance": 46
-    }
+    },
+    "prestige": true
   },
   "161647": {
     "ok": true,
-    "stats_v": 2,
-    "fetched_at": "2026-12-12T20:53:58.893863+00:00",
+    "stats_v": 3,
+    "fetched_at": "2026-12-14T03:26:20.526816+00:00",
     "lore_group": "Devotee's Warding Augmentation Group",
     "item_lore": null,
     "aug_types": [
@@ -1650,12 +1750,13 @@
       "spell_damage": 7,
       "heal_amount": 7,
       "clairvoyance": 10
-    }
+    },
+    "prestige": true
   },
   "164524": {
     "ok": true,
-    "stats_v": 2,
-    "fetched_at": "2026-12-12T20:53:58.964385+00:00",
+    "stats_v": 3,
+    "fetched_at": "2026-12-14T03:26:20.821578+00:00",
     "lore_group": null,
     "item_lore": null,
     "aug_types": [
@@ -1667,12 +1768,13 @@
       "spell_damage": 35,
       "heal_amount": 35,
       "clairvoyance": 46
-    }
+    },
+    "prestige": true
   },
   "164523": {
     "ok": true,
-    "stats_v": 2,
-    "fetched_at": "2026-12-12T20:53:58.952148+00:00",
+    "stats_v": 3,
+    "fetched_at": "2026-12-14T03:26:20.626629+00:00",
     "lore_group": null,
     "item_lore": null,
     "aug_types": [
@@ -1684,12 +1786,13 @@
       "spell_damage": 51,
       "heal_amount": 51,
       "clairvoyance": 66
-    }
+    },
+    "prestige": true
   },
   "164525": {
     "ok": true,
-    "stats_v": 2,
-    "fetched_at": "2026-12-12T20:53:58.974225+00:00",
+    "stats_v": 3,
+    "fetched_at": "2026-12-14T03:26:20.800046+00:00",
     "lore_group": null,
     "item_lore": null,
     "aug_types": [
@@ -1700,12 +1803,13 @@
       "spell_damage": 21,
       "heal_amount": 21,
       "clairvoyance": 30
-    }
+    },
+    "prestige": true
   },
   "164526": {
     "ok": true,
-    "stats_v": 2,
-    "fetched_at": "2026-12-12T20:53:58.984741+00:00",
+    "stats_v": 3,
+    "fetched_at": "2026-12-14T03:26:20.779914+00:00",
     "lore_group": null,
     "item_lore": null,
     "aug_types": [
@@ -1716,12 +1820,13 @@
       "spell_damage": 36,
       "heal_amount": 36,
       "clairvoyance": 48
-    }
+    },
+    "prestige": true
   },
   "164528": {
     "ok": true,
-    "stats_v": 2,
-    "fetched_at": "2026-12-12T20:53:59.007141+00:00",
+    "stats_v": 3,
+    "fetched_at": "2026-12-14T03:26:20.847944+00:00",
     "lore_group": null,
     "item_lore": null,
     "aug_types": [
@@ -1732,12 +1837,13 @@
       "spell_damage": 36,
       "heal_amount": 36,
       "clairvoyance": 48
-    }
+    },
+    "prestige": true
   },
   "164521": {
     "ok": true,
-    "stats_v": 2,
-    "fetched_at": "2026-12-12T20:53:58.933191+00:00",
+    "stats_v": 3,
+    "fetched_at": "2026-12-14T03:26:20.585728+00:00",
     "lore_group": null,
     "item_lore": null,
     "aug_types": [
@@ -1749,12 +1855,13 @@
       "spell_damage": 19,
       "heal_amount": 19,
       "clairvoyance": 26
-    }
+    },
+    "prestige": true
   },
   "164530": {
     "ok": true,
-    "stats_v": 2,
-    "fetched_at": "2026-12-12T20:53:59.039743+00:00",
+    "stats_v": 3,
+    "fetched_at": "2026-12-14T03:26:20.894476+00:00",
     "lore_group": "Acolyte's Combatant",
     "item_lore": null,
     "aug_types": [
@@ -1766,12 +1873,13 @@
       "spell_damage": 6,
       "heal_amount": 6,
       "clairvoyance": 9
-    }
+    },
+    "prestige": true
   },
   "164531": {
     "ok": true,
-    "stats_v": 2,
-    "fetched_at": "2026-12-12T20:53:59.047258+00:00",
+    "stats_v": 3,
+    "fetched_at": "2026-12-14T03:26:20.967390+00:00",
     "lore_group": "Acolyte's Skill",
     "item_lore": null,
     "aug_types": [
@@ -1783,12 +1891,13 @@
       "spell_damage": 6,
       "heal_amount": 6,
       "clairvoyance": 9
-    }
+    },
+    "prestige": true
   },
   "164532": {
     "ok": true,
-    "stats_v": 2,
-    "fetched_at": "2026-12-12T20:53:59.055643+00:00",
+    "stats_v": 3,
+    "fetched_at": "2026-12-14T03:26:20.955125+00:00",
     "lore_group": "Acolyte's Skill",
     "item_lore": null,
     "aug_types": [
@@ -1800,12 +1909,13 @@
       "spell_damage": 6,
       "heal_amount": 6,
       "clairvoyance": 9
-    }
+    },
+    "prestige": true
   },
   "164533": {
     "ok": true,
-    "stats_v": 2,
-    "fetched_at": "2026-12-12T20:53:59.030550+00:00",
+    "stats_v": 3,
+    "fetched_at": "2026-12-14T03:26:20.981711+00:00",
     "lore_group": "Acolyte's Defense",
     "item_lore": null,
     "aug_types": [
@@ -1817,12 +1927,13 @@
       "spell_damage": 6,
       "heal_amount": 6,
       "clairvoyance": 9
-    }
+    },
+    "prestige": true
   },
   "164529": {
     "ok": true,
-    "stats_v": 2,
-    "fetched_at": "2026-12-12T20:53:59.024468+00:00",
+    "stats_v": 3,
+    "fetched_at": "2026-12-14T03:26:20.803881+00:00",
     "lore_group": "Acolyte's Combatant",
     "item_lore": null,
     "aug_types": [
@@ -1834,12 +1945,13 @@
       "spell_damage": 6,
       "heal_amount": 6,
       "clairvoyance": 9
-    }
+    },
+    "prestige": true
   },
   "164535": {
     "ok": true,
-    "stats_v": 2,
-    "fetched_at": "2026-12-12T20:53:59.093595+00:00",
+    "stats_v": 3,
+    "fetched_at": "2026-12-14T03:26:21.054703+00:00",
     "lore_group": "Acolyte's Casting",
     "item_lore": null,
     "aug_types": [
@@ -1851,12 +1963,13 @@
       "spell_damage": 6,
       "heal_amount": 6,
       "clairvoyance": 9
-    }
+    },
+    "prestige": true
   },
   "164536": {
     "ok": true,
-    "stats_v": 2,
-    "fetched_at": "2026-12-12T20:53:59.100450+00:00",
+    "stats_v": 3,
+    "fetched_at": "2026-12-14T03:26:21.145493+00:00",
     "lore_group": "Acolyte's Casting",
     "item_lore": null,
     "aug_types": [
@@ -1868,12 +1981,13 @@
       "spell_damage": 6,
       "heal_amount": 6,
       "clairvoyance": 9
-    }
+    },
+    "prestige": true
   },
   "164537": {
     "ok": true,
-    "stats_v": 2,
-    "fetched_at": "2026-12-12T20:53:59.109287+00:00",
+    "stats_v": 3,
+    "fetched_at": "2026-12-14T03:26:21.179475+00:00",
     "lore_group": "Acolyte's Warding",
     "item_lore": null,
     "aug_types": [
@@ -1885,12 +1999,13 @@
       "spell_damage": 6,
       "heal_amount": 6,
       "clairvoyance": 9
-    }
+    },
+    "prestige": true
   },
   "164534": {
     "ok": true,
-    "stats_v": 2,
-    "fetched_at": "2026-12-12T20:53:59.077134+00:00",
+    "stats_v": 3,
+    "fetched_at": "2026-12-14T03:26:21.015530+00:00",
     "lore_group": "Acolyte's Defense",
     "item_lore": null,
     "aug_types": [
@@ -1902,12 +2017,13 @@
       "spell_damage": 6,
       "heal_amount": 6,
       "clairvoyance": 9
-    }
+    },
+    "prestige": true
   },
   "164539": {
     "ok": true,
-    "stats_v": 2,
-    "fetched_at": "2026-12-12T20:53:59.122790+00:00",
+    "stats_v": 3,
+    "fetched_at": "2026-12-14T03:26:21.115894+00:00",
     "lore_group": null,
     "item_lore": null,
     "aug_types": [
@@ -1919,12 +2035,13 @@
       "spell_damage": 42,
       "heal_amount": 42,
       "clairvoyance": 63
-    }
+    },
+    "prestige": true
   },
   "164540": {
     "ok": true,
-    "stats_v": 2,
-    "fetched_at": "2026-12-12T20:53:59.147471+00:00",
+    "stats_v": 3,
+    "fetched_at": "2026-12-14T03:26:21.267667+00:00",
     "lore_group": "Devotee's Combatant",
     "item_lore": null,
     "aug_types": [
@@ -1935,12 +2052,13 @@
       "spell_damage": 7,
       "heal_amount": 7,
       "clairvoyance": 10
-    }
+    },
+    "prestige": true
   },
   "164541": {
     "ok": true,
-    "stats_v": 2,
-    "fetched_at": "2026-12-12T20:53:59.165135+00:00",
+    "stats_v": 3,
+    "fetched_at": "2026-12-14T03:26:21.247727+00:00",
     "lore_group": "Devotee's Combatant",
     "item_lore": null,
     "aug_types": [
@@ -1951,12 +2069,13 @@
       "spell_damage": 7,
       "heal_amount": 7,
       "clairvoyance": 10
-    }
+    },
+    "prestige": true
   },
   "164542": {
     "ok": true,
-    "stats_v": 2,
-    "fetched_at": "2026-12-12T20:53:59.168445+00:00",
+    "stats_v": 3,
+    "fetched_at": "2026-12-14T03:26:21.308043+00:00",
     "lore_group": "Devotee's Skill",
     "item_lore": null,
     "aug_types": [
@@ -1967,12 +2086,13 @@
       "spell_damage": 7,
       "heal_amount": 7,
       "clairvoyance": 10
-    }
+    },
+    "prestige": true
   },
   "164527": {
     "ok": true,
-    "stats_v": 2,
-    "fetched_at": "2026-12-12T20:53:58.984071+00:00",
+    "stats_v": 3,
+    "fetched_at": "2026-12-14T03:26:20.735130+00:00",
     "lore_group": null,
     "item_lore": null,
     "aug_types": [
@@ -1983,12 +2103,13 @@
       "spell_damage": 52,
       "heal_amount": 52,
       "clairvoyance": 68
-    }
+    },
+    "prestige": true
   },
   "164544": {
     "ok": true,
-    "stats_v": 2,
-    "fetched_at": "2026-12-12T20:53:59.184404+00:00",
+    "stats_v": 3,
+    "fetched_at": "2026-12-14T03:26:21.368399+00:00",
     "lore_group": "Devotee's Defense",
     "item_lore": null,
     "aug_types": [
@@ -1999,12 +2120,13 @@
       "spell_damage": 7,
       "heal_amount": 7,
       "clairvoyance": 10
-    }
+    },
+    "prestige": true
   },
   "164543": {
     "ok": true,
-    "stats_v": 2,
-    "fetched_at": "2026-12-12T20:53:59.177810+00:00",
+    "stats_v": 3,
+    "fetched_at": "2026-12-14T03:26:21.382583+00:00",
     "lore_group": "Devotee's Skill",
     "item_lore": null,
     "aug_types": [
@@ -2015,12 +2137,13 @@
       "spell_damage": 7,
       "heal_amount": 7,
       "clairvoyance": 10
-    }
+    },
+    "prestige": true
   },
   "164546": {
     "ok": true,
-    "stats_v": 2,
-    "fetched_at": "2026-12-12T20:53:59.216116+00:00",
+    "stats_v": 3,
+    "fetched_at": "2026-12-14T03:26:21.386543+00:00",
     "lore_group": "Devotee's Casting",
     "item_lore": null,
     "aug_types": [
@@ -2031,12 +2154,13 @@
       "spell_damage": 7,
       "heal_amount": 7,
       "clairvoyance": 10
-    }
+    },
+    "prestige": true
   },
   "164547": {
     "ok": true,
-    "stats_v": 2,
-    "fetched_at": "2026-12-12T20:53:59.237768+00:00",
+    "stats_v": 3,
+    "fetched_at": "2026-12-14T03:26:21.408835+00:00",
     "lore_group": "Devotee's Casting",
     "item_lore": null,
     "aug_types": [
@@ -2047,12 +2171,13 @@
       "spell_damage": 7,
       "heal_amount": 7,
       "clairvoyance": 10
-    }
+    },
+    "prestige": true
   },
   "164538": {
     "ok": true,
-    "stats_v": 2,
-    "fetched_at": "2026-12-12T20:53:59.115164+00:00",
+    "stats_v": 3,
+    "fetched_at": "2026-12-14T03:26:21.234628+00:00",
     "lore_group": "Acolyte's Warding",
     "item_lore": null,
     "aug_types": [
@@ -2064,12 +2189,13 @@
       "spell_damage": 6,
       "heal_amount": 6,
       "clairvoyance": 9
-    }
+    },
+    "prestige": true
   },
   "164549": {
     "ok": true,
-    "stats_v": 2,
-    "fetched_at": "2026-12-12T20:53:59.247890+00:00",
+    "stats_v": 3,
+    "fetched_at": "2026-12-14T03:26:21.488016+00:00",
     "lore_group": "Devotee's Warding",
     "item_lore": null,
     "aug_types": [
@@ -2080,12 +2206,13 @@
       "spell_damage": 7,
       "heal_amount": 7,
       "clairvoyance": 10
-    }
+    },
+    "prestige": true
   },
   "164550": {
     "ok": true,
-    "stats_v": 2,
-    "fetched_at": "2026-12-12T20:53:59.254558+00:00",
+    "stats_v": 3,
+    "fetched_at": "2026-12-14T03:26:21.609469+00:00",
     "lore_group": null,
     "item_lore": null,
     "aug_types": [
@@ -2096,12 +2223,13 @@
       "spell_damage": 49,
       "heal_amount": 49,
       "clairvoyance": 70
-    }
+    },
+    "prestige": true
   },
   "169183": {
     "ok": true,
-    "stats_v": 2,
-    "fetched_at": "2026-12-12T20:53:59.261671+00:00",
+    "stats_v": 3,
+    "fetched_at": "2026-12-14T03:26:21.593187+00:00",
     "lore_group": null,
     "item_lore": null,
     "aug_types": [
@@ -2113,12 +2241,13 @@
       "spell_damage": 29,
       "heal_amount": 29,
       "clairvoyance": 39
-    }
+    },
+    "prestige": true
   },
   "138890": {
     "ok": true,
-    "stats_v": 2,
-    "fetched_at": "2026-12-12T20:53:58.130891+00:00",
+    "stats_v": 3,
+    "fetched_at": "2026-12-14T03:26:18.178123+00:00",
     "lore_group": "Devotee's Defense",
     "item_lore": null,
     "aug_types": [
@@ -2129,12 +2258,13 @@
       "spell_damage": 14,
       "heal_amount": 14,
       "clairvoyance": 19
-    }
+    },
+    "prestige": true
   },
   "169185": {
     "ok": true,
-    "stats_v": 2,
-    "fetched_at": "2026-12-12T20:53:59.302555+00:00",
+    "stats_v": 3,
+    "fetched_at": "2026-12-14T03:26:21.630504+00:00",
     "lore_group": null,
     "item_lore": null,
     "aug_types": [
@@ -2146,12 +2276,13 @@
       "spell_damage": 77,
       "heal_amount": 77,
       "clairvoyance": 99
-    }
+    },
+    "prestige": true
   },
   "169186": {
     "ok": true,
-    "stats_v": 2,
-    "fetched_at": "2026-12-12T20:53:59.303243+00:00",
+    "stats_v": 3,
+    "fetched_at": "2026-12-14T03:26:21.672759+00:00",
     "lore_group": null,
     "item_lore": null,
     "aug_types": [
@@ -2163,12 +2294,13 @@
       "spell_damage": 53,
       "heal_amount": 53,
       "clairvoyance": 69
-    }
+    },
+    "prestige": true
   },
   "164545": {
     "ok": true,
-    "stats_v": 2,
-    "fetched_at": "2026-12-12T20:53:59.192623+00:00",
+    "stats_v": 3,
+    "fetched_at": "2026-12-14T03:26:21.374836+00:00",
     "lore_group": "Devotee's Defense",
     "item_lore": null,
     "aug_types": [
@@ -2179,12 +2311,13 @@
       "spell_damage": 7,
       "heal_amount": 7,
       "clairvoyance": 10
-    }
+    },
+    "prestige": true
   },
   "169188": {
     "ok": true,
-    "stats_v": 2,
-    "fetched_at": "2026-12-12T20:53:59.324548+00:00",
+    "stats_v": 3,
+    "fetched_at": "2026-12-14T03:26:21.711712+00:00",
     "lore_group": null,
     "item_lore": null,
     "aug_types": [
@@ -2195,12 +2328,13 @@
       "spell_damage": 54,
       "heal_amount": 54,
       "clairvoyance": 72
-    }
+    },
+    "prestige": true
   },
   "169189": {
     "ok": true,
-    "stats_v": 2,
-    "fetched_at": "2026-12-12T20:53:59.332403+00:00",
+    "stats_v": 3,
+    "fetched_at": "2026-12-14T03:26:21.777863+00:00",
     "lore_group": null,
     "item_lore": null,
     "aug_types": [
@@ -2211,12 +2345,13 @@
       "spell_damage": 78,
       "heal_amount": 78,
       "clairvoyance": 102
-    }
+    },
+    "prestige": true
   },
   "169190": {
     "ok": true,
-    "stats_v": 2,
-    "fetched_at": "2026-12-12T20:53:59.357016+00:00",
+    "stats_v": 3,
+    "fetched_at": "2026-12-14T03:26:21.850411+00:00",
     "lore_group": null,
     "item_lore": null,
     "aug_types": [
@@ -2227,12 +2362,13 @@
       "spell_damage": 54,
       "heal_amount": 54,
       "clairvoyance": 72
-    }
+    },
+    "prestige": true
   },
   "169771": {
     "ok": true,
-    "stats_v": 2,
-    "fetched_at": "2026-12-12T20:53:59.354472+00:00",
+    "stats_v": 3,
+    "fetched_at": "2026-12-14T03:26:21.802964+00:00",
     "lore_group": null,
     "item_lore": null,
     "aug_types": [
@@ -2244,12 +2380,13 @@
       "spell_damage": 40,
       "heal_amount": 40,
       "clairvoyance": 52
-    }
+    },
+    "prestige": true
   },
   "161617": {
     "ok": true,
-    "stats_v": 2,
-    "fetched_at": "2026-12-12T20:53:58.539407+00:00",
+    "stats_v": 3,
+    "fetched_at": "2026-12-14T03:26:19.630272+00:00",
     "lore_group": null,
     "item_lore": null,
     "aug_types": [
@@ -2261,12 +2398,13 @@
       "spell_damage": 50,
       "heal_amount": 50,
       "clairvoyance": 64
-    }
+    },
+    "prestige": true
   },
   "169772": {
     "ok": true,
-    "stats_v": 2,
-    "fetched_at": "2026-12-12T20:53:59.356129+00:00",
+    "stats_v": 3,
+    "fetched_at": "2026-12-14T03:26:21.905448+00:00",
     "lore_group": null,
     "item_lore": null,
     "aug_types": [
@@ -2278,12 +2416,13 @@
       "spell_damage": 70,
       "heal_amount": 70,
       "clairvoyance": 93
-    }
+    },
+    "prestige": true
   },
   "169773": {
     "ok": true,
-    "stats_v": 2,
-    "fetched_at": "2026-12-12T20:53:59.386717+00:00",
+    "stats_v": 3,
+    "fetched_at": "2026-12-14T03:26:21.963082+00:00",
     "lore_group": null,
     "item_lore": null,
     "aug_types": [
@@ -2295,12 +2434,13 @@
       "spell_damage": 103,
       "heal_amount": 103,
       "clairvoyance": 132
-    }
+    },
+    "prestige": true
   },
   "169775": {
     "ok": true,
-    "stats_v": 2,
-    "fetched_at": "2026-12-12T20:53:59.401982+00:00",
+    "stats_v": 3,
+    "fetched_at": "2026-12-14T03:26:21.999960+00:00",
     "lore_group": null,
     "item_lore": null,
     "aug_types": [
@@ -2311,12 +2451,13 @@
       "spell_damage": 43,
       "heal_amount": 43,
       "clairvoyance": 60
-    }
+    },
+    "prestige": true
   },
   "169187": {
     "ok": true,
-    "stats_v": 2,
-    "fetched_at": "2026-12-12T20:53:59.319133+00:00",
+    "stats_v": 3,
+    "fetched_at": "2026-12-14T03:26:21.764215+00:00",
     "lore_group": null,
     "item_lore": null,
     "aug_types": [
@@ -2327,12 +2468,13 @@
       "spell_damage": 32,
       "heal_amount": 32,
       "clairvoyance": 45
-    }
+    },
+    "prestige": true
   },
   "169776": {
     "ok": true,
-    "stats_v": 2,
-    "fetched_at": "2026-12-12T20:53:59.422376+00:00",
+    "stats_v": 3,
+    "fetched_at": "2026-12-14T03:26:22.001186+00:00",
     "lore_group": null,
     "item_lore": null,
     "aug_types": [
@@ -2343,12 +2485,13 @@
       "spell_damage": 74,
       "heal_amount": 74,
       "clairvoyance": 97
-    }
+    },
+    "prestige": true
   },
   "169777": {
     "ok": true,
-    "stats_v": 2,
-    "fetched_at": "2026-12-12T20:53:59.423609+00:00",
+    "stats_v": 3,
+    "fetched_at": "2026-12-14T03:26:21.972056+00:00",
     "lore_group": null,
     "item_lore": null,
     "aug_types": [
@@ -2359,12 +2502,13 @@
       "spell_damage": 104,
       "heal_amount": 104,
       "clairvoyance": 136
-    }
+    },
+    "prestige": true
   },
   "169779": {
     "ok": true,
-    "stats_v": 2,
-    "fetched_at": "2026-12-12T20:53:59.457223+00:00",
+    "stats_v": 3,
+    "fetched_at": "2026-12-14T03:26:22.171613+00:00",
     "lore_group": "Acolyte's Combatant Augmentation Group",
     "item_lore": null,
     "aug_types": [
@@ -2376,12 +2520,13 @@
       "spell_damage": 11,
       "heal_amount": 11,
       "clairvoyance": 16
-    }
+    },
+    "prestige": true
   },
   "161625": {
     "ok": true,
-    "stats_v": 2,
-    "fetched_at": "2026-12-12T20:53:58.613884+00:00",
+    "stats_v": 3,
+    "fetched_at": "2026-12-14T03:26:19.884347+00:00",
     "lore_group": "Acolyte's Defense Augmentation Group",
     "item_lore": null,
     "aug_types": [
@@ -2393,12 +2538,13 @@
       "spell_damage": 6,
       "heal_amount": 6,
       "clairvoyance": 9
-    }
+    },
+    "prestige": true
   },
   "169780": {
     "ok": true,
-    "stats_v": 2,
-    "fetched_at": "2026-12-12T20:53:59.465060+00:00",
+    "stats_v": 3,
+    "fetched_at": "2026-12-14T03:26:22.209570+00:00",
     "lore_group": "Acolyte's Combatant Augmentation Group",
     "item_lore": null,
     "aug_types": [
@@ -2410,12 +2556,13 @@
       "spell_damage": 11,
       "heal_amount": 11,
       "clairvoyance": 16
-    }
+    },
+    "prestige": true
   },
   "169774": {
     "ok": true,
-    "stats_v": 2,
-    "fetched_at": "2026-12-12T20:53:59.395028+00:00",
+    "stats_v": 3,
+    "fetched_at": "2026-12-14T03:26:22.003969+00:00",
     "lore_group": null,
     "item_lore": null,
     "aug_types": [
@@ -2427,12 +2574,13 @@
       "spell_damage": 70,
       "heal_amount": 70,
       "clairvoyance": 92
-    }
+    },
+    "prestige": true
   },
   "169783": {
     "ok": true,
-    "stats_v": 2,
-    "fetched_at": "2026-12-12T20:53:59.493718+00:00",
+    "stats_v": 3,
+    "fetched_at": "2026-12-14T03:26:22.335982+00:00",
     "lore_group": "Acolyte's Defense Augmentation Group",
     "item_lore": null,
     "aug_types": [
@@ -2444,12 +2592,13 @@
       "spell_damage": 11,
       "heal_amount": 11,
       "clairvoyance": 16
-    }
+    },
+    "prestige": true
   },
   "169778": {
     "ok": true,
-    "stats_v": 2,
-    "fetched_at": "2026-12-12T20:53:59.425804+00:00",
+    "stats_v": 3,
+    "fetched_at": "2026-12-14T03:26:22.027189+00:00",
     "lore_group": null,
     "item_lore": null,
     "aug_types": [
@@ -2460,12 +2609,13 @@
       "spell_damage": 74,
       "heal_amount": 74,
       "clairvoyance": 97
-    }
+    },
+    "prestige": true
   },
   "169785": {
     "ok": true,
-    "stats_v": 2,
-    "fetched_at": "2026-12-12T20:53:59.528652+00:00",
+    "stats_v": 3,
+    "fetched_at": "2026-12-14T03:26:22.355946+00:00",
     "lore_group": "Acolyte's Casting Augmentation Group",
     "item_lore": null,
     "aug_types": [
@@ -2477,12 +2627,13 @@
       "spell_damage": 11,
       "heal_amount": 11,
       "clairvoyance": 16
-    }
+    },
+    "prestige": true
   },
   "169786": {
     "ok": true,
-    "stats_v": 2,
-    "fetched_at": "2026-12-12T20:53:59.535085+00:00",
+    "stats_v": 3,
+    "fetched_at": "2026-12-14T03:26:22.358134+00:00",
     "lore_group": "Acolyte's Casting Augmentation Group",
     "item_lore": null,
     "aug_types": [
@@ -2494,12 +2645,13 @@
       "spell_damage": 11,
       "heal_amount": 11,
       "clairvoyance": 16
-    }
+    },
+    "prestige": true
   },
   "169781": {
     "ok": true,
-    "stats_v": 2,
-    "fetched_at": "2026-12-12T20:53:59.473641+00:00",
+    "stats_v": 3,
+    "fetched_at": "2026-12-14T03:26:22.119982+00:00",
     "lore_group": "Acolyte's Skill Augmentation Group",
     "item_lore": null,
     "aug_types": [
@@ -2511,12 +2663,13 @@
       "spell_damage": 11,
       "heal_amount": 11,
       "clairvoyance": 16
-    }
+    },
+    "prestige": true
   },
   "169787": {
     "ok": true,
-    "stats_v": 2,
-    "fetched_at": "2026-12-12T20:53:59.542852+00:00",
+    "stats_v": 3,
+    "fetched_at": "2026-12-14T03:26:22.405441+00:00",
     "lore_group": "Acolyte's Warding Augmentation Group",
     "item_lore": null,
     "aug_types": [
@@ -2528,12 +2681,13 @@
       "spell_damage": 11,
       "heal_amount": 11,
       "clairvoyance": 16
-    }
+    },
+    "prestige": true
   },
   "169788": {
     "ok": true,
-    "stats_v": 2,
-    "fetched_at": "2026-12-12T20:53:59.557536+00:00",
+    "stats_v": 3,
+    "fetched_at": "2026-12-14T03:26:22.416522+00:00",
     "lore_group": "Acolyte's Warding Augmentation Group",
     "item_lore": null,
     "aug_types": [
@@ -2545,12 +2699,13 @@
       "spell_damage": 11,
       "heal_amount": 11,
       "clairvoyance": 16
-    }
+    },
+    "prestige": true
   },
   "169789": {
     "ok": true,
-    "stats_v": 2,
-    "fetched_at": "2026-12-12T20:53:59.559773+00:00",
+    "stats_v": 3,
+    "fetched_at": "2026-12-14T03:26:22.395577+00:00",
     "lore_group": null,
     "item_lore": null,
     "aug_types": [
@@ -2562,12 +2717,13 @@
       "spell_damage": 84,
       "heal_amount": 84,
       "clairvoyance": 125
-    }
+    },
+    "prestige": true
   },
   "169791": {
     "ok": true,
-    "stats_v": 2,
-    "fetched_at": "2026-12-12T20:53:59.598667+00:00",
+    "stats_v": 3,
+    "fetched_at": "2026-12-14T03:26:22.532708+00:00",
     "lore_group": "Devotee's Combatant Augmentation Group",
     "item_lore": null,
     "aug_types": [
@@ -2578,12 +2734,13 @@
       "spell_damage": 13,
       "heal_amount": 13,
       "clairvoyance": 18
-    }
+    },
+    "prestige": true
   },
   "169792": {
     "ok": true,
-    "stats_v": 2,
-    "fetched_at": "2026-12-12T20:53:59.604198+00:00",
+    "stats_v": 3,
+    "fetched_at": "2026-12-14T03:26:22.544418+00:00",
     "lore_group": "Devotee's Skill Augmentation Group",
     "item_lore": null,
     "aug_types": [
@@ -2594,12 +2751,13 @@
       "spell_damage": 13,
       "heal_amount": 13,
       "clairvoyance": 18
-    }
+    },
+    "prestige": true
   },
   "169790": {
     "ok": true,
-    "stats_v": 2,
-    "fetched_at": "2026-12-12T20:53:59.559152+00:00",
+    "stats_v": 3,
+    "fetched_at": "2026-12-14T03:26:22.541811+00:00",
     "lore_group": "Devotee's Combatant Augmentation Group",
     "item_lore": null,
     "aug_types": [
@@ -2610,12 +2768,13 @@
       "spell_damage": 13,
       "heal_amount": 13,
       "clairvoyance": 18
-    }
+    },
+    "prestige": true
   },
   "169794": {
     "ok": true,
-    "stats_v": 2,
-    "fetched_at": "2026-12-12T20:53:59.627210+00:00",
+    "stats_v": 3,
+    "fetched_at": "2026-12-14T03:26:22.587584+00:00",
     "lore_group": "Devotee's Defense Augmentation Group",
     "item_lore": null,
     "aug_types": [
@@ -2626,12 +2785,13 @@
       "spell_damage": 13,
       "heal_amount": 13,
       "clairvoyance": 18
-    }
+    },
+    "prestige": true
   },
   "169795": {
     "ok": true,
-    "stats_v": 2,
-    "fetched_at": "2026-12-12T20:53:59.609826+00:00",
+    "stats_v": 3,
+    "fetched_at": "2026-12-14T03:26:22.615770+00:00",
     "lore_group": "Devotee's Defense Augmentation Group",
     "item_lore": null,
     "aug_types": [
@@ -2642,12 +2802,13 @@
       "spell_damage": 13,
       "heal_amount": 13,
       "clairvoyance": 18
-    }
+    },
+    "prestige": true
   },
   "169793": {
     "ok": true,
-    "stats_v": 2,
-    "fetched_at": "2026-12-12T20:53:59.611974+00:00",
+    "stats_v": 3,
+    "fetched_at": "2026-12-14T03:26:22.581544+00:00",
     "lore_group": "Devotee's Skill Augmentation Group",
     "item_lore": null,
     "aug_types": [
@@ -2658,12 +2819,13 @@
       "spell_damage": 13,
       "heal_amount": 13,
       "clairvoyance": 18
-    }
+    },
+    "prestige": true
   },
   "169797": {
     "ok": true,
-    "stats_v": 2,
-    "fetched_at": "2026-12-12T20:53:59.668525+00:00",
+    "stats_v": 3,
+    "fetched_at": "2026-12-14T03:26:22.779058+00:00",
     "lore_group": "Devotee's Casting Augmentation Group",
     "item_lore": null,
     "aug_types": [
@@ -2674,12 +2836,13 @@
       "spell_damage": 13,
       "heal_amount": 13,
       "clairvoyance": 18
-    }
+    },
+    "prestige": true
   },
   "169782": {
     "ok": true,
-    "stats_v": 2,
-    "fetched_at": "2026-12-12T20:53:59.491387+00:00",
+    "stats_v": 3,
+    "fetched_at": "2026-12-14T03:26:22.268822+00:00",
     "lore_group": "Acolyte's Skill Augmentation Group",
     "item_lore": null,
     "aug_types": [
@@ -2691,12 +2854,13 @@
       "spell_damage": 11,
       "heal_amount": 11,
       "clairvoyance": 16
-    }
+    },
+    "prestige": true
   },
   "169798": {
     "ok": true,
-    "stats_v": 2,
-    "fetched_at": "2026-12-12T20:53:59.673511+00:00",
+    "stats_v": 3,
+    "fetched_at": "2026-12-14T03:26:22.635578+00:00",
     "lore_group": "Devotee's Warding Augmentation Group",
     "item_lore": null,
     "aug_types": [
@@ -2707,12 +2871,13 @@
       "spell_damage": 13,
       "heal_amount": 13,
       "clairvoyance": 18
-    }
+    },
+    "prestige": true
   },
   "169799": {
     "ok": true,
-    "stats_v": 2,
-    "fetched_at": "2026-12-12T20:53:59.677728+00:00",
+    "stats_v": 3,
+    "fetched_at": "2026-12-14T03:26:22.895065+00:00",
     "lore_group": "Devotee's Warding Augmentation Group",
     "item_lore": null,
     "aug_types": [
@@ -2723,12 +2888,13 @@
       "spell_damage": 13,
       "heal_amount": 13,
       "clairvoyance": 18
-    }
+    },
+    "prestige": true
   },
   "164548": {
     "ok": true,
-    "stats_v": 2,
-    "fetched_at": "2026-12-12T20:53:59.239177+00:00",
+    "stats_v": 3,
+    "fetched_at": "2026-12-14T03:26:21.543682+00:00",
     "lore_group": "Devotee's Warding",
     "item_lore": null,
     "aug_types": [
@@ -2739,12 +2905,13 @@
       "spell_damage": 7,
       "heal_amount": 7,
       "clairvoyance": 10
-    }
+    },
+    "prestige": true
   },
   "169796": {
     "ok": true,
-    "stats_v": 2,
-    "fetched_at": "2026-12-12T20:53:59.626657+00:00",
+    "stats_v": 3,
+    "fetched_at": "2026-12-14T03:26:22.774138+00:00",
     "lore_group": "Devotee's Casting Augmentation Group",
     "item_lore": null,
     "aug_types": [
@@ -2755,12 +2922,13 @@
       "spell_damage": 13,
       "heal_amount": 13,
       "clairvoyance": 18
-    }
+    },
+    "prestige": true
   },
   "169800": {
     "ok": true,
-    "stats_v": 2,
-    "fetched_at": "2026-12-12T20:53:59.679905+00:00",
+    "stats_v": 3,
+    "fetched_at": "2026-12-14T03:26:22.764841+00:00",
     "lore_group": null,
     "item_lore": null,
     "aug_types": [
@@ -2771,12 +2939,13 @@
       "spell_damage": 98,
       "heal_amount": 98,
       "clairvoyance": 140
-    }
+    },
+    "prestige": true
   },
   "169184": {
     "ok": true,
-    "stats_v": 2,
-    "fetched_at": "2026-12-12T20:53:59.286776+00:00",
+    "stats_v": 3,
+    "fetched_at": "2026-12-14T03:26:21.564375+00:00",
     "lore_group": null,
     "item_lore": null,
     "aug_types": [
@@ -2788,12 +2957,13 @@
       "spell_damage": 53,
       "heal_amount": 53,
       "clairvoyance": 69
-    }
+    },
+    "prestige": true
   },
   "169784": {
     "ok": true,
-    "stats_v": 2,
-    "fetched_at": "2026-12-12T20:53:59.492225+00:00",
+    "stats_v": 3,
+    "fetched_at": "2026-12-14T03:26:22.221125+00:00",
     "lore_group": "Acolyte's Defense Augmentation Group",
     "item_lore": null,
     "aug_types": [
@@ -2805,12 +2975,13 @@
       "spell_damage": 11,
       "heal_amount": 11,
       "clairvoyance": 16
-    }
+    },
+    "prestige": true
   },
   "173974": {
     "ok": true,
-    "stats_v": 2,
-    "fetched_at": "2026-12-12T20:53:59.698126+00:00",
+    "stats_v": 3,
+    "fetched_at": "2026-12-14T03:26:23.032060+00:00",
     "lore_group": null,
     "item_lore": null,
     "aug_types": [
@@ -2822,12 +2993,13 @@
       "spell_damage": 93,
       "heal_amount": 93,
       "clairvoyance": 122
-    }
+    },
+    "prestige": true
   },
   "174000": {
     "ok": true,
-    "stats_v": 2,
-    "fetched_at": "2026-12-12T20:53:59.732858+00:00",
+    "stats_v": 3,
+    "fetched_at": "2026-12-14T03:26:23.099436+00:00",
     "lore_group": null,
     "item_lore": null,
     "aug_types": [
@@ -2838,12 +3010,13 @@
       "spell_damage": 127,
       "heal_amount": 127,
       "clairvoyance": 181
-    }
+    },
+    "prestige": true
   },
   "173972": {
     "ok": true,
-    "stats_v": 2,
-    "fetched_at": "2026-12-12T20:53:59.679300+00:00",
+    "stats_v": 3,
+    "fetched_at": "2026-12-14T03:26:23.034801+00:00",
     "lore_group": null,
     "item_lore": null,
     "aug_types": [
@@ -2855,12 +3028,13 @@
       "spell_damage": 93,
       "heal_amount": 93,
       "clairvoyance": 123
-    }
+    },
+    "prestige": true
   },
   "173980": {
     "ok": true,
-    "stats_v": 2,
-    "fetched_at": "2026-12-12T20:53:59.738327+00:00",
+    "stats_v": 3,
+    "fetched_at": "2026-12-14T03:26:22.902526+00:00",
     "lore_group": "Acolyte's Combatant Augmentation Group",
     "item_lore": null,
     "aug_types": [
@@ -2872,12 +3046,13 @@
       "spell_damage": 14,
       "heal_amount": 14,
       "clairvoyance": 20
-    }
+    },
+    "prestige": true
   },
   "173985": {
     "ok": true,
-    "stats_v": 2,
-    "fetched_at": "2026-12-12T20:53:59.738809+00:00",
+    "stats_v": 3,
+    "fetched_at": "2026-12-14T03:26:23.021138+00:00",
     "lore_group": "Acolyte's Casting Augmentation Group",
     "item_lore": null,
     "aug_types": [
@@ -2889,12 +3064,13 @@
       "spell_damage": 14,
       "heal_amount": 14,
       "clairvoyance": 20
-    }
+    },
+    "prestige": true
   },
   "173989": {
     "ok": true,
-    "stats_v": 2,
-    "fetched_at": "2026-12-12T20:53:59.742127+00:00",
+    "stats_v": 3,
+    "fetched_at": "2026-12-14T03:26:22.993200+00:00",
     "lore_group": null,
     "item_lore": null,
     "aug_types": [
@@ -2906,6 +3082,7 @@
       "spell_damage": 112,
       "heal_amount": 112,
       "clairvoyance": 165
-    }
+    },
+    "prestige": true
   }
 }

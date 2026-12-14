@@ -1835,7 +1835,7 @@
     ]
   },
   "shield": {
-    "fetched_at": "2026-12-12T20:53:53.606738+00:00",
+    "fetched_at": "2026-12-14T03:26:11.739461+00:00",
     "url": "https://www.raidloot.com/items?type=Aug_Shield&augslot=7%2C8&order=AC",
     "augs": [
       {
@@ -1866,7 +1866,8 @@
           "hint": 36
         },
         "stats_v": 2,
-        "aug_types": []
+        "aug_types": [],
+        "prestige": true
       },
       {
         "item_id": 110394,
@@ -1896,7 +1897,8 @@
           "hint": 33
         },
         "stats_v": 2,
-        "aug_types": []
+        "aug_types": [],
+        "prestige": true
       },
       {
         "item_id": 110071,
@@ -1926,7 +1928,8 @@
           "hint": 30
         },
         "stats_v": 2,
-        "aug_types": []
+        "aug_types": [],
+        "prestige": true
       },
       {
         "item_id": 171179,
@@ -1956,7 +1959,8 @@
           "hint": 30
         },
         "stats_v": 2,
-        "aug_types": []
+        "aug_types": [],
+        "prestige": true
       },
       {
         "item_id": 167179,
@@ -1986,7 +1990,8 @@
           "hint": 24
         },
         "stats_v": 2,
-        "aug_types": []
+        "aug_types": [],
+        "prestige": true
       },
       {
         "item_id": 110070,
@@ -2016,7 +2021,8 @@
           "hint": 17
         },
         "stats_v": 2,
-        "aug_types": []
+        "aug_types": [],
+        "prestige": true
       },
       {
         "item_id": 163179,
@@ -2046,7 +2052,8 @@
           "hint": 17
         },
         "stats_v": 2,
-        "aug_types": []
+        "aug_types": [],
+        "prestige": true
       },
       {
         "item_id": 148440,
@@ -2076,7 +2083,8 @@
           "hint": 10
         },
         "stats_v": 2,
-        "aug_types": []
+        "aug_types": [],
+        "prestige": true
       },
       {
         "item_id": 147240,
@@ -2105,7 +2113,8 @@
           "hint": 9
         },
         "stats_v": 2,
-        "aug_types": []
+        "aug_types": [],
+        "prestige": false
       },
       {
         "item_id": 110069,
@@ -2135,7 +2144,8 @@
           "hint": 9
         },
         "stats_v": 2,
-        "aug_types": []
+        "aug_types": [],
+        "prestige": true
       },
       {
         "item_id": 148190,
@@ -2166,7 +2176,8 @@
           "hint": 9
         },
         "stats_v": 2,
-        "aug_types": []
+        "aug_types": [],
+        "prestige": true
       },
       {
         "item_id": 110068,
@@ -2196,7 +2207,8 @@
           "hint": 5
         },
         "stats_v": 2,
-        "aug_types": []
+        "aug_types": [],
+        "prestige": true
       },
       {
         "item_id": 86157,
@@ -2223,7 +2235,8 @@
           "hdex": 6
         },
         "stats_v": 2,
-        "aug_types": []
+        "aug_types": [],
+        "prestige": true
       },
       {
         "item_id": 86168,
@@ -2250,7 +2263,8 @@
           "hdex": 6
         },
         "stats_v": 2,
-        "aug_types": []
+        "aug_types": [],
+        "prestige": true
       },
       {
         "item_id": 90867,
@@ -2273,7 +2287,8 @@
           "ac": 35
         },
         "stats_v": 2,
-        "aug_types": []
+        "aug_types": [],
+        "prestige": false
       },
       {
         "item_id": 101377,
@@ -2296,7 +2311,8 @@
           "ac": 35
         },
         "stats_v": 2,
-        "aug_types": []
+        "aug_types": [],
+        "prestige": true
       },
       {
         "item_id": 110067,
@@ -2320,7 +2336,8 @@
           "mana": 67
         },
         "stats_v": 2,
-        "aug_types": []
+        "aug_types": [],
+        "prestige": true
       }
     ]
   },

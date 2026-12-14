@@ -1,7 +1,7 @@
 {
   "version": 2,
   "source": "https://items.eqresource.com/itemsearch.php?searchid=519279",
-  "fetched_at": "2026-12-12T20:53:13.490229+00:00",
+  "fetched_at": "2026-12-14T03:25:21.857737+00:00",
   "augs": [
     {
       "item_id": 178572,
@@ -50,7 +50,8 @@
       "aug_types": [
         7,
         8
-      ]
+      ],
+      "prestige": true
     },
     {
       "item_id": 178370,
@@ -100,7 +101,8 @@
       "aug_types": [
         7,
         8
-      ]
+      ],
+      "prestige": true
     },
     {
       "item_id": 178166,
@@ -149,7 +151,8 @@
       "aug_types": [
         7,
         8
-      ]
+      ],
+      "prestige": true
     },
     {
       "item_id": 178571,
@@ -198,7 +201,8 @@
       "aug_types": [
         7,
         8
-      ]
+      ],
+      "prestige": true
     },
     {
       "item_id": 178368,
@@ -247,7 +251,8 @@
       "aug_types": [
         7,
         8
-      ]
+      ],
+      "prestige": true
     },
     {
       "item_id": 178168,
@@ -297,7 +302,8 @@
       "aug_types": [
         7,
         8
-      ]
+      ],
+      "prestige": true
     },
     {
       "item_id": 160680,
@@ -330,7 +336,8 @@
       "aug_types": [
         7,
         8
-      ]
+      ],
+      "prestige": false
     },
     {
       "item_id": 160679,
@@ -361,7 +368,8 @@
       "aug_types": [
         7,
         8
-      ]
+      ],
+      "prestige": false
     },
     {
       "item_id": 160677,
@@ -391,7 +399,8 @@
       "aug_types": [
         7,
         8
-      ]
+      ],
+      "prestige": false
     },
     {
       "item_id": 160678,
@@ -423,7 +432,8 @@
       "aug_types": [
         7,
         8
-      ]
+      ],
+      "prestige": false
     },
     {
       "item_id": 178371,
@@ -474,7 +484,8 @@
       "aug_types": [
         7,
         8
-      ]
+      ],
+      "prestige": true
     },
     {
       "item_id": 178372,
@@ -499,7 +510,8 @@
       "aug_types": [
         4,
         8
-      ]
+      ],
+      "prestige": true
     },
     {
       "item_id": 178575,
@@ -524,7 +536,8 @@
       "aug_types": [
         4,
         8
-      ]
+      ],
+      "prestige": true
     },
     {
       "item_id": 178373,
@@ -548,7 +561,8 @@
       "aug_types": [
         4,
         8
-      ]
+      ],
+      "prestige": true
     },
     {
       "item_id": 178573,
@@ -598,7 +612,8 @@
       "aug_types": [
         7,
         8
-      ]
+      ],
+      "prestige": true
     },
     {
       "item_id": 178574,
@@ -649,7 +664,8 @@
       "aug_types": [
         7,
         8
-      ]
+      ],
+      "prestige": true
     },
     {
       "item_id": 178171,
@@ -673,7 +689,8 @@
       "aug_types": [
         4,
         8
-      ]
+      ],
+      "prestige": true
     },
     {
       "item_id": 178169,
@@ -724,7 +741,8 @@
       "aug_types": [
         7,
         8
-      ]
+      ],
+      "prestige": true
     },
     {
       "item_id": 178576,
@@ -748,7 +766,8 @@
       "aug_types": [
         4,
         8
-      ]
+      ],
+      "prestige": true
     },
     {
       "item_id": 178167,
@@ -797,7 +816,8 @@
       "aug_types": [
         7,
         8
-      ]
+      ],
+      "prestige": true
     },
     {
       "item_id": 178369,
@@ -846,7 +866,8 @@
       "aug_types": [
         7,
         8
-      ]
+      ],
+      "prestige": true
     },
     {
       "item_id": 178170,
@@ -871,7 +892,8 @@
       "aug_types": [
         4,
         8
-      ]
+      ],
+      "prestige": true
     }
   ]
 }
