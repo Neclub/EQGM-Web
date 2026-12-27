@@ -21,7 +21,7 @@
     "https://items.eqresource.com/itemsearch.php?searchid=324375",
     "https://items.eqresource.com/itemsearch.php?searchid=517526"
   ],
-  "fetched_at": "2026-12-14T22:30:30.327282+00:00",
+  "fetched_at": "2026-12-27T21:52:40.133205+00:00",
   "augs": [
     {
       "item_id": 120105,
@@ -101,7 +101,8 @@
         7,
         8
       ],
-      "prestige": true
+      "prestige": true,
+      "profile": "dex"
     },
     {
       "item_id": 175572,
@@ -254,7 +255,8 @@
         7,
         8
       ],
-      "prestige": true
+      "prestige": true,
+      "profile": "dex"
     },
     {
       "item_id": 171571,
@@ -2442,7 +2444,8 @@
         7,
         8
       ],
-      "prestige": true
+      "prestige": true,
+      "profile": "dex"
     },
     {
       "item_id": 53734,
@@ -4364,7 +4367,8 @@
         7,
         8
       ],
-      "prestige": true
+      "prestige": true,
+      "profile": "dex"
     },
     {
       "item_id": 175571,
@@ -4562,7 +4566,8 @@
         7,
         8
       ],
-      "prestige": true
+      "prestige": true,
+      "profile": "dex"
     },
     {
       "item_id": 171575,
@@ -6585,7 +6590,8 @@
         7,
         8
       ],
-      "prestige": true
+      "prestige": true,
+      "profile": "dex"
     },
     {
       "item_id": 165166,
@@ -7287,7 +7293,8 @@
         7,
         8
       ],
-      "prestige": false
+      "prestige": false,
+      "profile": "dex"
     },
     {
       "item_id": 160679,
@@ -7319,7 +7326,8 @@
         7,
         8
       ],
-      "prestige": false
+      "prestige": false,
+      "profile": "dex"
     },
     {
       "item_id": 160677,
@@ -7350,7 +7358,8 @@
         7,
         8
       ],
-      "prestige": false
+      "prestige": false,
+      "profile": "dex"
     },
     {
       "item_id": 160678,
@@ -7383,7 +7392,8 @@
         7,
         8
       ],
-      "prestige": false
+      "prestige": false,
+      "profile": "dex"
     },
     {
       "item_id": 80385,
@@ -8929,7 +8939,8 @@
         7,
         8
       ],
-      "prestige": true
+      "prestige": true,
+      "profile": "dex"
     },
     {
       "item_id": 175167,
@@ -10193,7 +10204,8 @@
         4,
         8
       ],
-      "prestige": true
+      "prestige": true,
+      "profile": "dex"
     },
     {
       "item_id": 178575,
@@ -10219,7 +10231,8 @@
         4,
         8
       ],
-      "prestige": true
+      "prestige": true,
+      "profile": "dex"
     },
     {
       "item_id": 175575,
@@ -12578,7 +12591,8 @@
         4,
         8
       ],
-      "prestige": true
+      "prestige": true,
+      "profile": "dex"
     },
     {
       "item_id": 121300,
@@ -13472,7 +13486,8 @@
         7,
         8
       ],
-      "prestige": true
+      "prestige": true,
+      "profile": "dex"
     },
     {
       "item_id": 175573,
@@ -15324,7 +15339,8 @@
         7,
         8
       ],
-      "prestige": true
+      "prestige": true,
+      "profile": "dex"
     },
     {
       "item_id": 175574,
@@ -15961,7 +15977,8 @@
         4,
         8
       ],
-      "prestige": true
+      "prestige": true,
+      "profile": "dex"
     },
     {
       "item_id": 151232,
@@ -16337,7 +16354,8 @@
         7,
         8
       ],
-      "prestige": true
+      "prestige": true,
+      "profile": "dex"
     },
     {
       "item_id": 140997,
@@ -17711,7 +17729,8 @@
         4,
         8
       ],
-      "prestige": true
+      "prestige": true,
+      "profile": "dex"
     },
     {
       "item_id": 175576,
@@ -20845,7 +20864,8 @@
         7,
         8
       ],
-      "prestige": true
+      "prestige": true,
+      "profile": "dex"
     },
     {
       "item_id": 171168,
@@ -22551,7 +22571,8 @@
         7,
         8
       ],
-      "prestige": true
+      "prestige": true,
+      "profile": "dex"
     },
     {
       "item_id": 132566,
@@ -22867,7 +22888,8 @@
         4,
         8
       ],
-      "prestige": true
+      "prestige": true,
+      "profile": "dex"
     },
     {
       "item_id": 151443,

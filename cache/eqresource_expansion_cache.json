@@ -90678,5 +90678,10 @@
     "ok": true,
     "fetched_at": "2026-12-14T21:46:35.341337+00:00",
     "expansion": "Shattering of Ro"
+  },
+  "111862": {
+    "ok": false,
+    "fetched_at": "2026-12-27T21:53:17.498945+00:00",
+    "expansion": null
   }
 }
