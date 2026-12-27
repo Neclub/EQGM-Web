@@ -40,7 +40,12 @@ from inventory_parser.character_column_order import (
 )
 from inventory_parser.eq_servers import server_display_name
 from inventory_parser.appearance import theme_choices
-from inventory_parser.excel_theme import set_active_target_expansion, tier_legend_entries
+from inventory_parser.excel_theme import (
+    set_active_gear_mode,
+    set_active_target_expansion,
+    tier_legend_entries,
+)
+from inventory_parser.gear_mode import default_gear_mode, normalize_gear_mode
 from inventory_parser.target_expansion import (
     default_target_expansion,
     dropdown_payload,
@@ -200,6 +205,7 @@ def get_prefs() -> dict:
         "lastEqFolder": None,
         "expansions": dropdown_payload(),
         "defaultTargetExpansion": default_target_expansion(),
+        "defaultGearMode": default_gear_mode(),
         "themes": theme_choices(),
     }
 
@@ -371,17 +377,26 @@ def _legend_expansion(target_expansion: str | None) -> str:
     return default_target_expansion()
 
 
+def _legend_gear_mode(gear_mode: str | None) -> str:
+    return normalize_gear_mode(gear_mode)
+
+
 @app.get("/api/tier-legend")
-def tier_legend_api(target_expansion: str | None = None) -> dict:
+def tier_legend_api(
+    target_expansion: str | None = None, gear_mode: str | None = None
+) -> dict:
     resolved = _legend_expansion(target_expansion)
+    mode = _legend_gear_mode(gear_mode)
     set_active_target_expansion(resolved)
-    rows = tier_legend_entries(target_expansion=resolved)
+    set_active_gear_mode(mode)
+    rows = tier_legend_entries(target_expansion=resolved, gear_mode=mode)
     return {
         "rows": rows,
         "isCustom": tier_colors_are_custom(),
         "visibleSlots": list(VISIBLE_SLOTS),
         "nonVisibleSlots": list(NON_VISIBLE_SLOTS),
         "targetExpansion": resolved,
+        "gearMode": mode,
     }
 
 
@@ -389,35 +404,43 @@ class TierColorBody(BaseModel):
     key: str
     value: str
     targetExpansion: str | None = None
+    gearMode: str | None = None
 
 
 @app.post("/api/tier-color")
 def set_tier_color_api(body: TierColorBody) -> dict:
     resolved = _legend_expansion(body.targetExpansion)
+    mode = _legend_gear_mode(body.gearMode)
     set_active_target_expansion(resolved)
+    set_active_gear_mode(mode)
     colors = save_tier_color(body.key, body.value)
     return {
         "colors": colors,
         "isCustom": tier_colors_are_custom(colors),
-        "rows": tier_legend_entries(target_expansion=resolved),
+        "rows": tier_legend_entries(target_expansion=resolved, gear_mode=mode),
         "targetExpansion": resolved,
+        "gearMode": mode,
     }
 
 
 class ResetTierColorsBody(BaseModel):
     targetExpansion: str | None = None
+    gearMode: str | None = None
 
 
 @app.post("/api/tier-colors/reset")
 def reset_tier_colors_api(body: ResetTierColorsBody | None = None) -> dict:
     resolved = _legend_expansion(None if body is None else body.targetExpansion)
+    mode = _legend_gear_mode(None if body is None else body.gearMode)
     set_active_target_expansion(resolved)
+    set_active_gear_mode(mode)
     colors = reset_tier_colors()
     return {
         "colors": colors,
         "isCustom": False,
-        "rows": tier_legend_entries(target_expansion=resolved),
+        "rows": tier_legend_entries(target_expansion=resolved, gear_mode=mode),
         "targetExpansion": resolved,
+        "gearMode": mode,
     }
 
 
@@ -436,6 +459,7 @@ class GenerateBody(BaseModel):
     characterColumnOrder: list[str] | None = None
     tierColors: dict[str, str] | None = None
     targetExpansion: str | None = None
+    gearMode: str | None = None
 
 
 @app.post("/api/generate")
@@ -540,6 +564,7 @@ def _generate_impl(
     include_raid_bis = bool(config.get("includeRaidBis"))
     include_anniversary = bool(config.get("includeAnniversary"))
     target_expansion = normalize_target_expansion(config.get("targetExpansion"))
+    gear_mode = normalize_gear_mode(config.get("gearMode"))
     if not shows_aug_options(target_expansion):
         include_anniversary = False
     session_weights = None
@@ -568,6 +593,7 @@ def _generate_impl(
             include_raid_bis=include_raid_bis,
             include_anniversary=include_anniversary,
             target_expansion=target_expansion,
+            gear_mode=gear_mode,
             session_weights=session_weights,
             on_progress=on_progress,
             character_column_order=config.get("characterColumnOrder") or None,

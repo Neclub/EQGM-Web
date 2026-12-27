@@ -69,6 +69,7 @@ def build_type18_export(
     characters: Iterable[Type18Character] | None = None,
     target_expansion: str | None = None,
     fetch_expansions: bool = True,
+    gear_mode: str | None = None,
     on_progress: ProgressFn | None = None,
 ) -> Type18Export:
     """Fetch the Type 18/19 catalog and build per-class suggestions."""
@@ -115,7 +116,9 @@ def build_type18_export(
     if catalog.warning:
         warnings.append(catalog.warning)
 
-    entries = list(catalog.entries)
+    from inventory_parser.gear_mode import without_prestige
+
+    entries = without_prestige(list(catalog.entries), mode=gear_mode)
     if target_expansion:
         from inventory_parser.expansion_cap import keep_expansion
         from inventory_parser.slot2_augs.eqresource_augs import resolve_item_expansions

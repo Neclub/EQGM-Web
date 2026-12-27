@@ -122,7 +122,7 @@ def parse_currency(html: str, *, url: str = "") -> tuple[str, int | None, str | 
     match = _CURRENCY_RE.search(html or "")
     if match:
         currency_id = int(match.group(1))
-        name = re.sub(r"\s+", " ", match.group(2)).strip()
+        name = re.sub(r"\s+", " ", unescape(match.group(2))).strip()
         if name:
             return name, currency_id, icon_id
     card = _CURRENCY_CARD_RE.search(html or "")

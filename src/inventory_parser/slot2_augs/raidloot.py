@@ -36,6 +36,12 @@ from inventory_parser.slots import EAR_REPORT_SLOTS
 USER_AGENT = "EQ-Augs/0.2 (Slot2 type 7/8 checker; local tool)"
 CACHE_FILENAME = "raidloot_cache.json"
 
+# Default when wear slots were never parsed: typical Type 7/8 sticks.
+# Charm/Range/weapons/Ammo need an explicit allow list or a narrower exclusion.
+GENERAL_TYPE78_SLOT_EXCL = frozenset(
+    {"Charm", "Range", "Primary", "Secondary", "Ammo"}
+)
+
 # Map raidloot exclusion names → our gear-slot base names.
 _EXCLUSION_ALIASES: dict[str, str] = {
     "charm": "Charm",
@@ -175,6 +181,8 @@ class AugCandidate:
     source: str = ""
     stats: dict[str, int] = field(default_factory=dict)
     aug_types: frozenset[int] = field(default_factory=frozenset)
+    # True when EQ Resource marks the aug Prestige (subscription-only).
+    prestige: bool = False
 
     def lore_group_key(self) -> str:
         """Casefolded lore-group id/name, or empty when the aug is not grouped."""
@@ -190,7 +198,8 @@ class AugCandidate:
             return base in self.allowed_bases
         if self.excluded_bases:
             return base not in self.excluded_bases
-        return True
+        # Incomplete slot data must not legalize Charm/Range/weapons/Ammo.
+        return base not in GENERAL_TYPE78_SLOT_EXCL
 
     def effective_stats(self) -> dict[str, int]:
         """Stats map with legacy fields filled in when the dict is thin."""
@@ -205,6 +214,71 @@ class AugCandidate:
         if self.focus_heroic and focus_key and focus_key not in base:
             base[focus_key] = self.focus_heroic
         return base
+
+
+def missing_slot_restrictions(aug: AugCandidate) -> bool:
+    """True when neither an allow list nor exclusions nor special flags are set."""
+    return (
+        not aug.allowed_bases
+        and not aug.excluded_bases
+        and not aug.ear_only
+        and not aug.shield_only
+    )
+
+
+def with_slot_restrictions(
+    aug: AugCandidate,
+    *,
+    donor: AugCandidate | None = None,
+) -> AugCandidate:
+    """Fill missing wear-slot limits from a donor, else general Type 7/8 exclusions.
+
+    Incomplete catalog rows used to omit ``allowed_bases`` / ``excluded_bases``,
+    so augs were wrongly treated as fitting Ammo, Range, and weapons.
+    """
+    if not missing_slot_restrictions(aug):
+        return aug
+    if donor is not None and not missing_slot_restrictions(donor):
+        return replace(
+            aug,
+            slot_text=donor.slot_text or aug.slot_text,
+            allowed_bases=donor.allowed_bases,
+            excluded_bases=donor.excluded_bases,
+            ear_only=donor.ear_only,
+            shield_only=donor.shield_only,
+        )
+    return replace(aug, excluded_bases=GENERAL_TYPE78_SLOT_EXCL)
+
+
+def enrich_aug_from_donor(
+    aug: AugCandidate,
+    donor: AugCandidate | None,
+    profile: ProfileId,
+) -> AugCandidate:
+    """Merge item-page stats/slots onto a thin catalog row for weight scoring.
+
+    FoF Type 7 dumps often omit Spell Damage / Heal Amount / Clairvoyance and
+    wear slots. Without those fields, ``score_aug`` / ``rank_key`` ignore the
+    class weights (e.g. WIZ Spell Damage 10).
+    """
+    if donor is None:
+        return with_slot_restrictions(aug)
+    stats = merge_stats(aug.stats or {}, donor.effective_stats())
+    focus, ac, hp, atk = legacy_from_stats(stats, profile)
+    enriched = replace(
+        aug,
+        stats=stats,
+        focus_heroic=focus or aug.focus_heroic or donor.focus_heroic,
+        ac=ac or aug.ac or donor.ac,
+        hp=hp or aug.hp or donor.hp,
+        atk=atk or aug.atk or donor.atk,
+        lore=aug.lore or donor.lore,
+        lore_group=aug.lore_group or donor.lore_group,
+        prestige=bool(aug.prestige or donor.prestige),
+        aug_types=aug.aug_types or donor.aug_types,
+        source=aug.source or donor.source,
+    )
+    return with_slot_restrictions(enriched, donor=donor)
 
 
 def unique_by_lore_group(augs: list[AugCandidate]) -> list[AugCandidate]:
@@ -644,6 +718,10 @@ def _parse_aug_block(
         lore = True
     if item_id == ARTISANS_PRIZE_ID:
         lore = True
+    prestige = bool(
+        re.search(r'class="itemflag"\s*>\s*PRESTIGE\s*<', detail, re.IGNORECASE)
+        or re.search(r"\bPRESTIGE\b", _html_to_text(detail), re.IGNORECASE)
+    )
 
     return AugCandidate(
         item_id=item_id,
@@ -665,6 +743,7 @@ def _parse_aug_block(
         aug_types=parse_aug_slot_types(detail) or (
             TYPE78_AUG_TYPES if item_id == ARTISANS_PRIZE_ID else frozenset()
         ),
+        prestige=prestige,
     )
 
 
@@ -862,6 +941,7 @@ def _candidate_from_dict(d: dict, profile: ProfileId) -> AugCandidate:
         source=d.get("source", ""),
         stats=stats,
         aug_types=frozenset(int(t) for t in (d.get("aug_types") or []) if str(t).isdigit()),
+        prestige=bool(d.get("prestige", False)),
     )
 
 
@@ -884,6 +964,7 @@ def _candidate_to_dict(a: AugCandidate) -> dict:
         "stats": dict(a.stats or a.effective_stats()),
         "stats_v": 2,
         "aug_types": sorted(a.aug_types),
+        "prestige": bool(a.prestige),
     }
 
 

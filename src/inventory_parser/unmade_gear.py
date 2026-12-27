@@ -1,9 +1,9 @@
-"""Detect unmade craft mats and T1 containers in General bags."""
+"""Detect unmade craft mats and T1 containers in General bags (NoS through FoF)."""
 
 from __future__ import annotations
 
 import re
-from dataclasses import dataclass
+from dataclasses import dataclass, replace
 
 from inventory_parser.team_report import CharacterGear, TeamGearReport
 from inventory_parser.gear_tiers import (
@@ -35,6 +35,23 @@ _OBSCURED_BOUND_CONTAINER = re.compile(
 _FORLORN_VEILED_CONTAINER = re.compile(
     r"^Forlorn\s+(Arms|Chest|Feet|Hands|Head|Legs|Wrist)\s+Armor\s+of\s+Veiled\s+Whispers$",
     re.IGNORECASE,
+)
+_RAID_DROP_WEAPON_ESSENCES = frozenset(
+    {
+        "Apparitional Essence of Finesse",
+        "Apparitional Essence of Power",
+        "Valiant Essence of Finesse",
+        "Valiant Essence of Power",
+    }
+)
+_DROP_MAT_SUFFIXES = (
+    " Lining",
+    " Fastener",
+    " Buckle",
+    " Clasp",
+    " Polishing Cloth",
+    " Enarmes",
+    " String Serving",
 )
 _GILDED_WEAPON_ESSENCES = frozenset(
     {
@@ -109,6 +126,10 @@ class UnmadeGearEntry:
     target_slot: str | None
     equipped_tier: str
     notes: str = ""
+    container_name: str = ""
+    container_url: str = ""
+    class_abbr: str = ""
+    persona_key: str = ""
 
 
 def is_bag_location(location: str) -> bool:
@@ -121,6 +142,10 @@ def _parse_material_slot(name: str) -> str | None:
         if pattern.search(name):
             return slot
     return None
+
+
+def _is_drop_mat(name: str) -> bool:
+    return name.endswith(_DROP_MAT_SUFFIXES)
 
 
 def _is_ore_name(name: str) -> bool:
@@ -165,6 +190,13 @@ def parse_unmade_material(item_name: str) -> UnmadeMaterial | None:
         if name in _TOB_WEAPON_CORES:
             slot = "Primary"
         return UnmadeMaterial("ToB", "T2", "TOB-R2", slot)
+
+    if name in _RAID_DROP_WEAPON_ESSENCES or (
+        name.startswith(("Valiant ", "Apparitional ")) and _is_drop_mat(name)
+    ):
+        expansion, tier = ("LS", "LS-R2") if name.startswith("Valiant") else ("NoS", "NoS-R2")
+        slot = "Primary" if name in _RAID_DROP_WEAPON_ESSENCES else _parse_material_slot(name)
+        return UnmadeMaterial(expansion, "T2", tier, slot)
 
     return None
 
@@ -275,6 +307,8 @@ def build_unmade_gear_report(report: TeamGearReport) -> list[UnmadeGearEntry]:
                     target_slot=target_slot,
                     equipped_tier=equipped_label,
                     notes="",
+                    class_abbr=(char.class_abbr or "").strip().upper(),
+                    persona_key=char.persona_key,
                 )
             )
 
@@ -288,3 +322,45 @@ def build_unmade_gear_report(report: TeamGearReport) -> list[UnmadeGearEntry]:
         )
     )
     return entries
+
+
+def _slot_family(slot: str) -> str:
+    for family in ("Ear", "Wrist", "Fingers"):
+        if slot.startswith(family):
+            return family
+    return slot
+
+
+def _bis_names_by_persona(raid_bis) -> dict[str, dict[str, list[str]]]:
+    """persona_key → slot family → Raid BiS recommended / choice item names."""
+    out: dict[str, dict[str, list[str]]] = {}
+    for character in getattr(raid_bis, "characters", None) or []:
+        by_slot = out.setdefault(character.persona_key, {})
+        for slot in character.slots:
+            names = by_slot.setdefault(_slot_family(slot.gear_slot), [])
+            if slot.recommended_name:
+                names.append(slot.recommended_name)
+            names.extend(choice.name for choice in slot.choices if choice.name)
+    return out
+
+
+def attach_unmade_containers(
+    entries: list[UnmadeGearEntry],
+    raid_bis=None,
+) -> list[UnmadeGearEntry]:
+    """Fill the recommended EQ Traders container for each raid drop row."""
+    from inventory_parser.unmade_containers import recommend_container
+
+    bis_by_persona = _bis_names_by_persona(raid_bis)
+    out: list[UnmadeGearEntry] = []
+    for entry in entries:
+        slot_names = bis_by_persona.get(entry.persona_key, {})
+        bis_names = slot_names.get(_slot_family(entry.target_slot or ""), [])
+        container = recommend_container(entry.item_name, entry.class_abbr, bis_names)
+        if container is None:
+            out.append(entry)
+            continue
+        out.append(
+            replace(entry, container_name=container.name, container_url=container.url)
+        )
+    return out

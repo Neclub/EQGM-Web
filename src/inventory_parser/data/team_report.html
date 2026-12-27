@@ -44,6 +44,8 @@
   --bis-soft: rgba(34, 197, 94, 0.14);
   --upgrade: #eab308;
   --upgrade-soft: rgba(234, 179, 8, 0.14);
+  --lower: #94a3b8;
+  --lower-soft: rgba(148, 163, 184, 0.16);
   --empty-status: #ef4444;
   --empty-status-soft: rgba(239, 68, 68, 0.14);
   --unknown: #60a5fa;
@@ -1391,6 +1393,7 @@ th.copy-col-head {
 }
 .raid-bis-legend .swatch.bis { box-shadow: inset 0 0 0 2px var(--bis); }
 .raid-bis-legend .swatch.upgrade { box-shadow: inset 0 0 0 2px var(--upgrade); }
+.raid-bis-legend .swatch.lower { box-shadow: inset 0 0 0 2px var(--lower); }
 .raid-bis .card {
   background: var(--panel);
   border: 1px solid var(--border);
@@ -1525,6 +1528,7 @@ th.copy-col-head {
 .raid-bis-slot a:hover { text-decoration: underline; }
 .raid-bis-slot.status-bis { box-shadow: inset 0 0 0 1px var(--bis); }
 .raid-bis-slot.status-upgrade { box-shadow: inset 0 0 0 1px var(--upgrade); }
+.raid-bis-slot.status-lower { box-shadow: inset 0 0 0 1px var(--lower); }
 .raid-bis-slot.status-empty { box-shadow: inset 0 0 0 1px var(--empty-status); }
 .raid-bis-slot.status-unknown { box-shadow: inset 0 0 0 1px var(--unknown); }
 .raid-bis-slot.status-weapon { opacity: 0.85; }
@@ -2936,10 +2940,34 @@ function inspectValueHtml(raw) {
   return escHtml(text);
 }
 
+function normalizeInspectStatBlock(block) {
+  // New compact cache: [[label, value], ...]; legacy: {labels, values}.
+  if (Array.isArray(block)) {
+    const labels = [];
+    const values = [];
+    block.forEach((pair) => {
+      if (!Array.isArray(pair) || !pair.length) return;
+      const lab = String(pair[0] || "").trim();
+      if (!lab) return;
+      labels.push(lab);
+      values.push(pair.length > 1 ? String(pair[1] ?? "") : "");
+    });
+    return { labels, values };
+  }
+  if (block && typeof block === "object") {
+    return {
+      labels: block.labels || [],
+      values: block.values || [],
+    };
+  }
+  return { labels: [], values: [] };
+}
+
 function inspectStatColHtml(block) {
-  const labels = block.labels || [];
+  const normalized = normalizeInspectStatBlock(block);
+  const labels = normalized.labels || [];
   if (!labels.length) return "";
-  const values = block.values || [];
+  const values = normalized.values || [];
   let html = `<div class="item-inspect-col">`;
   labels.forEach((lab, i) => {
     const name = String(lab || "").replace(/:$/, "") + ":";
@@ -2984,7 +3012,7 @@ function showItemInspectCard(anchor, itemId) {
     balloon.id = "itemInspectCard";
     const iconUri = itemInspectIconUri(card.iconId);
     const expacUri = itemInspectExpacUri(card.expansionCode);
-    const blocks = card.statBlocks || [];
+    const blocks = (card.statBlocks || []).map(normalizeInspectStatBlock);
     const vitals = blocks[0] && String(blocks[0].labels[0] || "").toUpperCase() === "AC" ? blocks[0] : null;
     const rest = vitals ? blocks.slice(1) : blocks;
     let html = `<div class="item-inspect-head"><div class="item-inspect-name">${escHtml(card.name)}</div><div class="item-inspect-expac">`;
@@ -5458,7 +5486,8 @@ function updateRaidBisContent(panel, section) {
   const currencyName = data.currencyName || "";
   const title = el("div", "raid-bis-title");
   const heading = el("h2", "raid-bis-heading");
-  heading.textContent = "Raid BiS";
+  const bisTitle = data.sectionTitle || section.title || "Raid BiS";
+  heading.textContent = bisTitle;
   heading.tabIndex = 0;
   const sectionTips = raidBisSectionTips(currencyName);
   heading.addEventListener("mouseenter", () => showRaidBisTipBalloon(heading, sectionTips));
@@ -5474,7 +5503,7 @@ function updateRaidBisContent(panel, section) {
   if (!chars.length) {
     renderEmptyState(root, {
       title: "No characters match the current filter.",
-      hint: "Clear the Character filter to see Raid BiS for the full roster.",
+      hint: `Clear the Character filter to see ${bisTitle} for the full roster.`,
     });
     panel.appendChild(root);
     return;
@@ -5483,7 +5512,7 @@ function updateRaidBisContent(panel, section) {
     const resolved = raidBisResolvedSlots(ch);
     const scored = resolved.filter((s) => s.scored !== false);
     const deltaParts = scored
-      .filter((s) => s.status !== "bis")
+      .filter((s) => s.status === "upgrade" || s.status === "empty")
       .map((s) => s.deltas || {});
     const totalDeltas = raidBisSumDeltas(deltaParts);
     const totalText = raidBisFormatDeltas(
@@ -5502,7 +5531,7 @@ function updateRaidBisContent(panel, section) {
     const titleEl = raidBisCharTitle(ch);
     titleRow.appendChild(titleEl);
     const legend = el("div", "raid-bis-legend");
-    legend.innerHTML = '<span><i class="swatch bis"></i> Green: already BiS</span><span><i class="swatch upgrade"></i> Gold: upgrade</span>';
+    legend.innerHTML = '<span><i class="swatch bis"></i> Green: already BiS</span><span><i class="swatch upgrade"></i> Gold: upgrade</span><span><i class="swatch lower"></i> Gray: equipped better</span>';
     titleRow.appendChild(legend);
     headMain.appendChild(titleRow);
     const sub = el("div", "card-sub");
@@ -5549,13 +5578,14 @@ function updateRaidBisContent(panel, section) {
       const slot = bySlot[slotName] || { gearSlot: slotName, status: "unknown", scored: !unscored };
       const box = el("div", `raid-bis-slot ${cls} status-${slot.status || "unknown"}`);
       if (slotName === "Waist") box.dataset.raidBisWaistSlot = "1";
-      const showName = slot.status === "bis" || slot.status === "weapon"
+      const keepEquipped = slot.status === "bis" || slot.status === "weapon" || slot.status === "lower";
+      const showName = keepEquipped
         ? slot.currentName
         : (slot.recommendedName || slot.currentName);
-      const showId = slot.status === "bis" || slot.status === "weapon"
+      const showId = keepEquipped
         ? slot.currentId
         : (slot.recommendedId || slot.currentId);
-      const iconId = slot.status === "bis" || slot.status === "weapon"
+      const iconId = keepEquipped
         ? slot.currentIconId
         : (slot.recommendedIconId || slot.currentIconId);
       if (showName && !(iconId && icons[iconId])) {

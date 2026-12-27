@@ -6,8 +6,9 @@ may each be used once, and only one aug from each Lore Equipped Group is kept.
 Slots that still need a piece after those claims fall back to the older catalog.
 
 Report generation prefers ``%LOCALAPPDATA%\\EQGM\\fof_type7_catalog.json``
-(seeded from EQGM-Web ``cache/``) so the saved search URL is not fetched at
-runtime. Refresh with ``scripts/scrape_fof_aug_catalogs.py``.
+(seeded from EQGM-Web ``cache-latest``) so the saved search URL is not fetched
+at runtime. Refresh catalogs with **EQ Item Scraper** (Push to EQGM-Web);
+desktop EQGM re-seeds on Generate Report / Clear Cache.
 """
 
 from __future__ import annotations
@@ -27,6 +28,7 @@ from inventory_parser.slot2_augs.profiles import ProfileId
 from inventory_parser.slot2_augs.raidloot import (
     AugCandidate,
     _candidate_from_dict,
+    enrich_aug_from_donor,
     is_type78_aug,
 )
 
@@ -113,7 +115,16 @@ def load_cached_fof_type7_augs(profile: ProfileId) -> tuple[AugCandidate, ...]:
                 atk=atk or aug.atk,
             )
         )
-    return tuple(out)
+    # Thin catalog dumps omit wear slots and combat stats (Spell Damage, etc.).
+    # Merge item-page cache so class weights and slot checks both work.
+    donors = (
+        resolve_eqresource_augs([a.item_id for a in out], profile, allow_network=False)
+        if out
+        else {}
+    )
+    return tuple(
+        enrich_aug_from_donor(a, donors.get(a.item_id), profile) for a in out
+    )
 
 
 def load_bundled_fof_type7_rows() -> tuple[EqrSearchRow, ...]:
@@ -124,6 +135,7 @@ def load_bundled_fof_type7_rows() -> tuple[EqrSearchRow, ...]:
 def load_bundled_fof_type7_augs(profile: ProfileId) -> tuple[AugCandidate, ...]:
     """Compatibility alias for :func:`load_cached_fof_type7_augs`."""
     return load_cached_fof_type7_augs(profile)
+
 
 def fetch_fof_type7_rows(
     *,
@@ -156,6 +168,16 @@ def fetch_fof_type7_rows(
     return fetch_paginated_search_rows(fetch_page=fetch_page)
 
 
+def _needs_combat_stat_enrichment(aug: AugCandidate) -> bool:
+    """True when body stats exist but Spell Damage / Heal / ATK / CV are all absent."""
+    st = aug.effective_stats()
+    has_body = any(st.get(k) for k in ("ac", "hp", "mana", "hint", "hwis", "hdex"))
+    has_combat = any(
+        st.get(k) for k in ("spell_damage", "heal_amount", "clairvoyance", "atk")
+    )
+    return bool(has_body and not has_combat)
+
+
 def fetch_fof_type7_augs(
     profile: ProfileId,
     *,
@@ -170,6 +192,19 @@ def fetch_fof_type7_augs(
         cached = list(load_cached_fof_type7_augs(profile))
         if cached:
             record_cache("FoF Type 7 catalog")
+            # Thin scraper dumps omit combat stats; refill from item pages when online.
+            if allow_network:
+                thin_ids = [
+                    a.item_id for a in cached if _needs_combat_stat_enrichment(a)
+                ]
+                if thin_ids:
+                    donors = resolve_eqresource_augs(
+                        thin_ids, profile, allow_network=True
+                    )
+                    cached = [
+                        enrich_aug_from_donor(a, donors.get(a.item_id), profile)
+                        for a in cached
+                    ]
             return cached
 
     rows = fetch_fof_type7_rows(

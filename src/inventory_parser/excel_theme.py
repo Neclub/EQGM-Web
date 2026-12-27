@@ -18,6 +18,20 @@ def set_active_target_expansion(name: str | None) -> None:
 def active_target_expansion() -> str | None:
     return _active_target_expansion
 
+
+# Set during export / GUI calls so tier colors follow the BiS catalog mode
+# (raid, group, or f2p). Defaults to raid when unset.
+_active_gear_mode: str | None = None
+
+
+def set_active_gear_mode(mode: str | None) -> None:
+    global _active_gear_mode
+    _active_gear_mode = mode
+
+
+def active_gear_mode() -> str | None:
+    return _active_gear_mode
+
 # Base surfaces (sheet background)
 FILL_SHEET = PatternFill("solid", fgColor="000000")
 SHEET_BACKGROUND_ROWS = 50
@@ -94,6 +108,7 @@ STATUS_FILL_NEUTRAL = PatternFill("solid", fgColor="374151")
 STATUS_FILLS: dict[str, PatternFill] = {
     "bis": STATUS_FILL_BIS,
     "upgrade": STATUS_FILL_UPGRADE,
+    "lower": STATUS_FILL_NEUTRAL,
     "empty": STATUS_FILL_EMPTY,
     "unknown": STATUS_FILL_UNKNOWN,
     "weapon": STATUS_FILL_NEUTRAL,
@@ -226,10 +241,49 @@ def _previous_prefix(prefix: str) -> str | None:
     return None
 
 
-def _tier_legend_labels(explicit: str | None = None) -> dict[str, str]:
-    """Same bucket theme as SoR-current, remapped so ``explicit`` / active is current."""
+def _resolve_gear_mode(explicit: str | None = None) -> str:
+    """Explicit mode, else active export mode, else raid."""
+    from inventory_parser.gear_mode import DEFAULT_GEAR_MODE, normalize_gear_mode
+
+    if explicit is not None and str(explicit).strip():
+        return normalize_gear_mode(explicit)
+    if _active_gear_mode is not None and str(_active_gear_mode).strip():
+        return normalize_gear_mode(_active_gear_mode)
+    return DEFAULT_GEAR_MODE
+
+
+# Red bucket wording (plain language). "???" matches the cell text for unknown items.
+_RED_LABEL_RAID = "Lower tier / unknown (???)"
+_RED_LABEL_GROUP = "Older gear / unknown (???)"
+
+
+def _tier_legend_labels(
+    explicit: str | None = None, gear_mode: str | None = None
+) -> dict[str, str]:
+    """Bucket labels for the target expansion (as current) and BiS catalog mode."""
+    from inventory_parser.gear_mode import GEAR_MODE_F2P, GEAR_MODE_GROUP
+
     prefix = _target_prefix(explicit)
     older = _previous_prefix(prefix)
+    mode = _resolve_gear_mode(gear_mode)
+
+    if mode == GEAR_MODE_GROUP:
+        return {
+            "green": f"{prefix}-G3 or {prefix} raid (group BiS+)",
+            "yellow": f"{prefix}-G2",
+            "orange": f"{prefix}-G1",
+            "red": _RED_LABEL_GROUP,
+            "evolver": "Evolver",
+        }
+    if mode == GEAR_MODE_F2P:
+        return {
+            "green": f"{prefix}-G1 or better (F2P max)",
+            "yellow": f"{older}-G3" if older else "Previous expansion, top group tier",
+            "orange": f"Other {older} tiers" if older else "Previous expansion",
+            "red": _RED_LABEL_GROUP,
+            "evolver": "Evolver",
+        }
+
     yellow = f"{prefix}-R1"
     if prefix == "SOR":
         yellow += ", ANI27"
@@ -238,69 +292,118 @@ def _tier_legend_labels(explicit: str | None = None) -> dict[str, str]:
         "green": f"{prefix}-R2 (current raid)",
         "yellow": yellow,
         "orange": orange,
-        "red": f"{prefix} group, older/newer, ???, other",
+        "red": _RED_LABEL_RAID,
         "evolver": "Evolver",
     }
 
 
-def tier_bucket_key(code: str, *, target_expansion: str | None = None) -> str:
+def tier_bucket_key(
+    code: str,
+    *,
+    target_expansion: str | None = None,
+    gear_mode: str | None = None,
+) -> str:
     """Map a tier code to green/yellow/orange/red as if target were current.
 
-    Mirrors the SoR-as-current theme:
+    Raid (SoR-as-current theme):
     green = current R2, yellow = current R1 (+ ANI27 when SoR),
     orange = all previous-expansion tiers, red = everything else.
+
+    Group: green = current G3 or raid tiers, yellow = G2, orange = G1, red = rest.
+
+    F2P: green = any current-expansion tier (G1 or better is the F2P ceiling),
+    yellow = previous expansion G3, orange = other previous-expansion tiers.
     """
     from inventory_parser.evolver import EVOLVER_GAP_LABEL
+    from inventory_parser.gear_mode import GEAR_MODE_F2P, GEAR_MODE_GROUP
 
     if not code or code == EVOLVER_GAP_LABEL:
         return "evolver" if code == EVOLVER_GAP_LABEL else "red"
     prefix = _target_prefix(target_expansion)
+    mode = _resolve_gear_mode(gear_mode)
+    older = _previous_prefix(prefix)
+
+    if mode == GEAR_MODE_GROUP:
+        if code in (f"{prefix}-G3", f"{prefix}-R2", f"{prefix}-R1") or (
+            prefix == "SOR" and code == "ANI27"
+        ):
+            return "green"
+        if code == f"{prefix}-G2":
+            return "yellow"
+        if code == f"{prefix}-G1":
+            return "orange"
+        return "red"
+
+    if mode == GEAR_MODE_F2P:
+        if code.startswith(f"{prefix}-"):
+            return "green"
+        if older and code == f"{older}-G3":
+            return "yellow"
+        if older and code.startswith(f"{older}-"):
+            return "orange"
+        return "red"
+
     if code == f"{prefix}-R2":
         return "green"
     if code == f"{prefix}-R1" or (prefix == "SOR" and code == "ANI27"):
         return "yellow"
-    older = _previous_prefix(prefix)
     if older and code.startswith(f"{older}-"):
         return "orange"
     return "red"
 
 
-def tier_code_fill_color(code: str, *, target_expansion: str | None = None) -> str:
+def tier_code_fill_color(
+    code: str,
+    *,
+    target_expansion: str | None = None,
+    gear_mode: str | None = None,
+) -> str:
     """Semantic Gear T-Level background color for a tier code."""
     colors = resolved_tier_bucket_colors()
-    return colors[tier_bucket_key(code, target_expansion=target_expansion)]
+    return colors[
+        tier_bucket_key(code, target_expansion=target_expansion, gear_mode=gear_mode)
+    ]
 
 
-def tier_code_fill(code: str, *, target_expansion: str | None = None) -> PatternFill:
+def tier_code_fill(
+    code: str,
+    *,
+    target_expansion: str | None = None,
+    gear_mode: str | None = None,
+) -> PatternFill:
     return _pattern_fill_for_hex(
-        tier_code_fill_color(code, target_expansion=target_expansion)
+        tier_code_fill_color(
+            code, target_expansion=target_expansion, gear_mode=gear_mode
+        )
     )
 
 
-def build_tier_code_colors(*, target_expansion: str | None = None) -> dict[str, str]:
+def build_tier_code_colors(
+    *, target_expansion: str | None = None, gear_mode: str | None = None
+) -> dict[str, str]:
     """Map every known tier code (plus Evolver / ???) to HTML theme hex colors."""
     from inventory_parser.evolver import EVOLVER_GAP_LABEL
     from inventory_parser.gear_tiers import GEAR_TIERS_NEWEST_FIRST, UNKNOWN_TIER_LABEL
 
-    colors = {
-        tier.code: tier_code_fill_color(tier.code, target_expansion=target_expansion)
-        for tier in GEAR_TIERS_NEWEST_FIRST
-    }
+    def _color(code: str) -> str:
+        return tier_code_fill_color(
+            code, target_expansion=target_expansion, gear_mode=gear_mode
+        )
+
+    colors = {tier.code: _color(tier.code) for tier in GEAR_TIERS_NEWEST_FIRST}
     colors[EVOLVER_GAP_LABEL] = resolved_tier_bucket_colors()["evolver"]
-    colors[UNKNOWN_TIER_LABEL] = tier_code_fill_color(
-        UNKNOWN_TIER_LABEL, target_expansion=target_expansion
-    )
+    colors[UNKNOWN_TIER_LABEL] = _color(UNKNOWN_TIER_LABEL)
     # Anniversary stays in the map even when it is not yellow for this target.
-    colors["ANI27"] = tier_code_fill_color("ANI27", target_expansion=target_expansion)
+    colors["ANI27"] = _color("ANI27")
     return colors
 
 
 def tier_bucket_legend_rows(
-    *, target_expansion: str | None = None
+    *, target_expansion: str | None = None, gear_mode: str | None = None
 ) -> tuple[tuple[PatternFill, str], ...]:
     """Legend swatches for Team Gear / HTML footer (semantic tier buckets)."""
     colors = resolved_tier_bucket_colors()
-    labels = _tier_legend_labels(target_expansion)
+    labels = _tier_legend_labels(target_expansion, gear_mode)
     return (
         (_pattern_fill_for_hex(colors["green"]), labels["green"]),
         (_pattern_fill_for_hex(colors["yellow"]), labels["yellow"]),
@@ -310,20 +413,24 @@ def tier_bucket_legend_rows(
     )
 
 
-def build_gear_legend(*, target_expansion: str | None = None) -> list[dict[str, str]]:
+def build_gear_legend(
+    *, target_expansion: str | None = None, gear_mode: str | None = None
+) -> list[dict[str, str]]:
     """HTML footer legend entries matching tier bucket colors."""
     colors = resolved_tier_bucket_colors()
-    labels = _tier_legend_labels(target_expansion)
+    labels = _tier_legend_labels(target_expansion, gear_mode)
     return [
         {"key": key, "label": labels[key], "color": colors[key]}
         for key in ("green", "yellow", "orange", "red", "evolver")
     ]
 
 
-def tier_legend_entries(*, target_expansion: str | None = None) -> list[dict[str, str | bool]]:
+def tier_legend_entries(
+    *, target_expansion: str | None = None, gear_mode: str | None = None
+) -> list[dict[str, str | bool]]:
     """Help-dialog rows: key, live color, default color, label, and isCustom flag."""
     colors = resolved_tier_bucket_colors()
-    labels = _tier_legend_labels(target_expansion)
+    labels = _tier_legend_labels(target_expansion, gear_mode)
     defaults = DEFAULT_TIER_BUCKET_COLORS
     is_custom = any(
         colors[key].upper() != defaults[key].upper()

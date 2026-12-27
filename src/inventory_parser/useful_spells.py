@@ -9,11 +9,13 @@ from functools import lru_cache
 from pathlib import Path
 from typing import Any
 
+from inventory_parser.gear_mode import uses_rank1_spells_only
 from inventory_parser.missing_spells import (
     MissingSpellLine,
     discover_missing_spells_for_inventories,
     is_missing_rank_iii,
     current_rank_from_log,
+    lacks_rank_suffix,
     parse_missing_spells_file,
     spell_path_for_persona,
     strip_spell_rank,
@@ -355,6 +357,7 @@ def build_missing_useful_spells_report(
     extra_spell_paths: list[Path] | None = None,
     discovery_warnings: list[str] | None = None,
     useful_by_class: dict[str, list[UsefulSpell]] | None = None,
+    gear_mode: str | None = None,
 ) -> MissingUsefulSpellsReport | None:
     """
     Intersect each persona's MissingSpells dump with the curated useful list.
@@ -404,6 +407,10 @@ def build_missing_useful_spells_report(
             continue
 
         missing_lines = parse_missing_spells_file(spell_path)
+        rank1_only = uses_rank1_spells_only(gear_mode)
+        if rank1_only:
+            # F2P: only never-purchased Rank 1 lines (no Rk. II / Rk. III upgrades).
+            missing_lines = [line for line in missing_lines if lacks_rank_suffix(line.name)]
         for useful in useful_list:
             best = _pick_best_missing(
                 useful,
@@ -412,6 +419,8 @@ def build_missing_useful_spells_report(
                 spell_catalog=spell_catalog,
             )
             if best is None:
+                continue
+            if rank1_only and current_rank_from_log(best.name) != "Missing":
                 continue
             level = best.level
             spell_id = lookup_spell_id(

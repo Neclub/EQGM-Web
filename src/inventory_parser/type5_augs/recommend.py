@@ -8,8 +8,9 @@ The best aug for a class is the one with the highest focus heroic stat
   then fill every other slot with the best non-Lore aug for the same stat.
 
 Report generation prefers ``%LOCALAPPDATA%\\EQGM\\fof_type5_catalog.json``
-(stats + Lore; seeded from EQGM-Web ``cache/``) so the saved search URL is not
-fetched at runtime. Refresh with ``scripts/scrape_fof_aug_catalogs.py``.
+(stats + Lore; seeded from EQGM-Web ``cache-latest``) so the saved search URL
+is not fetched at runtime. Refresh catalogs with **EQ Item Scraper** (Push to
+EQGM-Web); desktop EQGM re-seeds on Generate Report / Clear Cache.
 """
 
 from __future__ import annotations
@@ -28,6 +29,7 @@ from inventory_parser.slot2_augs.eqresource_augs import (
     USER_AGENT,
     parse_eqresource_lore_flag,
     parse_eqresource_lore_group,
+    parse_eqresource_prestige_flag,
 )
 from inventory_parser.slot2_augs.eqresource_search import EqrSearchRow
 from inventory_parser.slot2_augs.paths import appdata_dir
@@ -52,6 +54,7 @@ class Type5CatalogAug:
     stats: dict[str, int] = field(default_factory=dict)
     lore: bool = False
     lore_group: str | None = None
+    prestige: bool = False
 
 
 @dataclass(frozen=True)
@@ -182,6 +185,7 @@ def _parse_type5_catalog_payload(data: object) -> tuple[Type5CatalogAug, ...]:
                 stats=clean_stats(entry.get("stats") or {}),
                 lore=bool(entry.get("lore")),
                 lore_group=str(lore_group) if lore_group else None,
+                prestige=bool(entry.get("prestige")),
             )
         )
     return tuple(out)
@@ -247,6 +251,7 @@ def build_type5_catalog(
                 html = None
         lore = parse_eqresource_lore_flag(html or "")
         group = parse_eqresource_lore_group(html or "") if html else None
+        prestige = parse_eqresource_prestige_flag(html or "") if html else False
         out.append(
             Type5CatalogAug(
                 item_id=row.item_id,
@@ -254,6 +259,7 @@ def build_type5_catalog(
                 stats=dict(row.stats),
                 lore=lore,
                 lore_group=group,
+                prestige=prestige,
             )
         )
         if on_progress is not None:

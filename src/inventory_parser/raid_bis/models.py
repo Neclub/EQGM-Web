@@ -189,6 +189,8 @@ class RaidGearCandidate:
     focus: str = ""
     effect: str = ""
     source: str = "EQ Resource"
+    # True when EQ Resource marks the item Prestige (subscription-only).
+    prestige: bool = False
 
     def lore_key(self) -> str:
         if self.lore_group:

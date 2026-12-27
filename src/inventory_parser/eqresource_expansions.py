@@ -1,7 +1,9 @@
-"""EQ Resource expansion hosts with live raidarmor.php pages (dev scrapes + Raid BiS).
+"""EQ Resource expansion hosts for Raid BiS URL config.
 
 Favors of Fortune (FoF) is live; its host serves raidarmor.php, raidgear.php,
 and raidvendor.php. Its evolver cloaks are the Cloak of Fortune's Fool lore group.
+
+Catalog scrapes and EQGM-Web cache publishes live in **EQ Item Scraper**, not here.
 """
 
 from __future__ import annotations

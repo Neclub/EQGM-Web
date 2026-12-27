@@ -147,9 +147,11 @@ def _is_secondary_shield(gear_slot: str, parent_name: str | None) -> bool:
 
 
 def _weapon_slot_skip_note(gear_slot: str, parent_name: str | None) -> str | None:
-    """Primary always skipped; Secondary skipped unless parent is a shield."""
+    """Primary/Ammo always skipped; Secondary skipped unless parent is a shield."""
     if gear_slot == "Primary":
         return "Primary weapons ignored"
+    if gear_slot == "Ammo":
+        return "Ammo ignored for type 7/8 suggestions"
     if gear_slot == "Secondary" and not parent_name_is_shield(parent_name):
         return "Secondary weapons ignored (shield Secondary only)"
     return None
@@ -183,29 +185,13 @@ def _aug_rank_tuple(
     profile: ProfileId | None = None,
     peer: AugCandidate | None = None,
 ) -> tuple:
-    """
-    Sort key for one aug.
+    """Sort key for one aug (same weights whether or not ``peer`` is set).
 
-    When ``peer`` is set (upgrade vs current), drop Attack-adjacent combat weights
-    that only one side has populated — raidloot list rows often omit Heal /
-    Spell Damage / Clairvoyance while EQ Resource lookups include them.
+    Missing Spell Damage / Heal Amount / Clairvoyance count as 0. Dropping those
+    weights when only one side had them parsed made casters ignore Spell Damage
+    (weight 10) and rank by HP/AC instead.
     """
-    from inventory_parser.slot2_augs.weights import resolve_weights, score_aug
-
-    weights = resolve_weights(
-        class_abbr,
-        gear_slot,
-        secondary_is_shield=secondary_is_shield,
-        profile=profile or aug.profile,
-    )
-    if peer is not None:
-        left = aug.effective_stats()
-        right = peer.effective_stats()
-        for key in ("heal_amount", "spell_damage", "clairvoyance"):
-            if not left.get(key) or not right.get(key):
-                weights.pop(key, None)
-        score = score_aug(aug, weights)
-        return (-score, -aug.hp, -aug.ac, aug.name.casefold())
+    _ = peer  # kept for call-site compatibility
     return rank_key(
         aug,
         class_abbr,
@@ -654,7 +640,7 @@ def pick_best_for_slot(
     secondary_is_shield: bool = False,
 ) -> AugCandidate | None:
     """Best aug for one slot, skipping unavailable item ids and lore-group siblings."""
-    if gear_slot == "Primary":
+    if gear_slot == "Primary" or gear_slot == "Ammo":
         return None
     if gear_slot == "Secondary" and not secondary_is_shield:
         return None

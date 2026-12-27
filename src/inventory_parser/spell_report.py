@@ -7,11 +7,13 @@ from dataclasses import dataclass, field
 from pathlib import Path
 
 from inventory_parser.team_report import TeamGearReport
+from inventory_parser.gear_mode import uses_rank1_spells_only
 from inventory_parser.missing_spells import (
     MissingSpellLine,
     counts_as_missing_rk3,
     discover_missing_spells_for_inventories,
     lacks_rank_suffix,
+    normalize_spell_display_name,
     normalize_spell_rank_iii,
     parse_missing_spells_file,
     spell_path_for_persona,
@@ -74,6 +76,7 @@ def build_spell_rune_report(
     inventory_paths: list[Path] | None = None,
     extra_spell_paths: list[Path] | None = None,
     discovery_warnings: list[str] | None = None,
+    gear_mode: str | None = None,
 ) -> SpellRuneReport | None:
     """
     Build spell rune data for team characters.
@@ -128,10 +131,14 @@ def build_spell_rune_report(
             )
             continue
 
+        rank1_only = uses_rank1_spells_only(gear_mode)
         candidates: dict[tuple[int, str], MissingSpellLine] = {}
         for line in parse_missing_spells_file(spell_path):
             tier = rune_tier_for_level(line.level, config)
             if tier is None:
+                continue
+            # F2P may only scribe Rank 1: skip missing Rk. II / Rk. III upgrades.
+            if rank1_only and not lacks_rank_suffix(line.name):
                 continue
             if not counts_as_missing_rk3(line.name):
                 # Rank 1 is listed by name only (no "Rk. I"). Include when the
@@ -158,11 +165,13 @@ def build_spell_rune_report(
             assert tier is not None
             block = block_for_level(line.level, config)
             assert block is not None
-            display_name = normalize_spell_rank_iii(line.name)
+            display_name = normalize_spell_display_name(line.name, gear_mode=gear_mode)
+            # Catalog keys are Rk. III even when F2P displays the Rank 1 name.
+            catalog_name = normalize_spell_rank_iii(line.name)
             spell_id = lookup_spell_id(
                 char_gear.class_abbr,
                 line.level,
-                display_name,
+                catalog_name,
                 catalog=catalog,
             )
             entry = MissingRankIII(
@@ -177,19 +186,19 @@ def build_spell_rune_report(
                 expansion=lookup_expansion_label(
                     char_gear.class_abbr,
                     line.level,
-                    display_name,
+                    catalog_name,
                     catalog=catalog,
                 ),
                 not_purchased=lacks_rank_suffix(line.name),
                 eqresource_url=eqresource_spell_url(
                     spell_id,
-                    display_name,
+                    catalog_name,
                     class_abbr=char_gear.class_abbr,
                     level=line.level,
                 ),
             )
             report.entries.append(entry)
-            if entry.expansion:
+            if entry.expansion and not rank1_only:
                 counts[pk][entry.expansion][tier] += 1
 
     report.entries.sort(

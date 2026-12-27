@@ -18,6 +18,7 @@ const state = {
   weightsClassKey: null,
   guiTheme: "current",
   targetExpansion: "Favors of Fortune",
+  gearMode: "raid",
   expansionChoices: [],
   generating: false,
   sessionId: null,
@@ -113,6 +114,9 @@ async function webApi(method, ...args) {
     case "set_target_expansion":
       saveLocalPrefs({ targetExpansion: args[0] });
       return { targetExpansion: args[0] };
+    case "set_gear_mode":
+      saveLocalPrefs({ gearMode: args[0] });
+      return { gearMode: normalizeGearMode(args[0]) };
     case "get_class_weight_defaults":
       return apiFetch(
         `/api/class-weights?${new URLSearchParams({
@@ -150,6 +154,7 @@ async function webApi(method, ...args) {
     case "tier_legend": {
       const params = new URLSearchParams();
       if (args[0]) params.set("target_expansion", args[0]);
+      if (args[1]) params.set("gear_mode", args[1]);
       const query = params.toString();
       return apiFetch(`/api/tier-legend${query ? `?${query}` : ""}`);
     }
@@ -160,6 +165,7 @@ async function webApi(method, ...args) {
           key: args[0],
           value: args[1],
           targetExpansion: args[2] || state.targetExpansion || null,
+          gearMode: args[3] || state.gearMode || null,
         },
       });
       if (result && result.colors) {
@@ -171,7 +177,10 @@ async function webApi(method, ...args) {
     case "reset_tier_colors": {
       const result = await apiFetch("/api/tier-colors/reset", {
         method: "POST",
-        json: { targetExpansion: args[0] || state.targetExpansion || null },
+        json: {
+          targetExpansion: args[0] || state.targetExpansion || null,
+          gearMode: args[1] || state.gearMode || null,
+        },
       });
       state.tierColorOverrides = null;
       saveLocalPrefs({ tierColors: null });
@@ -225,6 +234,7 @@ async function startGenerateJob(config) {
     characterColumnOrder: config.characterColumnOrder || null,
     tierColors: prefs.tierColors || state.tierColorOverrides || null,
     targetExpansion: config.targetExpansion || state.targetExpansion || null,
+    gearMode: config.gearMode || state.gearMode || "raid",
   };
   const started = await apiFetch("/api/generate", { method: "POST", json: body });
   if (!started || !started.jobId) {
@@ -575,6 +585,38 @@ async function setTargetExpansion(name, { persist = true } = {}) {
   syncSlot2Options();
 }
 
+function normalizeGearMode(value) {
+  const text = String(value || "").trim().toLowerCase();
+  if (text === "group" || text === "f2p" || text === "raid") return text;
+  return "raid";
+}
+
+function fillGearModeSelect() {
+  const sel = $("gearMode");
+  if (!sel) return;
+  sel.value = normalizeGearMode(state.gearMode);
+}
+
+async function setGearMode(mode, { persist = true } = {}) {
+  const normalized = normalizeGearMode(mode);
+  state.gearMode = normalized;
+  const sel = $("gearMode");
+  if (sel && sel.value !== normalized) sel.value = normalized;
+  if (persist) {
+    try {
+      const result = await api("set_gear_mode", normalized);
+      if (result && result.gearMode) {
+        state.gearMode = normalizeGearMode(result.gearMode);
+        if (sel) sel.value = state.gearMode;
+      }
+    } catch (_) {
+      /* preference save is best-effort */
+    }
+  }
+  refreshUI();
+  void loadTierColorPanel();
+}
+
 let eventsBound = false;
 let startupUpdateChecked = false;
 
@@ -583,9 +625,11 @@ async function initApp() {
   const local = loadLocalPrefs();
   if (local.guiTheme) state.guiTheme = themeId(local.guiTheme);
   if (local.targetExpansion) state.targetExpansion = local.targetExpansion;
+  if (local.gearMode) state.gearMode = normalizeGearMode(local.gearMode);
   fillThemeSelect($("guiTheme"), state.guiTheme);
   applyGuiTheme(state.guiTheme);
   fillExpansionSelect();
+  fillGearModeSelect();
   bindEvents();
   refreshUI();
 
@@ -609,9 +653,14 @@ async function initApp() {
     if (!local.targetExpansion && prefs && prefs.defaultTargetExpansion) {
       state.targetExpansion = prefs.defaultTargetExpansion;
     }
+    if (!local.gearMode && prefs && prefs.defaultGearMode) {
+      state.gearMode = normalizeGearMode(prefs.defaultGearMode);
+    }
     fillExpansionSelect();
+    fillGearModeSelect();
   } catch (_) {
     fillExpansionSelect();
+    fillGearModeSelect();
   }
 
   // Restore tier colors from localStorage onto the server session settings
@@ -699,6 +748,12 @@ function bindEvents() {
   if (expansionSel) {
     expansionSel.addEventListener("change", () => {
       void setTargetExpansion(expansionSel.value);
+    });
+  }
+  const gearModeSel = $("gearMode");
+  if (gearModeSel) {
+    gearModeSel.addEventListener("change", () => {
+      void setGearMode(gearModeSel.value);
     });
   }
   $("includeAnniversary").addEventListener("change", () => {
@@ -1156,6 +1211,10 @@ async function generateReport() {
 
   const expansionSel = $("targetExpansion");
   if (expansionSel && expansionSel.value) state.targetExpansion = expansionSel.value;
+  const gearModeSel = $("gearMode");
+  if (gearModeSel && gearModeSel.value) {
+    state.gearMode = normalizeGearMode(gearModeSel.value);
+  }
   const allowAugOptions = targetAllowsAugOptions(state.targetExpansion);
   if (!allowAugOptions) {
     state.includeAnniversary = false;
@@ -1182,10 +1241,13 @@ async function generateReport() {
     includeRaidBis: state.includeRaidBis,
     includeAnniversary: state.includeAnniversary,
     targetExpansion: state.targetExpansion,
+    gearMode: normalizeGearMode(state.gearMode),
     advancedWeights: !!useAdvanced,
     sessionWeights: useAdvanced ? { ...(state.weightEdits || {}) } : null,
     characterColumnOrder: state.roster.map((e) => e.personaKey),
   };
+
+  void setGearMode(state.gearMode, { persist: true });
 
   try {
     await api("generate_report", config);
@@ -1322,7 +1384,12 @@ async function updateStatus() {
   if (state.includeSlot2) text += " • Type 7/8 Augs";
   if (state.includeType5) text += " • Type 5 Augs";
   if (state.includeType18) text += " • Type 18/19 Augs";
-  if (state.includeRaidBis) text += " • Raid BiS";
+  if (state.includeRaidBis) {
+    const mode = normalizeGearMode(state.gearMode);
+    const bisLabel =
+      mode === "group" ? "Group BiS" : mode === "f2p" ? "F2P BiS" : "Raid BiS";
+    text += ` • ${bisLabel}`;
+  }
   status.textContent = text;
 }
 
@@ -1336,6 +1403,8 @@ function setGenerating(on) {
   $("btnClear").disabled = on;
   const expansionSel = $("targetExpansion");
   if (expansionSel) expansionSel.disabled = on;
+  const gearModeSel = $("gearMode");
+  if (gearModeSel) gearModeSel.disabled = on;
   const themeSel = $("guiTheme");
   if (themeSel) themeSel.disabled = on;
   renderRoster();
@@ -1756,7 +1825,8 @@ async function showAbout() {
 }
 
 async function showHelpTiers() {
-  const data = await api("tier_legend", state.targetExpansion);
+  const data = await api("tier_legend", state.targetExpansion, state.gearMode);
+  const modeLabel = { raid: "Raid", group: "Group", f2p: "F2P" }[normalizeGearMode(state.gearMode)];
   const rows = (data.rows || []).map((r) => `
     <div class="legend-row">
       <div class="legend-swatch" style="background:#${escapeHtml(String(r.color || ""))}"></div>
@@ -1767,7 +1837,7 @@ async function showHelpTiers() {
     <div class="modal wide">
       <div class="modal-header"><h2>Gear tier colors</h2></div>
       <div class="modal-body">
-        <p style="color:var(--muted);font-size:12px;margin-top:0">Semantic tier buckets for <strong>${escapeHtml(state.targetExpansion)}</strong> as current. Team Gear and Gear T-Level use the same cell colors.${data.isCustom ? " Showing your custom palette." : ""}</p>
+        <p style="color:var(--muted);font-size:12px;margin-top:0">Semantic tier buckets for <strong>${escapeHtml(state.targetExpansion)}</strong> as current (<strong>${escapeHtml(modeLabel)}</strong> BiS catalog). Team Gear and Gear T-Level use the same cell colors.${data.isCustom ? " Showing your custom palette." : ""}</p>
         ${rows}
         <p style="margin-top:12px;font-size:12px;color:var(--muted)">
           Evolver: equipped items whose inventory file includes the final augment row. Tier is resolved first;
@@ -1789,7 +1859,7 @@ async function loadTierColorPanel() {
   if (!grid) return;
   let data;
   try {
-    data = await api("tier_legend", state.targetExpansion);
+    data = await api("tier_legend", state.targetExpansion, state.gearMode);
   } catch (_) {
     return;
   }
@@ -1818,7 +1888,9 @@ function renderTierColorPanel(data) {
       const key = input.getAttribute("data-tier-key");
       if (!key) return;
       try {
-        const result = await api("set_tier_color", key, input.value, state.targetExpansion);
+        const result = await api(
+          "set_tier_color", key, input.value, state.targetExpansion, state.gearMode
+        );
         applyTierColorPanelResult(result);
       } catch (err) {
         showToast(err && err.message ? err.message : String(err), true);
@@ -1842,7 +1914,7 @@ function applyTierColorPanelResult(result) {
 
 async function resetTierColorsFromPanel() {
   try {
-    const result = await api("reset_tier_colors", state.targetExpansion);
+    const result = await api("reset_tier_colors", state.targetExpansion, state.gearMode);
     applyTierColorPanelResult(result);
   } catch (err) {
     showToast(err && err.message ? err.message : String(err), true);

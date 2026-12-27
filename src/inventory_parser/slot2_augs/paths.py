@@ -26,28 +26,41 @@ CACHE_FILENAMES: tuple[str, ...] = (
     "fof_type5_catalog.json",
     "fof_type7_catalog.json",
 )
-# SoR uses raid_bis_catalog.json; other expansions use raid_bis_catalog_{slug}.json.
+# SoR uses raid_bis_catalog.json; other expansions use raid_bis_catalog_{slug}.json. Group BiS uses group_bis_catalog*.json.
 _RAID_BIS_CATALOG_NAME_RE = re.compile(
     r"^raid_bis_catalog(?:_[a-z0-9]+)?\.json$",
+    re.IGNORECASE,
+)
+_GROUP_BIS_CATALOG_NAME_RE = re.compile(
+    r"^group_bis_catalog(?:_[a-z0-9]+)?\.json$",
     re.IGNORECASE,
 )
 ICON_CACHE_DIRNAME = "item_icons"
 
 
 def is_cache_json_filename(name: str) -> bool:
-    """True for fixed CACHE_FILENAMES or per-expansion raid_bis_catalog_*.json."""
+    """True for fixed CACHE_FILENAMES or per-expansion raid/group bis catalogs."""
     if name in CACHE_FILENAMES:
         return True
-    return bool(_RAID_BIS_CATALOG_NAME_RE.fullmatch(name or ""))
+    return is_raid_bis_catalog_filename(name) or is_group_bis_catalog_filename(name)
 
 
 def is_raid_bis_catalog_filename(name: str) -> bool:
     return bool(_RAID_BIS_CATALOG_NAME_RE.fullmatch(name or ""))
 
 
+def is_group_bis_catalog_filename(name: str) -> bool:
+    return bool(_GROUP_BIS_CATALOG_NAME_RE.fullmatch(name or ""))
+
+
 def list_raid_bis_catalog_files(root: Path | None = None) -> list[Path]:
     base = root if root is not None else appdata_dir()
     return sorted(base.glob("raid_bis_catalog*.json"))
+
+
+def list_group_bis_catalog_files(root: Path | None = None) -> list[Path]:
+    base = root if root is not None else appdata_dir()
+    return sorted(base.glob("group_bis_catalog*.json"))
 
 
 def appdata_dir() -> Path:
@@ -74,8 +87,10 @@ def clear_disk_caches() -> dict:
     deleted: list[str] = []
     errors: list[str] = []
 
+    # Fixed names plus any raid/group_bis_catalog_{slug}.json expansions.
     to_delete = {root / name for name in CACHE_FILENAMES}
     to_delete.update(list_raid_bis_catalog_files(root))
+    to_delete.update(list_group_bis_catalog_files(root))
     for path in sorted(to_delete, key=lambda item: item.name.casefold()):
         if not path.exists():
             continue

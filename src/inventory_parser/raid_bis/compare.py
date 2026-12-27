@@ -23,7 +23,7 @@ from inventory_parser.slot2_augs.profiles import CLASS_TO_PROFILE, PROFILE_FOCUS
 from inventory_parser.slot2_augs.weights import resolve_weights
 from inventory_parser.team_report import CharacterGear
 
-SlotStatus = Literal["empty", "bis", "upgrade", "unknown", "weapon"]
+SlotStatus = Literal["empty", "bis", "upgrade", "lower", "unknown", "weapon"]
 
 TANK_CLASSES: frozenset[str] = frozenset({"WAR", "PAL", "SHD"})
 NO_MANA_CLASSES: frozenset[str] = frozenset({"WAR", "ROG", "MNK", "BER"})
@@ -401,11 +401,16 @@ def _normalize_icon_id(raw: str | int | None) -> str | None:
     return icon_id or None
 
 
+def _paperdoll_keeps_equipped(status: str) -> bool:
+    """True when the paper doll should show the equipped item, not the catalog pick."""
+    return status in ("bis", "weapon", "lower")
+
+
 def paperdoll_display_name(slot: SlotComparison) -> str | None:
     """Item name the paper doll shows for this slot (empty cells return None)."""
     name = (
         slot.current_name
-        if slot.status in ("bis", "weapon")
+        if _paperdoll_keeps_equipped(slot.status)
         else (slot.recommended_name or slot.current_name)
     )
     name = (name or "").strip()
@@ -416,7 +421,7 @@ def paperdoll_icon_id(slot: SlotComparison) -> str | None:
     """Icon id the paper doll uses for this slot."""
     raw = (
         slot.current_icon_id
-        if slot.status in ("bis", "weapon")
+        if _paperdoll_keeps_equipped(slot.status)
         else (slot.recommended_icon_id or slot.current_icon_id)
     )
     return _normalize_icon_id(raw)
@@ -475,7 +480,7 @@ def _score_gain(
     gear_slot: str,
     status: SlotStatus,
 ) -> float:
-    if status == "bis" or not recommended_stats:
+    if status in ("bis", "lower") or not recommended_stats:
         return 0.0
     weights = resolve_weights(class_abbr, gear_slot)
     return score_stats(recommended_stats, weights) - score_stats(current_stats, weights)
@@ -488,7 +493,7 @@ def _pet_focus_score_gain(
     status: SlotStatus,
 ) -> float:
     """EM level delta for the pinned pet ear (stats are ignored for ranking)."""
-    if status == "bis":
+    if status in ("bis", "lower"):
         return 0.0
     rec_em = recommended.enhanced_minion_level()
     cur_em = current.enhanced_minion_level() if current is not None else 0
@@ -590,10 +595,14 @@ def compare_character(
     vendor: RaidVendorCatalog | None = None,
     previous_ear_ids: frozenset[int] | set[int] | None = None,
     previous_vendor: RaidVendorCatalog | None = None,
+    gear_mode: str | None = None,
 ) -> CharacterRaidBis:
+    from inventory_parser.gear_mode import bis_section_title
+
     equipped_stats = equipped_stats or {}
     prev_ear_ids = frozenset(previous_ear_ids or ())
     class_abbr = (character.class_abbr or "").strip().upper() or None
+    section = bis_section_title(gear_mode)
     loadout = build_ideal_loadout(
         catalog, class_abbr=class_abbr, equipped=character.slots
     )
@@ -669,28 +678,61 @@ def compare_character(
 
         if recommended is None:
             status: SlotStatus = "unknown"
-            note = "No current-expansion raid item found for this slot/class."
+            note = f"No current-expansion {section} item found for this slot/class."
+            gain = 0.0
         elif current is None or current.item_id <= 0:
             status = "empty"
             note = "No item equipped."
             changed += 1
             delta_rows.append(deltas)
+            if pet_focus and recommended is not None:
+                gain = _pet_focus_score_gain(
+                    current_known, recommended, status=status
+                )
+            else:
+                gain = _score_gain(
+                    current_stats,
+                    rec_stats,
+                    class_abbr=class_abbr,
+                    gear_slot=slot,
+                    status=status,
+                )
         elif current.item_id == recommended.item_id:
             status = "bis"
             note = "Already best in slot."
             deltas = {}
+            gain = 0.0
         else:
-            status = "upgrade"
-            note = ""
-            changed += 1
-            delta_rows.append(deltas)
+            # Score first: only call it an upgrade when the catalog pick is better.
+            if pet_focus:
+                gain = _pet_focus_score_gain(
+                    current_known, recommended, status="upgrade"
+                )
+            else:
+                gain = _score_gain(
+                    current_stats,
+                    rec_stats,
+                    class_abbr=class_abbr,
+                    gear_slot=slot,
+                    status="upgrade",
+                )
+            if gain > 0:
+                status = "upgrade"
+                note = ""
+                changed += 1
+                delta_rows.append(deltas)
+            else:
+                status = "lower"
+                note = "Equipped scores higher than the catalog pick."
+                deltas = {}
+                gain = 0.0
 
         from_previous = bool(
             recommended is not None and recommended.item_id in prev_ear_ids
         )
         if pet_focus:
             note = (note + " " if note else "") + "Required pet focus."
-        if from_previous:
+        if from_previous and status != "lower":
             note = (
                 (note + " " if note else "")
                 + "Previous-expansion ear (better weighted stats)."
@@ -701,19 +743,6 @@ def compare_character(
                 + "Waist is a personal choice among Overdrive Punch, "
                 "Treaded Boon of Potential, and Crippling Slicer."
             ).strip()
-
-        if pet_focus and recommended is not None:
-            gain = _pet_focus_score_gain(
-                current_known, recommended, status=status
-            )
-        else:
-            gain = _score_gain(
-                current_stats,
-                rec_stats,
-                class_abbr=class_abbr,
-                gear_slot=slot,
-                status=status,
-            )
 
         cost, vendor_name, vendor_id, curr_name, curr_icon = _vendor_fields(
             recommended, slot, _vendor_for_item(recommended)

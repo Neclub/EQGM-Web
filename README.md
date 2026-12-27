@@ -77,7 +77,7 @@ On Render’s free plan the disk is still ephemeral: growth while the instance i
 
 1. In EverQuest, run `/outputfile inventory` (and optionally MissingSpells / Achievements) on each character.
 2. On the web app, **Upload files** (or drag `.txt` files onto the roster).
-3. Select characters, set export options, click **Generate Report**.
+3. Select characters, set **Gear up to** and **Gear options** (Raid / Group / F2P), then click **Generate Report**.
 4. The **HTML download starts automatically** when generation finishes. The temp report is deleted after download (and older reports for the same session are cleared when you generate again).
 
 No accounts. Do not upload files you are not allowed to share.

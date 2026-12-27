@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 from inventory_parser import __version__
+from inventory_parser.gear_mode import bis_section_title
 from inventory_parser.items import EQRESOURCE_ITEM_URL
 from inventory_parser.raid_bis.build import RaidBisExport
 from inventory_parser.raid_bis.compare import display_delta_keys, format_stat_deltas
@@ -133,8 +134,11 @@ def serialize_raid_bis_section(bundle: RaidBisExport) -> dict:
         elif "ls.eqresource.com" in joined:
             currency_name = "Laurion Coin"
 
+    section = bis_section_title(getattr(bundle, "gear_mode", None))
     return {
-        "reportTitle": f"{title_name} Raid BiS",
+        "reportTitle": f"{title_name} {section}",
+        "sectionTitle": section,
+        "gearMode": getattr(bundle, "gear_mode", "raid"),
         "expansion": bundle.expansion,
         "appVersion": __version__,
         "warnings": bundle.warnings,

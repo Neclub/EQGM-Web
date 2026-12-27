@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import re
+from html import unescape
 
 from inventory_parser.eqresource_expansions import SPELL_EXPANSION_BY_IMAGE
 from inventory_parser.missing_spells import strip_spell_rank
@@ -98,7 +99,7 @@ def parse_spell_search_html(
             link = SPELL_LINK_RE.search(row)
             if not link:
                 continue
-            name = link.group("name").strip()
+            name = unescape(link.group("name")).strip()
             if not RK_III_RE.search(name):
                 continue
             img_match = None

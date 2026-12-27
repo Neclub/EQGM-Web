@@ -187,6 +187,7 @@ def build_type5_export(
     catalog_html_by_page: dict[int, str] | None = None,
     catalog_item_html_by_id: dict[int, str] | None = None,
     fetch_catalog: bool | None = None,
+    gear_mode: str | None = None,
     on_progress: ProgressFn | None = None,
 ) -> Type5Export:
     """Collect equipped type 5 augs (and Empty holes) for the HTML/Excel report.
@@ -290,6 +291,9 @@ def build_type5_export(
             warnings.append(f"Type 5 recommendations unavailable ({exc}).")
         report_progress(on_progress, "Fetching Type 5 list from EQ Resource…", 0.95, 0.99, 1, 1)
     catalog = catalog or []
+    from inventory_parser.gear_mode import without_prestige
+
+    catalog = without_prestige(list(catalog), mode=gear_mode)
 
     characters: list[CharacterType5Report] = []
     servers: list[str] = []

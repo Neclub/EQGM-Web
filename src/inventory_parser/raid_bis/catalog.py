@@ -43,6 +43,7 @@ from inventory_parser.http_fetch import http_get_text
 from inventory_parser.slot2_augs.paths import appdata_dir
 
 CACHE_FILENAME = "raid_bis_catalog.json"
+GROUP_CACHE_FILENAME = "group_bis_catalog.json"
 ITEM_CACHE_FILENAME = "raid_bis_item_cache.json"
 ITEM_CACHE_VERSION = 10
 # Local caches written before lean statBlocks still ship as v9.
@@ -90,6 +91,8 @@ _SKIP_NAME_RE = re.compile(
     r"diminished|riven arcana|emblem of|crate of|armor lining|fractured armor",
     re.IGNORECASE,
 )
+# EQ Resource groupgear placeholder rows (e.g. "all charm", "all finger //GGMM AC").
+_PLACEHOLDER_NAME_RE = re.compile(r"(?i)^\s*all\s+|//")
 _HEADER_TO_STAT = {
     "ac": "ac",
     "hp": "hp",
@@ -107,11 +110,16 @@ _HEADER_TO_STAT = {
 }
 
 
-def cache_path(expansion: str | None = None) -> Path:
+def cache_path(expansion: str | None = None, *, gear_mode: str | None = None) -> Path:
+    from inventory_parser.gear_mode import uses_group_catalog
     from inventory_parser.target_expansion import normalize_target_expansion, raid_bis_config
 
     cfg = raid_bis_config(normalize_target_expansion(expansion or _DEFAULT_EXPANSION))
     slug = (cfg or {}).get("slug") or "sor"
+    if uses_group_catalog(gear_mode):
+        if slug == "sor":
+            return appdata_dir() / GROUP_CACHE_FILENAME
+        return appdata_dir() / f"group_bis_catalog_{slug}.json"
     if slug == "sor":
         return appdata_dir() / CACHE_FILENAME
     return appdata_dir() / f"raid_bis_catalog_{slug}.json"
@@ -214,11 +222,12 @@ def _save_json(path: Path, data: dict) -> None:
 
 
 def should_skip_name(name: str) -> bool:
-    """True when a catalog row should not be recommended as Raid BiS.
+    """True when a catalog row should not be recommended as Raid/Group BiS.
 
     Not used when hydrating an item the character is already wearing.
     """
-    return bool(_SKIP_NAME_RE.search(name or ""))
+    text = name or ""
+    return bool(_SKIP_NAME_RE.search(text) or _PLACEHOLDER_NAME_RE.search(text))
 
 
 def _is_raidarmor_stub_name(name: str) -> bool:
@@ -655,6 +664,7 @@ def merge_hydrated(base: RaidGearCandidate, extra: RaidGearCandidate) -> RaidGea
         focus=focus or "",
         effect=effect or "",
         source=_prefer_source(base.source, extra.source),
+        prestige=bool(base.prestige or extra.prestige),
     )
 
 
@@ -764,6 +774,7 @@ def _candidate_to_dict(item: RaidGearCandidate) -> dict:
         "focus": item.focus,
         "effect": item.effect,
         "source": item.source,
+        "prestige": bool(item.prestige),
     }
 
 
@@ -784,6 +795,7 @@ def _candidate_from_dict(raw: dict) -> RaidGearCandidate:
         focus=str(raw.get("focus") or ""),
         effect=str(raw.get("effect") or ""),
         source=str(raw.get("source") or "EQ Resource"),
+        prestige=bool(raw.get("prestige")),
     )
 
 
@@ -846,6 +858,79 @@ def _item_cache_classes_stale(entry: dict | None, item: RaidGearCandidate) -> bo
     return cached.classes != item.classes
 
 
+def _fetch_group_catalog(
+    *,
+    gear_mode: str,
+    allow_network: bool = True,
+    item_html_by_id: dict[int, str] | None = None,
+    polite_delay_s: float = 0.05,
+    hydrate: bool = True,
+    on_status: StatusFn | None = None,
+    expansion: str | None = None,
+) -> RaidBisCatalog:
+    """Load Group/F2P BiS from AppData group_bis_catalog (seeded from EQGM-Web)."""
+    from inventory_parser.gear_mode import bis_section_title, filters_non_prestige
+
+    now = datetime.now(timezone.utc).isoformat()
+    title = bis_section_title(gear_mode)
+    path = cache_path(expansion, gear_mode=gear_mode)
+    cache = _load_json(path)
+    cached = cache.get("catalog") if isinstance(cache.get("catalog"), dict) else None
+    cached_items = cached.get("items") if isinstance(cached, dict) else None
+    if not isinstance(cached_items, list) or not cached_items:
+        warning = (
+            f"{title} catalog not found ({path.name})."
+        )
+        _emit_status(on_status, warning)
+        return RaidBisCatalog(
+            items=[],
+            fetched_at=now,
+            from_cache=False,
+            warning=warning,
+            urls=[],
+            vendor=None,
+        )
+
+    items = [_candidate_from_dict(d) for d in cached_items if isinstance(d, dict)]
+    if filters_non_prestige(gear_mode):
+        items = [item for item in items if not item.prestige]
+    urls = list(cached.get("urls") or [])
+    _emit_status(on_status, f"Using cached {title} catalog…")
+
+    by_id: dict[int, RaidGearCandidate] = {}
+    for item in items:
+        by_id.setdefault(item.item_id, item)
+
+    if hydrate:
+        hydrate_network = bool(allow_network)
+        hydrated = _hydrate_items(
+            list(by_id.values()),
+            item_html_by_id=item_html_by_id or {},
+            allow_network=hydrate_network,
+            skip_hydrated=True,
+            polite_delay_s=polite_delay_s,
+            on_status=on_status,
+        )
+        for item_id, extra in hydrated.items():
+            base = by_id.get(item_id)
+            if base is None:
+                by_id[item_id] = extra
+            else:
+                by_id[item_id] = merge_hydrated(base, extra)
+
+    ready = [i for i in by_id.values() if i.item_id > 0 and not should_skip_name(i.name)]
+    if filters_non_prestige(gear_mode):
+        ready = [item for item in ready if not item.prestige]
+    return RaidBisCatalog(
+        items=ready,
+        fetched_at=str(cached.get("fetched_at") or now),
+        from_cache=True,
+        warning=None,
+        urls=urls,
+        vendor=None,
+    )
+
+
 def fetch_catalog(
     *,
     force_refresh: bool = False,
@@ -856,8 +941,23 @@ def fetch_catalog(
     hydrate: bool = True,
     on_status: StatusFn | None = None,
     expansion: str | None = None,
+    gear_mode: str | None = None,
 ) -> RaidBisCatalog:
-    """Build the raid armor + jewelry catalog for the target expansion."""
+    """Build the raid/group armor + jewelry catalog for the target expansion."""
+    from inventory_parser.gear_mode import normalize_gear_mode, uses_group_catalog
+
+    mode = normalize_gear_mode(gear_mode)
+    if uses_group_catalog(mode):
+        return _fetch_group_catalog(
+            gear_mode=mode,
+            allow_network=allow_network,
+            item_html_by_id=item_html_by_id,
+            polite_delay_s=polite_delay_s,
+            hydrate=hydrate,
+            on_status=on_status,
+            expansion=expansion,
+        )
+
     now = datetime.now(timezone.utc).isoformat()
     html_overrides = html_overrides or {}
     item_html_by_id = item_html_by_id or {}
@@ -872,6 +972,8 @@ def fetch_catalog(
     items: list[RaidGearCandidate] = []
     from_cache = False
     vendor: RaidVendorCatalog | None = None
+    # True when disk had a currency-only vendor object (blocks Missing Ores until refetched).
+    empty_vendor_stub = False
     use_overrides = bool(html_overrides)
     cached = cache.get("catalog") if not force_refresh else None
     cached_items = cached.get("items") if isinstance(cached, dict) else None
@@ -885,6 +987,10 @@ def fetch_catalog(
         from_cache = True
         urls = list(cached.get("urls") or urls)
         vendor = vendor_catalog_from_dict(cache.get("vendor"))
+        # Empty stub (currency only, no items) must not block a live vendor fetch.
+        if vendor is not None and not vendor.items:
+            vendor = None
+            empty_vendor_stub = True
         _emit_status(on_status, "Using cached Raid BiS catalog…")
     else:
         try:
@@ -1004,6 +1110,9 @@ def fetch_catalog(
                     f"Live EQ Resource raid catalog failed ({exc}); using cache."
                 )
                 vendor = vendor_catalog_from_dict(cache.get("vendor"))
+                if vendor is not None and not vendor.items:
+                    vendor = None
+                    empty_vendor_stub = True
                 _emit_status(on_status, "Using cached Raid BiS catalog…")
             else:
                 # EQ Resource is the only Raid BiS source: report the failure.
@@ -1058,10 +1167,14 @@ def fetch_catalog(
                 _backfill_item_cache_classes(list(by_id.values()))
 
     ready = [i for i in by_id.values() if i.item_id > 0 and not should_skip_name(i.name)]
-    if vendor is None:
+    if vendor is None or not vendor.items:
+        # Warm gear catalog: stay offline unless the disk vendor was an empty stub.
+        allow_vendor_network = allow_network and not html_overrides and (
+            empty_vendor_stub or not from_cache
+        )
         vendor = _load_vendor(
             html_overrides=html_overrides,
-            allow_network=allow_network and not html_overrides and not from_cache,
+            allow_network=allow_vendor_network,
             polite_delay_s=polite_delay_s,
             cache=cache,
             now=now,
@@ -1100,11 +1213,15 @@ def _load_vendor(
     if html:
         vendor = parse_raidvendor_html(html, url=vendor_url or "")
         vendor.fetched_at = now
-        if vendor.items or vendor.currency_name:
+        if vendor.items:
             return vendor
+        # Currency-only parse (no purchasable rows) is not usable for Missing Ores.
     if html_overrides or force_refresh:
         return None
-    return vendor_catalog_from_dict(cache.get("vendor"))
+    cached_vendor = vendor_catalog_from_dict(cache.get("vendor"))
+    if cached_vendor is not None and cached_vendor.items:
+        return cached_vendor
+    return None
 
 
 def _backfill_item_cache_classes(items: list[RaidGearCandidate]) -> None:

@@ -18,6 +18,7 @@ from inventory_parser.slot2_augs.aug_stats import clean_stats
 from inventory_parser.slot2_augs.eqresource_augs import (
     USER_AGENT,
     parse_eqresource_lore_group,
+    parse_eqresource_prestige_flag,
 )
 from inventory_parser.slot2_augs.eqresource_search import (
     EqrSearchRow,
@@ -126,6 +127,7 @@ class Type18CatalogEntry:
     item_lore: str | None
     anniversary: bool
     stats: dict[str, int] = field(default_factory=dict)
+    prestige: bool = False
 
 
 @dataclass
@@ -337,6 +339,7 @@ class _ItemMeta:
     item_lore: str | None
     aug_types: frozenset[int]
     extra_stats: dict[str, int] = field(default_factory=dict)
+    prestige: bool = False
 
 
 def _extra_stats_from_item_html(html: str) -> dict[str, int]:
@@ -371,6 +374,7 @@ def _parse_item_meta(html: str) -> _ItemMeta:
         item_lore=parse_item_lore(html),
         aug_types=parse_aug_slot_types(html),
         extra_stats=_extra_stats_from_item_html(html),
+        prestige=parse_eqresource_prestige_flag(html),
     )
 
 
@@ -417,6 +421,7 @@ def resolve_item_meta(
             or None,
             aug_types=types,
             extra_stats=clean_stats(entry.get("extra_stats") or {}),
+            prestige=bool(entry.get("prestige")),
         )
 
     for i, item_id in enumerate(unique, start=1):
@@ -462,6 +467,7 @@ def resolve_item_meta(
                 "item_lore": meta.item_lore,
                 "aug_types": sorted(meta.aug_types),
                 "extra_stats": dict(meta.extra_stats),
+                "prestige": bool(meta.prestige),
             }
             return item_id, meta, entry
         except (urllib.error.URLError, TimeoutError, OSError, ValueError):
@@ -643,6 +649,7 @@ def fetch_type18_catalog(
                 item_lore=meta.item_lore if meta else None,
                 anniversary=is_anniversary_aug(row.name),
                 stats=stats,
+                prestige=bool(meta.prestige) if meta else False,
             )
         )
 

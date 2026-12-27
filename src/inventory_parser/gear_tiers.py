@@ -6,6 +6,7 @@ import json
 import re
 from dataclasses import dataclass
 from functools import lru_cache
+from html import unescape
 from pathlib import Path
 
 from inventory_parser.evolver import EVOLVER_GAP_LABEL, EVOLVER_LABEL
@@ -252,7 +253,10 @@ def _vendor_name_to_code() -> dict[str, str]:
         payload = json.loads(path.read_text(encoding="utf-8"))
         tier_code = payload["tier_code"]
         for item in payload.get("items", []):
-            lookup[item["name"]] = tier_code
+            # Unescape so &#039; (etc.) from a bad scrape still match inventory names.
+            name = unescape(str(item.get("name") or "")).strip()
+            if name:
+                lookup[name] = tier_code
     return lookup
 
 

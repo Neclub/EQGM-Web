@@ -1,0 +1,7684 @@
+{
+ "source": "eqtraders.com",
+ "drops": {
+  "Apparitional Amice Fastener": {
+   "expansion": "NoS",
+   "kind": "gear",
+   "containers": [
+    {
+     "name": "Spiritually Faded Luclinite Amice of Adroitness",
+     "eqtc_id": 70675,
+     "outputs": [
+      {
+       "name": "Spectral Luclinite Amice of Adroitness",
+       "classes": []
+      }
+     ]
+    },
+    {
+     "name": "Spiritually Faded Luclinite Amice of Brilliance",
+     "eqtc_id": 70676,
+     "outputs": [
+      {
+       "name": "Spectral Luclinite Amice of Brilliance",
+       "classes": []
+      }
+     ]
+    },
+    {
+     "name": "Spiritually Faded Luclinite Amice of Vigor",
+     "eqtc_id": 70679,
+     "outputs": [
+      {
+       "name": "Spectral Luclinite Amice of Vigor",
+       "classes": []
+      }
+     ]
+    }
+   ]
+  },
+  "Apparitional Arm Armor Lining": {
+   "expansion": "NoS",
+   "kind": "armor",
+   "containers": [
+    {
+     "name": "Spiritually Faded Luclinite Arms Armor",
+     "eqtc_id": 70730,
+     "outputs": [
+      {
+       "name": "Spectral Luclinite Dragonbrood Armwraps",
+       "classes": [
+        "BST"
+       ]
+      },
+      {
+       "name": "Spectral Luclinite Exarch Vambraces",
+       "classes": [
+        "PAL"
+       ]
+      },
+      {
+       "name": "Spectral Luclinite Flameweaver Sleeves",
+       "classes": [
+        "MAG"
+       ]
+      },
+      {
+       "name": "Spectral Luclinite Frostfire Sleeves",
+       "classes": [
+        "WIZ"
+       ]
+      },
+      {
+       "name": "Spectral Luclinite Illuminator Vambraces",
+       "classes": [
+        "CLR"
+       ]
+      },
+      {
+       "name": "Spectral Luclinite Legionnaire Vambraces",
+       "classes": [
+        "WAR"
+       ]
+      },
+      {
+       "name": "Spectral Luclinite Lifewalker Armwraps",
+       "classes": [
+        "DRU"
+       ]
+      },
+      {
+       "name": "Spectral Luclinite Loremaster Vambraces",
+       "classes": [
+        "BRD"
+       ]
+      },
+      {
+       "name": "Spectral Luclinite Mindlock Sleeves",
+       "classes": [
+        "ENC"
+       ]
+      },
+      {
+       "name": "Spectral Luclinite Natureward Sleeves",
+       "classes": [
+        "RNG"
+       ]
+      },
+      {
+       "name": "Spectral Luclinite Shadowscale Sleeves",
+       "classes": [
+        "ROG"
+       ]
+      },
+      {
+       "name": "Spectral Luclinite Soulforge Armwraps",
+       "classes": [
+        "MNK"
+       ]
+      },
+      {
+       "name": "Spectral Luclinite Soulrender Vambraces",
+       "classes": [
+        "SHD"
+       ]
+      },
+      {
+       "name": "Spectral Luclinite Soulslayer Sleeves",
+       "classes": [
+        "NEC"
+       ]
+      },
+      {
+       "name": "Spectral Luclinite Spiritwalker Sleeves",
+       "classes": [
+        "SHM"
+       ]
+      },
+      {
+       "name": "Spectral Luclinite Warmonger Sleeves",
+       "classes": [
+        "BER"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "Apparitional Belt Buckle": {
+   "expansion": "NoS",
+   "kind": "gear",
+   "containers": [
+    {
+     "name": "Spiritually Faded Luclinite Belt of Adroitness",
+     "eqtc_id": 70657,
+     "outputs": [
+      {
+       "name": "Spectral Luclinite Belt of Adroitness",
+       "classes": []
+      }
+     ]
+    },
+    {
+     "name": "Spiritually Faded Luclinite Belt of Brilliance",
+     "eqtc_id": 70660,
+     "outputs": [
+      {
+       "name": "Spectral Luclinite Belt of Brilliance",
+       "classes": []
+      }
+     ]
+    },
+    {
+     "name": "Spiritually Faded Luclinite Belt of Vigor",
+     "eqtc_id": 70661,
+     "outputs": [
+      {
+       "name": "Spectral Luclinite Belt of Vigor",
+       "classes": []
+      }
+     ]
+    }
+   ]
+  },
+  "Apparitional Charm Polishing Cloth": {
+   "expansion": "NoS",
+   "kind": "gear",
+   "containers": [
+    {
+     "name": "Spiritually Faded Luclinite Charm of Brilliance",
+     "eqtc_id": 70776,
+     "outputs": [
+      {
+       "name": "Spectral Luclinite Charm of Brilliance",
+       "classes": []
+      }
+     ]
+    },
+    {
+     "name": "Spiritually Faded Luclinite Charm of Security",
+     "eqtc_id": 70779,
+     "outputs": [
+      {
+       "name": "Spectral Luclinite Charm of Security",
+       "classes": []
+      }
+     ]
+    },
+    {
+     "name": "Spiritually Faded Luclinite Charm of Vigor",
+     "eqtc_id": 70783,
+     "outputs": [
+      {
+       "name": "Spectral Luclinite Charm of Vigor",
+       "classes": []
+      }
+     ]
+    }
+   ]
+  },
+  "Apparitional Chest Armor Lining": {
+   "expansion": "NoS",
+   "kind": "armor",
+   "containers": [
+    {
+     "name": "Spiritually Faded Luclinite Chest Armor",
+     "eqtc_id": 70731,
+     "outputs": [
+      {
+       "name": "Spectral Luclinite Dragonbrood Tunic",
+       "classes": [
+        "BST"
+       ]
+      },
+      {
+       "name": "Spectral Luclinite Exarch Breastplate",
+       "classes": [
+        "PAL"
+       ]
+      },
+      {
+       "name": "Spectral Luclinite Flameweaver Robe",
+       "classes": [
+        "MAG"
+       ]
+      },
+      {
+       "name": "Spectral Luclinite Frostfire Robe",
+       "classes": [
+        "WIZ"
+       ]
+      },
+      {
+       "name": "Spectral Luclinite Illuminator Breastplate",
+       "classes": [
+        "CLR"
+       ]
+      },
+      {
+       "name": "Spectral Luclinite Legionnaire Breastplate",
+       "classes": [
+        "WAR"
+       ]
+      },
+      {
+       "name": "Spectral Luclinite Lifewalker Tunic",
+       "classes": [
+        "DRU"
+       ]
+      },
+      {
+       "name": "Spectral Luclinite Loremaster Breastplate",
+       "classes": [
+        "BRD"
+       ]
+      },
+      {
+       "name": "Spectral Luclinite Mindlock Robe",
+       "classes": [
+        "ENC"
+       ]
+      },
+      {
+       "name": "Spectral Luclinite Natureward Coat",
+       "classes": [
+        "RNG"
+       ]
+      },
+      {
+       "name": "Spectral Luclinite Shadowscale Coat",
+       "classes": [
+        "ROG"
+       ]
+      },
+      {
+       "name": "Spectral Luclinite Soulforge Tunic",
+       "classes": [
+        "MNK"
+       ]
+      },
+      {
+       "name": "Spectral Luclinite Soulrender Breastplate",
+       "classes": [
+        "SHD"
+       ]
+      },
+      {
+       "name": "Spectral Luclinite Soulslayer Robe",
+       "classes": [
+        "NEC"
+       ]
+      },
+      {
+       "name": "Spectral Luclinite Spiritwalker Coat",
+       "classes": [
+        "SHM"
+       ]
+      },
+      {
+       "name": "Spectral Luclinite Warmonger Coat",
+       "classes": [
+        "BER"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "Apparitional Cloak Fastener": {
+   "expansion": "NoS",
+   "kind": "gear",
+   "containers": [
+    {
+     "name": "Spiritually Faded Luclinite Cloak of Adroitness",
+     "eqtc_id": 70682,
+     "outputs": [
+      {
+       "name": "Spectral Luclinite Cloak of Adroitness",
+       "classes": []
+      }
+     ]
+    },
+    {
+     "name": "Spiritually Faded Luclinite Cloak of Brilliance",
+     "eqtc_id": 70685,
+     "outputs": [
+      {
+       "name": "Spectral Luclinite Cloak of Brilliance",
+       "classes": []
+      }
+     ]
+    },
+    {
+     "name": "Spiritually Faded Luclinite Cloak of Security",
+     "eqtc_id": 70689,
+     "outputs": [
+      {
+       "name": "Spectral Luclinite Cloak of Security",
+       "classes": []
+      }
+     ]
+    }
+   ]
+  },
+  "Apparitional Earring Clasp": {
+   "expansion": "NoS",
+   "kind": "gear",
+   "containers": [
+    {
+     "name": "Spiritually Faded Luclinite Earring of Adroitness",
+     "eqtc_id": 70454,
+     "outputs": [
+      {
+       "name": "Spectral Luclinite Earring of Adroitness",
+       "classes": []
+      }
+     ]
+    },
+    {
+     "name": "Spiritually Faded Luclinite Earring of Brilliance",
+     "eqtc_id": 70439,
+     "outputs": [
+      {
+       "name": "Spectral Luclinite Earring of Brilliance",
+       "classes": []
+      }
+     ]
+    },
+    {
+     "name": "Spiritually Faded Luclinite Earring of Vigor",
+     "eqtc_id": 70463,
+     "outputs": [
+      {
+       "name": "Spectral Luclinite Earring of Vigor",
+       "classes": []
+      }
+     ]
+    },
+    {
+     "name": "Summoner's Spiritually Faded Luclinite Earring",
+     "eqtc_id": 70445,
+     "outputs": [
+      {
+       "name": "Summoner's Spectral Luclinite Earring",
+       "classes": [
+        "BST",
+        "MAG",
+        "NEC"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "Apparitional Essence of Finesse": {
+   "expansion": "NoS",
+   "kind": "weapon",
+   "containers": [
+    {
+     "name": "Spiritually Faded Luclinite Athame",
+     "eqtc_id": 70748,
+     "outputs": [
+      {
+       "name": "Spectral Luclinite Athame",
+       "classes": [
+        "ENC",
+        "MAG",
+        "NEC",
+        "WIZ"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Spiritually Faded Luclinite Axe",
+     "eqtc_id": 70751,
+     "outputs": [
+      {
+       "name": "Spectral Luclinite Axe",
+       "classes": [
+        "BRD",
+        "RNG",
+        "ROG",
+        "WAR"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Spiritually Faded Luclinite Broadsword",
+     "eqtc_id": 70755,
+     "outputs": [
+      {
+       "name": "Spectral Luclinite Broadsword",
+       "classes": [
+        "WAR"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Spiritually Faded Luclinite Censer",
+     "eqtc_id": 70831,
+     "outputs": [
+      {
+       "name": "Spectral Luclinite Censer",
+       "classes": [
+        "CLR",
+        "DRU",
+        "SHM"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Spiritually Faded Luclinite Club",
+     "eqtc_id": 70835,
+     "outputs": [
+      {
+       "name": "Spectral Luclinite Club",
+       "classes": [
+        "BST",
+        "MNK"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Spiritually Faded Luclinite Flanged Mace",
+     "eqtc_id": 70843,
+     "outputs": [
+      {
+       "name": "Spectral Luclinite Flanged Mace",
+       "classes": [
+        "CLR",
+        "DRU",
+        "SHM"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Spiritually Faded Luclinite Hammer",
+     "eqtc_id": 70851,
+     "outputs": [
+      {
+       "name": "Spectral Luclinite Hammer",
+       "classes": [
+        "BRD",
+        "BST",
+        "MNK",
+        "RNG",
+        "ROG",
+        "WAR"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Spiritually Faded Luclinite Hooked Dagger",
+     "eqtc_id": 70756,
+     "outputs": [
+      {
+       "name": "Spectral Luclinite Hooked Dagger",
+       "classes": [
+        "BRD",
+        "BST",
+        "RNG",
+        "ROG",
+        "WAR"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Spiritually Faded Luclinite Katar",
+     "eqtc_id": 70758,
+     "outputs": [
+      {
+       "name": "Spectral Luclinite Katar",
+       "classes": [
+        "BST",
+        "MNK"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Spiritually Faded Luclinite Mace",
+     "eqtc_id": 70857,
+     "outputs": [
+      {
+       "name": "Spectral Luclinite Mace",
+       "classes": [
+        "BRD",
+        "BST",
+        "MNK",
+        "RNG",
+        "ROG",
+        "WAR"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Spiritually Faded Luclinite Rapier",
+     "eqtc_id": 70759,
+     "outputs": [
+      {
+       "name": "Spectral Luclinite Rapier",
+       "classes": [
+        "BRD",
+        "BST",
+        "RNG",
+        "ROG",
+        "WAR"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Spiritually Faded Luclinite Scimitar",
+     "eqtc_id": 71088,
+     "outputs": [
+      {
+       "name": "Spectral Luclinite Scimitar",
+       "classes": [
+        "DRU"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Spiritually Faded Luclinite Short Spear",
+     "eqtc_id": 70824,
+     "outputs": [
+      {
+       "name": "Spectral Luclinite Short Spear",
+       "classes": [
+        "SHM"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Spiritually Faded Luclinite Spiral Dagger",
+     "eqtc_id": 70767,
+     "outputs": [
+      {
+       "name": "Spectral Luclinite Spiral Dagger",
+       "classes": [
+        "ROG"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Spiritually Faded Luclinite Sword",
+     "eqtc_id": 70768,
+     "outputs": [
+      {
+       "name": "Spectral Luclinite Sword",
+       "classes": [
+        "BRD",
+        "RNG",
+        "ROG",
+        "WAR"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Spiritually Faded Luclinite Wand",
+     "eqtc_id": 70871,
+     "outputs": [
+      {
+       "name": "Spectral Luclinite Wand",
+       "classes": [
+        "ENC",
+        "MAG",
+        "NEC",
+        "WIZ"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Spiritually Faded Luclinite War Sword",
+     "eqtc_id": 70773,
+     "outputs": [
+      {
+       "name": "Spectral Luclinite War Sword",
+       "classes": [
+        "PAL",
+        "SHD"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "Apparitional Essence of Power": {
+   "expansion": "NoS",
+   "kind": "weapon",
+   "containers": [
+    {
+     "name": "Spiritually Faded Luclinite Arcane Staff",
+     "eqtc_id": 70825,
+     "outputs": [
+      {
+       "name": "Spectral Luclinite Arcane Staff",
+       "classes": [
+        "ENC",
+        "MAG",
+        "NEC",
+        "WIZ"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Spiritually Faded Luclinite Bardiche",
+     "eqtc_id": 70753,
+     "outputs": [
+      {
+       "name": "Spectral Luclinite Bardiche",
+       "classes": [
+        "BER",
+        "PAL",
+        "RNG",
+        "SHD",
+        "WAR"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Spiritually Faded Luclinite Fighting Staff",
+     "eqtc_id": 70839,
+     "outputs": [
+      {
+       "name": "Spectral Luclinite Fighting Staff",
+       "classes": [
+        "BST",
+        "MNK"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Spiritually Faded Luclinite Great Censer",
+     "eqtc_id": 70847,
+     "outputs": [
+      {
+       "name": "Spectral Luclinite Great Censer",
+       "classes": [
+        "CLR",
+        "DRU",
+        "SHM"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Spiritually Faded Luclinite Maul",
+     "eqtc_id": 70861,
+     "outputs": [
+      {
+       "name": "Spectral Luclinite Maul",
+       "classes": [
+        "BST",
+        "MNK",
+        "PAL",
+        "RNG",
+        "SHD",
+        "WAR"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Spiritually Faded Luclinite Poleaxe",
+     "eqtc_id": 71807,
+     "outputs": [
+      {
+       "name": "Spectral Luclinite Poleaxe",
+       "classes": [
+        "BER"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Spiritually Faded Luclinite Spear",
+     "eqtc_id": 70763,
+     "outputs": [
+      {
+       "name": "Spectral Luclinite Spear",
+       "classes": [
+        "BER",
+        "PAL",
+        "RNG",
+        "SHD",
+        "WAR"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Spiritually Faded Luclinite Two Headed Spear",
+     "eqtc_id": 70772,
+     "outputs": [
+      {
+       "name": "Spectral Luclinite Two Headed Spear",
+       "classes": [
+        "PAL",
+        "SHD"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "Apparitional Feet Armor Lining": {
+   "expansion": "NoS",
+   "kind": "armor",
+   "containers": [
+    {
+     "name": "Spiritually Faded Luclinite Feet Armor",
+     "eqtc_id": 70732,
+     "outputs": [
+      {
+       "name": "Spectral Luclinite Dragonbrood Boots",
+       "classes": [
+        "BST"
+       ]
+      },
+      {
+       "name": "Spectral Luclinite Exarch Boots",
+       "classes": [
+        "PAL"
+       ]
+      },
+      {
+       "name": "Spectral Luclinite Flameweaver Sandals",
+       "classes": [
+        "MAG"
+       ]
+      },
+      {
+       "name": "Spectral Luclinite Frostfire Sandals",
+       "classes": [
+        "WIZ"
+       ]
+      },
+      {
+       "name": "Spectral Luclinite Illuminator Boots",
+       "classes": [
+        "CLR"
+       ]
+      },
+      {
+       "name": "Spectral Luclinite Legionnaire Boots",
+       "classes": [
+        "WAR"
+       ]
+      },
+      {
+       "name": "Spectral Luclinite Lifewalker Boots",
+       "classes": [
+        "DRU"
+       ]
+      },
+      {
+       "name": "Spectral Luclinite Loremaster Boots",
+       "classes": [
+        "BRD"
+       ]
+      },
+      {
+       "name": "Spectral Luclinite Mindlock Sandals",
+       "classes": [
+        "ENC"
+       ]
+      },
+      {
+       "name": "Spectral Luclinite Natureward Boots",
+       "classes": [
+        "RNG"
+       ]
+      },
+      {
+       "name": "Spectral Luclinite Shadowscale Boots",
+       "classes": [
+        "ROG"
+       ]
+      },
+      {
+       "name": "Spectral Luclinite Soulforge Boots",
+       "classes": [
+        "MNK"
+       ]
+      },
+      {
+       "name": "Spectral Luclinite Soulrender Boots",
+       "classes": [
+        "SHD"
+       ]
+      },
+      {
+       "name": "Spectral Luclinite Soulslayer Sandals",
+       "classes": [
+        "NEC"
+       ]
+      },
+      {
+       "name": "Spectral Luclinite Spiritwalker Boots",
+       "classes": [
+        "SHM"
+       ]
+      },
+      {
+       "name": "Spectral Luclinite Warmonger Boots",
+       "classes": [
+        "BER"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "Apparitional Hand Armor Lining": {
+   "expansion": "NoS",
+   "kind": "armor",
+   "containers": [
+    {
+     "name": "Spiritually Faded Luclinite Hands Armor",
+     "eqtc_id": 70735,
+     "outputs": [
+      {
+       "name": "Spectral Luclinite Dragonbrood Gloves",
+       "classes": [
+        "BST"
+       ]
+      },
+      {
+       "name": "Spectral Luclinite Exarch Gauntlets",
+       "classes": [
+        "PAL"
+       ]
+      },
+      {
+       "name": "Spectral Luclinite Flameweaver Gloves",
+       "classes": [
+        "MAG"
+       ]
+      },
+      {
+       "name": "Spectral Luclinite Frostfire Gloves",
+       "classes": [
+        "WIZ"
+       ]
+      },
+      {
+       "name": "Spectral Luclinite Illuminator Gauntlets",
+       "classes": [
+        "CLR"
+       ]
+      },
+      {
+       "name": "Spectral Luclinite Legionnaire Gauntlets",
+       "classes": [
+        "WAR"
+       ]
+      },
+      {
+       "name": "Spectral Luclinite Lifewalker Gloves",
+       "classes": [
+        "DRU"
+       ]
+      },
+      {
+       "name": "Spectral Luclinite Loremaster Gauntlets",
+       "classes": [
+        "BRD"
+       ]
+      },
+      {
+       "name": "Spectral Luclinite Mindlock Gloves",
+       "classes": [
+        "ENC"
+       ]
+      },
+      {
+       "name": "Spectral Luclinite Natureward Gauntlets",
+       "classes": [
+        "RNG"
+       ]
+      },
+      {
+       "name": "Spectral Luclinite Shadowscale Gauntlets",
+       "classes": [
+        "ROG"
+       ]
+      },
+      {
+       "name": "Spectral Luclinite Soulforge Gloves",
+       "classes": [
+        "MNK"
+       ]
+      },
+      {
+       "name": "Spectral Luclinite Soulrender Gauntlets",
+       "classes": [
+        "SHD"
+       ]
+      },
+      {
+       "name": "Spectral Luclinite Soulslayer Gloves",
+       "classes": [
+        "NEC"
+       ]
+      },
+      {
+       "name": "Spectral Luclinite Spiritwalker Gauntlets",
+       "classes": [
+        "SHM"
+       ]
+      },
+      {
+       "name": "Spectral Luclinite Warmonger Gauntlets",
+       "classes": [
+        "BER"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "Apparitional Head Armor Lining": {
+   "expansion": "NoS",
+   "kind": "armor",
+   "containers": [
+    {
+     "name": "Spiritually Faded Luclinite Head Armor",
+     "eqtc_id": 70739,
+     "outputs": [
+      {
+       "name": "Spectral Luclinite Dragonbrood Cowl",
+       "classes": [
+        "BST"
+       ]
+      },
+      {
+       "name": "Spectral Luclinite Exarch Helm",
+       "classes": [
+        "PAL"
+       ]
+      },
+      {
+       "name": "Spectral Luclinite Flameweaver Cap",
+       "classes": [
+        "MAG"
+       ]
+      },
+      {
+       "name": "Spectral Luclinite Frostfire Cap",
+       "classes": [
+        "WIZ"
+       ]
+      },
+      {
+       "name": "Spectral Luclinite Illuminator Helm",
+       "classes": [
+        "CLR"
+       ]
+      },
+      {
+       "name": "Spectral Luclinite Legionnaire Helm",
+       "classes": [
+        "WAR"
+       ]
+      },
+      {
+       "name": "Spectral Luclinite Lifewalker Cowl",
+       "classes": [
+        "DRU"
+       ]
+      },
+      {
+       "name": "Spectral Luclinite Loremaster Helm",
+       "classes": [
+        "BRD"
+       ]
+      },
+      {
+       "name": "Spectral Luclinite Mindlock Cap",
+       "classes": [
+        "ENC"
+       ]
+      },
+      {
+       "name": "Spectral Luclinite Natureward Coif",
+       "classes": [
+        "RNG"
+       ]
+      },
+      {
+       "name": "Spectral Luclinite Shadowscale Coif",
+       "classes": [
+        "ROG"
+       ]
+      },
+      {
+       "name": "Spectral Luclinite Soulforge Cowl",
+       "classes": [
+        "MNK"
+       ]
+      },
+      {
+       "name": "Spectral Luclinite Soulrender Helm",
+       "classes": [
+        "SHD"
+       ]
+      },
+      {
+       "name": "Spectral Luclinite Soulslayer Cap",
+       "classes": [
+        "NEC"
+       ]
+      },
+      {
+       "name": "Spectral Luclinite Spiritwalker Coif",
+       "classes": [
+        "SHM"
+       ]
+      },
+      {
+       "name": "Spectral Luclinite Warmonger Coif",
+       "classes": [
+        "BER"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "Apparitional Idol Polishing Cloth": {
+   "expansion": "NoS",
+   "kind": "gear",
+   "containers": [
+    {
+     "name": "Spiritually Faded Luclinite Idol of Adroitness",
+     "eqtc_id": 70787,
+     "outputs": [
+      {
+       "name": "Spectral Luclinite Idol of Adroitness",
+       "classes": []
+      }
+     ]
+    },
+    {
+     "name": "Spiritually Faded Luclinite Idol of Brilliance",
+     "eqtc_id": 70791,
+     "outputs": [
+      {
+       "name": "Spectral Luclinite Idol of Brilliance",
+       "classes": []
+      }
+     ]
+    },
+    {
+     "name": "Spiritually Faded Luclinite Idol of Vigor",
+     "eqtc_id": 70793,
+     "outputs": [
+      {
+       "name": "Spectral Luclinite Idol of Vigor",
+       "classes": []
+      }
+     ]
+    }
+   ]
+  },
+  "Apparitional Leg Armor Lining": {
+   "expansion": "NoS",
+   "kind": "armor",
+   "containers": [
+    {
+     "name": "Spiritually Faded Luclinite Legs Armor",
+     "eqtc_id": 70741,
+     "outputs": [
+      {
+       "name": "Spectral Luclinite Dragonbrood Leggings",
+       "classes": [
+        "BST"
+       ]
+      },
+      {
+       "name": "Spectral Luclinite Exarch Greaves",
+       "classes": [
+        "PAL"
+       ]
+      },
+      {
+       "name": "Spectral Luclinite Flameweaver Pants",
+       "classes": [
+        "MAG"
+       ]
+      },
+      {
+       "name": "Spectral Luclinite Frostfire Pants",
+       "classes": [
+        "WIZ"
+       ]
+      },
+      {
+       "name": "Spectral Luclinite Illuminator Greaves",
+       "classes": [
+        "CLR"
+       ]
+      },
+      {
+       "name": "Spectral Luclinite Legionnaire Greaves",
+       "classes": [
+        "WAR"
+       ]
+      },
+      {
+       "name": "Spectral Luclinite Lifewalker Leggings",
+       "classes": [
+        "DRU"
+       ]
+      },
+      {
+       "name": "Spectral Luclinite Loremaster Greaves",
+       "classes": [
+        "BRD"
+       ]
+      },
+      {
+       "name": "Spectral Luclinite Mindlock Pants",
+       "classes": [
+        "ENC"
+       ]
+      },
+      {
+       "name": "Spectral Luclinite Natureward Leggings",
+       "classes": [
+        "RNG"
+       ]
+      },
+      {
+       "name": "Spectral Luclinite Shadowscale Leggings",
+       "classes": [
+        "ROG"
+       ]
+      },
+      {
+       "name": "Spectral Luclinite Soulforge Leggings",
+       "classes": [
+        "MNK"
+       ]
+      },
+      {
+       "name": "Spectral Luclinite Soulrender Greaves",
+       "classes": [
+        "SHD"
+       ]
+      },
+      {
+       "name": "Spectral Luclinite Soulslayer Pants",
+       "classes": [
+        "NEC"
+       ]
+      },
+      {
+       "name": "Spectral Luclinite Spiritwalker Leggings",
+       "classes": [
+        "SHM"
+       ]
+      },
+      {
+       "name": "Spectral Luclinite Warmonger Leggings",
+       "classes": [
+        "BER"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "Apparitional Mask Fastener": {
+   "expansion": "NoS",
+   "kind": "gear",
+   "containers": [
+    {
+     "name": "Guardian's Spiritually Faded Luclinite Mask",
+     "eqtc_id": 70798,
+     "outputs": [
+      {
+       "name": "Guardian's Spectral Luclinite Mask",
+       "classes": [
+        "BRD",
+        "PAL",
+        "SHD",
+        "WAR"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Spiritually Faded Luclinite Mask of Adroitness",
+     "eqtc_id": 70796,
+     "outputs": [
+      {
+       "name": "Spectral Luclinite Mask of Adroitness",
+       "classes": []
+      }
+     ]
+    },
+    {
+     "name": "Spiritually Faded Luclinite Mask of Brilliance",
+     "eqtc_id": 70797,
+     "outputs": [
+      {
+       "name": "Spectral Luclinite Mask of Brilliance",
+       "classes": []
+      }
+     ]
+    }
+   ]
+  },
+  "Apparitional Necklace Clasp": {
+   "expansion": "NoS",
+   "kind": "gear",
+   "containers": [
+    {
+     "name": "Spiritually Faded Luclinite Necklace of Adroitness",
+     "eqtc_id": 70447,
+     "outputs": [
+      {
+       "name": "Spectral Luclinite Necklace of Adroitness",
+       "classes": []
+      }
+     ]
+    },
+    {
+     "name": "Spiritually Faded Luclinite Necklace of Security",
+     "eqtc_id": 70440,
+     "outputs": [
+      {
+       "name": "Spectral Luclinite Necklace of Security",
+       "classes": []
+      }
+     ]
+    },
+    {
+     "name": "Spiritually Faded Luclinite Necklace of Vigor",
+     "eqtc_id": 70457,
+     "outputs": [
+      {
+       "name": "Spectral Luclinite Necklace of Vigor",
+       "classes": []
+      }
+     ]
+    }
+   ]
+  },
+  "Apparitional Ring Polishing Cloth": {
+   "expansion": "NoS",
+   "kind": "gear",
+   "containers": [
+    {
+     "name": "Spiritually Faded Luclinite Ring of Adroitness",
+     "eqtc_id": 70444,
+     "outputs": [
+      {
+       "name": "Spectral Luclinite Ring of Adroitness",
+       "classes": []
+      }
+     ]
+    },
+    {
+     "name": "Spiritually Faded Luclinite Ring of Brilliance",
+     "eqtc_id": 70450,
+     "outputs": [
+      {
+       "name": "Spectral Luclinite Ring of Brilliance",
+       "classes": []
+      }
+     ]
+    },
+    {
+     "name": "Spiritually Faded Luclinite Ring of Vigor",
+     "eqtc_id": 70461,
+     "outputs": [
+      {
+       "name": "Spectral Luclinite Ring of Vigor",
+       "classes": []
+      }
+     ]
+    }
+   ]
+  },
+  "Apparitional Shield Enarmes": {
+   "expansion": "NoS",
+   "kind": "weapon",
+   "containers": [
+    {
+     "name": "Spiritually Faded Luclinite Buckler",
+     "eqtc_id": 70829,
+     "outputs": [
+      {
+       "name": "Spectral Luclinite Buckler",
+       "classes": [
+        "CLR",
+        "DRU",
+        "MAG",
+        "NEC",
+        "SHM",
+        "WIZ"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Spiritually Faded Luclinite Spiked Shield",
+     "eqtc_id": 70866,
+     "outputs": [
+      {
+       "name": "Spectral Luclinite Spiked Shield",
+       "classes": [
+        "BRD",
+        "MNK",
+        "PAL",
+        "RNG",
+        "SHD",
+        "WAR"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Spiritually Faded Luclinite Tower Shield",
+     "eqtc_id": 70867,
+     "outputs": [
+      {
+       "name": "Spectral Luclinite Tower Shield",
+       "classes": [
+        "BRD",
+        "PAL",
+        "SHD",
+        "WAR"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "Apparitional String Serving": {
+   "expansion": "NoS",
+   "kind": "weapon",
+   "containers": [
+    {
+     "name": "Spiritually Faded Luclinite Longbow",
+     "eqtc_id": 70853,
+     "outputs": [
+      {
+       "name": "Spectral Luclinite Longbow",
+       "classes": [
+        "RNG"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Spiritually Faded Luclinite Riding Bow",
+     "eqtc_id": 70863,
+     "outputs": [
+      {
+       "name": "Spectral Luclinite Riding Bow",
+       "classes": [
+        "PAL",
+        "ROG",
+        "SHD",
+        "WAR"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "Apparitional Wrist Armor Lining": {
+   "expansion": "NoS",
+   "kind": "armor",
+   "containers": [
+    {
+     "name": "Spiritually Faded Luclinite Wrist Armor",
+     "eqtc_id": 70744,
+     "outputs": [
+      {
+       "name": "Spectral Luclinite Dragonbrood Wristguard",
+       "classes": [
+        "BST"
+       ]
+      },
+      {
+       "name": "Spectral Luclinite Exarch Bracer",
+       "classes": [
+        "PAL"
+       ]
+      },
+      {
+       "name": "Spectral Luclinite Flameweaver Wristguard",
+       "classes": [
+        "MAG"
+       ]
+      },
+      {
+       "name": "Spectral Luclinite Frostfire Wristguard",
+       "classes": [
+        "WIZ"
+       ]
+      },
+      {
+       "name": "Spectral Luclinite Illuminator Bracer",
+       "classes": [
+        "CLR"
+       ]
+      },
+      {
+       "name": "Spectral Luclinite Legionnaire Bracer",
+       "classes": [
+        "WAR"
+       ]
+      },
+      {
+       "name": "Spectral Luclinite Lifewalker Wristguard",
+       "classes": [
+        "DRU"
+       ]
+      },
+      {
+       "name": "Spectral Luclinite Loremaster Bracer",
+       "classes": [
+        "BRD"
+       ]
+      },
+      {
+       "name": "Spectral Luclinite Mindlock Wristguard",
+       "classes": [
+        "ENC"
+       ]
+      },
+      {
+       "name": "Spectral Luclinite Natureward Wristguard",
+       "classes": [
+        "RNG"
+       ]
+      },
+      {
+       "name": "Spectral Luclinite Shadowscale Wristguard",
+       "classes": [
+        "ROG"
+       ]
+      },
+      {
+       "name": "Spectral Luclinite Soulforge Wristguard",
+       "classes": [
+        "MNK"
+       ]
+      },
+      {
+       "name": "Spectral Luclinite Soulrender Bracer",
+       "classes": [
+        "SHD"
+       ]
+      },
+      {
+       "name": "Spectral Luclinite Soulslayer Wristguard",
+       "classes": [
+        "NEC"
+       ]
+      },
+      {
+       "name": "Spectral Luclinite Spiritwalker Wristguard",
+       "classes": [
+        "SHM"
+       ]
+      },
+      {
+       "name": "Spectral Luclinite Warmonger Wristguard",
+       "classes": [
+        "BER"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "Arm Armor Lining of Rebellion": {
+   "expansion": "ToB",
+   "kind": "armor",
+   "containers": [
+    {
+     "name": "Nascent Arms Armor",
+     "eqtc_id": 74126,
+     "outputs": [
+      {
+       "name": "Dragonbrood Armwraps of Rebellion",
+       "classes": [
+        "BST"
+       ]
+      },
+      {
+       "name": "Exarch Vambraces of Rebellion",
+       "classes": [
+        "PAL"
+       ]
+      },
+      {
+       "name": "Flameweaver Sleeves of Rebellion",
+       "classes": [
+        "MAG"
+       ]
+      },
+      {
+       "name": "Frostfire Sleeves of Rebellion",
+       "classes": [
+        "WIZ"
+       ]
+      },
+      {
+       "name": "Illuminator Vambraces of Rebellion",
+       "classes": [
+        "CLR"
+       ]
+      },
+      {
+       "name": "Legionnaire Vambraces of Rebellion",
+       "classes": [
+        "WAR"
+       ]
+      },
+      {
+       "name": "Lifewalker Armwraps of Rebellion",
+       "classes": [
+        "DRU"
+       ]
+      },
+      {
+       "name": "Loremaster Vambraces of Rebellion",
+       "classes": [
+        "BRD"
+       ]
+      },
+      {
+       "name": "Mindlock Sleeves of Rebellion",
+       "classes": [
+        "ENC"
+       ]
+      },
+      {
+       "name": "Natureward Sleeves of Rebellion",
+       "classes": [
+        "RNG"
+       ]
+      },
+      {
+       "name": "Shadowscale Sleeves of Rebellion",
+       "classes": [
+        "ROG"
+       ]
+      },
+      {
+       "name": "Soulforge Armwarps of Rebellion",
+       "classes": [
+        "MNK"
+       ]
+      },
+      {
+       "name": "Soulrender Vambraces of Rebellion",
+       "classes": [
+        "SHD"
+       ]
+      },
+      {
+       "name": "Soulslayer Sleeves of Rebellion",
+       "classes": [
+        "NEC"
+       ]
+      },
+      {
+       "name": "Spiritwalker Sleeves of Rebellion",
+       "classes": [
+        "SHM"
+       ]
+      },
+      {
+       "name": "Warmonger Sleeves of Rebellion",
+       "classes": [
+        "BER"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "Belt Buckle of Rebellion": {
+   "expansion": "ToB",
+   "kind": "gear",
+   "containers": [
+    {
+     "name": "Nascent Acrobat's Belt (Adroitness)",
+     "eqtc_id": 74208,
+     "outputs": [
+      {
+       "name": "Acrobat's Belt of Rebellion",
+       "classes": []
+      }
+     ]
+    },
+    {
+     "name": "Nascent Defender's Waistguard (Vigor)",
+     "eqtc_id": 74204,
+     "outputs": [
+      {
+       "name": "Defender's Waistguard of Rebellion",
+       "classes": []
+      }
+     ]
+    },
+    {
+     "name": "Nascent Mystic's Sash (Brilliance)",
+     "eqtc_id": 74205,
+     "outputs": [
+      {
+       "name": "Mystic's Sash of Rebellion",
+       "classes": []
+      }
+     ]
+    }
+   ]
+  },
+  "Charm Polishing Cloth of Rebellion": {
+   "expansion": "ToB",
+   "kind": "gear",
+   "containers": [
+    {
+     "name": "Nascent Defender's Charm (Vigor)",
+     "eqtc_id": 74210,
+     "outputs": [
+      {
+       "name": "Defender's Charm of Rebellion",
+       "classes": []
+      }
+     ]
+    },
+    {
+     "name": "Nascent Duelist's Charm (Security)",
+     "eqtc_id": 74214,
+     "outputs": [
+      {
+       "name": "Duelist's Charm of Rebellion",
+       "classes": []
+      }
+     ]
+    },
+    {
+     "name": "Nascent Mystic's Charm (Brilliance)",
+     "eqtc_id": 74213,
+     "outputs": [
+      {
+       "name": "Mystic's Charm of Rebellion",
+       "classes": []
+      }
+     ]
+    }
+   ]
+  },
+  "Chest Armor Lining of Rebellion": {
+   "expansion": "ToB",
+   "kind": "armor",
+   "containers": [
+    {
+     "name": "Nascent Chest Armor",
+     "eqtc_id": 74129,
+     "outputs": [
+      {
+       "name": "Dragonbrood Tunic of Rebellion",
+       "classes": [
+        "BST"
+       ]
+      },
+      {
+       "name": "Exarch Breastplate of Rebellion",
+       "classes": [
+        "PAL"
+       ]
+      },
+      {
+       "name": "Flameweaver Robe of Rebellion",
+       "classes": [
+        "MAG"
+       ]
+      },
+      {
+       "name": "Frostfire Robe of Rebellion",
+       "classes": [
+        "WIZ"
+       ]
+      },
+      {
+       "name": "Illuminator Breastplate of Rebellion",
+       "classes": [
+        "CLR"
+       ]
+      },
+      {
+       "name": "Legionnaire Breastplate of Rebellion",
+       "classes": [
+        "WAR"
+       ]
+      },
+      {
+       "name": "Lifewalker Tunic of Rebellion",
+       "classes": [
+        "DRU"
+       ]
+      },
+      {
+       "name": "Loremaster Breastplate of Rebellion",
+       "classes": [
+        "BRD"
+       ]
+      },
+      {
+       "name": "Mindlock Robe of Rebellion",
+       "classes": [
+        "ENC"
+       ]
+      },
+      {
+       "name": "Natureward Coat of Rebellion",
+       "classes": [
+        "RNG"
+       ]
+      },
+      {
+       "name": "Shadowscale Coat of Rebellion",
+       "classes": [
+        "ROG"
+       ]
+      },
+      {
+       "name": "Soulforge Tunic of Rebellion",
+       "classes": [
+        "MNK"
+       ]
+      },
+      {
+       "name": "Soulrender Breastplate of Rebellion",
+       "classes": [
+        "SHD"
+       ]
+      },
+      {
+       "name": "Soulslayer Robe of Rebellion",
+       "classes": [
+        "NEC"
+       ]
+      },
+      {
+       "name": "Spiritwalker Coat of Rebellion",
+       "classes": [
+        "SHM"
+       ]
+      },
+      {
+       "name": "Warmonger Coat of Rebellion",
+       "classes": [
+        "BER"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "Cloak Fastener of Rebellion": {
+   "expansion": "ToB",
+   "kind": "gear",
+   "containers": [
+    {
+     "name": "Nascent Acrobat's Cloak (Adroitness)",
+     "eqtc_id": 74181,
+     "outputs": [
+      {
+       "name": "Acrobat's Cloak of Rebellion",
+       "classes": []
+      }
+     ]
+    },
+    {
+     "name": "Nascent Guardian's Cloak (Security)",
+     "eqtc_id": 74177,
+     "outputs": [
+      {
+       "name": "Guardian's Cloak of Rebellion",
+       "classes": []
+      }
+     ]
+    },
+    {
+     "name": "Nascent Mystic's Cloak (Brilliance)",
+     "eqtc_id": 74178,
+     "outputs": [
+      {
+       "name": "Mystic's Cloak of Rebellion",
+       "classes": []
+      }
+     ]
+    }
+   ]
+  },
+  "Earring Clasp of Rebellion": {
+   "expansion": "ToB",
+   "kind": "gear",
+   "containers": [
+    {
+     "name": "Nascent Acrobat's Earring (Adroitness)",
+     "eqtc_id": 74142,
+     "outputs": [
+      {
+       "name": "Acrobat's Earring of Rebellion",
+       "classes": []
+      }
+     ]
+    },
+    {
+     "name": "Nascent Defender's Earring (Vigor)",
+     "eqtc_id": 74136,
+     "outputs": [
+      {
+       "name": "Defender's Earring of Rebellion",
+       "classes": []
+      }
+     ]
+    },
+    {
+     "name": "Nascent Mystic's Earring (Brilliance)",
+     "eqtc_id": 74140,
+     "outputs": [
+      {
+       "name": "Mystic's Earring of Rebellion",
+       "classes": []
+      }
+     ]
+    },
+    {
+     "name": "Nascent Summoner's Earring",
+     "eqtc_id": 74133,
+     "outputs": [
+      {
+       "name": "Summoner's Earring of Rebellion",
+       "classes": [
+        "BST",
+        "MAG",
+        "NEC"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "Feet Armor Lining of Rebellion": {
+   "expansion": "ToB",
+   "kind": "armor",
+   "containers": [
+    {
+     "name": "Nascent Feet Armor",
+     "eqtc_id": 74122,
+     "outputs": [
+      {
+       "name": "Dragonbrood Boots of Rebellion",
+       "classes": [
+        "BST"
+       ]
+      },
+      {
+       "name": "Exarch Boots of Rebellion",
+       "classes": [
+        "PAL"
+       ]
+      },
+      {
+       "name": "Flameweaver Sandals of Rebellion",
+       "classes": [
+        "MAG"
+       ]
+      },
+      {
+       "name": "Frostfire Sandals of Rebellion",
+       "classes": [
+        "WIZ"
+       ]
+      },
+      {
+       "name": "Illuminator Boots of Rebellion",
+       "classes": [
+        "CLR"
+       ]
+      },
+      {
+       "name": "Legionnaire Boots of Rebellion",
+       "classes": [
+        "WAR"
+       ]
+      },
+      {
+       "name": "Lifewalker Boots of Rebellion",
+       "classes": [
+        "DRU"
+       ]
+      },
+      {
+       "name": "Loremaster Boots of Rebellion",
+       "classes": [
+        "BRD"
+       ]
+      },
+      {
+       "name": "Mindlock Sandals of Rebellion",
+       "classes": [
+        "ENC"
+       ]
+      },
+      {
+       "name": "Natureward Boots of Rebellion",
+       "classes": [
+        "RNG"
+       ]
+      },
+      {
+       "name": "Shadowscale Boots of Rebellion",
+       "classes": [
+        "ROG"
+       ]
+      },
+      {
+       "name": "Soulforge Boots of Rebellion",
+       "classes": [
+        "MNK"
+       ]
+      },
+      {
+       "name": "Soulrender Boots of Rebellion",
+       "classes": [
+        "SHD"
+       ]
+      },
+      {
+       "name": "Soulslayer Sandals of Rebellion",
+       "classes": [
+        "NEC"
+       ]
+      },
+      {
+       "name": "Spiritwalker Boots of Rebellion",
+       "classes": [
+        "SHM"
+       ]
+      },
+      {
+       "name": "Warmonger Boots of Rebellion",
+       "classes": [
+        "BER"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "Finesse Core of Rebellion": {
+   "expansion": "ToB",
+   "kind": "weapon",
+   "containers": [
+    {
+     "name": "Nascent Athame",
+     "eqtc_id": 74265,
+     "outputs": [
+      {
+       "name": "Athame of Rebellion",
+       "classes": [
+        "ENC",
+        "MAG",
+        "NEC",
+        "WIZ"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Nascent Axe",
+     "eqtc_id": 74227,
+     "outputs": [
+      {
+       "name": "Axe of Rebellion",
+       "classes": [
+        "BRD",
+        "RNG",
+        "ROG",
+        "WAR"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Nascent Baton",
+     "eqtc_id": 74252,
+     "outputs": [
+      {
+       "name": "Baton of Rebellion",
+       "classes": [
+        "BST",
+        "MNK"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Nascent Broadsword",
+     "eqtc_id": 74247,
+     "outputs": [
+      {
+       "name": "Broadsword of Rebellion",
+       "classes": [
+        "PAL",
+        "SHD"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Nascent Dagger",
+     "eqtc_id": 74237,
+     "outputs": [
+      {
+       "name": "Dagger of Rebellion",
+       "classes": [
+        "BRD",
+        "BST",
+        "RNG",
+        "ROG",
+        "WAR"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Nascent Flanged Mace",
+     "eqtc_id": 74261,
+     "outputs": [
+      {
+       "name": "Flanged Mace of Rebellion",
+       "classes": [
+        "CLR",
+        "DRU",
+        "SHM"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Nascent Injection Dagger",
+     "eqtc_id": 74253,
+     "outputs": [
+      {
+       "name": "Injection Dagger of Rebellion",
+       "classes": [
+        "ROG"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Nascent Knuckles",
+     "eqtc_id": 74248,
+     "outputs": [
+      {
+       "name": "Knuckles of Rebellion",
+       "classes": [
+        "BST",
+        "MNK"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Nascent Longsword",
+     "eqtc_id": 74226,
+     "outputs": [
+      {
+       "name": "Longsword of Rebellion",
+       "classes": [
+        "BRD",
+        "RNG",
+        "ROG",
+        "WAR"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Nascent Mace",
+     "eqtc_id": 74234,
+     "outputs": [
+      {
+       "name": "Mace of Rebellion",
+       "classes": [
+        "BRD",
+        "BST",
+        "MNK",
+        "RNG",
+        "ROG",
+        "WAR"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Nascent Ritual Spear",
+     "eqtc_id": 74275,
+     "outputs": [
+      {
+       "name": "Ritual Spear of Rebellion",
+       "classes": [
+        "SHM"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Nascent Scimitar",
+     "eqtc_id": 74271,
+     "outputs": [
+      {
+       "name": "Scimitar of Rebellion",
+       "classes": [
+        "DRU"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Nascent Short Spear",
+     "eqtc_id": 74240,
+     "outputs": [
+      {
+       "name": "Short Spear of Rebellion",
+       "classes": [
+        "BRD",
+        "BST",
+        "RNG",
+        "ROG",
+        "WAR"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Nascent Spiked Mace",
+     "eqtc_id": 74257,
+     "outputs": [
+      {
+       "name": "Spiked Mace of Rebellion",
+       "classes": [
+        "CLR",
+        "DRU",
+        "SHM"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Nascent Sword Breaker",
+     "eqtc_id": 74244,
+     "outputs": [
+      {
+       "name": "Sword Breaker of Rebellion",
+       "classes": [
+        "WAR"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Nascent Wand",
+     "eqtc_id": 74269,
+     "outputs": [
+      {
+       "name": "Wand of Rebellion",
+       "classes": [
+        "ENC",
+        "MAG",
+        "NEC",
+        "WIZ"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "Fractured Amice Fastener": {
+   "expansion": "SoR",
+   "kind": "gear",
+   "containers": [
+    {
+     "name": "Diminished Amice of the Sage",
+     "eqtc_id": 76031,
+     "outputs": [
+      {
+       "name": "Sage's Amice of Resonant Fracture",
+       "classes": []
+      }
+     ]
+    },
+    {
+     "name": "Diminished Pauldrons of the Guardian",
+     "eqtc_id": 76063,
+     "outputs": [
+      {
+       "name": "Guardian's Pauldrons of Resonant Fracture",
+       "classes": []
+      }
+     ]
+    },
+    {
+     "name": "Diminished Spaulders of the Duelist",
+     "eqtc_id": 76069,
+     "outputs": [
+      {
+       "name": "Duelist's Spaulders of Resonant Fracture",
+       "classes": []
+      }
+     ]
+    }
+   ]
+  },
+  "Fractured Arm Armor Lining": {
+   "expansion": "SoR",
+   "kind": "armor",
+   "containers": [
+    {
+     "name": "Diminished Arms Armor",
+     "eqtc_id": 76032,
+     "outputs": [
+      {
+       "name": "Dragonbrood Armwraps of Resonant Fracture",
+       "classes": [
+        "BST"
+       ]
+      },
+      {
+       "name": "Exarch Vambraces of Resonant Fracture",
+       "classes": [
+        "PAL"
+       ]
+      },
+      {
+       "name": "Flameweaver Sleeves of Resonant Fracture",
+       "classes": [
+        "MAG"
+       ]
+      },
+      {
+       "name": "Frostfire Sleeves of Resonant Fracture",
+       "classes": [
+        "WIZ"
+       ]
+      },
+      {
+       "name": "Illuminator Vambraces of Resonant Fracture",
+       "classes": [
+        "CLR"
+       ]
+      },
+      {
+       "name": "Legionnaire Vambraces of Resonant Fracture",
+       "classes": [
+        "WAR"
+       ]
+      },
+      {
+       "name": "Lifewalker Armwraps of Resonant Fracture",
+       "classes": [
+        "DRU"
+       ]
+      },
+      {
+       "name": "Loremaster Vambraces of Resonant Fracture",
+       "classes": [
+        "BRD"
+       ]
+      },
+      {
+       "name": "Mindlock Sleeves of Resonant Fracture",
+       "classes": [
+        "ENC"
+       ]
+      },
+      {
+       "name": "Natureward Sleeves of Resonant Fracture",
+       "classes": [
+        "RNG"
+       ]
+      },
+      {
+       "name": "Shadowscale Sleeves of Resonant Fracture",
+       "classes": [
+        "ROG"
+       ]
+      },
+      {
+       "name": "Soulforge Armwraps of Resonant Fracture",
+       "classes": [
+        "MNK"
+       ]
+      },
+      {
+       "name": "Soulrender Vambraces of Resonant Fracture",
+       "classes": [
+        "SHD"
+       ]
+      },
+      {
+       "name": "Soulslayer Sleeves of Resonant Fracture",
+       "classes": [
+        "NEC"
+       ]
+      },
+      {
+       "name": "Spiritwalker Sleeves of Resonant Fracture",
+       "classes": [
+        "SHM"
+       ]
+      },
+      {
+       "name": "Warmonger Sleeves of Resonant Fracture",
+       "classes": [
+        "BER"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "Fractured Belt Buckle": {
+   "expansion": "SoR",
+   "kind": "gear",
+   "containers": [
+    {
+     "name": "Diminished Belt of the Acrobat",
+     "eqtc_id": 76015,
+     "outputs": [
+      {
+       "name": "Acrobat's Belt of Resonant Fracture",
+       "classes": []
+      }
+     ]
+    },
+    {
+     "name": "Diminished Sash of the Mystic",
+     "eqtc_id": 76026,
+     "outputs": [
+      {
+       "name": "Mystic's Sash of Resonant Fracture",
+       "classes": []
+      }
+     ]
+    },
+    {
+     "name": "Diminished Waistguard of the Defender",
+     "eqtc_id": 76020,
+     "outputs": [
+      {
+       "name": "Defender's Waistguard of Resonant Fracture",
+       "classes": []
+      }
+     ]
+    }
+   ]
+  },
+  "Fractured Charm Polishing Cloth": {
+   "expansion": "SoR",
+   "kind": "gear",
+   "containers": [
+    {
+     "name": "Diminished Charm of the Defender",
+     "eqtc_id": 76365,
+     "outputs": [
+      {
+       "name": "Defender's Charm of Resonant Fracture",
+       "classes": []
+      }
+     ]
+    },
+    {
+     "name": "Diminished Charm of the Duelist",
+     "eqtc_id": 76366,
+     "outputs": [
+      {
+       "name": "Duelist's Charm of Resonant Fracture",
+       "classes": []
+      }
+     ]
+    },
+    {
+     "name": "Diminished Charm of the Mystic",
+     "eqtc_id": 76369,
+     "outputs": [
+      {
+       "name": "Mystic's Charm of Resonant Fracture",
+       "classes": []
+      }
+     ]
+    }
+   ]
+  },
+  "Fractured Chest Armor Lining": {
+   "expansion": "SoR",
+   "kind": "armor",
+   "containers": [
+    {
+     "name": "Diminished Chest Armor",
+     "eqtc_id": 76092,
+     "outputs": [
+      {
+       "name": "Dragonbrood Tunic of Resonant Fracture",
+       "classes": [
+        "BST"
+       ]
+      },
+      {
+       "name": "Exarch Breastplate of Resonant Fracture",
+       "classes": [
+        "PAL"
+       ]
+      },
+      {
+       "name": "Flameweaver Robe of Resonant Fracture",
+       "classes": [
+        "MAG"
+       ]
+      },
+      {
+       "name": "Frostfire Robe of Resonant Fracture",
+       "classes": [
+        "WIZ"
+       ]
+      },
+      {
+       "name": "Illuminator Breastplate of Resonant Fracture",
+       "classes": [
+        "CLR"
+       ]
+      },
+      {
+       "name": "Legionnaire Breastplate of Resonant Fracture",
+       "classes": [
+        "WAR"
+       ]
+      },
+      {
+       "name": "Lifewalker Tunic of Resonant Fracture",
+       "classes": [
+        "DRU"
+       ]
+      },
+      {
+       "name": "Loremaster Breastplate of Resonant Fracture",
+       "classes": [
+        "BRD"
+       ]
+      },
+      {
+       "name": "Mindlock Robe of Resonant Fracture",
+       "classes": [
+        "ENC"
+       ]
+      },
+      {
+       "name": "Natureward Coat of Resonant Fracture",
+       "classes": [
+        "RNG"
+       ]
+      },
+      {
+       "name": "Shadowscale Coat of Resonant Fracture",
+       "classes": [
+        "ROG"
+       ]
+      },
+      {
+       "name": "Soulforge Tunic of Resonant Fracture",
+       "classes": [
+        "MNK"
+       ]
+      },
+      {
+       "name": "Soulrender Breastplate of Resonant Fracture",
+       "classes": [
+        "SHD"
+       ]
+      },
+      {
+       "name": "Soulslayer Robe of Resonant Fracture",
+       "classes": [
+        "NEC"
+       ]
+      },
+      {
+       "name": "Spiritwalker Coat of Resonant Fracture",
+       "classes": [
+        "SHM"
+       ]
+      },
+      {
+       "name": "Warmonger Coat of Resonant Fracture",
+       "classes": [
+        "BER"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "Fractured Cloak Fastener": {
+   "expansion": "SoR",
+   "kind": "gear",
+   "containers": [
+    {
+     "name": "Diminished Cloak of the Acrobat",
+     "eqtc_id": 76071,
+     "outputs": [
+      {
+       "name": "Acrobat's Cloak of Resonant Fracture",
+       "classes": []
+      }
+     ]
+    },
+    {
+     "name": "Diminished Cloak of the Guardian",
+     "eqtc_id": 76079,
+     "outputs": [
+      {
+       "name": "Guardian's Cloak of Resonant Fracture",
+       "classes": []
+      }
+     ]
+    },
+    {
+     "name": "Diminished Cloak of the Mystic",
+     "eqtc_id": 76086,
+     "outputs": [
+      {
+       "name": "Mystic's Cloak of Resonant Fracture",
+       "classes": []
+      }
+     ]
+    }
+   ]
+  },
+  "Fractured Earring Clasp": {
+   "expansion": "SoR",
+   "kind": "gear",
+   "containers": [
+    {
+     "name": "Diminished Earring of the Acrobat",
+     "eqtc_id": 76034,
+     "outputs": [
+      {
+       "name": "Acrobat's Earring of Resonant Fracture",
+       "classes": []
+      }
+     ]
+    },
+    {
+     "name": "Diminished Earring of the Defender",
+     "eqtc_id": 76038,
+     "outputs": [
+      {
+       "name": "Defender's Earring of Resonant Fracture",
+       "classes": []
+      }
+     ]
+    },
+    {
+     "name": "Diminished Earring of the Mystic",
+     "eqtc_id": 76039,
+     "outputs": [
+      {
+       "name": "Mystic's Earring of Resonant Fracture",
+       "classes": []
+      }
+     ]
+    },
+    {
+     "name": "Diminished Earring of the Summoner",
+     "eqtc_id": 76042,
+     "outputs": [
+      {
+       "name": "Summoner's Earring of Resonant Fracture",
+       "classes": [
+        "BST",
+        "MAG",
+        "NEC"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "Fractured Essence of Finesse": {
+   "expansion": "SoR",
+   "kind": "weapon",
+   "containers": [
+    {
+     "name": "Diminished Athame",
+     "eqtc_id": 76156,
+     "outputs": [
+      {
+       "name": "Athame of Resonant Fracture",
+       "classes": [
+        "ENC",
+        "MAG",
+        "NEC",
+        "WIZ"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Diminished Axe",
+     "eqtc_id": 76160,
+     "outputs": [
+      {
+       "name": "Axe of Resonant Fracture",
+       "classes": [
+        "BRD",
+        "RNG",
+        "ROG",
+        "WAR"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Diminished Baton",
+     "eqtc_id": 76162,
+     "outputs": [
+      {
+       "name": "Baton of Resonant Fracture",
+       "classes": [
+        "BST",
+        "MNK"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Diminished Broadsword",
+     "eqtc_id": 76173,
+     "outputs": [
+      {
+       "name": "Broadsword of Resonant Fracture",
+       "classes": [
+        "PAL",
+        "SHD"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Diminished Dagger",
+     "eqtc_id": 76180,
+     "outputs": [
+      {
+       "name": "Dagger of Resonant Fracture",
+       "classes": [
+        "BRD",
+        "BST",
+        "RNG",
+        "ROG",
+        "WAR"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Diminished Flanged Mace",
+     "eqtc_id": 76183,
+     "outputs": [
+      {
+       "name": "Flanged Mace of Resonant Fracture",
+       "classes": [
+        "CLR",
+        "DRU",
+        "SHM"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Diminished Hammer",
+     "eqtc_id": 76191,
+     "outputs": [
+      {
+       "name": "Hammer of Resonant Fracture",
+       "classes": [
+        "BRD",
+        "BST",
+        "MNK",
+        "RNG",
+        "ROG",
+        "WAR"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Diminished Injection Dagger",
+     "eqtc_id": 76192,
+     "outputs": [
+      {
+       "name": "Injection Dagger of Resonant Fracture",
+       "classes": [
+        "ROG"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Diminished Knuckles",
+     "eqtc_id": 76194,
+     "outputs": [
+      {
+       "name": "Knuckles of Resonant Fracture",
+       "classes": [
+        "BST",
+        "MNK"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Diminished Longsword",
+     "eqtc_id": 76201,
+     "outputs": [
+      {
+       "name": "Longsword of Resonant Fracture",
+       "classes": [
+        "BRD",
+        "RNG",
+        "ROG",
+        "WAR"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Diminished Mace",
+     "eqtc_id": 76206,
+     "outputs": [
+      {
+       "name": "Mace of Resonant Fracture",
+       "classes": [
+        "BRD",
+        "BST",
+        "MNK",
+        "RNG",
+        "ROG",
+        "WAR"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Diminished Ritual Spear",
+     "eqtc_id": 76211,
+     "outputs": [
+      {
+       "name": "Ritual Spear of Resonant Fracture",
+       "classes": [
+        "SHM"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Diminished Scimitar",
+     "eqtc_id": 76215,
+     "outputs": [
+      {
+       "name": "Scimitar of Resonant Fracture",
+       "classes": [
+        "DRU"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Diminished Short Spear",
+     "eqtc_id": 76223,
+     "outputs": [
+      {
+       "name": "Short Spear of Resonant Fracture",
+       "classes": [
+        "BRD",
+        "BST",
+        "RNG",
+        "ROG",
+        "WAR"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Diminished Spiked Mace",
+     "eqtc_id": 76227,
+     "outputs": [
+      {
+       "name": "Spiked Mace of Resonant Fracture",
+       "classes": [
+        "CLR",
+        "DRU",
+        "SHM"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Diminished Sword Breaker",
+     "eqtc_id": 76228,
+     "outputs": [
+      {
+       "name": "Sword Breaker of Resonant Fracture",
+       "classes": [
+        "WAR"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Diminished Wand",
+     "eqtc_id": 76234,
+     "outputs": [
+      {
+       "name": "Wand of Resonant Fracture",
+       "classes": [
+        "ENC",
+        "MAG",
+        "NEC",
+        "WIZ"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "Fractured Essence of Power": {
+   "expansion": "SoR",
+   "kind": "weapon",
+   "containers": [
+    {
+     "name": "Diminished Arcane Staff",
+     "eqtc_id": 76154,
+     "outputs": [
+      {
+       "name": "Arcane Staff of Resonant Fracture",
+       "classes": [
+        "ENC",
+        "MAG",
+        "NEC",
+        "WIZ"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Diminished Bardiche",
+     "eqtc_id": 76274,
+     "outputs": [
+      {
+       "name": "Bardiche of Resonant Fracture",
+       "classes": [
+        "BER",
+        "PAL",
+        "RNG",
+        "SHD",
+        "WAR"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Diminished Bo Staff",
+     "eqtc_id": 76169,
+     "outputs": [
+      {
+       "name": "Bo Staff of Resonant Fracture",
+       "classes": [
+        "BST",
+        "MNK"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Diminished Greataxe",
+     "eqtc_id": 76187,
+     "outputs": [
+      {
+       "name": "Greataxe of Resonant Fracture",
+       "classes": [
+        "BER"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Diminished Greatsword",
+     "eqtc_id": 76188,
+     "outputs": [
+      {
+       "name": "Greatsword of Resonant Fracture",
+       "classes": [
+        "PAL",
+        "SHD"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Diminished Long Spear",
+     "eqtc_id": 76196,
+     "outputs": [
+      {
+       "name": "Long Spear of Resonant Fracture",
+       "classes": [
+        "BER",
+        "PAL",
+        "RNG",
+        "SHD",
+        "WAR"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Diminished Lucern Hammer",
+     "eqtc_id": 76204,
+     "outputs": [
+      {
+       "name": "Lucern Hammer of Resonant Fracture",
+       "classes": [
+        "CLR",
+        "DRU",
+        "SHM"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Diminished Maul",
+     "eqtc_id": 76208,
+     "outputs": [
+      {
+       "name": "Maul of Resonant Fracture",
+       "classes": [
+        "BST",
+        "MNK",
+        "PAL",
+        "RNG",
+        "SHD",
+        "WAR"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "Fractured Feet Armor Lining": {
+   "expansion": "SoR",
+   "kind": "armor",
+   "containers": [
+    {
+     "name": "Diminished Feet Armor",
+     "eqtc_id": 76096,
+     "outputs": [
+      {
+       "name": "Dragonbrood Boots of Resonant Fracture",
+       "classes": [
+        "BST"
+       ]
+      },
+      {
+       "name": "Exarch Boots of Resonant Fracture",
+       "classes": [
+        "PAL"
+       ]
+      },
+      {
+       "name": "Flameweaver Sandals of Resonant Fracture",
+       "classes": [
+        "MAG"
+       ]
+      },
+      {
+       "name": "Frostfire Sandals of Resonant Fracture",
+       "classes": [
+        "WIZ"
+       ]
+      },
+      {
+       "name": "Illuminator Boots of Resonant Fracture",
+       "classes": [
+        "CLR"
+       ]
+      },
+      {
+       "name": "Legionnaire Boots of Resonant Fracture",
+       "classes": [
+        "WAR"
+       ]
+      },
+      {
+       "name": "Lifewalker Boots of Resonant Fracture",
+       "classes": [
+        "DRU"
+       ]
+      },
+      {
+       "name": "Loremaster Boots of Resonant Fracture",
+       "classes": [
+        "BRD"
+       ]
+      },
+      {
+       "name": "Mindlock Sandals of Resonant Fracture",
+       "classes": [
+        "ENC"
+       ]
+      },
+      {
+       "name": "Natureward Boots of Resonant Fracture",
+       "classes": [
+        "RNG"
+       ]
+      },
+      {
+       "name": "Shadowscale Boots of Resonant Fracture",
+       "classes": [
+        "ROG"
+       ]
+      },
+      {
+       "name": "Soulforge Boots of Resonant Fracture",
+       "classes": [
+        "MNK"
+       ]
+      },
+      {
+       "name": "Soulrender Boots of Resonant Fracture",
+       "classes": [
+        "SHD"
+       ]
+      },
+      {
+       "name": "Soulslayer Sandals of Resonant Fracture",
+       "classes": [
+        "NEC"
+       ]
+      },
+      {
+       "name": "Spiritwalker Boots of Resonant Fracture",
+       "classes": [
+        "SHM"
+       ]
+      },
+      {
+       "name": "Warmonger Boots of Resonant Fracture",
+       "classes": [
+        "BER"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "Fractured Hand Armor Lining": {
+   "expansion": "SoR",
+   "kind": "armor",
+   "containers": [
+    {
+     "name": "Diminished Hands Armor",
+     "eqtc_id": 76100,
+     "outputs": [
+      {
+       "name": "Dragonbrood Gloves of Resonant Fracture",
+       "classes": [
+        "BST"
+       ]
+      },
+      {
+       "name": "Exarch Gauntlets of Resonant Fracture",
+       "classes": [
+        "PAL"
+       ]
+      },
+      {
+       "name": "Flameweaver Gloves of Resonant Fracture",
+       "classes": [
+        "MAG"
+       ]
+      },
+      {
+       "name": "Frostfire Gloves of Resonant Fracture",
+       "classes": [
+        "WIZ"
+       ]
+      },
+      {
+       "name": "Illuminator Gauntlets of Resonant Fracture",
+       "classes": [
+        "CLR"
+       ]
+      },
+      {
+       "name": "Legionnaire Gauntlets of Resonant Fracture",
+       "classes": [
+        "WAR"
+       ]
+      },
+      {
+       "name": "Lifewalker Gloves of Resonant Fracture",
+       "classes": [
+        "DRU"
+       ]
+      },
+      {
+       "name": "Loremaster Gauntlets of Resonant Fracture",
+       "classes": [
+        "BRD"
+       ]
+      },
+      {
+       "name": "Mindlock Gloves of Resonant Fracture",
+       "classes": [
+        "ENC"
+       ]
+      },
+      {
+       "name": "Natureward Gauntlets of Resonant Fracture",
+       "classes": [
+        "RNG"
+       ]
+      },
+      {
+       "name": "Shadowscale Gauntlets of Resonant Fracture",
+       "classes": [
+        "ROG"
+       ]
+      },
+      {
+       "name": "Soulforge Gloves of Resonant Fracture",
+       "classes": [
+        "MNK"
+       ]
+      },
+      {
+       "name": "Soulrender Gauntlets of Resonant Fracture",
+       "classes": [
+        "SHD"
+       ]
+      },
+      {
+       "name": "Soulslayer Gloves of Resonant Fracture",
+       "classes": [
+        "NEC"
+       ]
+      },
+      {
+       "name": "Spiritwalker Gauntlets of Resonant Fracture",
+       "classes": [
+        "SHM"
+       ]
+      },
+      {
+       "name": "Warmonger Gauntlets of Resonant Fracture",
+       "classes": [
+        "BER"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "Fractured Head Armor Lining": {
+   "expansion": "SoR",
+   "kind": "armor",
+   "containers": [
+    {
+     "name": "Diminished Head Armor",
+     "eqtc_id": 76105,
+     "outputs": [
+      {
+       "name": "Dragonbrood Cowl of Resonant Fracture",
+       "classes": [
+        "BST"
+       ]
+      },
+      {
+       "name": "Exarch Helm of Resonant Fracture",
+       "classes": [
+        "PAL"
+       ]
+      },
+      {
+       "name": "Flameweaver Cap of Resonant Fracture",
+       "classes": [
+        "MAG"
+       ]
+      },
+      {
+       "name": "Frostfire Cap of Resonant Fracture",
+       "classes": [
+        "WIZ"
+       ]
+      },
+      {
+       "name": "Illuminator Helm of Resonant Fracture",
+       "classes": [
+        "CLR"
+       ]
+      },
+      {
+       "name": "Legionnaire Helm of Resonant Fracture",
+       "classes": [
+        "WAR"
+       ]
+      },
+      {
+       "name": "Lifewalker Cowl of Resonant Fracture",
+       "classes": [
+        "DRU"
+       ]
+      },
+      {
+       "name": "Loremaster Helm of Resonant Fracture",
+       "classes": [
+        "BRD"
+       ]
+      },
+      {
+       "name": "Mindlock Cap of Resonant Fracture",
+       "classes": [
+        "ENC"
+       ]
+      },
+      {
+       "name": "Natureward Coif of Resonant Fracture",
+       "classes": [
+        "RNG"
+       ]
+      },
+      {
+       "name": "Shadowscale Coif of Resonant Fracture",
+       "classes": [
+        "ROG"
+       ]
+      },
+      {
+       "name": "Soulforge Cowl of Resonant Fracture",
+       "classes": [
+        "MNK"
+       ]
+      },
+      {
+       "name": "Soulrender Helm of Resonant Fracture",
+       "classes": [
+        "SHD"
+       ]
+      },
+      {
+       "name": "Soulslayer Cap of Resonant Fracture",
+       "classes": [
+        "NEC"
+       ]
+      },
+      {
+       "name": "Spiritwalker Coif of Resonant Fracture",
+       "classes": [
+        "SHM"
+       ]
+      },
+      {
+       "name": "Warmonger Coif of Resonant Fracture",
+       "classes": [
+        "BER"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "Fractured Idol Polishing Cloth": {
+   "expansion": "SoR",
+   "kind": "gear",
+   "containers": [
+    {
+     "name": "Diminished Orb",
+     "eqtc_id": 76330,
+     "outputs": [
+      {
+       "name": "Orb of Resonant Fracture",
+       "classes": []
+      }
+     ]
+    },
+    {
+     "name": "Diminished Sigil",
+     "eqtc_id": 76332,
+     "outputs": [
+      {
+       "name": "Sigil of Resonant Fracture",
+       "classes": []
+      }
+     ]
+    },
+    {
+     "name": "Diminished Talisman",
+     "eqtc_id": 76333,
+     "outputs": [
+      {
+       "name": "Talisman of Resonant Fracture",
+       "classes": []
+      }
+     ]
+    }
+   ]
+  },
+  "Fractured Leg Armor Lining": {
+   "expansion": "SoR",
+   "kind": "armor",
+   "containers": [
+    {
+     "name": "Diminished Legs Armor",
+     "eqtc_id": 76109,
+     "outputs": [
+      {
+       "name": "Dragonbrood Leggings of Resonant Fracture",
+       "classes": [
+        "BST"
+       ]
+      },
+      {
+       "name": "Exarch Greaves of Resonant Fracture",
+       "classes": [
+        "PAL"
+       ]
+      },
+      {
+       "name": "Flameweaver Pants of Resonant Fracture",
+       "classes": [
+        "MAG"
+       ]
+      },
+      {
+       "name": "Frostfire Pants of Resonant Fracture",
+       "classes": [
+        "WIZ"
+       ]
+      },
+      {
+       "name": "Illuminator Greaves of Resonant Fracture",
+       "classes": [
+        "CLR"
+       ]
+      },
+      {
+       "name": "Legionnaire Greaves of Resonant Fracture",
+       "classes": [
+        "WAR"
+       ]
+      },
+      {
+       "name": "Lifewalker Leggings of Resonant Fracture",
+       "classes": [
+        "DRU"
+       ]
+      },
+      {
+       "name": "Loremaster Greaves of Resonant Fracture",
+       "classes": [
+        "BRD"
+       ]
+      },
+      {
+       "name": "Mindlock Pants of Resonant Fracture",
+       "classes": [
+        "ENC"
+       ]
+      },
+      {
+       "name": "Natureward Leggings of Resonant Fracture",
+       "classes": [
+        "RNG"
+       ]
+      },
+      {
+       "name": "Shadowscale Leggings of Resonant Fracture",
+       "classes": [
+        "ROG"
+       ]
+      },
+      {
+       "name": "Soulforge Leggings of Resonant Fracture",
+       "classes": [
+        "MNK"
+       ]
+      },
+      {
+       "name": "Soulrender Greaves of Resonant Fracture",
+       "classes": [
+        "SHD"
+       ]
+      },
+      {
+       "name": "Soulslayer Pants of Resonant Fracture",
+       "classes": [
+        "NEC"
+       ]
+      },
+      {
+       "name": "Spiritwalker Leggings of Resonant Fracture",
+       "classes": [
+        "SHM"
+       ]
+      },
+      {
+       "name": "Warmonger Leggings of Resonant Fracture",
+       "classes": [
+        "BER"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "Fractured Mask Fastener": {
+   "expansion": "SoR",
+   "kind": "gear",
+   "containers": [
+    {
+     "name": "Diminished Mask of the Acrobat",
+     "eqtc_id": 76323,
+     "outputs": [
+      {
+       "name": "Acrobat's Mask of Resonant Fracture",
+       "classes": []
+      }
+     ]
+    },
+    {
+     "name": "Diminished Mask of the Defender",
+     "eqtc_id": 76324,
+     "outputs": [
+      {
+       "name": "Defender's Mask of Resonant Fracture",
+       "classes": [
+        "BRD",
+        "PAL",
+        "SHD",
+        "WAR"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Diminished Mask of the Mystic",
+     "eqtc_id": 76327,
+     "outputs": [
+      {
+       "name": "Mystic's Mask of Resonant Fracture",
+       "classes": []
+      }
+     ]
+    }
+   ]
+  },
+  "Fractured Necklace Clasp": {
+   "expansion": "SoR",
+   "kind": "gear",
+   "containers": [
+    {
+     "name": "Diminished Necklace of the Acrobat",
+     "eqtc_id": 76046,
+     "outputs": [
+      {
+       "name": "Acrobat's Necklace of Resonant Fracture",
+       "classes": []
+      }
+     ]
+    },
+    {
+     "name": "Diminished Necklace of the Defender",
+     "eqtc_id": 76047,
+     "outputs": [
+      {
+       "name": "Defender's Necklace of Resonant Fracture",
+       "classes": []
+      }
+     ]
+    },
+    {
+     "name": "Diminished Necklace of the Sage",
+     "eqtc_id": 76052,
+     "outputs": [
+      {
+       "name": "Sage's Necklace of Resonant Fracture",
+       "classes": []
+      }
+     ]
+    }
+   ]
+  },
+  "Fractured Ring Polishing Cloth": {
+   "expansion": "SoR",
+   "kind": "gear",
+   "containers": [
+    {
+     "name": "Diminished Ring of the Duelist",
+     "eqtc_id": 76055,
+     "outputs": [
+      {
+       "name": "Duelist's Ring of Resonant Fracture",
+       "classes": []
+      }
+     ]
+    },
+    {
+     "name": "Diminished Ring of the Guardian",
+     "eqtc_id": 76056,
+     "outputs": [
+      {
+       "name": "Guardian's Ring of Resonant Fracture",
+       "classes": []
+      }
+     ]
+    },
+    {
+     "name": "Diminished Ring of the Sage",
+     "eqtc_id": 76061,
+     "outputs": [
+      {
+       "name": "Sage's Ring of Resonant Fracture",
+       "classes": []
+      }
+     ]
+    }
+   ]
+  },
+  "Fractured Shield Enarmes": {
+   "expansion": "SoR",
+   "kind": "weapon",
+   "containers": [
+    {
+     "name": "Diminished Buckler",
+     "eqtc_id": 76176,
+     "outputs": [
+      {
+       "name": "Buckler of Resonant Fracture",
+       "classes": [
+        "CLR",
+        "DRU",
+        "MAG",
+        "NEC",
+        "SHM",
+        "WIZ"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Diminished Shield",
+     "eqtc_id": 76218,
+     "outputs": [
+      {
+       "name": "Shield of Resonant Fracture",
+       "classes": [
+        "BRD",
+        "MNK",
+        "PAL",
+        "RNG",
+        "SHD",
+        "WAR"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Diminished Tower Shield",
+     "eqtc_id": 76231,
+     "outputs": [
+      {
+       "name": "Tower Shield of Resonant Fracture",
+       "classes": [
+        "BRD",
+        "PAL",
+        "SHD",
+        "WAR"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "Fractured String Serving": {
+   "expansion": "SoR",
+   "kind": "gear",
+   "containers": [
+    {
+     "name": "Diminished Longbow",
+     "eqtc_id": 76199,
+     "outputs": [
+      {
+       "name": "Longbow of Resonant Fracture",
+       "classes": [
+        "RNG"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Diminished Short Bow",
+     "eqtc_id": 76220,
+     "outputs": [
+      {
+       "name": "Short Bow of Resonant Fracture",
+       "classes": [
+        "PAL",
+        "ROG",
+        "SHD",
+        "WAR"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "Fractured Wrist Armor Lining": {
+   "expansion": "SoR",
+   "kind": "armor",
+   "containers": [
+    {
+     "name": "Diminished Wrist Armor",
+     "eqtc_id": 76112,
+     "outputs": [
+      {
+       "name": "Dragonbrood Wristguard of Resonant Fracture",
+       "classes": [
+        "BST"
+       ]
+      },
+      {
+       "name": "Exarch Bracer of Resonant Fracture",
+       "classes": [
+        "PAL"
+       ]
+      },
+      {
+       "name": "Flameweaver Wristguard of Resonant Fracture",
+       "classes": [
+        "MAG"
+       ]
+      },
+      {
+       "name": "Frostfire Wristguard of Resonant Fracture",
+       "classes": [
+        "WIZ"
+       ]
+      },
+      {
+       "name": "Illuminator Bracer of Resonant Fracture",
+       "classes": [
+        "CLR"
+       ]
+      },
+      {
+       "name": "Legionnaire Bracer of Resonant Fracture",
+       "classes": [
+        "WAR"
+       ]
+      },
+      {
+       "name": "Lifewalker Wristguard of Resonant Fracture",
+       "classes": [
+        "DRU"
+       ]
+      },
+      {
+       "name": "Loremaster Bracer of Resonant Fracture",
+       "classes": [
+        "BRD"
+       ]
+      },
+      {
+       "name": "Natureward Wristguard of Resonant Fracture",
+       "classes": [
+        "RNG"
+       ]
+      },
+      {
+       "name": "Shadowscale Wristguard of Resonant Fracture",
+       "classes": [
+        "ROG"
+       ]
+      },
+      {
+       "name": "Soulforge Wristguard of Resonant Fracture",
+       "classes": [
+        "MNK"
+       ]
+      },
+      {
+       "name": "Soulrender Bracer of Resonant Fracture",
+       "classes": [
+        "SHD"
+       ]
+      },
+      {
+       "name": "Soulslayer Wristguard of Resonant Fracture",
+       "classes": [
+        "NEC"
+       ]
+      },
+      {
+       "name": "Spiritwalker Wristguard of Resonant Fracture",
+       "classes": [
+        "SHM"
+       ]
+      },
+      {
+       "name": "Warmonger Wristguard of Resonant Fracture",
+       "classes": [
+        "BER"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "Gilded Amice Fastener": {
+   "expansion": "FoF",
+   "kind": "gear",
+   "containers": [
+    {
+     "name": "Forlorn Amice of the Sage",
+     "eqtc_id": 77328,
+     "outputs": [
+      {
+       "name": "Sage's Amice of Gilded Thorns",
+       "classes": []
+      }
+     ]
+    },
+    {
+     "name": "Forlorn Pauldrons of the Guardian",
+     "eqtc_id": 77335,
+     "outputs": [
+      {
+       "name": "Guardian's Pauldron's of Gilded Thorns",
+       "classes": []
+      }
+     ]
+    },
+    {
+     "name": "Forlorn Spaulders of the Duelist",
+     "eqtc_id": 77337,
+     "outputs": [
+      {
+       "name": "Duelist's Spaulders of Gilded Thorns",
+       "classes": []
+      }
+     ]
+    }
+   ]
+  },
+  "Gilded Arm Armor Lining": {
+   "expansion": "FoF",
+   "kind": "armor",
+   "containers": [
+    {
+     "name": "Forlorn Arms Armor",
+     "eqtc_id": 77309,
+     "outputs": [
+      {
+       "name": "Dragonbrood Armwraps of Gilded Thorns",
+       "classes": [
+        "BST"
+       ]
+      },
+      {
+       "name": "Exarch Vambraces of Gilded Thorns",
+       "classes": [
+        "PAL"
+       ]
+      },
+      {
+       "name": "Flameweaver Sleeves of Gilded Thorns",
+       "classes": [
+        "MAG"
+       ]
+      },
+      {
+       "name": "Frostfire Sleeves of Gilded Thorns",
+       "classes": [
+        "WIZ"
+       ]
+      },
+      {
+       "name": "Illuminator Vambraces of Gilded Thorns",
+       "classes": [
+        "CLR"
+       ]
+      },
+      {
+       "name": "Legionnaire Vambraces of Gilded Thorns",
+       "classes": [
+        "WAR"
+       ]
+      },
+      {
+       "name": "Lifewalker Armwraps of Gilded Thorns",
+       "classes": [
+        "DRU"
+       ]
+      },
+      {
+       "name": "Loremaster Vambraces of Gilded Thorns",
+       "classes": [
+        "BRD"
+       ]
+      },
+      {
+       "name": "Mindlock Sleeves of Gilded Thorns",
+       "classes": [
+        "ENC"
+       ]
+      },
+      {
+       "name": "Natureward Sleeves of Gilded Thorns",
+       "classes": [
+        "RNG"
+       ]
+      },
+      {
+       "name": "Shadowscale Sleeves of Gilded Thorns",
+       "classes": [
+        "ROG"
+       ]
+      },
+      {
+       "name": "Soulforge Armwraps of Gilded Thorns",
+       "classes": [
+        "MNK"
+       ]
+      },
+      {
+       "name": "Soulrender Vambraces of Gilded Thorns",
+       "classes": [
+        "SHD"
+       ]
+      },
+      {
+       "name": "Soulslayer Sleeves of Gilded Thorns",
+       "classes": [
+        "NEC"
+       ]
+      },
+      {
+       "name": "Spiritwalker Sleeves of Gilded Thorns",
+       "classes": [
+        "SHM"
+       ]
+      },
+      {
+       "name": "Warmonger Sleeves of Gilded Thorns",
+       "classes": [
+        "BER"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "Gilded Belt Buckle": {
+   "expansion": "FoF",
+   "kind": "gear",
+   "containers": [
+    {
+     "name": "Forlorn Belt of the Acrobat",
+     "eqtc_id": 77471,
+     "outputs": [
+      {
+       "name": "Acrobat's Belt of Gilded Thorns",
+       "classes": []
+      }
+     ]
+    },
+    {
+     "name": "Forlorn Defender's Waistguard",
+     "eqtc_id": 77474,
+     "outputs": [
+      {
+       "name": "Defender's Waistguard of Gilded Thorns",
+       "classes": []
+      }
+     ]
+    },
+    {
+     "name": "Forlorn Mystic's Sash",
+     "eqtc_id": 77477,
+     "outputs": [
+      {
+       "name": "Mystic's Sash of Gilded Thorns",
+       "classes": []
+      }
+     ]
+    }
+   ]
+  },
+  "Gilded Charm Polishing Cloth": {
+   "expansion": "FoF",
+   "kind": "gear",
+   "containers": [
+    {
+     "name": "Forlorn Charm of the Defender",
+     "eqtc_id": 77417,
+     "outputs": [
+      {
+       "name": "Defender's Charm of Gilded Thorns",
+       "classes": []
+      }
+     ]
+    },
+    {
+     "name": "Forlorn Charm of the Duelist",
+     "eqtc_id": 77419,
+     "outputs": [
+      {
+       "name": "Duelist's Charm of Gilded Thorns",
+       "classes": []
+      }
+     ]
+    },
+    {
+     "name": "Forlorn Charm of the Mystic",
+     "eqtc_id": 77422,
+     "outputs": [
+      {
+       "name": "Mystic's Charm of Gilded Thorns",
+       "classes": []
+      }
+     ]
+    }
+   ]
+  },
+  "Gilded Chest Armor Lining": {
+   "expansion": "FoF",
+   "kind": "armor",
+   "containers": [
+    {
+     "name": "Forlorn Chest Armor",
+     "eqtc_id": 77323,
+     "outputs": [
+      {
+       "name": "Dragonbrood Tunic of Gilded Thorns",
+       "classes": [
+        "BST"
+       ]
+      },
+      {
+       "name": "Exarch Breastplate of Gilded Thorns",
+       "classes": [
+        "PAL"
+       ]
+      },
+      {
+       "name": "Flameweaver Robe of Gilded Thorns",
+       "classes": [
+        "MAG"
+       ]
+      },
+      {
+       "name": "Frostfire Robe of Gilded Thorns",
+       "classes": [
+        "WIZ"
+       ]
+      },
+      {
+       "name": "Illuminator Breastplate of Gilded Thorns",
+       "classes": [
+        "CLR"
+       ]
+      },
+      {
+       "name": "Legionnaire Breastplate of Gilded Thorns",
+       "classes": [
+        "WAR"
+       ]
+      },
+      {
+       "name": "Lifewalker Tunic of Gilded Thorns",
+       "classes": [
+        "DRU"
+       ]
+      },
+      {
+       "name": "Loremaster Breastplate of Gilded Thorns",
+       "classes": [
+        "BRD"
+       ]
+      },
+      {
+       "name": "Mindlock Robe of Gilded Thorns",
+       "classes": [
+        "ENC"
+       ]
+      },
+      {
+       "name": "Natureward Coat of Gilded Thorns",
+       "classes": [
+        "RNG"
+       ]
+      },
+      {
+       "name": "Shadowscale Coat of Gilded Thorns",
+       "classes": [
+        "ROG"
+       ]
+      },
+      {
+       "name": "Soulforge Tunic of Gilded Thorns",
+       "classes": [
+        "MNK"
+       ]
+      },
+      {
+       "name": "Soulrender Breastplate of Gilded Thorns",
+       "classes": [
+        "SHD"
+       ]
+      },
+      {
+       "name": "Soulslayer Robe of Gilded Thorns",
+       "classes": [
+        "NEC"
+       ]
+      },
+      {
+       "name": "Spiritwalker Coat of Gilded Thorns",
+       "classes": [
+        "SHM"
+       ]
+      },
+      {
+       "name": "Warmonger Coat of Gilded Thorns",
+       "classes": [
+        "BER"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "Gilded Cloak Fastener": {
+   "expansion": "FoF",
+   "kind": "gear",
+   "containers": [
+    {
+     "name": "Forlorn Cloak of the Acrobat",
+     "eqtc_id": 77329,
+     "outputs": [
+      {
+       "name": "Acrobat's Cloak of Gilded Thorns",
+       "classes": []
+      }
+     ]
+    },
+    {
+     "name": "Forlorn Cloak of the Guardian",
+     "eqtc_id": 77331,
+     "outputs": [
+      {
+       "name": "Guardian's Cloak of Gilded Thorns",
+       "classes": []
+      }
+     ]
+    },
+    {
+     "name": "Forlorn Cloak of the Mystic",
+     "eqtc_id": 77333,
+     "outputs": [
+      {
+       "name": "Mystic's Cloak of Gilded Thorns",
+       "classes": []
+      }
+     ]
+    }
+   ]
+  },
+  "Gilded Earring Clasp": {
+   "expansion": "FoF",
+   "kind": "gear",
+   "containers": [
+    {
+     "name": "Forlorn Earring of the Acrobat",
+     "eqtc_id": 77145,
+     "outputs": [
+      {
+       "name": "Acrobat's Earring of Gilded Thorns",
+       "classes": []
+      }
+     ]
+    },
+    {
+     "name": "Forlorn Earring of the Defender",
+     "eqtc_id": 77139,
+     "outputs": [
+      {
+       "name": "Defender's Earring of Gilded Thorns",
+       "classes": []
+      }
+     ]
+    },
+    {
+     "name": "Forlorn Earring of the Mystic",
+     "eqtc_id": 77150,
+     "outputs": [
+      {
+       "name": "Mystic's Earring of Gilded Thorns",
+       "classes": []
+      }
+     ]
+    },
+    {
+     "name": "Forlorn Earring of the Summoner",
+     "eqtc_id": 77138,
+     "outputs": [
+      {
+       "name": "Summoner's Earring of Gilded Thorns",
+       "classes": [
+        "BST",
+        "MAG",
+        "NEC"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "Gilded Essence of Finesse": {
+   "expansion": "FoF",
+   "kind": "weapon",
+   "containers": [
+    {
+     "name": "Forlorn Athame",
+     "eqtc_id": 77372,
+     "outputs": [
+      {
+       "name": "Athame of Gilded Thorns",
+       "classes": [
+        "ENC",
+        "MAG",
+        "NEC",
+        "WIZ"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Forlorn Axe",
+     "eqtc_id": 77375,
+     "outputs": [
+      {
+       "name": "Axe of Gilded Thorns",
+       "classes": [
+        "BRD",
+        "RNG",
+        "ROG",
+        "WAR"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Forlorn Baton",
+     "eqtc_id": 77267,
+     "outputs": [
+      {
+       "name": "Baton of Gilded Thorns",
+       "classes": [
+        "BST",
+        "MNK"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Forlorn Broadsword",
+     "eqtc_id": 77381,
+     "outputs": [
+      {
+       "name": "Broadsword of Gilded Thorns",
+       "classes": [
+        "PAL",
+        "SHD"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Forlorn Dagger",
+     "eqtc_id": 77382,
+     "outputs": [
+      {
+       "name": "Dagger of Gilded Thorns",
+       "classes": [
+        "BRD",
+        "BST",
+        "RNG",
+        "ROG",
+        "WAR"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Forlorn Flanged Mace",
+     "eqtc_id": 77271,
+     "outputs": [
+      {
+       "name": "Flanged Mace of Gilded Thorns",
+       "classes": [
+        "CLR",
+        "DRU",
+        "SHM"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Forlorn Hammer",
+     "eqtc_id": 77272,
+     "outputs": [
+      {
+       "name": "Hammer of Gilded Thorns",
+       "classes": [
+        "BRD",
+        "MNK",
+        "NEC",
+        "RNG",
+        "ROG",
+        "WAR"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Forlorn Injection Dagger",
+     "eqtc_id": 77388,
+     "outputs": [
+      {
+       "name": "Injection Dagger of Gilded Thorns",
+       "classes": [
+        "ROG"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Forlorn Knuckles",
+     "eqtc_id": 77781,
+     "outputs": [
+      {
+       "name": "Knuckles of Gilded Thorns",
+       "classes": [
+        "BST",
+        "MNK"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Forlorn Longsword",
+     "eqtc_id": 77391,
+     "outputs": [
+      {
+       "name": "Longsword of Gilded Thorns",
+       "classes": [
+        "BRD",
+        "RNG",
+        "ROG",
+        "WAR"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Forlorn Mace",
+     "eqtc_id": 77279,
+     "outputs": [
+      {
+       "name": "Mace of Gilded Thorns",
+       "classes": [
+        "BRD",
+        "BST",
+        "MNK",
+        "RNG",
+        "ROG",
+        "WAR"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Forlorn Ritual Spear",
+     "eqtc_id": 77394,
+     "outputs": [
+      {
+       "name": "Ritual Spear of Gilded Thorns",
+       "classes": [
+        "SHM"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Forlorn Scimitar",
+     "eqtc_id": 77395,
+     "outputs": [
+      {
+       "name": "Scimitar of Gilded Thorns",
+       "classes": [
+        "DRU"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Forlorn Short Spear",
+     "eqtc_id": 77396,
+     "outputs": [
+      {
+       "name": "Short Spear of Gilded Thorns",
+       "classes": [
+        "BRD",
+        "BST",
+        "RNG",
+        "ROG",
+        "WAR"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Forlorn Spiked Mace",
+     "eqtc_id": 77288,
+     "outputs": [
+      {
+       "name": "Spiked Mace of Gilded Thorns",
+       "classes": [
+        "CLR",
+        "DRU",
+        "SHM"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Forlorn Sword Breaker",
+     "eqtc_id": 77398,
+     "outputs": [
+      {
+       "name": "Sword Breaker of Gilded Thorns",
+       "classes": [
+        "WAR"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Forlorn Wand",
+     "eqtc_id": 77291,
+     "outputs": [
+      {
+       "name": "Wand of Gilded Thorns",
+       "classes": [
+        "ENC",
+        "MAG",
+        "NEC",
+        "WIZ"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "Gilded Essence of Power": {
+   "expansion": "FoF",
+   "kind": "weapon",
+   "containers": [
+    {
+     "name": "Forlorn Arcane Staff",
+     "eqtc_id": 77264,
+     "outputs": [
+      {
+       "name": "Arcane Staff of Gilded Thorns",
+       "classes": [
+        "ENC",
+        "MAG",
+        "NEC",
+        "WIZ"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Forlorn Bardiche",
+     "eqtc_id": 77378,
+     "outputs": [
+      {
+       "name": "Bardiche of Gilded Thorns",
+       "classes": [
+        "BER",
+        "PAL",
+        "RNG",
+        "SHD",
+        "WAR"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Forlorn Bo Staff",
+     "eqtc_id": 77269,
+     "outputs": [
+      {
+       "name": "Bo Staff of Gilded Thorns",
+       "classes": [
+        "BST",
+        "MNK"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Forlorn Greataxe",
+     "eqtc_id": 77384,
+     "outputs": [
+      {
+       "name": "Greataxe of Gilded Thorns",
+       "classes": [
+        "BER"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Forlorn Greatsword",
+     "eqtc_id": 77387,
+     "outputs": [
+      {
+       "name": "Greatsword of Gilded Thorns",
+       "classes": [
+        "PAL",
+        "SHD"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Forlorn Long Spear",
+     "eqtc_id": 77389,
+     "outputs": [
+      {
+       "name": "Long Spear of Gilded Thorns",
+       "classes": [
+        "BER",
+        "PAL",
+        "RNG",
+        "SHD",
+        "WAR"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Forlorn Lucern Hammer",
+     "eqtc_id": 77276,
+     "outputs": [
+      {
+       "name": "Lucern Hammer of Gilded Thorns",
+       "classes": [
+        "CLR",
+        "DRU",
+        "SHM"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Forlorn Maul",
+     "eqtc_id": 77282,
+     "outputs": [
+      {
+       "name": "Maul of Gilded Thorns",
+       "classes": [
+        "BST",
+        "MNK",
+        "PAL",
+        "RNG",
+        "SHD",
+        "WAR"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "Gilded Feet Armor Lining": {
+   "expansion": "FoF",
+   "kind": "armor",
+   "containers": [
+    {
+     "name": "Forlorn Feet Armor",
+     "eqtc_id": 77312,
+     "outputs": [
+      {
+       "name": "Dragonbrood Boots of Gilded Thorns",
+       "classes": [
+        "BST"
+       ]
+      },
+      {
+       "name": "Exarch Boots of Gilded Thorns",
+       "classes": [
+        "PAL"
+       ]
+      },
+      {
+       "name": "Flameweaver Sandals of Gilded Thorns",
+       "classes": [
+        "MAG"
+       ]
+      },
+      {
+       "name": "Frostfire Sandals of Gilded Thorns",
+       "classes": [
+        "WIZ"
+       ]
+      },
+      {
+       "name": "Illuminator Boots of Gilded Thorns",
+       "classes": [
+        "CLR"
+       ]
+      },
+      {
+       "name": "Legionnaire Boots of Gilded Thorns",
+       "classes": [
+        "WAR"
+       ]
+      },
+      {
+       "name": "Lifewalker Boots of Gilded Thorns",
+       "classes": [
+        "DRU"
+       ]
+      },
+      {
+       "name": "Loremaster Boots of Gilded Thorns",
+       "classes": [
+        "BRD"
+       ]
+      },
+      {
+       "name": "Mindlock Sandals of Gilded Thorns",
+       "classes": [
+        "ENC"
+       ]
+      },
+      {
+       "name": "Natureward Boots of Gilded Thorns",
+       "classes": [
+        "RNG"
+       ]
+      },
+      {
+       "name": "Shadowscale Boots of Gilded Thorns",
+       "classes": [
+        "ROG"
+       ]
+      },
+      {
+       "name": "Soulforge Boots of Gilded Thorns",
+       "classes": [
+        "MNK"
+       ]
+      },
+      {
+       "name": "Soulrender Boots of Gilded Thorns",
+       "classes": [
+        "SHD"
+       ]
+      },
+      {
+       "name": "Soulslayer Sandals of Gilded Thorns",
+       "classes": [
+        "NEC"
+       ]
+      },
+      {
+       "name": "Spiritwalker Boots of Gilded Thorns",
+       "classes": [
+        "SHM"
+       ]
+      },
+      {
+       "name": "Warmonger Boots of Gilded Thorns",
+       "classes": [
+        "BER"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "Gilded Hand Armor Lining": {
+   "expansion": "FoF",
+   "kind": "armor",
+   "containers": [
+    {
+     "name": "Forlorn Hands Armor",
+     "eqtc_id": 77317,
+     "outputs": [
+      {
+       "name": "Dragonbrood Gloves of Gilded Thorns",
+       "classes": [
+        "BST"
+       ]
+      },
+      {
+       "name": "Exarch Gauntlets of Gilded Thorns",
+       "classes": [
+        "PAL"
+       ]
+      },
+      {
+       "name": "Flameweaver Gloves of Gilded Thorns",
+       "classes": [
+        "MAG"
+       ]
+      },
+      {
+       "name": "Frostfire Gloves of Gilded Thorns",
+       "classes": [
+        "WIZ"
+       ]
+      },
+      {
+       "name": "Illuminator Gauntlets of Gilded Thorns",
+       "classes": [
+        "CLR"
+       ]
+      },
+      {
+       "name": "Legionnaire Gauntlets of Gilded Thorns",
+       "classes": [
+        "WAR"
+       ]
+      },
+      {
+       "name": "Lifewalker Gloves of Gilded Thorns",
+       "classes": [
+        "DRU"
+       ]
+      },
+      {
+       "name": "Loremaster Gauntlets of Gilded Thorns",
+       "classes": [
+        "BRD"
+       ]
+      },
+      {
+       "name": "Mindlock Gloves of Gilded Thorns",
+       "classes": [
+        "ENC"
+       ]
+      },
+      {
+       "name": "Natureward Gauntlets of Gilded Thorns",
+       "classes": [
+        "RNG"
+       ]
+      },
+      {
+       "name": "Shadowscale Gauntlets of Gilded Thorns",
+       "classes": [
+        "ROG"
+       ]
+      },
+      {
+       "name": "Soulforge Gloves of Gilded Thorns",
+       "classes": [
+        "MNK"
+       ]
+      },
+      {
+       "name": "Soulrender Gauntlets of Gilded Thorns",
+       "classes": [
+        "SHD"
+       ]
+      },
+      {
+       "name": "Soulslayer Gloves of Gilded Thorns",
+       "classes": [
+        "NEC"
+       ]
+      },
+      {
+       "name": "Spiritwalker Gauntlets of Gilded Thorns",
+       "classes": [
+        "SHM"
+       ]
+      },
+      {
+       "name": "Warmonger Gauntlets of Gilded Thorns",
+       "classes": [
+        "BER"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "Gilded Head Armor Lining": {
+   "expansion": "FoF",
+   "kind": "armor",
+   "containers": [
+    {
+     "name": "Forlorn Head Armor",
+     "eqtc_id": 77314,
+     "outputs": [
+      {
+       "name": "Dragonbrood Cowl of Gilded Thorns",
+       "classes": [
+        "BST"
+       ]
+      },
+      {
+       "name": "Exarch Helm of Gilded Thorns",
+       "classes": [
+        "PAL"
+       ]
+      },
+      {
+       "name": "Flameweaver Cap of Gilded Thorns",
+       "classes": [
+        "MAG"
+       ]
+      },
+      {
+       "name": "Frostfire Cap of Gilded Thorns",
+       "classes": [
+        "WIZ"
+       ]
+      },
+      {
+       "name": "Illuminator Helm of Gilded Thorns",
+       "classes": [
+        "CLR"
+       ]
+      },
+      {
+       "name": "Legionnaire Helm of Gilded Thorns",
+       "classes": [
+        "WAR"
+       ]
+      },
+      {
+       "name": "Lifewalker Cowl of Gilded Thorns",
+       "classes": [
+        "DRU"
+       ]
+      },
+      {
+       "name": "Loremaster Helm of Gilded Thorns",
+       "classes": [
+        "BRD"
+       ]
+      },
+      {
+       "name": "Mindlock Cap of Gilded Thorns",
+       "classes": [
+        "ENC"
+       ]
+      },
+      {
+       "name": "Natureward Coif of Gilded Thorns",
+       "classes": [
+        "RNG"
+       ]
+      },
+      {
+       "name": "Shadowscale Coif of Gilded Thorns",
+       "classes": [
+        "ROG"
+       ]
+      },
+      {
+       "name": "Soulforge Cowl of Gilded Thorns",
+       "classes": [
+        "MNK"
+       ]
+      },
+      {
+       "name": "Soulrender Helm of Gilded Thorns",
+       "classes": [
+        "SHD"
+       ]
+      },
+      {
+       "name": "Soulslayer Cap of Gilded Thorns",
+       "classes": [
+        "NEC"
+       ]
+      },
+      {
+       "name": "Spiritwalker Coif of Gilded Thorns",
+       "classes": [
+        "SHM"
+       ]
+      },
+      {
+       "name": "Warmonger Coif of Gilded Thorns",
+       "classes": [
+        "BER"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "Gilded Idol Polishing Cloth": {
+   "expansion": "FoF",
+   "kind": "gear",
+   "containers": [
+    {
+     "name": "Forlorn Chalice",
+     "eqtc_id": 77438,
+     "outputs": [
+      {
+       "name": "Chalice of Gilded Thorns",
+       "classes": []
+      }
+     ]
+    },
+    {
+     "name": "Forlorn Tome",
+     "eqtc_id": 77432,
+     "outputs": [
+      {
+       "name": "Tome of Gilded Thorns",
+       "classes": []
+      }
+     ]
+    },
+    {
+     "name": "Forlorn Totem",
+     "eqtc_id": 77434,
+     "outputs": [
+      {
+       "name": "Totem of Gilded Thorns",
+       "classes": []
+      }
+     ]
+    }
+   ]
+  },
+  "Gilded Leg Armor Lining": {
+   "expansion": "FoF",
+   "kind": "armor",
+   "containers": [
+    {
+     "name": "Forlorn Legs Armor",
+     "eqtc_id": 77320,
+     "outputs": [
+      {
+       "name": "Dragonbrood Leggings of Gilded Thorns",
+       "classes": [
+        "BST"
+       ]
+      },
+      {
+       "name": "Exarch Greaves of Gilded Thorns",
+       "classes": [
+        "PAL"
+       ]
+      },
+      {
+       "name": "Flameweaver Pants of Gilded Thorns",
+       "classes": [
+        "MAG"
+       ]
+      },
+      {
+       "name": "Frostfire Pants of Gilded Thorns",
+       "classes": [
+        "WIZ"
+       ]
+      },
+      {
+       "name": "Illuminator Greaves of Gilded Thorns",
+       "classes": [
+        "CLR"
+       ]
+      },
+      {
+       "name": "Legionnaire Greaves of Gilded Thorns",
+       "classes": [
+        "WAR"
+       ]
+      },
+      {
+       "name": "Lifewalker Leggings of Gilded Thorns",
+       "classes": [
+        "DRU"
+       ]
+      },
+      {
+       "name": "Loremaster Greaves of Gilded Thorns",
+       "classes": [
+        "BRD"
+       ]
+      },
+      {
+       "name": "Mindlock Pants of Gilded Thorns",
+       "classes": [
+        "ENC"
+       ]
+      },
+      {
+       "name": "Natureward Leggings of Gilded Thorns",
+       "classes": [
+        "RNG"
+       ]
+      },
+      {
+       "name": "Shadowscale Leggings of Gilded Thorns",
+       "classes": [
+        "ROG"
+       ]
+      },
+      {
+       "name": "Soulforge Leggings of Gilded Thorns",
+       "classes": [
+        "MNK"
+       ]
+      },
+      {
+       "name": "Soulrender Greaves of Gilded Thorns",
+       "classes": [
+        "SHD"
+       ]
+      },
+      {
+       "name": "Soulslayer Pants of Gilded Thorns",
+       "classes": [
+        "NEC"
+       ]
+      },
+      {
+       "name": "Spiritwalker Leggings of Gilded Thorns",
+       "classes": [
+        "SHM"
+       ]
+      },
+      {
+       "name": "Warmonger Leggings of Gilded Thorns",
+       "classes": [
+        "BER"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "Gilded Mask Fastener": {
+   "expansion": "FoF",
+   "kind": "gear",
+   "containers": [
+    {
+     "name": "Forlorn Mask of the Acrobat",
+     "eqtc_id": 77425,
+     "outputs": [
+      {
+       "name": "Acrobat's Mask of Gilded Thorns",
+       "classes": []
+      }
+     ]
+    },
+    {
+     "name": "Forlorn Mask of the Defender",
+     "eqtc_id": 77426,
+     "outputs": [
+      {
+       "name": "Defender's Mask of Gilded Thorns",
+       "classes": [
+        "BRD",
+        "PAL",
+        "SHD",
+        "WAR"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Forlorn Mask of the Mystic",
+     "eqtc_id": 77429,
+     "outputs": [
+      {
+       "name": "Mystic's Mask of Gilded Thorns",
+       "classes": []
+      }
+     ]
+    }
+   ]
+  },
+  "Gilded Necklace Clasp": {
+   "expansion": "FoF",
+   "kind": "gear",
+   "containers": [
+    {
+     "name": "Forlorn Necklace of the Acrobat",
+     "eqtc_id": 77155,
+     "outputs": [
+      {
+       "name": "Acrobat's Necklace of Gilded Thorns",
+       "classes": []
+      }
+     ]
+    },
+    {
+     "name": "Forlorn Necklace of the Defender",
+     "eqtc_id": 77158,
+     "outputs": [
+      {
+       "name": "Defender's Necklace of Gilded Thorns",
+       "classes": []
+      }
+     ]
+    },
+    {
+     "name": "Forlorn Necklace of the Sage",
+     "eqtc_id": 77154,
+     "outputs": [
+      {
+       "name": "Sage's Necklace of Gilded Thorns",
+       "classes": []
+      }
+     ]
+    }
+   ]
+  },
+  "Gilded Ring Polishing Cloth": {
+   "expansion": "FoF",
+   "kind": "gear",
+   "containers": [
+    {
+     "name": "Forlorn Ring of the Duelist",
+     "eqtc_id": 77165,
+     "outputs": [
+      {
+       "name": "Duelist's Ring of Gilded Thorns",
+       "classes": []
+      }
+     ]
+    },
+    {
+     "name": "Forlorn Ring of the Guardian",
+     "eqtc_id": 77162,
+     "outputs": [
+      {
+       "name": "Guardian's Ring of Gilded Thorns",
+       "classes": []
+      }
+     ]
+    },
+    {
+     "name": "Forlorn Ring of the Sage",
+     "eqtc_id": 77159,
+     "outputs": [
+      {
+       "name": "Sage's Ring of Gilded Thorns",
+       "classes": []
+      }
+     ]
+    }
+   ]
+  },
+  "Gilded Shield Enarmes": {
+   "expansion": "FoF",
+   "kind": "weapon",
+   "containers": [
+    {
+     "name": "Forlorn Buckler",
+     "eqtc_id": 77257,
+     "outputs": [
+      {
+       "name": "Buckler of Gilded Thorns",
+       "classes": [
+        "CLR",
+        "DRU",
+        "MAG",
+        "NEC",
+        "SHM",
+        "WIZ"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Forlorn Shield",
+     "eqtc_id": 77260,
+     "outputs": [
+      {
+       "name": "Shield of Gilded Thorns",
+       "classes": [
+        "BRD",
+        "MNK",
+        "PAL",
+        "RNG",
+        "SHD",
+        "WAR"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Forlorn Tower Shield",
+     "eqtc_id": 77263,
+     "outputs": [
+      {
+       "name": "Tower Shield of Gilded Thorns",
+       "classes": [
+        "BRD",
+        "PAL",
+        "SHD",
+        "WAR"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "Gilded String Serving": {
+   "expansion": "FoF",
+   "kind": "weapon",
+   "containers": [
+    {
+     "name": "Forlorn Longbow",
+     "eqtc_id": 77275,
+     "outputs": [
+      {
+       "name": "Longbow of Gilded Thorns",
+       "classes": [
+        "RNG"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Forlorn Short Bow",
+     "eqtc_id": 77285,
+     "outputs": [
+      {
+       "name": "Short Bow of Gilded Thorns",
+       "classes": [
+        "PAL",
+        "ROG",
+        "SHD",
+        "WAR"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "Gilded Wrist Armor Lining": {
+   "expansion": "FoF",
+   "kind": "armor",
+   "containers": [
+    {
+     "name": "Forlorn Wrist Armor",
+     "eqtc_id": 77326,
+     "outputs": [
+      {
+       "name": "Dragonbrood Wristguard of Gilded Thorns",
+       "classes": [
+        "BST"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "Hand Armor Lining of Rebellion": {
+   "expansion": "ToB",
+   "kind": "armor",
+   "containers": [
+    {
+     "name": "Nascent Hands Armor",
+     "eqtc_id": 74118,
+     "outputs": [
+      {
+       "name": "Dragonbrood Gloves of Rebellion",
+       "classes": [
+        "BST"
+       ]
+      },
+      {
+       "name": "Exarch Gauntlets of Rebellion",
+       "classes": [
+        "PAL"
+       ]
+      },
+      {
+       "name": "Flameweaver Gloves of Rebellion",
+       "classes": [
+        "MAG"
+       ]
+      },
+      {
+       "name": "Frostfire Gloves of Rebellion",
+       "classes": [
+        "WIZ"
+       ]
+      },
+      {
+       "name": "Illuminator Gauntlets of Rebellion",
+       "classes": [
+        "CLR"
+       ]
+      },
+      {
+       "name": "Legionnaire Gauntlets of Rebellion",
+       "classes": [
+        "WAR"
+       ]
+      },
+      {
+       "name": "Lifewalker Gloves of Rebellion",
+       "classes": [
+        "DRU"
+       ]
+      },
+      {
+       "name": "Loremaster Gauntlets of Rebellion",
+       "classes": [
+        "BRD"
+       ]
+      },
+      {
+       "name": "Mindlock Gloves of Rebellion",
+       "classes": [
+        "ENC"
+       ]
+      },
+      {
+       "name": "Natureward Gauntlets of Rebellion",
+       "classes": [
+        "RNG"
+       ]
+      },
+      {
+       "name": "Shadowscale Gauntlets of Rebellion",
+       "classes": [
+        "ROG"
+       ]
+      },
+      {
+       "name": "Soulforge Gloves of Rebellion",
+       "classes": [
+        "MNK"
+       ]
+      },
+      {
+       "name": "Soulrender Gauntlets of Rebellion",
+       "classes": [
+        "SHD"
+       ]
+      },
+      {
+       "name": "Soulslayer Gloves of Rebellion",
+       "classes": [
+        "NEC"
+       ]
+      },
+      {
+       "name": "Spiritwalker Gauntlets of Rebellion",
+       "classes": [
+        "SHM"
+       ]
+      },
+      {
+       "name": "Warmonger Gauntlets of Rebellion",
+       "classes": [
+        "BER"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "Head Armor Lining of Rebellion": {
+   "expansion": "ToB",
+   "kind": "armor",
+   "containers": [
+    {
+     "name": "Nascent Head Armor",
+     "eqtc_id": 74125,
+     "outputs": [
+      {
+       "name": "Dragonbrood Cowl of Rebellion",
+       "classes": [
+        "BST"
+       ]
+      },
+      {
+       "name": "Exarch Helm of Rebellion",
+       "classes": [
+        "PAL"
+       ]
+      },
+      {
+       "name": "Flameweaver Cap of Rebellion",
+       "classes": [
+        "MAG"
+       ]
+      },
+      {
+       "name": "Frostfire Cap of Rebellion",
+       "classes": [
+        "WIZ"
+       ]
+      },
+      {
+       "name": "Illuminator Helm of Rebellion",
+       "classes": [
+        "CLR"
+       ]
+      },
+      {
+       "name": "Legionnaire Helm of Rebellion",
+       "classes": [
+        "WAR"
+       ]
+      },
+      {
+       "name": "Lifewalker Cowl of Rebellion",
+       "classes": [
+        "DRU"
+       ]
+      },
+      {
+       "name": "Loremaster Helm of Rebellion",
+       "classes": [
+        "BRD"
+       ]
+      },
+      {
+       "name": "Mindlock Cap of Rebellion",
+       "classes": [
+        "ENC"
+       ]
+      },
+      {
+       "name": "Natureward Coif of Rebellion",
+       "classes": [
+        "RNG"
+       ]
+      },
+      {
+       "name": "Shadowscale Coif of Rebellion",
+       "classes": [
+        "ROG"
+       ]
+      },
+      {
+       "name": "Soulforge Cowl of Rebellion",
+       "classes": [
+        "MNK"
+       ]
+      },
+      {
+       "name": "Soulrender Helm of Rebellion",
+       "classes": [
+        "SHD"
+       ]
+      },
+      {
+       "name": "Soulslayer Cap of Rebellion",
+       "classes": [
+        "NEC"
+       ]
+      },
+      {
+       "name": "Spiritwalker Coif of Rebellion",
+       "classes": [
+        "SHM"
+       ]
+      },
+      {
+       "name": "Warmonger Coif of Rebellion",
+       "classes": [
+        "BER"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "Idol Polishing Cloth of Rebellion": {
+   "expansion": "ToB",
+   "kind": "gear",
+   "containers": [
+    {
+     "name": "Nascent Orb (Brilliance)",
+     "eqtc_id": 74186,
+     "outputs": [
+      {
+       "name": "Orb of Rebellion",
+       "classes": []
+      }
+     ]
+    },
+    {
+     "name": "Nascent Sigil (Vigor)",
+     "eqtc_id": 74184,
+     "outputs": [
+      {
+       "name": "Sigil of Rebellion",
+       "classes": []
+      }
+     ]
+    },
+    {
+     "name": "Nascent Talisman (Adroitness)",
+     "eqtc_id": 74190,
+     "outputs": [
+      {
+       "name": "Talisman of Rebellion",
+       "classes": []
+      }
+     ]
+    }
+   ]
+  },
+  "Leg Armor Lining of Rebellion": {
+   "expansion": "ToB",
+   "kind": "armor",
+   "containers": [
+    {
+     "name": "Nascent Legs Armor",
+     "eqtc_id": 74128,
+     "outputs": [
+      {
+       "name": "Dragonbrood Leggings of Rebellion",
+       "classes": [
+        "BST"
+       ]
+      },
+      {
+       "name": "Exarch Greaves of Rebellion",
+       "classes": [
+        "PAL"
+       ]
+      },
+      {
+       "name": "Flameweaver Pants of Rebellion",
+       "classes": [
+        "MAG"
+       ]
+      },
+      {
+       "name": "Frostfire Pants of Rebellion",
+       "classes": [
+        "WIZ"
+       ]
+      },
+      {
+       "name": "Illuminator Greaves of Rebellion",
+       "classes": [
+        "CLR"
+       ]
+      },
+      {
+       "name": "Legionnaire Greaves of Rebellion",
+       "classes": [
+        "WAR"
+       ]
+      },
+      {
+       "name": "Lifewalker Leggings of Rebellion",
+       "classes": [
+        "DRU"
+       ]
+      },
+      {
+       "name": "Loremaster Greaves of Rebellion",
+       "classes": [
+        "BRD"
+       ]
+      },
+      {
+       "name": "Mindlock Pants of Rebellion",
+       "classes": [
+        "ENC"
+       ]
+      },
+      {
+       "name": "Natureward Leggings of Rebellion",
+       "classes": [
+        "RNG"
+       ]
+      },
+      {
+       "name": "Shadowscale Leggings of Rebellion",
+       "classes": [
+        "ROG"
+       ]
+      },
+      {
+       "name": "Soulforge Leggings of Rebellion",
+       "classes": [
+        "MNK"
+       ]
+      },
+      {
+       "name": "Soulrender Greaves of Rebellion",
+       "classes": [
+        "SHD"
+       ]
+      },
+      {
+       "name": "Soulslayer Pants of Rebellion",
+       "classes": [
+        "NEC"
+       ]
+      },
+      {
+       "name": "Spiritwalker Leggings of Rebellion",
+       "classes": [
+        "SHM"
+       ]
+      },
+      {
+       "name": "Warmonger Leggings of Rebellion",
+       "classes": [
+        "BER"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "Mask Fastener of Rebellion": {
+   "expansion": "ToB",
+   "kind": "gear",
+   "containers": [
+    {
+     "name": "Nascent Acrobat's Mask (Adroitness)",
+     "eqtc_id": 74153,
+     "outputs": [
+      {
+       "name": "Acrobat's Mask of Rebellion",
+       "classes": []
+      }
+     ]
+    },
+    {
+     "name": "Nascent Defender's Mask (Guardian)",
+     "eqtc_id": 74146,
+     "outputs": [
+      {
+       "name": "Defender's Mask of Rebellion",
+       "classes": [
+        "BRD",
+        "PAL",
+        "SHD",
+        "WAR"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Nascent Mystic's Mask (Brilliance)",
+     "eqtc_id": 74150,
+     "outputs": [
+      {
+       "name": "Mystic's Mask of Rebellion",
+       "classes": []
+      }
+     ]
+    }
+   ]
+  },
+  "Necklace Clasp of Rebellion": {
+   "expansion": "ToB",
+   "kind": "gear",
+   "containers": [
+    {
+     "name": "Nascent Acrobat's Necklace",
+     "eqtc_id": 74163,
+     "outputs": [
+      {
+       "name": "Acrobat's Necklace of Rebellion",
+       "classes": []
+      }
+     ]
+    },
+    {
+     "name": "Nascent Defender's Necklace",
+     "eqtc_id": 74158,
+     "outputs": [
+      {
+       "name": "Sage's Necklace of Rebellion",
+       "classes": []
+      }
+     ]
+    },
+    {
+     "name": "Nascent Sage's Necklace",
+     "eqtc_id": 74154,
+     "outputs": [
+      {
+       "name": "Defender's Necklace of Rebellion",
+       "classes": []
+      }
+     ]
+    }
+   ]
+  },
+  "Power Core of Rebellion": {
+   "expansion": "ToB",
+   "kind": "weapon",
+   "containers": [
+    {
+     "name": "Nascent Arcane Staff",
+     "eqtc_id": 74290,
+     "outputs": [
+      {
+       "name": "Arcane Staff of Rebellion",
+       "classes": [
+        "ENC",
+        "MAG",
+        "NEC",
+        "WIZ"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Nascent Bardiche",
+     "eqtc_id": 74277,
+     "outputs": [
+      {
+       "name": "Bardiche of Rebellion",
+       "classes": [
+        "BER",
+        "PAL",
+        "RNG",
+        "SHD",
+        "WAR"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Nascent Bo Staff",
+     "eqtc_id": 74283,
+     "outputs": [
+      {
+       "name": "Bo Staff of Rebellion",
+       "classes": [
+        "BST",
+        "MNK"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Nascent Greataxe",
+     "eqtc_id": 74285,
+     "outputs": [
+      {
+       "name": "Greataxe of Rebellion",
+       "classes": [
+        "BER"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Nascent Greatsword",
+     "eqtc_id": 74282,
+     "outputs": [
+      {
+       "name": "Greatsword of Rebellion",
+       "classes": [
+        "PAL",
+        "SHD"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Nascent Long Spear",
+     "eqtc_id": 74279,
+     "outputs": [
+      {
+       "name": "Long Spear of Rebellion",
+       "classes": [
+        "BER",
+        "PAL",
+        "SHD",
+        "WAR"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Nascent Lucern Hammer",
+     "eqtc_id": 74288,
+     "outputs": [
+      {
+       "name": "Lucern Hammer of Rebellion",
+       "classes": [
+        "CLR",
+        "DRU",
+        "SHM"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Nascent Maul",
+     "eqtc_id": 74278,
+     "outputs": [
+      {
+       "name": "Maul of Rebellion",
+       "classes": [
+        "BST",
+        "MNK",
+        "PAL",
+        "RNG",
+        "SHD",
+        "WAR"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "Ring Polishing Cloth of Rebellion": {
+   "expansion": "ToB",
+   "kind": "gear",
+   "containers": [
+    {
+     "name": "Nascent Duelist's Ring (Adroitness)",
+     "eqtc_id": 74202,
+     "outputs": [
+      {
+       "name": "Duelist's Ring of Rebellion",
+       "classes": []
+      }
+     ]
+    },
+    {
+     "name": "Nascent Guardian's Ring (Vigor)",
+     "eqtc_id": 74194,
+     "outputs": [
+      {
+       "name": "Guardian's Ring of Rebellion",
+       "classes": []
+      }
+     ]
+    },
+    {
+     "name": "Nascent Sage's Ring (Brilliance)",
+     "eqtc_id": 74198,
+     "outputs": [
+      {
+       "name": "Sage's Ring of Rebellion",
+       "classes": []
+      }
+     ]
+    }
+   ]
+  },
+  "Shield Enarmes of Rebellion": {
+   "expansion": "ToB",
+   "kind": "weapon",
+   "containers": [
+    {
+     "name": "Nascent Buckler",
+     "eqtc_id": 74222,
+     "outputs": [
+      {
+       "name": "Buckler of Rebellion",
+       "classes": [
+        "CLR",
+        "DRU",
+        "MAG",
+        "NEC",
+        "SHM",
+        "WIZ"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Nascent Shield",
+     "eqtc_id": 74219,
+     "outputs": [
+      {
+       "name": "Shield of Rebellion",
+       "classes": [
+        "BRD",
+        "MNK",
+        "PAL",
+        "RNG",
+        "SHD",
+        "WAR"
+       ]
+      },
+      {
+       "name": "Shield of Uprising",
+       "classes": [
+        "BRD",
+        "MNK",
+        "PAL",
+        "RNG",
+        "SHD",
+        "WAR"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Nascent Tower Shield",
+     "eqtc_id": 74216,
+     "outputs": [
+      {
+       "name": "Tower Shield of Rebellion",
+       "classes": [
+        "BRD",
+        "PAL",
+        "SHD",
+        "WAR"
+       ]
+      },
+      {
+       "name": "Tower Shield of Uprising",
+       "classes": [
+        "BRD",
+        "PAL",
+        "SHD",
+        "WAR"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "Shoulder Fastener of Rebellion": {
+   "expansion": "ToB",
+   "kind": "gear",
+   "containers": [
+    {
+     "name": "Nascent Duelist's Spaulders (Adroitness)",
+     "eqtc_id": 74174,
+     "outputs": [
+      {
+       "name": "Duelist's Spaulders of Rebellion",
+       "classes": []
+      }
+     ]
+    },
+    {
+     "name": "Nascent Guardian's Pauldrons (Vigor)",
+     "eqtc_id": 74169,
+     "outputs": [
+      {
+       "name": "Guardian's Pauldrons of Rebellion",
+       "classes": []
+      }
+     ]
+    },
+    {
+     "name": "Nascent Sage's Amice (Brilliance)",
+     "eqtc_id": 74171,
+     "outputs": [
+      {
+       "name": "Sage's Amice of Rebellion",
+       "classes": []
+      }
+     ]
+    }
+   ]
+  },
+  "String Serving of Rebellion": {
+   "expansion": "ToB",
+   "kind": "weapon",
+   "containers": [
+    {
+     "name": "Nascent Longbow",
+     "eqtc_id": 74292,
+     "outputs": [
+      {
+       "name": "Longbow of Uprising",
+       "classes": [
+        "RNG"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Nascent Short Bow",
+     "eqtc_id": 74295,
+     "outputs": [
+      {
+       "name": "Short Bow of Rebellion",
+       "classes": [
+        "PAL",
+        "ROG",
+        "SHD",
+        "WAR"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "Valiant Amice Fastener": {
+   "expansion": "LS",
+   "kind": "gear",
+   "containers": [
+    {
+     "name": "Fading Memory Amice of Adroitness",
+     "eqtc_id": 72502,
+     "outputs": [
+      {
+       "name": "Adroit Amice of Eternal Reverie",
+       "classes": []
+      }
+     ]
+    },
+    {
+     "name": "Fading Memory Amice of Brilliance",
+     "eqtc_id": 72507,
+     "outputs": [
+      {
+       "name": "Brilliant Amice of Eternal Reverie",
+       "classes": []
+      }
+     ]
+    },
+    {
+     "name": "Fading Memory Amice of Vigor",
+     "eqtc_id": 72513,
+     "outputs": [
+      {
+       "name": "Vigorous Amice of Eternal Reverie",
+       "classes": []
+      }
+     ]
+    }
+   ]
+  },
+  "Valiant Arm Armor Lining": {
+   "expansion": "LS",
+   "kind": "armor",
+   "containers": [
+    {
+     "name": "Fading Memory Arms Armor",
+     "eqtc_id": 72539,
+     "outputs": [
+      {
+       "name": "Dragonbrood Armwraps of Eternal Reverie",
+       "classes": [
+        "BST"
+       ]
+      },
+      {
+       "name": "Exarch Vambraces of Eternal Reverie",
+       "classes": [
+        "PAL"
+       ]
+      },
+      {
+       "name": "Flameweaver Sleeves of Eternal Reverie",
+       "classes": [
+        "MAG"
+       ]
+      },
+      {
+       "name": "Frostfire Sleeves of Eternal Reverie",
+       "classes": [
+        "WIZ"
+       ]
+      },
+      {
+       "name": "Illuminator Vambraces of Eternal Reverie",
+       "classes": [
+        "CLR"
+       ]
+      },
+      {
+       "name": "Legionnaire Vambraces of Eternal Reverie",
+       "classes": [
+        "WAR"
+       ]
+      },
+      {
+       "name": "Lifewalker Armwraps of Eternal Reverie",
+       "classes": [
+        "DRU"
+       ]
+      },
+      {
+       "name": "Loremaster Vambraces of Eternal Reverie",
+       "classes": [
+        "BRD"
+       ]
+      },
+      {
+       "name": "Mindlock Sleeves of Eternal Reverie",
+       "classes": [
+        "ENC"
+       ]
+      },
+      {
+       "name": "Natureward Sleeves of Eternal Reverie",
+       "classes": [
+        "RNG"
+       ]
+      },
+      {
+       "name": "Shadowscale Sleeves of Eternal Reverie",
+       "classes": [
+        "ROG"
+       ]
+      },
+      {
+       "name": "Soulforge Armwraps of Eternal Reverie",
+       "classes": [
+        "MNK"
+       ]
+      },
+      {
+       "name": "Soulrender Vambraces of Eternal Reverie",
+       "classes": [
+        "SHD"
+       ]
+      },
+      {
+       "name": "Soulslayer Sleeves of Eternal Reverie",
+       "classes": [
+        "NEC"
+       ]
+      },
+      {
+       "name": "Spiritwalker Sleeves of Eternal Reverie",
+       "classes": [
+        "SHM"
+       ]
+      },
+      {
+       "name": "Warmonger Sleeves of Eternal Reverie",
+       "classes": [
+        "BER"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "Valiant Belt Buckle": {
+   "expansion": "LS",
+   "kind": "gear",
+   "containers": [
+    {
+     "name": "Fading Memory Belt of Adroitness",
+     "eqtc_id": 72250,
+     "outputs": [
+      {
+       "name": "Adroit Belt of Eternal Reverie",
+       "classes": []
+      }
+     ]
+    },
+    {
+     "name": "Fading Memory Belt of Brilliance",
+     "eqtc_id": 72253,
+     "outputs": [
+      {
+       "name": "Brilliant Belt of Eternal Reverie",
+       "classes": []
+      }
+     ]
+    },
+    {
+     "name": "Fading Memory Belt of Vigor",
+     "eqtc_id": 72247,
+     "outputs": [
+      {
+       "name": "Vigorous Belt of Eternal Reverie",
+       "classes": []
+      }
+     ]
+    }
+   ]
+  },
+  "Valiant Charm Polishing Cloth": {
+   "expansion": "LS",
+   "kind": "gear",
+   "containers": [
+    {
+     "name": "Fading Memory Charm of Brilliance",
+     "eqtc_id": 72705,
+     "outputs": [
+      {
+       "name": "Brilliant Charm of Eternal Reverie",
+       "classes": []
+      }
+     ]
+    },
+    {
+     "name": "Fading Memory Charm of Security",
+     "eqtc_id": 72706,
+     "outputs": [
+      {
+       "name": "Security Charm of Eternal Reverie",
+       "classes": []
+      }
+     ]
+    },
+    {
+     "name": "Fading Memory Charm of Vigor",
+     "eqtc_id": 72707,
+     "outputs": [
+      {
+       "name": "Vigorous Charm of Eternal Reverie",
+       "classes": []
+      }
+     ]
+    }
+   ]
+  },
+  "Valiant Chest Armor Lining": {
+   "expansion": "LS",
+   "kind": "armor",
+   "containers": [
+    {
+     "name": "Fading Memory Chest Armor",
+     "eqtc_id": 72544,
+     "outputs": [
+      {
+       "name": "Dragonbrood Tunic of Eternal Reverie",
+       "classes": [
+        "BST"
+       ]
+      },
+      {
+       "name": "Exarch Breastplate of Eternal Reverie",
+       "classes": [
+        "PAL"
+       ]
+      },
+      {
+       "name": "Flameweaver Robe of Eternal Reverie",
+       "classes": [
+        "MAG"
+       ]
+      },
+      {
+       "name": "Frostfire Robe of Eternal Reverie",
+       "classes": [
+        "WIZ"
+       ]
+      },
+      {
+       "name": "Illuminator Breastplate of Eternal Reverie",
+       "classes": [
+        "CLR"
+       ]
+      },
+      {
+       "name": "Legionnaire Breastplate of Eternal Reverie",
+       "classes": [
+        "WAR"
+       ]
+      },
+      {
+       "name": "Lifewalker Tunic of Eternal Reverie",
+       "classes": [
+        "DRU"
+       ]
+      },
+      {
+       "name": "Loremaster Breastplate of Eternal Reverie",
+       "classes": [
+        "BRD"
+       ]
+      },
+      {
+       "name": "Mindlock Robe of Eternal Reverie",
+       "classes": [
+        "ENC"
+       ]
+      },
+      {
+       "name": "Natureward Coat of Eternal Reverie",
+       "classes": [
+        "RNG"
+       ]
+      },
+      {
+       "name": "Shadowscale Coat of Eternal Reverie",
+       "classes": [
+        "ROG"
+       ]
+      },
+      {
+       "name": "Soulforge Tunic of Eternal Reverie",
+       "classes": [
+        "MNK"
+       ]
+      },
+      {
+       "name": "Soulrender Breastplate of Eternal Reverie",
+       "classes": [
+        "SHD"
+       ]
+      },
+      {
+       "name": "Soulslayer Robe of Eternal Reverie",
+       "classes": [
+        "NEC"
+       ]
+      },
+      {
+       "name": "Spiritwalker Coat of Eternal Reverie",
+       "classes": [
+        "SHM"
+       ]
+      },
+      {
+       "name": "Warmonger Coat of Eternal Reverie",
+       "classes": [
+        "BER"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "Valiant Cloak Fastener": {
+   "expansion": "LS",
+   "kind": "gear",
+   "containers": [
+    {
+     "name": "Fading Memory Cloak of Adroitness",
+     "eqtc_id": 72518,
+     "outputs": [
+      {
+       "name": "Adroit Cloak of Eternal Reverie",
+       "classes": []
+      }
+     ]
+    },
+    {
+     "name": "Fading Memory Cloak of Brilliance",
+     "eqtc_id": 72524,
+     "outputs": [
+      {
+       "name": "Brilliant Cloak of Eternal Reverie",
+       "classes": []
+      }
+     ]
+    },
+    {
+     "name": "Fading Memory Cloak of Security",
+     "eqtc_id": 72531,
+     "outputs": [
+      {
+       "name": "Security Cloak of Eternal Reverie",
+       "classes": []
+      }
+     ]
+    }
+   ]
+  },
+  "Valiant Earring Clasp": {
+   "expansion": "LS",
+   "kind": "gear",
+   "containers": [
+    {
+     "name": "Fading Memory Earring of Adroitness",
+     "eqtc_id": 72180,
+     "outputs": [
+      {
+       "name": "Adroit Earring of Eternal Reverie",
+       "classes": []
+      }
+     ]
+    },
+    {
+     "name": "Fading Memory Earring of Brilliance",
+     "eqtc_id": 72184,
+     "outputs": [
+      {
+       "name": "Brilliant Earring of Eternal Reverie",
+       "classes": []
+      }
+     ]
+    },
+    {
+     "name": "Fading Memory Earring of Vigor",
+     "eqtc_id": 72179,
+     "outputs": [
+      {
+       "name": "Vigorous Earring of Eternal Reverie",
+       "classes": []
+      }
+     ]
+    },
+    {
+     "name": "Summoner's Fading Memory Earring",
+     "eqtc_id": 72172,
+     "outputs": [
+      {
+       "name": "Summoner's Earring of Eternal Reverie",
+       "classes": [
+        "BST",
+        "MAG",
+        "NEC"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "Valiant Essence of Finesse": {
+   "expansion": "LS",
+   "kind": "weapon",
+   "containers": [
+    {
+     "name": "Fading Memory Athame",
+     "eqtc_id": 72629,
+     "outputs": [
+      {
+       "name": "Athame of Eternal Reverie",
+       "classes": [
+        "ENC",
+        "MAG",
+        "NEC",
+        "WIZ"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Fading Memory Axe",
+     "eqtc_id": 72633,
+     "outputs": [
+      {
+       "name": "Axe of Eternal Reverie",
+       "classes": [
+        "BRD",
+        "RNG",
+        "ROG",
+        "WAR"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Fading Memory Broadsword",
+     "eqtc_id": 72644,
+     "outputs": [
+      {
+       "name": "Broadsword of Eternal Reverie",
+       "classes": [
+        "WAR"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Fading Memory Club",
+     "eqtc_id": 72612,
+     "outputs": [
+      {
+       "name": "Club of Eternal Reverie",
+       "classes": [
+        "BST",
+        "MNK"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Fading Memory Flanged Mace",
+     "eqtc_id": 72616,
+     "outputs": [
+      {
+       "name": "Flanged Mace of Eternal Reverie",
+       "classes": [
+        "CLR",
+        "DRU",
+        "SHM"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Fading Memory Hammer",
+     "eqtc_id": 72620,
+     "outputs": [
+      {
+       "name": "Hammer of Eternal Reverie",
+       "classes": [
+        "BRD",
+        "BST",
+        "MNK",
+        "RNG",
+        "ROG",
+        "WAR"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Fading Memory Hooked Dagger",
+     "eqtc_id": 72651,
+     "outputs": [
+      {
+       "name": "Hooked Dagger of Eternal Reverie",
+       "classes": [
+        "BRD",
+        "BST",
+        "RNG",
+        "ROG",
+        "WAR"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Fading Memory Injection Dagger",
+     "eqtc_id": 72652,
+     "outputs": [
+      {
+       "name": "Injection Dagger of Eternal Reverie",
+       "classes": [
+        "ROG"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Fading Memory Katar",
+     "eqtc_id": 72653,
+     "outputs": [
+      {
+       "name": "Katar of Eternal Reverie",
+       "classes": [
+        "BST",
+        "MNK"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Fading Memory Mace",
+     "eqtc_id": 72621,
+     "outputs": [
+      {
+       "name": "Mace of Eternal Reverie",
+       "classes": [
+        "BRD",
+        "BST",
+        "MNK",
+        "RNG",
+        "ROG",
+        "WAR"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Fading Memory Rapier",
+     "eqtc_id": 72659,
+     "outputs": [
+      {
+       "name": "Rapier of Eternal Reverie",
+       "classes": [
+        "BRD",
+        "BST",
+        "RNG",
+        "ROG",
+        "WAR"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Fading Memory Ritual Dagger",
+     "eqtc_id": 72628,
+     "outputs": [
+      {
+       "name": "Ritual Dagger of Eternal Reverie",
+       "classes": [
+        "NONE"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Fading Memory Scimitar",
+     "eqtc_id": 72662,
+     "outputs": [
+      {
+       "name": "Scimitar of Eternal Reverie",
+       "classes": [
+        "DRU"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Fading Memory Short Spear",
+     "eqtc_id": 72663,
+     "outputs": [
+      {
+       "name": "Short Spear of Eternal Reverie",
+       "classes": [
+        "SHM"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Fading Memory Sword",
+     "eqtc_id": 72670,
+     "outputs": [
+      {
+       "name": "Sword of Eternal Reverie",
+       "classes": [
+        "BRD",
+        "RNG",
+        "ROG",
+        "WAR"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Fading Memory War Hammer",
+     "eqtc_id": 72609,
+     "outputs": [
+      {
+       "name": "War Hammer of Eternal Reverie",
+       "classes": [
+        "CLR",
+        "DRU",
+        "SHM"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Fading Memory War Sword",
+     "eqtc_id": 72673,
+     "outputs": [
+      {
+       "name": "War Sword of Eternal Reverie",
+       "classes": [
+        "PAL",
+        "SHD"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "Valiant Essence of Power": {
+   "expansion": "LS",
+   "kind": "weapon",
+   "containers": [
+    {
+     "name": "Fading Memory Arcane Staff",
+     "eqtc_id": 72605,
+     "outputs": [
+      {
+       "name": "Arcane Staff of Eternal Reverie",
+       "classes": [
+        "ENC",
+        "MAG",
+        "NEC",
+        "WIZ"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Fading Memory Bardiche",
+     "eqtc_id": 72636,
+     "outputs": [
+      {
+       "name": "Bardiche of Eternal Reverie",
+       "classes": [
+        "BER",
+        "PAL",
+        "RNG",
+        "SHD",
+        "WAR"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Fading Memory Fighting Staff",
+     "eqtc_id": 72615,
+     "outputs": [
+      {
+       "name": "Fighting Staff of Eternal Reverie",
+       "classes": [
+        "BST",
+        "MNK"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Fading Memory Great Censer",
+     "eqtc_id": 72619,
+     "outputs": [
+      {
+       "name": "Great Censer of Eternal Reverie",
+       "classes": [
+        "CLR",
+        "DRU",
+        "SHM"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Fading Memory Great Sword",
+     "eqtc_id": 72649,
+     "outputs": [
+      {
+       "name": "Great Sword of Eternal Reverie",
+       "classes": [
+        "PAL",
+        "SHD"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Fading Memory Maul",
+     "eqtc_id": 72627,
+     "outputs": [
+      {
+       "name": "Maul of Eternal Reverie",
+       "classes": [
+        "BST",
+        "MNK",
+        "PAL",
+        "RNG",
+        "SHD",
+        "WAR"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Fading Memory Poleaxe",
+     "eqtc_id": 72657,
+     "outputs": [
+      {
+       "name": "Poleaxe of Eternal Reverie",
+       "classes": [
+        "BER",
+        "BRD"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Fading Memory Spear",
+     "eqtc_id": 72666,
+     "outputs": [
+      {
+       "name": "Spear of Eternal Reverie",
+       "classes": [
+        "BER",
+        "PAL",
+        "RNG",
+        "SHD",
+        "WAR"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "Valiant Feet Armor Lining": {
+   "expansion": "LS",
+   "kind": "armor",
+   "containers": [
+    {
+     "name": "Fading Memory Feet Armor",
+     "eqtc_id": 72547,
+     "outputs": [
+      {
+       "name": "Dragonbrood Boots of Eternal Reverie",
+       "classes": [
+        "BST"
+       ]
+      },
+      {
+       "name": "Exarch Boots of Eternal Reverie",
+       "classes": [
+        "PAL"
+       ]
+      },
+      {
+       "name": "Flameweaver Sandals of Eternal Reverie",
+       "classes": [
+        "MAG"
+       ]
+      },
+      {
+       "name": "Frostfire Sandals of Eternal Reverie",
+       "classes": [
+        "WIZ"
+       ]
+      },
+      {
+       "name": "Illuminator Boots of Eternal Reverie",
+       "classes": [
+        "CLR"
+       ]
+      },
+      {
+       "name": "Legionnaire Boots of Eternal Reverie",
+       "classes": [
+        "WAR"
+       ]
+      },
+      {
+       "name": "Lifewalker Boots of Eternal Reverie",
+       "classes": [
+        "DRU"
+       ]
+      },
+      {
+       "name": "Loremaster Boots of Eternal Reverie",
+       "classes": [
+        "BRD"
+       ]
+      },
+      {
+       "name": "Mindlock Sandals of Eternal Reverie",
+       "classes": [
+        "ENC"
+       ]
+      },
+      {
+       "name": "Natureward Boots of Eternal Reverie",
+       "classes": [
+        "RNG"
+       ]
+      },
+      {
+       "name": "Shadowscale Boots of Eternal Reverie",
+       "classes": [
+        "ROG"
+       ]
+      },
+      {
+       "name": "Soulforge Boots of Eternal Reverie",
+       "classes": [
+        "MNK"
+       ]
+      },
+      {
+       "name": "Soulrender Boots of Eternal Reverie",
+       "classes": [
+        "SHD"
+       ]
+      },
+      {
+       "name": "Soulslayer Sandals of Eternal Reverie",
+       "classes": [
+        "NEC"
+       ]
+      },
+      {
+       "name": "Spiritwalker Boots of Eternal Reverie",
+       "classes": [
+        "SHM"
+       ]
+      },
+      {
+       "name": "Warmonger Boots of Eternal Reverie",
+       "classes": [
+        "BER"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "Valiant Hand Armor Lining": {
+   "expansion": "LS",
+   "kind": "armor",
+   "containers": [
+    {
+     "name": "Fading Memory Hands Armor",
+     "eqtc_id": 72551,
+     "outputs": [
+      {
+       "name": "Dragonbrood Gloves of Eternal Reverie",
+       "classes": [
+        "BST"
+       ]
+      },
+      {
+       "name": "Exarch Gauntlets of Eternal Reverie",
+       "classes": [
+        "PAL"
+       ]
+      },
+      {
+       "name": "Flameweaver Gloves of Eternal Reverie",
+       "classes": [
+        "MAG"
+       ]
+      },
+      {
+       "name": "Frostfire Gloves of Eternal Reverie",
+       "classes": [
+        "WIZ"
+       ]
+      },
+      {
+       "name": "Illuminator Gauntlets of Eternal Reverie",
+       "classes": [
+        "CLR"
+       ]
+      },
+      {
+       "name": "Legionnaire Gauntlets of Eternal Reverie",
+       "classes": [
+        "WAR"
+       ]
+      },
+      {
+       "name": "Lifewalker Gloves of Eternal Reverie",
+       "classes": [
+        "DRU"
+       ]
+      },
+      {
+       "name": "Loremaster Gauntlets of Eternal Reverie",
+       "classes": [
+        "BRD"
+       ]
+      },
+      {
+       "name": "Mindlock Gloves of Eternal Reverie",
+       "classes": [
+        "ENC"
+       ]
+      },
+      {
+       "name": "Natureward Gauntlets of Eternal Reverie",
+       "classes": [
+        "RNG"
+       ]
+      },
+      {
+       "name": "Shadowscale Gauntlets of Eternal Reverie",
+       "classes": [
+        "ROG"
+       ]
+      },
+      {
+       "name": "Soulforge Gloves of Eternal Reverie",
+       "classes": [
+        "MNK"
+       ]
+      },
+      {
+       "name": "Soulrender Gauntlets of Eternal Reverie",
+       "classes": [
+        "SHD"
+       ]
+      },
+      {
+       "name": "Soulslayer Gloves of Eternal Reverie",
+       "classes": [
+        "NEC"
+       ]
+      },
+      {
+       "name": "Spiritwalker Gauntlets of Eternal Reverie",
+       "classes": [
+        "SHM"
+       ]
+      },
+      {
+       "name": "Warmonger Gauntlets of Eternal Reverie",
+       "classes": [
+        "BER"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "Valiant Head Armor Lining": {
+   "expansion": "LS",
+   "kind": "armor",
+   "containers": [
+    {
+     "name": "Fading Memory Head Armor",
+     "eqtc_id": 72556,
+     "outputs": [
+      {
+       "name": "Dragonbrood Cowl of Eternal Reverie",
+       "classes": [
+        "BST"
+       ]
+      },
+      {
+       "name": "Exarch Helm of Eternal Reverie",
+       "classes": [
+        "PAL"
+       ]
+      },
+      {
+       "name": "Flameweaver Cap of Eternal Reverie",
+       "classes": [
+        "MAG"
+       ]
+      },
+      {
+       "name": "Frostfire Cap of Eternal Reverie",
+       "classes": [
+        "WIZ"
+       ]
+      },
+      {
+       "name": "Illuminator Helm of Eternal Reverie",
+       "classes": [
+        "CLR"
+       ]
+      },
+      {
+       "name": "Legionnaire Helm of Eternal Reverie",
+       "classes": [
+        "WAR"
+       ]
+      },
+      {
+       "name": "Lifewalker Cowl of Eternal Reverie",
+       "classes": [
+        "DRU"
+       ]
+      },
+      {
+       "name": "Loremaster Helm of Eternal Reverie",
+       "classes": [
+        "BRD"
+       ]
+      },
+      {
+       "name": "Mindlock Cap of Eternal Reverie",
+       "classes": [
+        "ENC"
+       ]
+      },
+      {
+       "name": "Natureward Coif of Eternal Reverie",
+       "classes": [
+        "RNG"
+       ]
+      },
+      {
+       "name": "Shadowscale Coif of Eternal Reverie",
+       "classes": [
+        "ROG"
+       ]
+      },
+      {
+       "name": "Soulforge Cowl of Eternal Reverie",
+       "classes": [
+        "MNK"
+       ]
+      },
+      {
+       "name": "Soulrender Helm of Eternal Reverie",
+       "classes": [
+        "SHD"
+       ]
+      },
+      {
+       "name": "Soulslayer Cap of Eternal Reverie",
+       "classes": [
+        "NEC"
+       ]
+      },
+      {
+       "name": "Spiritwalker Coif of Eternal Reverie",
+       "classes": [
+        "SHM"
+       ]
+      },
+      {
+       "name": "Warmonger Coif of Eternal Reverie",
+       "classes": [
+        "BER"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "Valiant Idol Polishing Cloth": {
+   "expansion": "LS",
+   "kind": "gear",
+   "containers": [
+    {
+     "name": "Fading Memory Idol of Adroitness",
+     "eqtc_id": 72711,
+     "outputs": [
+      {
+       "name": "Adroit Idol of Eternal Reverie",
+       "classes": []
+      }
+     ]
+    },
+    {
+     "name": "Fading Memory Idol of Brilliance",
+     "eqtc_id": 72715,
+     "outputs": [
+      {
+       "name": "Brilliant Idol of Eternal Reverie",
+       "classes": []
+      }
+     ]
+    },
+    {
+     "name": "Fading Memory Idol of Vigor",
+     "eqtc_id": 72717,
+     "outputs": [
+      {
+       "name": "Vigorous Idol of Eternal Reverie",
+       "classes": []
+      }
+     ]
+    }
+   ]
+  },
+  "Valiant Leg Armor Lining": {
+   "expansion": "LS",
+   "kind": "armor",
+   "containers": [
+    {
+     "name": "Fading Memory Legs Armor",
+     "eqtc_id": 72561,
+     "outputs": [
+      {
+       "name": "Dragonbrood Leggings of Eternal Reverie",
+       "classes": [
+        "BST"
+       ]
+      },
+      {
+       "name": "Exarch Greaves of Eternal Reverie",
+       "classes": [
+        "PAL"
+       ]
+      },
+      {
+       "name": "Flameweaver Pants of Eternal Reverie",
+       "classes": [
+        "MAG"
+       ]
+      },
+      {
+       "name": "Frostfire Pants of Eternal Reverie",
+       "classes": [
+        "WIZ"
+       ]
+      },
+      {
+       "name": "Illuminator Greaves of Eternal Reverie",
+       "classes": [
+        "CLR"
+       ]
+      },
+      {
+       "name": "Legionnaire Greaves of Eternal Reverie",
+       "classes": [
+        "WAR"
+       ]
+      },
+      {
+       "name": "Lifewalker Leggings of Eternal Reverie",
+       "classes": [
+        "DRU"
+       ]
+      },
+      {
+       "name": "Loremaster Greaves of Eternal Reverie",
+       "classes": [
+        "BRD"
+       ]
+      },
+      {
+       "name": "Mindlock Pants of Eternal Reverie",
+       "classes": [
+        "ENC"
+       ]
+      },
+      {
+       "name": "Natureward Leggings of Eternal Reverie",
+       "classes": [
+        "RNG"
+       ]
+      },
+      {
+       "name": "Shadowscale Leggings of Eternal Reverie",
+       "classes": [
+        "ROG"
+       ]
+      },
+      {
+       "name": "Soulforge Leggings of Eternal Reverie",
+       "classes": [
+        "MNK"
+       ]
+      },
+      {
+       "name": "Soulrender Greaves of Eternal Reverie",
+       "classes": [
+        "SHD"
+       ]
+      },
+      {
+       "name": "Soulslayer Pants of Eternal Reverie",
+       "classes": [
+        "NEC"
+       ]
+      },
+      {
+       "name": "Spiritwalker Leggings of Eternal Reverie",
+       "classes": [
+        "SHM"
+       ]
+      },
+      {
+       "name": "Warmonger Leggings of Eternal Reverie",
+       "classes": [
+        "BER"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "Valiant Mask Fastener": {
+   "expansion": "LS",
+   "kind": "gear",
+   "containers": [
+    {
+     "name": "Fading Memory Mask of Adroitness",
+     "eqtc_id": 72703,
+     "outputs": [
+      {
+       "name": "Adroit Mask of Eternal Reverie",
+       "classes": []
+      }
+     ]
+    },
+    {
+     "name": "Fading Memory Mask of Brilliance",
+     "eqtc_id": 72704,
+     "outputs": [
+      {
+       "name": "Brilliant Mask of Eternal Reverie",
+       "classes": []
+      }
+     ]
+    },
+    {
+     "name": "Guardian's Fading Memory Mask",
+     "eqtc_id": 72701,
+     "outputs": [
+      {
+       "name": "Guardian's Mask of Eternal Reverie",
+       "classes": []
+      }
+     ]
+    }
+   ]
+  },
+  "Valiant Necklace Clasp": {
+   "expansion": "LS",
+   "kind": "gear",
+   "containers": [
+    {
+     "name": "Fading Memory Necklace of Adroitness",
+     "eqtc_id": 72204,
+     "outputs": [
+      {
+       "name": "Adroit Necklace of Eternal Reverie",
+       "classes": []
+      }
+     ]
+    },
+    {
+     "name": "Fading Memory Necklace of Security",
+     "eqtc_id": 72200,
+     "outputs": [
+      {
+       "name": "Security Necklace of Eternal Reverie",
+       "classes": []
+      }
+     ]
+    },
+    {
+     "name": "Fading Memory Necklace of Vigor",
+     "eqtc_id": 72196,
+     "outputs": [
+      {
+       "name": "Vigorous Necklace of Eternal Reverie",
+       "classes": []
+      }
+     ]
+    }
+   ]
+  },
+  "Valiant Ring Polishing Cloth": {
+   "expansion": "LS",
+   "kind": "gear",
+   "containers": [
+    {
+     "name": "Fading Memory Ring of Adroitness",
+     "eqtc_id": 72191,
+     "outputs": [
+      {
+       "name": "Adroit Ring of Eternal Reverie",
+       "classes": []
+      }
+     ]
+    },
+    {
+     "name": "Fading Memory Ring of Brilliance",
+     "eqtc_id": 72194,
+     "outputs": [
+      {
+       "name": "Brilliant Ring of Eternal Reverie",
+       "classes": []
+      }
+     ]
+    },
+    {
+     "name": "Fading Memory Ring of Vigor",
+     "eqtc_id": 72187,
+     "outputs": [
+      {
+       "name": "Vigorous Ring of Eternal Reverie",
+       "classes": []
+      }
+     ]
+    }
+   ]
+  },
+  "Valiant Shield Enarmes": {
+   "expansion": "LS",
+   "kind": "weapon",
+   "containers": [
+    {
+     "name": "Fading Memory Buckler",
+     "eqtc_id": 72581,
+     "outputs": [
+      {
+       "name": "Buckler of Eternal Reverie",
+       "classes": [
+        "CLR",
+        "DRU",
+        "MAG",
+        "NEC",
+        "SHM",
+        "WIZ"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Fading Memory Spiked Shield",
+     "eqtc_id": 72588,
+     "outputs": [
+      {
+       "name": "Spiked Shield of Eternal Reverie",
+       "classes": [
+        "BRD",
+        "MNK",
+        "PAL",
+        "RNG",
+        "SHD",
+        "WAR"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Fading Memory Tower Shield",
+     "eqtc_id": 72594,
+     "outputs": [
+      {
+       "name": "Tower Shield of Eternal Reverie",
+       "classes": [
+        "BRD",
+        "PAL",
+        "SHD",
+        "WAR"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "Valiant String Serving": {
+   "expansion": "LS",
+   "kind": "weapon",
+   "containers": [
+    {
+     "name": "Fading Memory Longbow",
+     "eqtc_id": 72597,
+     "outputs": [
+      {
+       "name": "Longbow of Eternal Reverie",
+       "classes": [
+        "RNG"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Fading Memory Riding Bow",
+     "eqtc_id": 72601,
+     "outputs": [
+      {
+       "name": "Riding Bow of Eternal Reverie",
+       "classes": [
+        "PAL",
+        "ROG",
+        "SHD",
+        "WAR"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "Valiant Wrist Armor Lining": {
+   "expansion": "LS",
+   "kind": "armor",
+   "containers": [
+    {
+     "name": "Fading Memory Wrist Armor",
+     "eqtc_id": 72562,
+     "outputs": [
+      {
+       "name": "Dragonbrood Wristguard of Eternal Reverie",
+       "classes": [
+        "BST"
+       ]
+      },
+      {
+       "name": "Exarch Bracer of Eternal Reverie",
+       "classes": [
+        "PAL"
+       ]
+      },
+      {
+       "name": "Flameweaver Wristguard of Eternal Reverie",
+       "classes": [
+        "MAG"
+       ]
+      },
+      {
+       "name": "Frostfire Wristguard of Eternal Reverie",
+       "classes": [
+        "WIZ"
+       ]
+      },
+      {
+       "name": "Illuminator Bracer of Eternal Reverie",
+       "classes": [
+        "CLR"
+       ]
+      },
+      {
+       "name": "Legionnaire Bracer of Eternal Reverie",
+       "classes": [
+        "WAR"
+       ]
+      },
+      {
+       "name": "Lifewalker Wristguard of Eternal Reverie",
+       "classes": [
+        "DRU"
+       ]
+      },
+      {
+       "name": "Loremaster Bracer of Eternal Reverie",
+       "classes": [
+        "BRD"
+       ]
+      },
+      {
+       "name": "Mindlock Wristguard of Eternal Reverie",
+       "classes": [
+        "ENC"
+       ]
+      },
+      {
+       "name": "Natureward Wristguard of Eternal Reverie",
+       "classes": [
+        "RNG"
+       ]
+      },
+      {
+       "name": "Shadowscale Wristguard of Eternal Reverie",
+       "classes": [
+        "ROG"
+       ]
+      },
+      {
+       "name": "Soulforge Wristguard of Eternal Reverie",
+       "classes": [
+        "MNK"
+       ]
+      },
+      {
+       "name": "Soulrender Bracer of Eternal Reverie",
+       "classes": [
+        "SHD"
+       ]
+      },
+      {
+       "name": "Soulslayer Wristguard of Eternal Reverie",
+       "classes": [
+        "NEC"
+       ]
+      },
+      {
+       "name": "Spiritwalker Wristguard of Eternal Reverie",
+       "classes": [
+        "SHM"
+       ]
+      },
+      {
+       "name": "Warmonger Wristguard of Eternal Reverie",
+       "classes": [
+        "BER"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "Wrist Armor Lining of Rebellion": {
+   "expansion": "ToB",
+   "kind": "armor",
+   "containers": [
+    {
+     "name": "Nascent Wrist Armor",
+     "eqtc_id": 74114,
+     "outputs": [
+      {
+       "name": "Dragonbrood Wristguard of Rebellion",
+       "classes": [
+        "BST"
+       ]
+      },
+      {
+       "name": "Exarch Bracer of Rebellion",
+       "classes": [
+        "PAL"
+       ]
+      },
+      {
+       "name": "Flameweaver Wristguard of Rebellion",
+       "classes": [
+        "MAG"
+       ]
+      },
+      {
+       "name": "Frostfire Wristguard of Rebellion",
+       "classes": [
+        "WIZ"
+       ]
+      },
+      {
+       "name": "Illuminator Bracer of Rebellion",
+       "classes": [
+        "CLR"
+       ]
+      },
+      {
+       "name": "Legionnaire Bracer of Rebellion",
+       "classes": [
+        "WAR"
+       ]
+      },
+      {
+       "name": "Lifewalker Wristguard of Rebellion",
+       "classes": [
+        "DRU"
+       ]
+      },
+      {
+       "name": "Loremaster Bracer of Rebellion",
+       "classes": [
+        "BRD"
+       ]
+      },
+      {
+       "name": "Mindlock Wristguard of Rebellion",
+       "classes": [
+        "ENC"
+       ]
+      },
+      {
+       "name": "Natureward Wristguard of Rebellion",
+       "classes": [
+        "RNG"
+       ]
+      },
+      {
+       "name": "Shadowscale Wristguard of Rebellion",
+       "classes": [
+        "ROG"
+       ]
+      },
+      {
+       "name": "Soulforge Wristguard of Rebellion",
+       "classes": [
+        "MNK"
+       ]
+      },
+      {
+       "name": "Soulrender Bracer of Rebellion",
+       "classes": [
+        "SHD"
+       ]
+      },
+      {
+       "name": "Soulslayer Wristguard of Rebellion",
+       "classes": [
+        "NEC"
+       ]
+      },
+      {
+       "name": "Spiritwalker Wristguard of Rebellion",
+       "classes": [
+        "SHM"
+       ]
+      },
+      {
+       "name": "Warmonger Wristguard of Rebellion",
+       "classes": [
+        "BER"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ }
+}

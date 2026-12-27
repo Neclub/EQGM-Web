@@ -19,6 +19,7 @@ from inventory_parser.excel_theme import (
     evolver_fill,
 )
 from inventory_parser.items import EQRESOURCE_ITEM_URL
+from inventory_parser.gear_mode import bis_section_title
 from inventory_parser.raid_bis.build import RaidBisExport
 from inventory_parser.raid_bis.compare import format_stat_deltas
 from inventory_parser.raid_bis.ore_needs import build_ore_needs_matrix
@@ -33,7 +34,9 @@ _ALIGN_HEADER = Alignment(horizontal="center", vertical="center")
 
 
 def append_raid_bis_sheet(wb, bundle: RaidBisExport) -> None:
-    ws = wb.create_sheet(SHEET_NAME)
+    sheet_name = bis_section_title(getattr(bundle, "gear_mode", None))
+    # Excel sheet names must be unique and <= 31 chars.
+    ws = wb.create_sheet(sheet_name[:31])
     ws.sheet_properties.tabColor = "4A3520"
     headers = [
         "Character",

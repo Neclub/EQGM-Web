@@ -22,11 +22,17 @@ from inventory_parser.slot2_augs.profiles import (
     PROFILE_FOCUS_STAT,
     ProfileId,
 )
-from inventory_parser.slot2_augs.raidloot import AugCandidate, CatalogResult, is_type78_aug
+from inventory_parser.slot2_augs.raidloot import (
+    GENERAL_TYPE78_SLOT_EXCL,
+    AugCandidate,
+    CatalogResult,
+    is_type78_aug,
+    with_slot_restrictions,
+)
 from inventory_parser.slot2_augs.paths import appdata_dir
 
 CACHE_FILENAME = "eqresource_search_cache.json"
-_GENERAL_EXCL = frozenset({"Charm", "Range", "Primary", "Secondary", "Ammo"})
+_GENERAL_EXCL = GENERAL_TYPE78_SLOT_EXCL
 
 # Older expansion type 7/8 family markers. Primary high-stat search only returns
 # ~50 newest rows; merge these so ToV–ToB crafted augs stay in the catalog.
@@ -420,14 +426,16 @@ def fetch_eqresource_catalog(
         stats = merge_stats(row.stats, aug.effective_stats())
         focus, ac, hp, atk = legacy_from_stats(stats, profile)
         augs.append(
-            replace(
-                aug,
-                focus_heroic=focus or aug.focus_heroic,
-                ac=ac or aug.ac,
-                hp=hp or aug.hp,
-                atk=atk or aug.atk,
-                stats=stats,
-                source=aug.source or "EQ Resource",
+            with_slot_restrictions(
+                replace(
+                    aug,
+                    focus_heroic=focus or aug.focus_heroic,
+                    ac=ac or aug.ac,
+                    hp=hp or aug.hp,
+                    atk=atk or aug.atk,
+                    stats=stats,
+                    source=aug.source or "EQ Resource",
+                )
             )
         )
 

@@ -226,6 +226,7 @@ def build_slot2_export(
     fof_type7_html_by_page: dict[int, str] | None = None,
     fof_type7_item_html_by_id: dict[int, str] | None = None,
     fof_type7_augs: list[AugCandidate] | None = None,
+    gear_mode: str | None = None,
     on_progress: ProgressFn | None = None,
 ) -> Slot2Export:
     """Grade equipped type 7/8 augs using already-parsed CharacterGear.inventory_data."""
@@ -304,9 +305,11 @@ def build_slot2_export(
         primary_profile = fallback_profile
 
     catalogs: dict[ProfileId, CatalogResult] = {}
+    from inventory_parser.gear_mode import normalize_gear_mode, without_prestige
     from inventory_parser.target_expansion import normalize_target_expansion
 
     target = normalize_target_expansion(target_expansion) if target_expansion else None
+    mode = normalize_gear_mode(gear_mode)
 
     def catalog_for(pid: ProfileId) -> CatalogResult:
         if pid not in catalogs:
@@ -320,6 +323,7 @@ def build_slot2_export(
             filtered = filter_anniversary_augs(
                 cat.augs, include_anniversary=include_anniversary
             )
+            filtered = without_prestige(filtered, mode=mode)
             catalogs[pid] = CatalogResult(
                 profile=cat.profile,
                 augs=filtered,
@@ -392,15 +396,18 @@ def build_slot2_export(
         if not is_fof_target(target):
             return None
         if fof_type7_augs is not None:
-            return fof_type7_augs
+            return without_prestige(list(fof_type7_augs), mode=mode)
         if pid not in fof_by_profile:
             try:
                 # Search rows come from bundled JSON; item pages still use cache/network.
-                fof_by_profile[pid] = fetch_fof_type7_augs(
-                    pid,
-                    html_by_page=fof_type7_html_by_page,
-                    item_html_by_id=fof_type7_item_html_by_id,
-                    allow_network=fetch_eqr_augs and fof_type7_html_by_page is None,
+                fof_by_profile[pid] = without_prestige(
+                    fetch_fof_type7_augs(
+                        pid,
+                        html_by_page=fof_type7_html_by_page,
+                        item_html_by_id=fof_type7_item_html_by_id,
+                        allow_network=fetch_eqr_augs and fof_type7_html_by_page is None,
+                    ),
+                    mode=mode,
                 )
             except (urllib.error.URLError, TimeoutError, OSError, ValueError) as exc:
                 fof_by_profile[pid] = []

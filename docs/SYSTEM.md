@@ -122,7 +122,7 @@ Temp runtime data (uploads and generated HTML) lives under:
 
 ### 5.1 Pages and assets
 
-- `index.html` — primary UI shell (roster, options, generate).
+- `index.html` — primary UI shell (roster, Gear up to, Gear options, generate).
 - `setup.js` — all client behavior: session header, upload, roster, prefs, generate + poll, download.
 - Styles: `shared.css`, `themes.css`; class icons: `class_visuals.js`.
 
@@ -177,7 +177,7 @@ Created via `POST /api/session` or implicitly on first `POST /api/upload`.
 
 | Method | Path | Notes |
 |--------|------|--------|
-| GET | `/api/tier-legend` | Legend entries for gear T-levels |
+| GET | `/api/tier-legend` | Legend entries for gear T-levels (`target_expansion`, `gear_mode`) |
 | POST | `/api/tier-color` | Save a tier color override |
 | POST | `/api/tier-colors/reset` | Clear custom tier colors |
 
@@ -197,7 +197,7 @@ Created via `POST /api/session` or implicitly on first `POST /api/upload`.
 - `paths` — absolute paths under the session upload dir (server validates containment).
 - Feature flags: `includeSpells`, `includeAchievements`, `includeSlot2`, `includeType5`, `includeType18`, `includeRaidBis`, `includeAnniversary`.
 - `slotFilter`: `all` | `visible` | `non_visible`.
-- `targetExpansion`, optional `advancedWeights` / `sessionWeights`.
+- `targetExpansion`, `gearMode` (`raid` | `group` | `f2p`), optional `advancedWeights` / `sessionWeights`.
 - Optional `characterColumnOrder`, `tierColors`.
 
 At least one `*-Inventory.txt` is required. Character count is capped (`MAX_CHARACTERS`).
@@ -257,12 +257,13 @@ Generate work runs in a **daemon thread**. A process-wide lock ensures only one 
 | `team` | Parsed gear / inventory team report |
 | `spell_report` / `missing_useful_report` | Spells / useful spells |
 | `achievement_report` | Quests, raids, hunters, slayer, tradeskills, etc. |
-| `unmade_entries` | Unmade gear checklist |
+| `unmade_entries` | Unmade gear checklist (includes Recommended Container when mapped) |
 | `rune_inventory_report` | Spell runes in bags |
 | `slot2` / `type5` / `type18` | Aug recommendation exports |
-| `raid_bis` | Raid BiS comparison |
+| `raid_bis` | Raid / Group / F2P BiS comparison |
 | `item_inspect` | Item card / inspect payload (web enables this) |
 | `target_expansion` | Caps and coloring context |
+| `gear_mode` | BiS catalog: Raid, Group, or F2P |
 | `warnings` | Non-fatal messages for the UI |
 
 Expansion capping (`expansion_cap.py`) trims reports so older “gear up to” targets do not show post-target content.
@@ -303,11 +304,12 @@ Desktop-oriented Excel writers exist in the engine (`excel_export.py`, etc.) but
 | `team_report.py` | Multi-character gear matrix |
 | `missing_spells.py`, `spell_*`, `useful_spells.py` | Spell dump parsing and reports |
 | `achievement_*` | Achievement dump parsing and tabs |
-| `unmade_gear.py`, `gear_sets.py`, `gear_tiers.py` | Unmade gear / set / T-level logic |
+| `unmade_gear.py`, `unmade_containers.py`, `gear_sets.py`, `gear_tiers.py` | Unmade gear / recommended containers / set / T-level logic |
+| `gear_mode.py` | Raid / Group / F2P BiS catalog selection |
 | `slot2_augs/` | Type-7 style aug compare, weights, EQ Resource search, Raidloot |
 | `type5_augs/` | Type 5 (e.g. Vanquisher) augs |
 | `type18_augs/` | Type 18/19 style augs |
-| `raid_bis/` | Raid BiS catalogs, compare, icons, vendor |
+| `raid_bis/` | Raid/Group/F2P BiS catalogs, compare, icons, vendor |
 | `item_inspect.py` | Item detail cards for HTML |
 | `target_expansion.py` | Gear-up-to dropdown and raid BiS host map |
 | `http_fetch.py` | Allowlisted HTTPS to EQ Resource / Raidloot |
@@ -336,7 +338,8 @@ On a cache **hit**, generate uses local JSON/PNG. On a **miss**, the engine may 
 | `item_class_cache.json` | Item → class resolution |
 | `item_sockets_cache.json` | Socket layout |
 | `raidloot_cache.json` | Raidloot data |
-| `raid_bis_catalog*.json` | Per-expansion / default BiS lists |
+| `raid_bis_catalog*.json` | Per-expansion / default raid BiS lists |
+| `group_bis_catalog*.json` | Per-expansion / default group BiS lists (Group and F2P modes) |
 | `raid_bis_item_cache.json` | BiS item detail blob |
 | `fof_type5_catalog.json`, `fof_type7_catalog.json` | FoF-specific catalogs |
 | `item_icons/{id//1000}/{id}.png` | Sharded icons (GitHub ~1000 files/dir) |

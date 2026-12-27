@@ -5,6 +5,11 @@ from __future__ import annotations
 from collections.abc import Callable
 from dataclasses import dataclass, field
 
+from inventory_parser.gear_mode import (
+    DEFAULT_GEAR_MODE,
+    bis_section_title,
+    normalize_gear_mode,
+)
 from inventory_parser.output_paths import default_export_prefix_from_report
 from inventory_parser.raid_bis.catalog import fetch_catalog
 from inventory_parser.raid_bis.compare import (
@@ -33,6 +38,7 @@ class RaidBisExport:
     previous_expansion: str = ""
     previous_vendor: RaidVendorCatalog | None = None
     previous_ear_ids: frozenset[int] = field(default_factory=frozenset)
+    gear_mode: str = DEFAULT_GEAR_MODE
 
 
 def build_raid_bis_export(
@@ -45,8 +51,9 @@ def build_raid_bis_export(
     hydrate: bool = True,
     embed_icons: bool = True,
     expansion: str | None = None,
+    gear_mode: str | None = None,
 ) -> RaidBisExport:
-    """Fetch the raid catalog and compare each character's equipped gear."""
+    """Fetch the BiS catalog for the selected gear mode and compare equipped gear."""
     from inventory_parser.target_expansion import (
         default_target_expansion,
         normalize_target_expansion,
@@ -54,17 +61,26 @@ def build_raid_bis_export(
         raid_bis_abbrev,
     )
 
+    mode = normalize_gear_mode(gear_mode)
+    section = bis_section_title(mode)
     expansion_name = normalize_target_expansion(expansion or default_target_expansion())
     abbrev = raid_bis_abbrev(expansion_name)
     warnings: list[str] = []
-    last_catalog_msg = [f"Raid BiS ({abbrev}): Fetching from EQ Resource…"]
+    last_catalog_msg = [f"{section} ({abbrev}): Fetching from EQ Resource…"]
 
-    previous_name = previous_raid_bis_expansion(expansion_name) or ""
+    # Previous-expansion ears and raid vendor are raid-mode only.
+    previous_name = ""
+    if mode == "raid":
+        previous_name = previous_raid_bis_expansion(expansion_name) or ""
     # Keep catalog progress monotonic: current first, then previous-expansion ears.
     catalog_end = 0.28 if previous_name else 0.35
 
     def _catalog_status(message: str, done: int = 0, total: int = 1) -> None:
-        labeled = message if message.startswith("Raid BiS") else f"Raid BiS ({abbrev}): {message}"
+        labeled = (
+            message
+            if message.startswith(section)
+            else f"{section} ({abbrev}): {message}"
+        )
         last_catalog_msg[0] = labeled
         report_progress(on_progress, labeled, 0.0, catalog_end, done, max(total, 1))
 
@@ -75,6 +91,7 @@ def build_raid_bis_export(
         hydrate=hydrate,
         on_status=_catalog_status if on_progress else None,
         expansion=expansion_name,
+        gear_mode=mode,
     )
     report_progress(on_progress, last_catalog_msg[0], 0.0, catalog_end, 1, 1)
     if catalog.warning:
@@ -88,8 +105,8 @@ def build_raid_bis_export(
         def _prev_status(message: str, done: int = 0, total: int = 1) -> None:
             labeled = (
                 message
-                if message.startswith("Raid BiS")
-                else f"Raid BiS ({prev_abbrev} ears): {message}"
+                if message.startswith(section)
+                else f"{section} ({prev_abbrev} ears): {message}"
             )
             report_progress(on_progress, labeled, catalog_end, 0.35, done, max(total, 1))
 
@@ -101,10 +118,11 @@ def build_raid_bis_export(
             hydrate=hydrate,
             on_status=_prev_status if on_progress else None,
             expansion=previous_name,
+            gear_mode=mode,
         )
         report_progress(
             on_progress,
-            f"Raid BiS ({prev_abbrev} ears): Catalog ready",
+            f"{section} ({prev_abbrev} ears): Catalog ready",
             catalog_end,
             0.35,
             1,
@@ -137,14 +155,15 @@ def build_raid_bis_export(
                 ch,
                 catalog.items,
                 equipped_stats=equipped,
-                vendor=catalog.vendor,
+                vendor=catalog.vendor if mode == "raid" else None,
                 previous_ear_ids=previous_ear_ids,
-                previous_vendor=previous_vendor,
+                previous_vendor=previous_vendor if mode == "raid" else None,
+                gear_mode=mode,
             )
         )
         report_progress(
             on_progress,
-            f"Raid BiS ({abbrev}): Comparing equipped gear… ({i}/{len(team.characters)})",
+            f"{section} ({abbrev}): Comparing equipped gear… ({i}/{len(team.characters)})",
             0.42,
             0.82,
             i,
@@ -195,4 +214,5 @@ def build_raid_bis_export(
         previous_expansion=previous_name,
         previous_vendor=previous_vendor,
         previous_ear_ids=previous_ear_ids,
+        gear_mode=mode,
     )

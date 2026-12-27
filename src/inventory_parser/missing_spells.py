@@ -79,6 +79,15 @@ def normalize_spell_rank_iii(spell_name: str) -> str:
     return f"{strip_spell_rank(spell_name)} Rk. III"
 
 
+def normalize_spell_display_name(spell_name: str, *, gear_mode: object = None) -> str:
+    """Report display name: Rank 1 bare name for F2P, otherwise Rk. III."""
+    from inventory_parser.gear_mode import uses_rank1_spells_only
+
+    if uses_rank1_spells_only(gear_mode):
+        return strip_spell_rank(spell_name)
+    return normalize_spell_rank_iii(spell_name)
+
+
 def counts_as_missing_rk3(spell_name: str) -> bool:
     """True when the dump lists a missing Rk. II or Rk. III line."""
     return is_missing_rank_iii(spell_name) or is_missing_rank_ii(spell_name)
