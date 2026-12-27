@@ -1,6 +1,6 @@
 {
   "dex": {
-    "fetched_at": "2026-12-27T21:53:12.054557+00:00",
+    "fetched_at": "2026-12-27T22:34:42.883390+00:00",
     "url": "https://items.eqresource.com/dosearch.php",
     "rows": [
       {
@@ -403,14 +403,6 @@
         }
       },
       {
-        "item_id": 120105,
-        "name": "Acorn of Spite",
-        "stats": {
-          "hint": 2,
-          "hwis": 2
-        }
-      },
-      {
         "item_id": 178370,
         "name": "Adornment of Love",
         "stats": {
@@ -585,11 +577,6 @@
         }
       },
       {
-        "item_id": 121305,
-        "name": "Bark of the Wilting Grove",
-        "stats": {}
-      },
-      {
         "item_id": 128472,
         "name": "Barrier of Coalesced Clouds",
         "stats": {
@@ -711,11 +698,6 @@
         "stats": {}
       },
       {
-        "item_id": 121308,
-        "name": "Blessing of Might",
-        "stats": {}
-      },
-      {
         "item_id": 46970,
         "name": "Blightstone",
         "stats": {
@@ -733,34 +715,9 @@
         "stats": {}
       },
       {
-        "item_id": 121304,
-        "name": "Blood-Soaked Spellstone",
-        "stats": {
-          "ac": 28,
-          "hp": 130,
-          "mana": 130,
-          "endurance": 130,
-          "atk": 12,
-          "heal_amount": 8,
-          "spell_damage": 8,
-          "hdex": 8
-        }
-      },
-      {
         "item_id": 128488,
         "name": "Blood-Spattered Stone of the Digger",
         "stats": {}
-      },
-      {
-        "item_id": 120903,
-        "name": "Bloodfeather's Eye",
-        "stats": {
-          "ac": 37,
-          "mana": 90,
-          "endurance": 90,
-          "hint": 7,
-          "hwis": 7
-        }
       },
       {
         "item_id": 46534,
@@ -916,11 +873,6 @@
           "hwis": 3,
           "hagi": 2
         }
-      },
-      {
-        "item_id": 120508,
-        "name": "Chipped Shard of Appeasement",
-        "stats": {}
       },
       {
         "item_id": 148421,
@@ -1118,11 +1070,6 @@
           "hsta": 12,
           "hcha": 8
         }
-      },
-      {
-        "item_id": 121306,
-        "name": "Conjurer's Orb",
-        "stats": {}
       },
       {
         "item_id": 132926,
@@ -1682,19 +1629,6 @@
         }
       },
       {
-        "item_id": 120505,
-        "name": "Emascianite Firegem",
-        "stats": {
-          "ac": 26,
-          "hp": 105,
-          "mana": 105,
-          "endurance": 105,
-          "hint": 2,
-          "hwis": 2,
-          "hcha": 6
-        }
-      },
-      {
         "item_id": 147238,
         "name": "Embalmer's Catalyst",
         "stats": {
@@ -1769,16 +1703,6 @@
         "item_id": 128487,
         "name": "Envenomed Geode",
         "stats": {}
-      },
-      {
-        "item_id": 120900,
-        "name": "Essence of Fright",
-        "stats": {
-          "hp": 170,
-          "mana": 125,
-          "endurance": 125,
-          "hdex": 7
-        }
       },
       {
         "item_id": 46631,
@@ -1884,19 +1808,6 @@
           "hstr": 16,
           "hsta": 12,
           "hcha": 16
-        }
-      },
-      {
-        "item_id": 120101,
-        "name": "Eye of Rot",
-        "stats": {
-          "hp": 100,
-          "mana": 135,
-          "endurance": 135,
-          "heal_amount": 5,
-          "spell_damage": 5,
-          "hint": 5,
-          "hwis": 5
         }
       },
       {
@@ -2008,11 +1919,6 @@
           "hwis": 1,
           "hagi": 8
         }
-      },
-      {
-        "item_id": 120107,
-        "name": "Feartouched Fang of Ferociousness",
-        "stats": {}
       },
       {
         "item_id": 51924,
@@ -2365,18 +2271,6 @@
         }
       },
       {
-        "item_id": 120103,
-        "name": "Gem of Unwavering Tenacity",
-        "stats": {
-          "ac": 24,
-          "hp": 50,
-          "mana": 50,
-          "endurance": 50,
-          "clairvoyance": 11,
-          "hagi": 5
-        }
-      },
-      {
         "item_id": 46486,
         "name": "Gemstone of Scale",
         "stats": {
@@ -2593,16 +2487,6 @@
         }
       },
       {
-        "item_id": 120500,
-        "name": "Handful of the Patch Guardian's Straw",
-        "stats": {
-          "hp": 160,
-          "mana": 115,
-          "endurance": 115,
-          "hstr": 6
-        }
-      },
-      {
         "item_id": 173372,
         "name": "Handworked Gem",
         "stats": {}
@@ -2633,11 +2517,6 @@
           "hint": 5,
           "hwis": 5
         }
-      },
-      {
-        "item_id": 120106,
-        "name": "Hardened Dragon's Tear",
-        "stats": {}
       },
       {
         "item_id": 98600,
@@ -2732,6 +2611,1334 @@
         "item_id": 46625,
         "name": "Hero's Promise",
         "stats": {}
+      },
+      {
+        "item_id": 90932,
+        "name": "Heroic Algid Ice Cube",
+        "stats": {
+          "ac": 30,
+          "hp": 40,
+          "hdex": 3
+        }
+      },
+      {
+        "item_id": 90934,
+        "name": "Heroic Algid Ice Cube",
+        "stats": {
+          "ac": 20,
+          "hp": 80,
+          "mana": 70,
+          "endurance": 70,
+          "hdex": 3
+        }
+      },
+      {
+        "item_id": 90936,
+        "name": "Heroic Algid Ice Cube",
+        "stats": {
+          "hp": 80,
+          "mana": 70,
+          "endurance": 70,
+          "hint": 3,
+          "hwis": 3
+        }
+      },
+      {
+        "item_id": 90869,
+        "name": "Heroic Bleakburn Goo",
+        "stats": {
+          "ac": 30,
+          "hp": 40,
+          "hagi": 3
+        }
+      },
+      {
+        "item_id": 90871,
+        "name": "Heroic Bleakburn Goo",
+        "stats": {
+          "ac": 20,
+          "hp": 80,
+          "mana": 70,
+          "endurance": 70,
+          "hstr": 3
+        }
+      },
+      {
+        "item_id": 90873,
+        "name": "Heroic Bleakburn Goo",
+        "stats": {
+          "hp": 80,
+          "mana": 70,
+          "endurance": 70,
+          "hsta": 3
+        }
+      },
+      {
+        "item_id": 90874,
+        "name": "Heroic Bleakburn Goo",
+        "stats": {
+          "hp": 80,
+          "mana": 70,
+          "endurance": 70,
+          "heal_amount": 3
+        }
+      },
+      {
+        "item_id": 90875,
+        "name": "Heroic Bleakburn Goo",
+        "stats": {
+          "hp": 80,
+          "mana": 70,
+          "endurance": 70,
+          "spell_damage": 3
+        }
+      },
+      {
+        "item_id": 90909,
+        "name": "Heroic Bloodbound Ruby",
+        "stats": {
+          "ac": 30,
+          "hp": 40,
+          "hagi": 3
+        }
+      },
+      {
+        "item_id": 90911,
+        "name": "Heroic Bloodbound Ruby",
+        "stats": {
+          "ac": 20,
+          "hp": 80,
+          "mana": 70,
+          "endurance": 70,
+          "hstr": 3
+        }
+      },
+      {
+        "item_id": 90913,
+        "name": "Heroic Bloodbound Ruby",
+        "stats": {
+          "hp": 80,
+          "mana": 70,
+          "endurance": 70,
+          "hsta": 3
+        }
+      },
+      {
+        "item_id": 90914,
+        "name": "Heroic Bloodbound Ruby",
+        "stats": {
+          "hp": 80,
+          "mana": 70,
+          "endurance": 70,
+          "heal_amount": 3
+        }
+      },
+      {
+        "item_id": 90915,
+        "name": "Heroic Bloodbound Ruby",
+        "stats": {
+          "hp": 80,
+          "mana": 70,
+          "endurance": 70,
+          "spell_damage": 3
+        }
+      },
+      {
+        "item_id": 90965,
+        "name": "Heroic Chip of Hardened Clay",
+        "stats": {
+          "ac": 30,
+          "hp": 40,
+          "hagi": 3
+        }
+      },
+      {
+        "item_id": 90967,
+        "name": "Heroic Chip of Hardened Clay",
+        "stats": {
+          "ac": 20,
+          "hp": 80,
+          "mana": 70,
+          "endurance": 70,
+          "hstr": 3
+        }
+      },
+      {
+        "item_id": 90969,
+        "name": "Heroic Chip of Hardened Clay",
+        "stats": {
+          "hp": 80,
+          "mana": 70,
+          "endurance": 70,
+          "hsta": 3
+        }
+      },
+      {
+        "item_id": 90970,
+        "name": "Heroic Chip of Hardened Clay",
+        "stats": {
+          "hp": 80,
+          "mana": 70,
+          "endurance": 70,
+          "heal_amount": 3
+        }
+      },
+      {
+        "item_id": 90971,
+        "name": "Heroic Chip of Hardened Clay",
+        "stats": {
+          "hp": 80,
+          "mana": 70,
+          "endurance": 70,
+          "spell_damage": 3
+        }
+      },
+      {
+        "item_id": 90925,
+        "name": "Heroic Cliknar Eye",
+        "stats": {
+          "ac": 30,
+          "hp": 40,
+          "hagi": 3
+        }
+      },
+      {
+        "item_id": 90927,
+        "name": "Heroic Cliknar Eye",
+        "stats": {
+          "ac": 20,
+          "hp": 80,
+          "mana": 70,
+          "endurance": 70,
+          "hstr": 3
+        }
+      },
+      {
+        "item_id": 90929,
+        "name": "Heroic Cliknar Eye",
+        "stats": {
+          "hp": 80,
+          "mana": 70,
+          "endurance": 70,
+          "hsta": 3
+        }
+      },
+      {
+        "item_id": 90930,
+        "name": "Heroic Cliknar Eye",
+        "stats": {
+          "hp": 80,
+          "mana": 70,
+          "endurance": 70,
+          "heal_amount": 3
+        }
+      },
+      {
+        "item_id": 90931,
+        "name": "Heroic Cliknar Eye",
+        "stats": {
+          "hp": 80,
+          "mana": 70,
+          "endurance": 70,
+          "spell_damage": 3
+        }
+      },
+      {
+        "item_id": 90973,
+        "name": "Heroic Crystalline Tear",
+        "stats": {
+          "ac": 30,
+          "hp": 40,
+          "hagi": 3
+        }
+      },
+      {
+        "item_id": 90975,
+        "name": "Heroic Crystalline Tear",
+        "stats": {
+          "ac": 20,
+          "hp": 80,
+          "mana": 70,
+          "endurance": 70,
+          "hstr": 3
+        }
+      },
+      {
+        "item_id": 90977,
+        "name": "Heroic Crystalline Tear",
+        "stats": {
+          "hp": 80,
+          "mana": 70,
+          "endurance": 70,
+          "hsta": 3
+        }
+      },
+      {
+        "item_id": 90978,
+        "name": "Heroic Crystalline Tear",
+        "stats": {
+          "hp": 80,
+          "mana": 70,
+          "endurance": 70,
+          "heal_amount": 3
+        }
+      },
+      {
+        "item_id": 90979,
+        "name": "Heroic Crystalline Tear",
+        "stats": {
+          "hp": 80,
+          "mana": 70,
+          "endurance": 70,
+          "spell_damage": 3
+        }
+      },
+      {
+        "item_id": 90893,
+        "name": "Heroic Echoing Shriek",
+        "stats": {
+          "ac": 30,
+          "hp": 40,
+          "hagi": 3
+        }
+      },
+      {
+        "item_id": 90895,
+        "name": "Heroic Echoing Shriek",
+        "stats": {
+          "ac": 20,
+          "hp": 80,
+          "mana": 70,
+          "endurance": 70,
+          "hstr": 3
+        }
+      },
+      {
+        "item_id": 90897,
+        "name": "Heroic Echoing Shriek",
+        "stats": {
+          "hp": 80,
+          "mana": 70,
+          "endurance": 70,
+          "hsta": 3
+        }
+      },
+      {
+        "item_id": 90898,
+        "name": "Heroic Echoing Shriek",
+        "stats": {
+          "hp": 80,
+          "mana": 70,
+          "endurance": 70,
+          "heal_amount": 3
+        }
+      },
+      {
+        "item_id": 90899,
+        "name": "Heroic Echoing Shriek",
+        "stats": {
+          "hp": 80,
+          "mana": 70,
+          "endurance": 70,
+          "spell_damage": 3
+        }
+      },
+      {
+        "item_id": 90892,
+        "name": "Heroic Empowered Boneshards",
+        "stats": {
+          "ac": 30,
+          "hp": 40,
+          "hdex": 3
+        }
+      },
+      {
+        "item_id": 90894,
+        "name": "Heroic Empowered Boneshards",
+        "stats": {
+          "ac": 20,
+          "hp": 80,
+          "mana": 70,
+          "endurance": 70,
+          "hdex": 3
+        }
+      },
+      {
+        "item_id": 90896,
+        "name": "Heroic Empowered Boneshards",
+        "stats": {
+          "hp": 80,
+          "mana": 70,
+          "endurance": 70,
+          "hint": 3,
+          "hwis": 3
+        }
+      },
+      {
+        "item_id": 90900,
+        "name": "Heroic Essence Scour",
+        "stats": {
+          "ac": 30,
+          "hp": 40,
+          "hdex": 3
+        }
+      },
+      {
+        "item_id": 90902,
+        "name": "Heroic Essence Scour",
+        "stats": {
+          "ac": 20,
+          "hp": 80,
+          "mana": 70,
+          "endurance": 70,
+          "hdex": 3
+        }
+      },
+      {
+        "item_id": 90904,
+        "name": "Heroic Essence Scour",
+        "stats": {
+          "hp": 80,
+          "mana": 70,
+          "endurance": 70,
+          "hint": 3,
+          "hwis": 3
+        }
+      },
+      {
+        "item_id": 90862,
+        "name": "Heroic Everburning Jewel",
+        "stats": {}
+      },
+      {
+        "item_id": 90908,
+        "name": "Heroic Eye of Conquest",
+        "stats": {
+          "ac": 30,
+          "hp": 40,
+          "hdex": 3
+        }
+      },
+      {
+        "item_id": 90910,
+        "name": "Heroic Eye of Conquest",
+        "stats": {
+          "ac": 20,
+          "hp": 80,
+          "mana": 70,
+          "endurance": 70,
+          "hdex": 3
+        }
+      },
+      {
+        "item_id": 90912,
+        "name": "Heroic Eye of Conquest",
+        "stats": {
+          "hp": 80,
+          "mana": 70,
+          "endurance": 70,
+          "hint": 3,
+          "hwis": 3
+        }
+      },
+      {
+        "item_id": 90980,
+        "name": "Heroic Eye of the Firebug",
+        "stats": {
+          "ac": 30,
+          "hp": 40,
+          "hdex": 3
+        }
+      },
+      {
+        "item_id": 90982,
+        "name": "Heroic Eye of the Firebug",
+        "stats": {
+          "ac": 20,
+          "hp": 80,
+          "mana": 70,
+          "endurance": 70,
+          "hdex": 3
+        }
+      },
+      {
+        "item_id": 90984,
+        "name": "Heroic Eye of the Firebug",
+        "stats": {
+          "hp": 80,
+          "mana": 70,
+          "endurance": 70,
+          "hint": 3,
+          "hwis": 3
+        }
+      },
+      {
+        "item_id": 90933,
+        "name": "Heroic Eye of the Serpent",
+        "stats": {
+          "ac": 30,
+          "hp": 40,
+          "hagi": 3
+        }
+      },
+      {
+        "item_id": 90935,
+        "name": "Heroic Eye of the Serpent",
+        "stats": {
+          "ac": 20,
+          "hp": 80,
+          "mana": 70,
+          "endurance": 70,
+          "hstr": 3
+        }
+      },
+      {
+        "item_id": 90937,
+        "name": "Heroic Eye of the Serpent",
+        "stats": {
+          "hp": 80,
+          "mana": 70,
+          "endurance": 70,
+          "hsta": 3
+        }
+      },
+      {
+        "item_id": 90938,
+        "name": "Heroic Eye of the Serpent",
+        "stats": {
+          "hp": 80,
+          "mana": 70,
+          "endurance": 70,
+          "heal_amount": 3
+        }
+      },
+      {
+        "item_id": 90939,
+        "name": "Heroic Eye of the Serpent",
+        "stats": {
+          "hp": 80,
+          "mana": 70,
+          "endurance": 70,
+          "spell_damage": 3
+        }
+      },
+      {
+        "item_id": 90972,
+        "name": "Heroic Facet of the Siren",
+        "stats": {
+          "ac": 30,
+          "hp": 40,
+          "hdex": 3
+        }
+      },
+      {
+        "item_id": 90974,
+        "name": "Heroic Facet of the Siren",
+        "stats": {
+          "ac": 20,
+          "hp": 80,
+          "mana": 70,
+          "endurance": 70,
+          "hdex": 3
+        }
+      },
+      {
+        "item_id": 90976,
+        "name": "Heroic Facet of the Siren",
+        "stats": {
+          "hp": 80,
+          "mana": 70,
+          "endurance": 70,
+          "hint": 3,
+          "hwis": 3
+        }
+      },
+      {
+        "item_id": 90941,
+        "name": "Heroic Flame Alchemist's Jewel",
+        "stats": {
+          "ac": 30,
+          "hp": 40,
+          "hagi": 3
+        }
+      },
+      {
+        "item_id": 90943,
+        "name": "Heroic Flame Alchemist's Jewel",
+        "stats": {
+          "ac": 20,
+          "hp": 80,
+          "mana": 70,
+          "endurance": 70,
+          "hstr": 3
+        }
+      },
+      {
+        "item_id": 90945,
+        "name": "Heroic Flame Alchemist's Jewel",
+        "stats": {
+          "hp": 80,
+          "mana": 70,
+          "endurance": 70,
+          "hsta": 3
+        }
+      },
+      {
+        "item_id": 90946,
+        "name": "Heroic Flame Alchemist's Jewel",
+        "stats": {
+          "hp": 80,
+          "mana": 70,
+          "endurance": 70,
+          "heal_amount": 3
+        }
+      },
+      {
+        "item_id": 90947,
+        "name": "Heroic Flame Alchemist's Jewel",
+        "stats": {
+          "hp": 80,
+          "mana": 70,
+          "endurance": 70,
+          "spell_damage": 3
+        }
+      },
+      {
+        "item_id": 90866,
+        "name": "Heroic Gem of the Leviathan",
+        "stats": {}
+      },
+      {
+        "item_id": 90917,
+        "name": "Heroic Golden Ore",
+        "stats": {
+          "ac": 30,
+          "hp": 40,
+          "hagi": 3
+        }
+      },
+      {
+        "item_id": 90919,
+        "name": "Heroic Golden Ore",
+        "stats": {
+          "ac": 20,
+          "hp": 80,
+          "mana": 70,
+          "endurance": 70,
+          "hstr": 3
+        }
+      },
+      {
+        "item_id": 90921,
+        "name": "Heroic Golden Ore",
+        "stats": {
+          "hp": 80,
+          "mana": 70,
+          "endurance": 70,
+          "hsta": 3
+        }
+      },
+      {
+        "item_id": 90922,
+        "name": "Heroic Golden Ore",
+        "stats": {
+          "hp": 80,
+          "mana": 70,
+          "endurance": 70,
+          "heal_amount": 3
+        }
+      },
+      {
+        "item_id": 90923,
+        "name": "Heroic Golden Ore",
+        "stats": {
+          "hp": 80,
+          "mana": 70,
+          "endurance": 70,
+          "spell_damage": 3
+        }
+      },
+      {
+        "item_id": 90865,
+        "name": "Heroic Golem Heart",
+        "stats": {}
+      },
+      {
+        "item_id": 90924,
+        "name": "Heroic Icy Heart",
+        "stats": {
+          "ac": 30,
+          "hp": 40,
+          "hdex": 3
+        }
+      },
+      {
+        "item_id": 90926,
+        "name": "Heroic Icy Heart",
+        "stats": {
+          "ac": 20,
+          "hp": 80,
+          "mana": 70,
+          "endurance": 70,
+          "hdex": 3
+        }
+      },
+      {
+        "item_id": 90928,
+        "name": "Heroic Icy Heart",
+        "stats": {
+          "hp": 80,
+          "mana": 70,
+          "endurance": 70,
+          "hint": 3,
+          "hwis": 3
+        }
+      },
+      {
+        "item_id": 90981,
+        "name": "Heroic Incarnadine Gemstone",
+        "stats": {
+          "ac": 30,
+          "hp": 40,
+          "hagi": 3
+        }
+      },
+      {
+        "item_id": 90983,
+        "name": "Heroic Incarnadine Gemstone",
+        "stats": {
+          "ac": 20,
+          "hp": 80,
+          "mana": 70,
+          "endurance": 70,
+          "hstr": 3
+        }
+      },
+      {
+        "item_id": 90985,
+        "name": "Heroic Incarnadine Gemstone",
+        "stats": {
+          "hp": 80,
+          "mana": 70,
+          "endurance": 70,
+          "hsta": 3
+        }
+      },
+      {
+        "item_id": 90986,
+        "name": "Heroic Incarnadine Gemstone",
+        "stats": {
+          "hp": 80,
+          "mana": 70,
+          "endurance": 70,
+          "heal_amount": 3
+        }
+      },
+      {
+        "item_id": 90987,
+        "name": "Heroic Incarnadine Gemstone",
+        "stats": {
+          "hp": 80,
+          "mana": 70,
+          "endurance": 70,
+          "spell_damage": 3
+        }
+      },
+      {
+        "item_id": 90988,
+        "name": "Heroic Jewel of the Self",
+        "stats": {
+          "ac": 30,
+          "hp": 40,
+          "hdex": 3
+        }
+      },
+      {
+        "item_id": 90990,
+        "name": "Heroic Jewel of the Self",
+        "stats": {
+          "ac": 20,
+          "hp": 80,
+          "mana": 70,
+          "endurance": 70,
+          "hdex": 3
+        }
+      },
+      {
+        "item_id": 90992,
+        "name": "Heroic Jewel of the Self",
+        "stats": {
+          "hp": 80,
+          "mana": 70,
+          "endurance": 70,
+          "hint": 3,
+          "hwis": 3
+        }
+      },
+      {
+        "item_id": 90864,
+        "name": "Heroic Lavasource",
+        "stats": {}
+      },
+      {
+        "item_id": 90957,
+        "name": "Heroic Lump of Felsic Lava",
+        "stats": {
+          "ac": 30,
+          "hp": 40,
+          "hagi": 3
+        }
+      },
+      {
+        "item_id": 90959,
+        "name": "Heroic Lump of Felsic Lava",
+        "stats": {
+          "ac": 20,
+          "hp": 80,
+          "mana": 70,
+          "endurance": 70,
+          "hstr": 3
+        }
+      },
+      {
+        "item_id": 90961,
+        "name": "Heroic Lump of Felsic Lava",
+        "stats": {
+          "hp": 80,
+          "mana": 70,
+          "endurance": 70,
+          "hsta": 3
+        }
+      },
+      {
+        "item_id": 90962,
+        "name": "Heroic Lump of Felsic Lava",
+        "stats": {
+          "hp": 80,
+          "mana": 70,
+          "endurance": 70,
+          "heal_amount": 3
+        }
+      },
+      {
+        "item_id": 90963,
+        "name": "Heroic Lump of Felsic Lava",
+        "stats": {
+          "hp": 80,
+          "mana": 70,
+          "endurance": 70,
+          "spell_damage": 3
+        }
+      },
+      {
+        "item_id": 90876,
+        "name": "Heroic Mold-Covered Stone",
+        "stats": {
+          "ac": 30,
+          "hp": 40,
+          "hdex": 3
+        }
+      },
+      {
+        "item_id": 90878,
+        "name": "Heroic Mold-Covered Stone",
+        "stats": {
+          "ac": 20,
+          "hp": 80,
+          "mana": 70,
+          "endurance": 70,
+          "hdex": 3
+        }
+      },
+      {
+        "item_id": 90880,
+        "name": "Heroic Mold-covered Stone",
+        "stats": {
+          "hp": 80,
+          "mana": 70,
+          "endurance": 70,
+          "hint": 3,
+          "hwis": 3
+        }
+      },
+      {
+        "item_id": 90901,
+        "name": "Heroic Obsidianite Spar",
+        "stats": {
+          "ac": 30,
+          "hp": 40,
+          "hagi": 3
+        }
+      },
+      {
+        "item_id": 90903,
+        "name": "Heroic Obsidianite Spar",
+        "stats": {
+          "ac": 20,
+          "hp": 80,
+          "mana": 70,
+          "endurance": 70,
+          "hstr": 3
+        }
+      },
+      {
+        "item_id": 90905,
+        "name": "Heroic Obsidianite Spar",
+        "stats": {
+          "hp": 80,
+          "mana": 70,
+          "endurance": 70,
+          "hsta": 3
+        }
+      },
+      {
+        "item_id": 90906,
+        "name": "Heroic Obsidianite Spar",
+        "stats": {
+          "hp": 80,
+          "mana": 70,
+          "endurance": 70,
+          "heal_amount": 3
+        }
+      },
+      {
+        "item_id": 90907,
+        "name": "Heroic Obsidianite Spar",
+        "stats": {
+          "hp": 80,
+          "mana": 70,
+          "endurance": 70,
+          "spell_damage": 3
+        }
+      },
+      {
+        "item_id": 90863,
+        "name": "Heroic Pewter Teardrop",
+        "stats": {}
+      },
+      {
+        "item_id": 90867,
+        "name": "Heroic Prismatic Gemstone",
+        "stats": {
+          "ac": 35
+        }
+      },
+      {
+        "item_id": 90989,
+        "name": "Heroic Protective Scales",
+        "stats": {
+          "ac": 30,
+          "hp": 40,
+          "hagi": 3
+        }
+      },
+      {
+        "item_id": 90991,
+        "name": "Heroic Protective Scales",
+        "stats": {
+          "ac": 20,
+          "hp": 80,
+          "mana": 70,
+          "endurance": 70,
+          "hstr": 3
+        }
+      },
+      {
+        "item_id": 90993,
+        "name": "Heroic Protective Scales",
+        "stats": {
+          "hp": 80,
+          "mana": 70,
+          "endurance": 70,
+          "hsta": 3
+        }
+      },
+      {
+        "item_id": 90994,
+        "name": "Heroic Protective Scales",
+        "stats": {
+          "hp": 80,
+          "mana": 70,
+          "endurance": 70,
+          "heal_amount": 3
+        }
+      },
+      {
+        "item_id": 90995,
+        "name": "Heroic Protective Scales",
+        "stats": {
+          "hp": 80,
+          "mana": 70,
+          "endurance": 70,
+          "spell_damage": 3
+        }
+      },
+      {
+        "item_id": 90877,
+        "name": "Heroic Rock Guardian Shard",
+        "stats": {
+          "ac": 30,
+          "hp": 40,
+          "hagi": 3
+        }
+      },
+      {
+        "item_id": 90879,
+        "name": "Heroic Rock Guardian Shard",
+        "stats": {
+          "ac": 20,
+          "hp": 80,
+          "mana": 70,
+          "endurance": 70,
+          "hstr": 3
+        }
+      },
+      {
+        "item_id": 90881,
+        "name": "Heroic Rock Guardian Shard",
+        "stats": {
+          "hp": 80,
+          "mana": 70,
+          "endurance": 70,
+          "hsta": 3
+        }
+      },
+      {
+        "item_id": 90882,
+        "name": "Heroic Rock Guardian Shard",
+        "stats": {
+          "hp": 80,
+          "mana": 70,
+          "endurance": 70,
+          "heal_amount": 3
+        }
+      },
+      {
+        "item_id": 90883,
+        "name": "Heroic Rock Guardian Shard",
+        "stats": {
+          "hp": 80,
+          "mana": 70,
+          "endurance": 70,
+          "spell_damage": 3
+        }
+      },
+      {
+        "item_id": 90949,
+        "name": "Heroic Rockomancy Diamond",
+        "stats": {
+          "ac": 30,
+          "hp": 40,
+          "hagi": 3
+        }
+      },
+      {
+        "item_id": 90951,
+        "name": "Heroic Rockomancy Diamond",
+        "stats": {
+          "ac": 20,
+          "hp": 80,
+          "mana": 70,
+          "endurance": 70,
+          "hstr": 3
+        }
+      },
+      {
+        "item_id": 90953,
+        "name": "Heroic Rockomancy Diamond",
+        "stats": {
+          "hp": 80,
+          "mana": 70,
+          "endurance": 70,
+          "hsta": 3
+        }
+      },
+      {
+        "item_id": 90954,
+        "name": "Heroic Rockomancy Diamond",
+        "stats": {
+          "hp": 80,
+          "mana": 70,
+          "endurance": 70,
+          "heal_amount": 3
+        }
+      },
+      {
+        "item_id": 90955,
+        "name": "Heroic Rockomancy Diamond",
+        "stats": {
+          "hp": 80,
+          "mana": 70,
+          "endurance": 70,
+          "spell_damage": 3
+        }
+      },
+      {
+        "item_id": 90884,
+        "name": "Heroic Shard of Pain",
+        "stats": {
+          "ac": 30,
+          "hp": 40,
+          "hdex": 3
+        }
+      },
+      {
+        "item_id": 90886,
+        "name": "Heroic Shard of Pain",
+        "stats": {
+          "ac": 20,
+          "hp": 80,
+          "mana": 70,
+          "endurance": 70,
+          "hdex": 3
+        }
+      },
+      {
+        "item_id": 90888,
+        "name": "Heroic Shard of Pain",
+        "stats": {
+          "hp": 80,
+          "mana": 70,
+          "endurance": 70,
+          "hint": 3,
+          "hwis": 3
+        }
+      },
+      {
+        "item_id": 90868,
+        "name": "Heroic Signet of Devotion",
+        "stats": {
+          "ac": 30,
+          "hp": 40,
+          "hdex": 3
+        }
+      },
+      {
+        "item_id": 90870,
+        "name": "Heroic Signet of Devotion",
+        "stats": {
+          "ac": 20,
+          "hp": 80,
+          "mana": 70,
+          "endurance": 70,
+          "hdex": 3
+        }
+      },
+      {
+        "item_id": 90872,
+        "name": "Heroic Signet of Devotion",
+        "stats": {
+          "hp": 80,
+          "mana": 70,
+          "endurance": 70,
+          "hint": 3,
+          "hwis": 3
+        }
+      },
+      {
+        "item_id": 90885,
+        "name": "Heroic Soothsayer's Eye",
+        "stats": {
+          "ac": 30,
+          "hp": 40,
+          "hagi": 3
+        }
+      },
+      {
+        "item_id": 90887,
+        "name": "Heroic Soothsayer's Eye",
+        "stats": {
+          "ac": 20,
+          "hp": 80,
+          "mana": 70,
+          "endurance": 70,
+          "hstr": 3
+        }
+      },
+      {
+        "item_id": 90889,
+        "name": "Heroic Soothsayer's Eye",
+        "stats": {
+          "hp": 80,
+          "mana": 70,
+          "endurance": 70,
+          "hsta": 3
+        }
+      },
+      {
+        "item_id": 90890,
+        "name": "Heroic Soothsayer's Eye",
+        "stats": {
+          "hp": 80,
+          "mana": 70,
+          "endurance": 70,
+          "heal_amount": 3
+        }
+      },
+      {
+        "item_id": 90891,
+        "name": "Heroic Soothsayer's Eye",
+        "stats": {
+          "hp": 80,
+          "mana": 70,
+          "endurance": 70,
+          "spell_damage": 3
+        }
+      },
+      {
+        "item_id": 90916,
+        "name": "Heroic Sporali Skin",
+        "stats": {
+          "ac": 30,
+          "hp": 40,
+          "hdex": 3
+        }
+      },
+      {
+        "item_id": 90918,
+        "name": "Heroic Sporali Skin",
+        "stats": {
+          "ac": 20,
+          "hp": 80,
+          "mana": 70,
+          "endurance": 70,
+          "hdex": 3
+        }
+      },
+      {
+        "item_id": 90920,
+        "name": "Heroic Sporali Skin",
+        "stats": {
+          "hp": 80,
+          "mana": 70,
+          "endurance": 70,
+          "hint": 3,
+          "hwis": 3
+        }
+      },
+      {
+        "item_id": 90948,
+        "name": "Heroic Stone of the Sovereign",
+        "stats": {
+          "ac": 30,
+          "hp": 40,
+          "hdex": 3
+        }
+      },
+      {
+        "item_id": 90950,
+        "name": "Heroic Stone of the Sovereign",
+        "stats": {
+          "ac": 20,
+          "hp": 80,
+          "mana": 70,
+          "endurance": 70,
+          "hdex": 3
+        }
+      },
+      {
+        "item_id": 90952,
+        "name": "Heroic Stone of the Sovereign",
+        "stats": {
+          "hp": 80,
+          "mana": 70,
+          "endurance": 70,
+          "hint": 3,
+          "hwis": 3
+        }
+      },
+      {
+        "item_id": 90956,
+        "name": "Heroic Tarnished Stone",
+        "stats": {
+          "ac": 30,
+          "hp": 40,
+          "hdex": 3
+        }
+      },
+      {
+        "item_id": 90958,
+        "name": "Heroic Tarnished Stone",
+        "stats": {
+          "ac": 20,
+          "hp": 80,
+          "mana": 70,
+          "endurance": 70,
+          "hdex": 3
+        }
+      },
+      {
+        "item_id": 90960,
+        "name": "Heroic Tarnished Stone",
+        "stats": {
+          "hp": 80,
+          "mana": 70,
+          "endurance": 70,
+          "hint": 3,
+          "hwis": 3
+        }
+      },
+      {
+        "item_id": 90964,
+        "name": "Heroic Timeless Stone",
+        "stats": {
+          "ac": 30,
+          "hp": 40,
+          "hdex": 3
+        }
+      },
+      {
+        "item_id": 90966,
+        "name": "Heroic Timeless Stone",
+        "stats": {
+          "ac": 20,
+          "hp": 80,
+          "mana": 70,
+          "endurance": 70,
+          "hdex": 3
+        }
+      },
+      {
+        "item_id": 90968,
+        "name": "Heroic Timeless Stone",
+        "stats": {
+          "hp": 80,
+          "mana": 70,
+          "endurance": 70,
+          "hint": 3,
+          "hwis": 3
+        }
+      },
+      {
+        "item_id": 90940,
+        "name": "Heroic Workmaster's Horn",
+        "stats": {
+          "ac": 30,
+          "hp": 40,
+          "hdex": 3
+        }
+      },
+      {
+        "item_id": 90942,
+        "name": "Heroic Workmaster's Horn",
+        "stats": {
+          "ac": 20,
+          "hp": 80,
+          "mana": 70,
+          "endurance": 70,
+          "hdex": 3
+        }
+      },
+      {
+        "item_id": 90944,
+        "name": "Heroic Workmaster's Horn",
+        "stats": {
+          "hp": 80,
+          "mana": 70,
+          "endurance": 70,
+          "hint": 3,
+          "hwis": 3
+        }
       },
       {
         "item_id": 46310,
@@ -2848,11 +4055,6 @@
         }
       },
       {
-        "item_id": 120906,
-        "name": "Insania Stone",
-        "stats": {}
-      },
-      {
         "item_id": 141006,
         "name": "Insigni Saevus",
         "stats": {}
@@ -2861,17 +4063,6 @@
         "item_id": 132571,
         "name": "Ire of Reivaj",
         "stats": {}
-      },
-      {
-        "item_id": 120904,
-        "name": "Ireblind Imp Heart",
-        "stats": {
-          "ac": 33,
-          "hp": 60,
-          "mana": 60,
-          "endurance": 60,
-          "hsta": 7
-        }
       },
       {
         "item_id": 46765,
@@ -2903,17 +4094,6 @@
         "name": "Jewel of the Stalwart",
         "stats": {
           "ac": 30
-        }
-      },
-      {
-        "item_id": 120901,
-        "name": "Jyleel's Seal",
-        "stats": {
-          "hp": 125,
-          "mana": 170,
-          "endurance": 170,
-          "hint": 7,
-          "hwis": 7
         }
       },
       {
@@ -3082,15 +4262,6 @@
         "stats": {}
       },
       {
-        "item_id": 121301,
-        "name": "Lifeweaver's Symbol",
-        "stats": {
-          "ac": 38,
-          "hp": 115,
-          "hstr": 7
-        }
-      },
-      {
         "item_id": 139094,
         "name": "Limestone Oddity",
         "stats": {
@@ -3234,17 +4405,6 @@
         "stats": {}
       },
       {
-        "item_id": 121300,
-        "name": "Malleable Core of the Guardian",
-        "stats": {
-          "hp": 185,
-          "mana": 185,
-          "endurance": 185,
-          "hsta": 8,
-          "hagi": 2
-        }
-      },
-      {
         "item_id": 110396,
         "name": "Mark of Fury",
         "stats": {}
@@ -3341,15 +4501,6 @@
           "hint": 1,
           "hwis": 1,
           "hagi": 8
-        }
-      },
-      {
-        "item_id": 120902,
-        "name": "Mooto's Stone",
-        "stats": {
-          "ac": 37,
-          "hp": 90,
-          "hagi": 7
         }
       },
       {
@@ -3469,23 +4620,6 @@
         }
       },
       {
-        "item_id": 121303,
-        "name": "Nesalie's Spell Gem",
-        "stats": {
-          "ac": 34,
-          "hp": 75,
-          "mana": 75,
-          "endurance": 75,
-          "hsta": 2,
-          "hagi": 8
-        }
-      },
-      {
-        "item_id": 120511,
-        "name": "Nightmarish Page of Empowerment",
-        "stats": {}
-      },
-      {
         "item_id": 140595,
         "name": "Old Spirespine's Spine",
         "stats": {
@@ -3577,17 +4711,6 @@
         }
       },
       {
-        "item_id": 120104,
-        "name": "Patches' Gnarled Bone",
-        "stats": {
-          "ac": 23,
-          "hp": 95,
-          "mana": 95,
-          "endurance": 95,
-          "hagi": 2
-        }
-      },
-      {
         "item_id": 127676,
         "name": "Perak's Charm",
         "stats": {}
@@ -3629,15 +4752,6 @@
           "hsta": 24,
           "hdex": 25,
           "hcha": 26
-        }
-      },
-      {
-        "item_id": 120502,
-        "name": "Petrified Skull of the Unworthy",
-        "stats": {
-          "ac": 36,
-          "hp": 80,
-          "hagi": 6
         }
       },
       {
@@ -3729,11 +4843,6 @@
           "endurance": 190,
           "hdex": 8
         }
-      },
-      {
-        "item_id": 120910,
-        "name": "Plaguebone's Sigil",
-        "stats": {}
       },
       {
         "item_id": 148170,
@@ -3966,18 +5075,6 @@
         }
       },
       {
-        "item_id": 120501,
-        "name": "Raze's Brainstem",
-        "stats": {
-          "hp": 115,
-          "mana": 160,
-          "endurance": 160,
-          "clairvoyance": 14,
-          "hint": 6,
-          "hwis": 6
-        }
-      },
-      {
         "item_id": 178171,
         "name": "Razor-Parchment",
         "stats": {}
@@ -4158,24 +5255,9 @@
         }
       },
       {
-        "item_id": 120506,
-        "name": "Sap of Rejuvenation",
-        "stats": {}
-      },
-      {
         "item_id": 132922,
         "name": "Sapping Sliver",
         "stats": {}
-      },
-      {
-        "item_id": 120100,
-        "name": "Scale of the Dark Serpent",
-        "stats": {
-          "hp": 135,
-          "mana": 100,
-          "endurance": 100,
-          "hstr": 5
-        }
       },
       {
         "item_id": 173170,
@@ -4353,11 +5435,6 @@
         }
       },
       {
-        "item_id": 120909,
-        "name": "Shard of the Deep Blue Sea",
-        "stats": {}
-      },
-      {
         "item_id": 178576,
         "name": "Sharpened Gem of Mirrored Coins",
         "stats": {}
@@ -4408,18 +5485,6 @@
         }
       },
       {
-        "item_id": 121302,
-        "name": "Shimmering Heart of the Phantasm",
-        "stats": {
-          "ac": 38,
-          "mana": 115,
-          "endurance": 115,
-          "hsta": 1,
-          "hint": 8,
-          "hwis": 8
-        }
-      },
-      {
         "item_id": 147233,
         "name": "Sickly Distended Horseshoe",
         "stats": {
@@ -4464,11 +5529,6 @@
       {
         "item_id": 86159,
         "name": "Sigil of Thokk",
-        "stats": {}
-      },
-      {
-        "item_id": 120509,
-        "name": "Sigiled Synochleon",
         "stats": {}
       },
       {
@@ -4518,21 +5578,6 @@
           "endurance": 160,
           "hsta": 8,
           "hdex": 1
-        }
-      },
-      {
-        "item_id": 120510,
-        "name": "Slime Coated Pebble of the Deep",
-        "stats": {}
-      },
-      {
-        "item_id": 120102,
-        "name": "Slippery Slimerock",
-        "stats": {
-          "ac": 35,
-          "hp": 68,
-          "hstr": 2,
-          "hsta": 5
         }
       },
       {
@@ -4703,11 +5748,6 @@
         }
       },
       {
-        "item_id": 120907,
-        "name": "Spirit of the Gorgon",
-        "stats": {}
-      },
-      {
         "item_id": 94397,
         "name": "Spirit of the Wind",
         "stats": {
@@ -4842,17 +5882,6 @@
         }
       },
       {
-        "item_id": 120905,
-        "name": "Stone of Insanity",
-        "stats": {
-          "ac": 27,
-          "hp": 115,
-          "mana": 115,
-          "endurance": 115,
-          "hstr": 7
-        }
-      },
-      {
         "item_id": 98612,
         "name": "Stone of Sharpening",
         "stats": {}
@@ -4973,19 +6002,6 @@
         "item_id": 128078,
         "name": "Tangledeath's Core",
         "stats": {}
-      },
-      {
-        "item_id": 120503,
-        "name": "Tantarene Gem of Heretical Power",
-        "stats": {
-          "ac": 36,
-          "mana": 80,
-          "endurance": 80,
-          "heal_amount": 7,
-          "spell_damage": 7,
-          "hint": 6,
-          "hwis": 6
-        }
       },
       {
         "item_id": 169166,
@@ -5154,18 +6170,6 @@
         "stats": {}
       },
       {
-        "item_id": 120504,
-        "name": "Treant Refuse",
-        "stats": {
-          "ac": 32,
-          "hp": 50,
-          "mana": 50,
-          "endurance": 50,
-          "hstr": 1,
-          "hsta": 6
-        }
-      },
-      {
         "item_id": 171373,
         "name": "Trinket of Fen's Return",
         "stats": {}
@@ -5210,11 +6214,6 @@
         }
       },
       {
-        "item_id": 121309,
-        "name": "Unbreakable Sandstone",
-        "stats": {}
-      },
-      {
         "item_id": 46707,
         "name": "Uncut Ruby of Purity",
         "stats": {
@@ -5224,11 +6223,6 @@
           "hint": 5,
           "hwis": 5
         }
-      },
-      {
-        "item_id": 120507,
-        "name": "Unidentifiable Shard of Bone",
-        "stats": {}
       },
       {
         "item_id": 151431,
@@ -5424,11 +6418,6 @@
         "stats": {}
       },
       {
-        "item_id": 121307,
-        "name": "Venomous Shards of the Damned",
-        "stats": {}
-      },
-      {
         "item_id": 141005,
         "name": "Venomous Tear",
         "stats": {}
@@ -5482,11 +6471,6 @@
           "hsta": 34,
           "hcha": 35
         }
-      },
-      {
-        "item_id": 120911,
-        "name": "Vile Tormentor Skin",
-        "stats": {}
       },
       {
         "item_id": 132566,
@@ -5662,16 +6646,11 @@
           "hint": 9,
           "hwis": 9
         }
-      },
-      {
-        "item_id": 120908,
-        "name": "Zykean's Iris",
-        "stats": {}
       }
     ]
   },
   "wis": {
-    "fetched_at": "2026-12-27T21:53:12.054557+00:00",
+    "fetched_at": "2026-12-27T22:34:42.883390+00:00",
     "url": "https://items.eqresource.com/dosearch.php",
     "rows": [
       {
@@ -5934,14 +6913,6 @@
         }
       },
       {
-        "item_id": 120105,
-        "name": "Acorn of Spite",
-        "stats": {
-          "hint": 2,
-          "hwis": 2
-        }
-      },
-      {
         "item_id": 178572,
         "name": "Acrobat's Gem of Mirrored Coins",
         "stats": {
@@ -6166,11 +7137,6 @@
         }
       },
       {
-        "item_id": 121305,
-        "name": "Bark of the Wilting Grove",
-        "stats": {}
-      },
-      {
         "item_id": 128472,
         "name": "Barrier of Coalesced Clouds",
         "stats": {
@@ -6309,11 +7275,6 @@
         "stats": {}
       },
       {
-        "item_id": 121308,
-        "name": "Blessing of Might",
-        "stats": {}
-      },
-      {
         "item_id": 46970,
         "name": "Blightstone",
         "stats": {
@@ -6331,34 +7292,9 @@
         "stats": {}
       },
       {
-        "item_id": 121304,
-        "name": "Blood-Soaked Spellstone",
-        "stats": {
-          "ac": 28,
-          "hp": 130,
-          "mana": 130,
-          "endurance": 130,
-          "atk": 12,
-          "heal_amount": 8,
-          "spell_damage": 8,
-          "hdex": 8
-        }
-      },
-      {
         "item_id": 128488,
         "name": "Blood-Spattered Stone of the Digger",
         "stats": {}
-      },
-      {
-        "item_id": 120903,
-        "name": "Bloodfeather's Eye",
-        "stats": {
-          "ac": 37,
-          "mana": 90,
-          "endurance": 90,
-          "hint": 7,
-          "hwis": 7
-        }
       },
       {
         "item_id": 46534,
@@ -6478,11 +7414,6 @@
           "hwis": 3,
           "hagi": 2
         }
-      },
-      {
-        "item_id": 120508,
-        "name": "Chipped Shard of Appeasement",
-        "stats": {}
       },
       {
         "item_id": 148421,
@@ -6662,11 +7593,6 @@
           "hsta": 12,
           "hcha": 8
         }
-      },
-      {
-        "item_id": 121306,
-        "name": "Conjurer's Orb",
-        "stats": {}
       },
       {
         "item_id": 132926,
@@ -7226,19 +8152,6 @@
         }
       },
       {
-        "item_id": 120505,
-        "name": "Emascianite Firegem",
-        "stats": {
-          "ac": 26,
-          "hp": 105,
-          "mana": 105,
-          "endurance": 105,
-          "hint": 2,
-          "hwis": 2,
-          "hcha": 6
-        }
-      },
-      {
         "item_id": 147238,
         "name": "Embalmer's Catalyst",
         "stats": {
@@ -7313,16 +8226,6 @@
         "item_id": 128487,
         "name": "Envenomed Geode",
         "stats": {}
-      },
-      {
-        "item_id": 120900,
-        "name": "Essence of Fright",
-        "stats": {
-          "hp": 170,
-          "mana": 125,
-          "endurance": 125,
-          "hdex": 7
-        }
       },
       {
         "item_id": 46631,
@@ -7431,19 +8334,6 @@
         }
       },
       {
-        "item_id": 120101,
-        "name": "Eye of Rot",
-        "stats": {
-          "hp": 100,
-          "mana": 135,
-          "endurance": 135,
-          "heal_amount": 5,
-          "spell_damage": 5,
-          "hint": 5,
-          "hwis": 5
-        }
-      },
-      {
         "item_id": 98597,
         "name": "Faceted Gem of the Sun",
         "stats": {
@@ -7534,11 +8424,6 @@
           "hwis": 1,
           "hagi": 8
         }
-      },
-      {
-        "item_id": 120107,
-        "name": "Feartouched Fang of Ferociousness",
-        "stats": {}
       },
       {
         "item_id": 51924,
@@ -7892,18 +8777,6 @@
         }
       },
       {
-        "item_id": 120103,
-        "name": "Gem of Unwavering Tenacity",
-        "stats": {
-          "ac": 24,
-          "hp": 50,
-          "mana": 50,
-          "endurance": 50,
-          "clairvoyance": 11,
-          "hagi": 5
-        }
-      },
-      {
         "item_id": 46486,
         "name": "Gemstone of Scale",
         "stats": {
@@ -8171,16 +9044,6 @@
         }
       },
       {
-        "item_id": 120500,
-        "name": "Handful of the Patch Guardian's Straw",
-        "stats": {
-          "hp": 160,
-          "mana": 115,
-          "endurance": 115,
-          "hstr": 6
-        }
-      },
-      {
         "item_id": 173372,
         "name": "Handworked Gem",
         "stats": {}
@@ -8211,11 +9074,6 @@
           "hint": 5,
           "hwis": 5
         }
-      },
-      {
-        "item_id": 120106,
-        "name": "Hardened Dragon's Tear",
-        "stats": {}
       },
       {
         "item_id": 171371,
@@ -8327,6 +9185,1334 @@
         "item_id": 46625,
         "name": "Hero's Promise",
         "stats": {}
+      },
+      {
+        "item_id": 90932,
+        "name": "Heroic Algid Ice Cube",
+        "stats": {
+          "ac": 30,
+          "hp": 40,
+          "hdex": 3
+        }
+      },
+      {
+        "item_id": 90934,
+        "name": "Heroic Algid Ice Cube",
+        "stats": {
+          "ac": 20,
+          "hp": 80,
+          "mana": 70,
+          "endurance": 70,
+          "hdex": 3
+        }
+      },
+      {
+        "item_id": 90936,
+        "name": "Heroic Algid Ice Cube",
+        "stats": {
+          "hp": 80,
+          "mana": 70,
+          "endurance": 70,
+          "hint": 3,
+          "hwis": 3
+        }
+      },
+      {
+        "item_id": 90869,
+        "name": "Heroic Bleakburn Goo",
+        "stats": {
+          "ac": 30,
+          "hp": 40,
+          "hagi": 3
+        }
+      },
+      {
+        "item_id": 90871,
+        "name": "Heroic Bleakburn Goo",
+        "stats": {
+          "ac": 20,
+          "hp": 80,
+          "mana": 70,
+          "endurance": 70,
+          "hstr": 3
+        }
+      },
+      {
+        "item_id": 90873,
+        "name": "Heroic Bleakburn Goo",
+        "stats": {
+          "hp": 80,
+          "mana": 70,
+          "endurance": 70,
+          "hsta": 3
+        }
+      },
+      {
+        "item_id": 90874,
+        "name": "Heroic Bleakburn Goo",
+        "stats": {
+          "hp": 80,
+          "mana": 70,
+          "endurance": 70,
+          "heal_amount": 3
+        }
+      },
+      {
+        "item_id": 90875,
+        "name": "Heroic Bleakburn Goo",
+        "stats": {
+          "hp": 80,
+          "mana": 70,
+          "endurance": 70,
+          "spell_damage": 3
+        }
+      },
+      {
+        "item_id": 90909,
+        "name": "Heroic Bloodbound Ruby",
+        "stats": {
+          "ac": 30,
+          "hp": 40,
+          "hagi": 3
+        }
+      },
+      {
+        "item_id": 90911,
+        "name": "Heroic Bloodbound Ruby",
+        "stats": {
+          "ac": 20,
+          "hp": 80,
+          "mana": 70,
+          "endurance": 70,
+          "hstr": 3
+        }
+      },
+      {
+        "item_id": 90913,
+        "name": "Heroic Bloodbound Ruby",
+        "stats": {
+          "hp": 80,
+          "mana": 70,
+          "endurance": 70,
+          "hsta": 3
+        }
+      },
+      {
+        "item_id": 90914,
+        "name": "Heroic Bloodbound Ruby",
+        "stats": {
+          "hp": 80,
+          "mana": 70,
+          "endurance": 70,
+          "heal_amount": 3
+        }
+      },
+      {
+        "item_id": 90915,
+        "name": "Heroic Bloodbound Ruby",
+        "stats": {
+          "hp": 80,
+          "mana": 70,
+          "endurance": 70,
+          "spell_damage": 3
+        }
+      },
+      {
+        "item_id": 90965,
+        "name": "Heroic Chip of Hardened Clay",
+        "stats": {
+          "ac": 30,
+          "hp": 40,
+          "hagi": 3
+        }
+      },
+      {
+        "item_id": 90967,
+        "name": "Heroic Chip of Hardened Clay",
+        "stats": {
+          "ac": 20,
+          "hp": 80,
+          "mana": 70,
+          "endurance": 70,
+          "hstr": 3
+        }
+      },
+      {
+        "item_id": 90969,
+        "name": "Heroic Chip of Hardened Clay",
+        "stats": {
+          "hp": 80,
+          "mana": 70,
+          "endurance": 70,
+          "hsta": 3
+        }
+      },
+      {
+        "item_id": 90970,
+        "name": "Heroic Chip of Hardened Clay",
+        "stats": {
+          "hp": 80,
+          "mana": 70,
+          "endurance": 70,
+          "heal_amount": 3
+        }
+      },
+      {
+        "item_id": 90971,
+        "name": "Heroic Chip of Hardened Clay",
+        "stats": {
+          "hp": 80,
+          "mana": 70,
+          "endurance": 70,
+          "spell_damage": 3
+        }
+      },
+      {
+        "item_id": 90925,
+        "name": "Heroic Cliknar Eye",
+        "stats": {
+          "ac": 30,
+          "hp": 40,
+          "hagi": 3
+        }
+      },
+      {
+        "item_id": 90927,
+        "name": "Heroic Cliknar Eye",
+        "stats": {
+          "ac": 20,
+          "hp": 80,
+          "mana": 70,
+          "endurance": 70,
+          "hstr": 3
+        }
+      },
+      {
+        "item_id": 90929,
+        "name": "Heroic Cliknar Eye",
+        "stats": {
+          "hp": 80,
+          "mana": 70,
+          "endurance": 70,
+          "hsta": 3
+        }
+      },
+      {
+        "item_id": 90930,
+        "name": "Heroic Cliknar Eye",
+        "stats": {
+          "hp": 80,
+          "mana": 70,
+          "endurance": 70,
+          "heal_amount": 3
+        }
+      },
+      {
+        "item_id": 90931,
+        "name": "Heroic Cliknar Eye",
+        "stats": {
+          "hp": 80,
+          "mana": 70,
+          "endurance": 70,
+          "spell_damage": 3
+        }
+      },
+      {
+        "item_id": 90973,
+        "name": "Heroic Crystalline Tear",
+        "stats": {
+          "ac": 30,
+          "hp": 40,
+          "hagi": 3
+        }
+      },
+      {
+        "item_id": 90975,
+        "name": "Heroic Crystalline Tear",
+        "stats": {
+          "ac": 20,
+          "hp": 80,
+          "mana": 70,
+          "endurance": 70,
+          "hstr": 3
+        }
+      },
+      {
+        "item_id": 90977,
+        "name": "Heroic Crystalline Tear",
+        "stats": {
+          "hp": 80,
+          "mana": 70,
+          "endurance": 70,
+          "hsta": 3
+        }
+      },
+      {
+        "item_id": 90978,
+        "name": "Heroic Crystalline Tear",
+        "stats": {
+          "hp": 80,
+          "mana": 70,
+          "endurance": 70,
+          "heal_amount": 3
+        }
+      },
+      {
+        "item_id": 90979,
+        "name": "Heroic Crystalline Tear",
+        "stats": {
+          "hp": 80,
+          "mana": 70,
+          "endurance": 70,
+          "spell_damage": 3
+        }
+      },
+      {
+        "item_id": 90893,
+        "name": "Heroic Echoing Shriek",
+        "stats": {
+          "ac": 30,
+          "hp": 40,
+          "hagi": 3
+        }
+      },
+      {
+        "item_id": 90895,
+        "name": "Heroic Echoing Shriek",
+        "stats": {
+          "ac": 20,
+          "hp": 80,
+          "mana": 70,
+          "endurance": 70,
+          "hstr": 3
+        }
+      },
+      {
+        "item_id": 90897,
+        "name": "Heroic Echoing Shriek",
+        "stats": {
+          "hp": 80,
+          "mana": 70,
+          "endurance": 70,
+          "hsta": 3
+        }
+      },
+      {
+        "item_id": 90898,
+        "name": "Heroic Echoing Shriek",
+        "stats": {
+          "hp": 80,
+          "mana": 70,
+          "endurance": 70,
+          "heal_amount": 3
+        }
+      },
+      {
+        "item_id": 90899,
+        "name": "Heroic Echoing Shriek",
+        "stats": {
+          "hp": 80,
+          "mana": 70,
+          "endurance": 70,
+          "spell_damage": 3
+        }
+      },
+      {
+        "item_id": 90892,
+        "name": "Heroic Empowered Boneshards",
+        "stats": {
+          "ac": 30,
+          "hp": 40,
+          "hdex": 3
+        }
+      },
+      {
+        "item_id": 90894,
+        "name": "Heroic Empowered Boneshards",
+        "stats": {
+          "ac": 20,
+          "hp": 80,
+          "mana": 70,
+          "endurance": 70,
+          "hdex": 3
+        }
+      },
+      {
+        "item_id": 90896,
+        "name": "Heroic Empowered Boneshards",
+        "stats": {
+          "hp": 80,
+          "mana": 70,
+          "endurance": 70,
+          "hint": 3,
+          "hwis": 3
+        }
+      },
+      {
+        "item_id": 90900,
+        "name": "Heroic Essence Scour",
+        "stats": {
+          "ac": 30,
+          "hp": 40,
+          "hdex": 3
+        }
+      },
+      {
+        "item_id": 90902,
+        "name": "Heroic Essence Scour",
+        "stats": {
+          "ac": 20,
+          "hp": 80,
+          "mana": 70,
+          "endurance": 70,
+          "hdex": 3
+        }
+      },
+      {
+        "item_id": 90904,
+        "name": "Heroic Essence Scour",
+        "stats": {
+          "hp": 80,
+          "mana": 70,
+          "endurance": 70,
+          "hint": 3,
+          "hwis": 3
+        }
+      },
+      {
+        "item_id": 90862,
+        "name": "Heroic Everburning Jewel",
+        "stats": {}
+      },
+      {
+        "item_id": 90908,
+        "name": "Heroic Eye of Conquest",
+        "stats": {
+          "ac": 30,
+          "hp": 40,
+          "hdex": 3
+        }
+      },
+      {
+        "item_id": 90910,
+        "name": "Heroic Eye of Conquest",
+        "stats": {
+          "ac": 20,
+          "hp": 80,
+          "mana": 70,
+          "endurance": 70,
+          "hdex": 3
+        }
+      },
+      {
+        "item_id": 90912,
+        "name": "Heroic Eye of Conquest",
+        "stats": {
+          "hp": 80,
+          "mana": 70,
+          "endurance": 70,
+          "hint": 3,
+          "hwis": 3
+        }
+      },
+      {
+        "item_id": 90980,
+        "name": "Heroic Eye of the Firebug",
+        "stats": {
+          "ac": 30,
+          "hp": 40,
+          "hdex": 3
+        }
+      },
+      {
+        "item_id": 90982,
+        "name": "Heroic Eye of the Firebug",
+        "stats": {
+          "ac": 20,
+          "hp": 80,
+          "mana": 70,
+          "endurance": 70,
+          "hdex": 3
+        }
+      },
+      {
+        "item_id": 90984,
+        "name": "Heroic Eye of the Firebug",
+        "stats": {
+          "hp": 80,
+          "mana": 70,
+          "endurance": 70,
+          "hint": 3,
+          "hwis": 3
+        }
+      },
+      {
+        "item_id": 90933,
+        "name": "Heroic Eye of the Serpent",
+        "stats": {
+          "ac": 30,
+          "hp": 40,
+          "hagi": 3
+        }
+      },
+      {
+        "item_id": 90935,
+        "name": "Heroic Eye of the Serpent",
+        "stats": {
+          "ac": 20,
+          "hp": 80,
+          "mana": 70,
+          "endurance": 70,
+          "hstr": 3
+        }
+      },
+      {
+        "item_id": 90937,
+        "name": "Heroic Eye of the Serpent",
+        "stats": {
+          "hp": 80,
+          "mana": 70,
+          "endurance": 70,
+          "hsta": 3
+        }
+      },
+      {
+        "item_id": 90938,
+        "name": "Heroic Eye of the Serpent",
+        "stats": {
+          "hp": 80,
+          "mana": 70,
+          "endurance": 70,
+          "heal_amount": 3
+        }
+      },
+      {
+        "item_id": 90939,
+        "name": "Heroic Eye of the Serpent",
+        "stats": {
+          "hp": 80,
+          "mana": 70,
+          "endurance": 70,
+          "spell_damage": 3
+        }
+      },
+      {
+        "item_id": 90972,
+        "name": "Heroic Facet of the Siren",
+        "stats": {
+          "ac": 30,
+          "hp": 40,
+          "hdex": 3
+        }
+      },
+      {
+        "item_id": 90974,
+        "name": "Heroic Facet of the Siren",
+        "stats": {
+          "ac": 20,
+          "hp": 80,
+          "mana": 70,
+          "endurance": 70,
+          "hdex": 3
+        }
+      },
+      {
+        "item_id": 90976,
+        "name": "Heroic Facet of the Siren",
+        "stats": {
+          "hp": 80,
+          "mana": 70,
+          "endurance": 70,
+          "hint": 3,
+          "hwis": 3
+        }
+      },
+      {
+        "item_id": 90941,
+        "name": "Heroic Flame Alchemist's Jewel",
+        "stats": {
+          "ac": 30,
+          "hp": 40,
+          "hagi": 3
+        }
+      },
+      {
+        "item_id": 90943,
+        "name": "Heroic Flame Alchemist's Jewel",
+        "stats": {
+          "ac": 20,
+          "hp": 80,
+          "mana": 70,
+          "endurance": 70,
+          "hstr": 3
+        }
+      },
+      {
+        "item_id": 90945,
+        "name": "Heroic Flame Alchemist's Jewel",
+        "stats": {
+          "hp": 80,
+          "mana": 70,
+          "endurance": 70,
+          "hsta": 3
+        }
+      },
+      {
+        "item_id": 90946,
+        "name": "Heroic Flame Alchemist's Jewel",
+        "stats": {
+          "hp": 80,
+          "mana": 70,
+          "endurance": 70,
+          "heal_amount": 3
+        }
+      },
+      {
+        "item_id": 90947,
+        "name": "Heroic Flame Alchemist's Jewel",
+        "stats": {
+          "hp": 80,
+          "mana": 70,
+          "endurance": 70,
+          "spell_damage": 3
+        }
+      },
+      {
+        "item_id": 90866,
+        "name": "Heroic Gem of the Leviathan",
+        "stats": {}
+      },
+      {
+        "item_id": 90917,
+        "name": "Heroic Golden Ore",
+        "stats": {
+          "ac": 30,
+          "hp": 40,
+          "hagi": 3
+        }
+      },
+      {
+        "item_id": 90919,
+        "name": "Heroic Golden Ore",
+        "stats": {
+          "ac": 20,
+          "hp": 80,
+          "mana": 70,
+          "endurance": 70,
+          "hstr": 3
+        }
+      },
+      {
+        "item_id": 90921,
+        "name": "Heroic Golden Ore",
+        "stats": {
+          "hp": 80,
+          "mana": 70,
+          "endurance": 70,
+          "hsta": 3
+        }
+      },
+      {
+        "item_id": 90922,
+        "name": "Heroic Golden Ore",
+        "stats": {
+          "hp": 80,
+          "mana": 70,
+          "endurance": 70,
+          "heal_amount": 3
+        }
+      },
+      {
+        "item_id": 90923,
+        "name": "Heroic Golden Ore",
+        "stats": {
+          "hp": 80,
+          "mana": 70,
+          "endurance": 70,
+          "spell_damage": 3
+        }
+      },
+      {
+        "item_id": 90865,
+        "name": "Heroic Golem Heart",
+        "stats": {}
+      },
+      {
+        "item_id": 90924,
+        "name": "Heroic Icy Heart",
+        "stats": {
+          "ac": 30,
+          "hp": 40,
+          "hdex": 3
+        }
+      },
+      {
+        "item_id": 90926,
+        "name": "Heroic Icy Heart",
+        "stats": {
+          "ac": 20,
+          "hp": 80,
+          "mana": 70,
+          "endurance": 70,
+          "hdex": 3
+        }
+      },
+      {
+        "item_id": 90928,
+        "name": "Heroic Icy Heart",
+        "stats": {
+          "hp": 80,
+          "mana": 70,
+          "endurance": 70,
+          "hint": 3,
+          "hwis": 3
+        }
+      },
+      {
+        "item_id": 90981,
+        "name": "Heroic Incarnadine Gemstone",
+        "stats": {
+          "ac": 30,
+          "hp": 40,
+          "hagi": 3
+        }
+      },
+      {
+        "item_id": 90983,
+        "name": "Heroic Incarnadine Gemstone",
+        "stats": {
+          "ac": 20,
+          "hp": 80,
+          "mana": 70,
+          "endurance": 70,
+          "hstr": 3
+        }
+      },
+      {
+        "item_id": 90985,
+        "name": "Heroic Incarnadine Gemstone",
+        "stats": {
+          "hp": 80,
+          "mana": 70,
+          "endurance": 70,
+          "hsta": 3
+        }
+      },
+      {
+        "item_id": 90986,
+        "name": "Heroic Incarnadine Gemstone",
+        "stats": {
+          "hp": 80,
+          "mana": 70,
+          "endurance": 70,
+          "heal_amount": 3
+        }
+      },
+      {
+        "item_id": 90987,
+        "name": "Heroic Incarnadine Gemstone",
+        "stats": {
+          "hp": 80,
+          "mana": 70,
+          "endurance": 70,
+          "spell_damage": 3
+        }
+      },
+      {
+        "item_id": 90988,
+        "name": "Heroic Jewel of the Self",
+        "stats": {
+          "ac": 30,
+          "hp": 40,
+          "hdex": 3
+        }
+      },
+      {
+        "item_id": 90990,
+        "name": "Heroic Jewel of the Self",
+        "stats": {
+          "ac": 20,
+          "hp": 80,
+          "mana": 70,
+          "endurance": 70,
+          "hdex": 3
+        }
+      },
+      {
+        "item_id": 90992,
+        "name": "Heroic Jewel of the Self",
+        "stats": {
+          "hp": 80,
+          "mana": 70,
+          "endurance": 70,
+          "hint": 3,
+          "hwis": 3
+        }
+      },
+      {
+        "item_id": 90864,
+        "name": "Heroic Lavasource",
+        "stats": {}
+      },
+      {
+        "item_id": 90957,
+        "name": "Heroic Lump of Felsic Lava",
+        "stats": {
+          "ac": 30,
+          "hp": 40,
+          "hagi": 3
+        }
+      },
+      {
+        "item_id": 90959,
+        "name": "Heroic Lump of Felsic Lava",
+        "stats": {
+          "ac": 20,
+          "hp": 80,
+          "mana": 70,
+          "endurance": 70,
+          "hstr": 3
+        }
+      },
+      {
+        "item_id": 90961,
+        "name": "Heroic Lump of Felsic Lava",
+        "stats": {
+          "hp": 80,
+          "mana": 70,
+          "endurance": 70,
+          "hsta": 3
+        }
+      },
+      {
+        "item_id": 90962,
+        "name": "Heroic Lump of Felsic Lava",
+        "stats": {
+          "hp": 80,
+          "mana": 70,
+          "endurance": 70,
+          "heal_amount": 3
+        }
+      },
+      {
+        "item_id": 90963,
+        "name": "Heroic Lump of Felsic Lava",
+        "stats": {
+          "hp": 80,
+          "mana": 70,
+          "endurance": 70,
+          "spell_damage": 3
+        }
+      },
+      {
+        "item_id": 90876,
+        "name": "Heroic Mold-Covered Stone",
+        "stats": {
+          "ac": 30,
+          "hp": 40,
+          "hdex": 3
+        }
+      },
+      {
+        "item_id": 90878,
+        "name": "Heroic Mold-Covered Stone",
+        "stats": {
+          "ac": 20,
+          "hp": 80,
+          "mana": 70,
+          "endurance": 70,
+          "hdex": 3
+        }
+      },
+      {
+        "item_id": 90880,
+        "name": "Heroic Mold-covered Stone",
+        "stats": {
+          "hp": 80,
+          "mana": 70,
+          "endurance": 70,
+          "hint": 3,
+          "hwis": 3
+        }
+      },
+      {
+        "item_id": 90901,
+        "name": "Heroic Obsidianite Spar",
+        "stats": {
+          "ac": 30,
+          "hp": 40,
+          "hagi": 3
+        }
+      },
+      {
+        "item_id": 90903,
+        "name": "Heroic Obsidianite Spar",
+        "stats": {
+          "ac": 20,
+          "hp": 80,
+          "mana": 70,
+          "endurance": 70,
+          "hstr": 3
+        }
+      },
+      {
+        "item_id": 90905,
+        "name": "Heroic Obsidianite Spar",
+        "stats": {
+          "hp": 80,
+          "mana": 70,
+          "endurance": 70,
+          "hsta": 3
+        }
+      },
+      {
+        "item_id": 90906,
+        "name": "Heroic Obsidianite Spar",
+        "stats": {
+          "hp": 80,
+          "mana": 70,
+          "endurance": 70,
+          "heal_amount": 3
+        }
+      },
+      {
+        "item_id": 90907,
+        "name": "Heroic Obsidianite Spar",
+        "stats": {
+          "hp": 80,
+          "mana": 70,
+          "endurance": 70,
+          "spell_damage": 3
+        }
+      },
+      {
+        "item_id": 90863,
+        "name": "Heroic Pewter Teardrop",
+        "stats": {}
+      },
+      {
+        "item_id": 90867,
+        "name": "Heroic Prismatic Gemstone",
+        "stats": {
+          "ac": 35
+        }
+      },
+      {
+        "item_id": 90989,
+        "name": "Heroic Protective Scales",
+        "stats": {
+          "ac": 30,
+          "hp": 40,
+          "hagi": 3
+        }
+      },
+      {
+        "item_id": 90991,
+        "name": "Heroic Protective Scales",
+        "stats": {
+          "ac": 20,
+          "hp": 80,
+          "mana": 70,
+          "endurance": 70,
+          "hstr": 3
+        }
+      },
+      {
+        "item_id": 90993,
+        "name": "Heroic Protective Scales",
+        "stats": {
+          "hp": 80,
+          "mana": 70,
+          "endurance": 70,
+          "hsta": 3
+        }
+      },
+      {
+        "item_id": 90994,
+        "name": "Heroic Protective Scales",
+        "stats": {
+          "hp": 80,
+          "mana": 70,
+          "endurance": 70,
+          "heal_amount": 3
+        }
+      },
+      {
+        "item_id": 90995,
+        "name": "Heroic Protective Scales",
+        "stats": {
+          "hp": 80,
+          "mana": 70,
+          "endurance": 70,
+          "spell_damage": 3
+        }
+      },
+      {
+        "item_id": 90877,
+        "name": "Heroic Rock Guardian Shard",
+        "stats": {
+          "ac": 30,
+          "hp": 40,
+          "hagi": 3
+        }
+      },
+      {
+        "item_id": 90879,
+        "name": "Heroic Rock Guardian Shard",
+        "stats": {
+          "ac": 20,
+          "hp": 80,
+          "mana": 70,
+          "endurance": 70,
+          "hstr": 3
+        }
+      },
+      {
+        "item_id": 90881,
+        "name": "Heroic Rock Guardian Shard",
+        "stats": {
+          "hp": 80,
+          "mana": 70,
+          "endurance": 70,
+          "hsta": 3
+        }
+      },
+      {
+        "item_id": 90882,
+        "name": "Heroic Rock Guardian Shard",
+        "stats": {
+          "hp": 80,
+          "mana": 70,
+          "endurance": 70,
+          "heal_amount": 3
+        }
+      },
+      {
+        "item_id": 90883,
+        "name": "Heroic Rock Guardian Shard",
+        "stats": {
+          "hp": 80,
+          "mana": 70,
+          "endurance": 70,
+          "spell_damage": 3
+        }
+      },
+      {
+        "item_id": 90949,
+        "name": "Heroic Rockomancy Diamond",
+        "stats": {
+          "ac": 30,
+          "hp": 40,
+          "hagi": 3
+        }
+      },
+      {
+        "item_id": 90951,
+        "name": "Heroic Rockomancy Diamond",
+        "stats": {
+          "ac": 20,
+          "hp": 80,
+          "mana": 70,
+          "endurance": 70,
+          "hstr": 3
+        }
+      },
+      {
+        "item_id": 90953,
+        "name": "Heroic Rockomancy Diamond",
+        "stats": {
+          "hp": 80,
+          "mana": 70,
+          "endurance": 70,
+          "hsta": 3
+        }
+      },
+      {
+        "item_id": 90954,
+        "name": "Heroic Rockomancy Diamond",
+        "stats": {
+          "hp": 80,
+          "mana": 70,
+          "endurance": 70,
+          "heal_amount": 3
+        }
+      },
+      {
+        "item_id": 90955,
+        "name": "Heroic Rockomancy Diamond",
+        "stats": {
+          "hp": 80,
+          "mana": 70,
+          "endurance": 70,
+          "spell_damage": 3
+        }
+      },
+      {
+        "item_id": 90884,
+        "name": "Heroic Shard of Pain",
+        "stats": {
+          "ac": 30,
+          "hp": 40,
+          "hdex": 3
+        }
+      },
+      {
+        "item_id": 90886,
+        "name": "Heroic Shard of Pain",
+        "stats": {
+          "ac": 20,
+          "hp": 80,
+          "mana": 70,
+          "endurance": 70,
+          "hdex": 3
+        }
+      },
+      {
+        "item_id": 90888,
+        "name": "Heroic Shard of Pain",
+        "stats": {
+          "hp": 80,
+          "mana": 70,
+          "endurance": 70,
+          "hint": 3,
+          "hwis": 3
+        }
+      },
+      {
+        "item_id": 90868,
+        "name": "Heroic Signet of Devotion",
+        "stats": {
+          "ac": 30,
+          "hp": 40,
+          "hdex": 3
+        }
+      },
+      {
+        "item_id": 90870,
+        "name": "Heroic Signet of Devotion",
+        "stats": {
+          "ac": 20,
+          "hp": 80,
+          "mana": 70,
+          "endurance": 70,
+          "hdex": 3
+        }
+      },
+      {
+        "item_id": 90872,
+        "name": "Heroic Signet of Devotion",
+        "stats": {
+          "hp": 80,
+          "mana": 70,
+          "endurance": 70,
+          "hint": 3,
+          "hwis": 3
+        }
+      },
+      {
+        "item_id": 90885,
+        "name": "Heroic Soothsayer's Eye",
+        "stats": {
+          "ac": 30,
+          "hp": 40,
+          "hagi": 3
+        }
+      },
+      {
+        "item_id": 90887,
+        "name": "Heroic Soothsayer's Eye",
+        "stats": {
+          "ac": 20,
+          "hp": 80,
+          "mana": 70,
+          "endurance": 70,
+          "hstr": 3
+        }
+      },
+      {
+        "item_id": 90889,
+        "name": "Heroic Soothsayer's Eye",
+        "stats": {
+          "hp": 80,
+          "mana": 70,
+          "endurance": 70,
+          "hsta": 3
+        }
+      },
+      {
+        "item_id": 90890,
+        "name": "Heroic Soothsayer's Eye",
+        "stats": {
+          "hp": 80,
+          "mana": 70,
+          "endurance": 70,
+          "heal_amount": 3
+        }
+      },
+      {
+        "item_id": 90891,
+        "name": "Heroic Soothsayer's Eye",
+        "stats": {
+          "hp": 80,
+          "mana": 70,
+          "endurance": 70,
+          "spell_damage": 3
+        }
+      },
+      {
+        "item_id": 90916,
+        "name": "Heroic Sporali Skin",
+        "stats": {
+          "ac": 30,
+          "hp": 40,
+          "hdex": 3
+        }
+      },
+      {
+        "item_id": 90918,
+        "name": "Heroic Sporali Skin",
+        "stats": {
+          "ac": 20,
+          "hp": 80,
+          "mana": 70,
+          "endurance": 70,
+          "hdex": 3
+        }
+      },
+      {
+        "item_id": 90920,
+        "name": "Heroic Sporali Skin",
+        "stats": {
+          "hp": 80,
+          "mana": 70,
+          "endurance": 70,
+          "hint": 3,
+          "hwis": 3
+        }
+      },
+      {
+        "item_id": 90948,
+        "name": "Heroic Stone of the Sovereign",
+        "stats": {
+          "ac": 30,
+          "hp": 40,
+          "hdex": 3
+        }
+      },
+      {
+        "item_id": 90950,
+        "name": "Heroic Stone of the Sovereign",
+        "stats": {
+          "ac": 20,
+          "hp": 80,
+          "mana": 70,
+          "endurance": 70,
+          "hdex": 3
+        }
+      },
+      {
+        "item_id": 90952,
+        "name": "Heroic Stone of the Sovereign",
+        "stats": {
+          "hp": 80,
+          "mana": 70,
+          "endurance": 70,
+          "hint": 3,
+          "hwis": 3
+        }
+      },
+      {
+        "item_id": 90956,
+        "name": "Heroic Tarnished Stone",
+        "stats": {
+          "ac": 30,
+          "hp": 40,
+          "hdex": 3
+        }
+      },
+      {
+        "item_id": 90958,
+        "name": "Heroic Tarnished Stone",
+        "stats": {
+          "ac": 20,
+          "hp": 80,
+          "mana": 70,
+          "endurance": 70,
+          "hdex": 3
+        }
+      },
+      {
+        "item_id": 90960,
+        "name": "Heroic Tarnished Stone",
+        "stats": {
+          "hp": 80,
+          "mana": 70,
+          "endurance": 70,
+          "hint": 3,
+          "hwis": 3
+        }
+      },
+      {
+        "item_id": 90964,
+        "name": "Heroic Timeless Stone",
+        "stats": {
+          "ac": 30,
+          "hp": 40,
+          "hdex": 3
+        }
+      },
+      {
+        "item_id": 90966,
+        "name": "Heroic Timeless Stone",
+        "stats": {
+          "ac": 20,
+          "hp": 80,
+          "mana": 70,
+          "endurance": 70,
+          "hdex": 3
+        }
+      },
+      {
+        "item_id": 90968,
+        "name": "Heroic Timeless Stone",
+        "stats": {
+          "hp": 80,
+          "mana": 70,
+          "endurance": 70,
+          "hint": 3,
+          "hwis": 3
+        }
+      },
+      {
+        "item_id": 90940,
+        "name": "Heroic Workmaster's Horn",
+        "stats": {
+          "ac": 30,
+          "hp": 40,
+          "hdex": 3
+        }
+      },
+      {
+        "item_id": 90942,
+        "name": "Heroic Workmaster's Horn",
+        "stats": {
+          "ac": 20,
+          "hp": 80,
+          "mana": 70,
+          "endurance": 70,
+          "hdex": 3
+        }
+      },
+      {
+        "item_id": 90944,
+        "name": "Heroic Workmaster's Horn",
+        "stats": {
+          "hp": 80,
+          "mana": 70,
+          "endurance": 70,
+          "hint": 3,
+          "hwis": 3
+        }
       },
       {
         "item_id": 46310,
@@ -8460,11 +10646,6 @@
         }
       },
       {
-        "item_id": 120906,
-        "name": "Insania Stone",
-        "stats": {}
-      },
-      {
         "item_id": 141006,
         "name": "Insigni Saevus",
         "stats": {}
@@ -8473,17 +10654,6 @@
         "item_id": 132571,
         "name": "Ire of Reivaj",
         "stats": {}
-      },
-      {
-        "item_id": 120904,
-        "name": "Ireblind Imp Heart",
-        "stats": {
-          "ac": 33,
-          "hp": 60,
-          "mana": 60,
-          "endurance": 60,
-          "hsta": 7
-        }
       },
       {
         "item_id": 46765,
@@ -8549,17 +10719,6 @@
           "hsta": 57,
           "hdex": 41,
           "hcha": 41
-        }
-      },
-      {
-        "item_id": 120901,
-        "name": "Jyleel's Seal",
-        "stats": {
-          "hp": 125,
-          "mana": 170,
-          "endurance": 170,
-          "hint": 7,
-          "hwis": 7
         }
       },
       {
@@ -8710,15 +10869,6 @@
         "stats": {}
       },
       {
-        "item_id": 121301,
-        "name": "Lifeweaver's Symbol",
-        "stats": {
-          "ac": 38,
-          "hp": 115,
-          "hstr": 7
-        }
-      },
-      {
         "item_id": 139094,
         "name": "Limestone Oddity",
         "stats": {
@@ -8859,17 +11009,6 @@
         "item_id": 178373,
         "name": "Magnetic Stone Shards",
         "stats": {}
-      },
-      {
-        "item_id": 121300,
-        "name": "Malleable Core of the Guardian",
-        "stats": {
-          "hp": 185,
-          "mana": 185,
-          "endurance": 185,
-          "hsta": 8,
-          "hagi": 2
-        }
       },
       {
         "item_id": 110396,
@@ -9022,15 +11161,6 @@
         }
       },
       {
-        "item_id": 120902,
-        "name": "Mooto's Stone",
-        "stats": {
-          "ac": 37,
-          "hp": 90,
-          "hagi": 7
-        }
-      },
-      {
         "item_id": 160174,
         "name": "Mortal Corporeal Gusting Zephyr",
         "stats": {}
@@ -9091,23 +11221,6 @@
           "endurance": 155,
           "hdex": 8
         }
-      },
-      {
-        "item_id": 121303,
-        "name": "Nesalie's Spell Gem",
-        "stats": {
-          "ac": 34,
-          "hp": 75,
-          "mana": 75,
-          "endurance": 75,
-          "hsta": 2,
-          "hagi": 8
-        }
-      },
-      {
-        "item_id": 120511,
-        "name": "Nightmarish Page of Empowerment",
-        "stats": {}
       },
       {
         "item_id": 140595,
@@ -9201,17 +11314,6 @@
         }
       },
       {
-        "item_id": 120104,
-        "name": "Patches' Gnarled Bone",
-        "stats": {
-          "ac": 23,
-          "hp": 95,
-          "mana": 95,
-          "endurance": 95,
-          "hagi": 2
-        }
-      },
-      {
         "item_id": 127676,
         "name": "Perak's Charm",
         "stats": {}
@@ -9253,15 +11355,6 @@
           "hsta": 24,
           "hdex": 25,
           "hcha": 26
-        }
-      },
-      {
-        "item_id": 120502,
-        "name": "Petrified Skull of the Unworthy",
-        "stats": {
-          "ac": 36,
-          "hp": 80,
-          "hagi": 6
         }
       },
       {
@@ -9352,11 +11445,6 @@
           "endurance": 190,
           "hdex": 8
         }
-      },
-      {
-        "item_id": 120910,
-        "name": "Plaguebone's Sigil",
-        "stats": {}
       },
       {
         "item_id": 148170,
@@ -9639,18 +11727,6 @@
         }
       },
       {
-        "item_id": 120501,
-        "name": "Raze's Brainstem",
-        "stats": {
-          "hp": 115,
-          "mana": 160,
-          "endurance": 160,
-          "clairvoyance": 14,
-          "hint": 6,
-          "hwis": 6
-        }
-      },
-      {
         "item_id": 178171,
         "name": "Razor-Parchment",
         "stats": {}
@@ -9848,24 +11924,9 @@
         }
       },
       {
-        "item_id": 120506,
-        "name": "Sap of Rejuvenation",
-        "stats": {}
-      },
-      {
         "item_id": 132922,
         "name": "Sapping Sliver",
         "stats": {}
-      },
-      {
-        "item_id": 120100,
-        "name": "Scale of the Dark Serpent",
-        "stats": {
-          "hp": 135,
-          "mana": 100,
-          "endurance": 100,
-          "hstr": 5
-        }
       },
       {
         "item_id": 173170,
@@ -10060,11 +12121,6 @@
         }
       },
       {
-        "item_id": 120909,
-        "name": "Shard of the Deep Blue Sea",
-        "stats": {}
-      },
-      {
         "item_id": 178576,
         "name": "Sharpened Gem of Mirrored Coins",
         "stats": {}
@@ -10115,18 +12171,6 @@
         }
       },
       {
-        "item_id": 121302,
-        "name": "Shimmering Heart of the Phantasm",
-        "stats": {
-          "ac": 38,
-          "mana": 115,
-          "endurance": 115,
-          "hsta": 1,
-          "hint": 8,
-          "hwis": 8
-        }
-      },
-      {
         "item_id": 147233,
         "name": "Sickly Distended Horseshoe",
         "stats": {
@@ -10171,11 +12215,6 @@
       {
         "item_id": 86159,
         "name": "Sigil of Thokk",
-        "stats": {}
-      },
-      {
-        "item_id": 120509,
-        "name": "Sigiled Synochleon",
         "stats": {}
       },
       {
@@ -10225,21 +12264,6 @@
           "endurance": 160,
           "hsta": 8,
           "hdex": 1
-        }
-      },
-      {
-        "item_id": 120510,
-        "name": "Slime Coated Pebble of the Deep",
-        "stats": {}
-      },
-      {
-        "item_id": 120102,
-        "name": "Slippery Slimerock",
-        "stats": {
-          "ac": 35,
-          "hp": 68,
-          "hstr": 2,
-          "hsta": 5
         }
       },
       {
@@ -10410,11 +12434,6 @@
         }
       },
       {
-        "item_id": 120907,
-        "name": "Spirit of the Gorgon",
-        "stats": {}
-      },
-      {
         "item_id": 94397,
         "name": "Spirit of the Wind",
         "stats": {
@@ -10548,17 +12567,6 @@
         }
       },
       {
-        "item_id": 120905,
-        "name": "Stone of Insanity",
-        "stats": {
-          "ac": 27,
-          "hp": 115,
-          "mana": 115,
-          "endurance": 115,
-          "hstr": 7
-        }
-      },
-      {
         "item_id": 98612,
         "name": "Stone of Sharpening",
         "stats": {}
@@ -10679,19 +12687,6 @@
         "item_id": 128078,
         "name": "Tangledeath's Core",
         "stats": {}
-      },
-      {
-        "item_id": 120503,
-        "name": "Tantarene Gem of Heretical Power",
-        "stats": {
-          "ac": 36,
-          "mana": 80,
-          "endurance": 80,
-          "heal_amount": 7,
-          "spell_damage": 7,
-          "hint": 6,
-          "hwis": 6
-        }
       },
       {
         "item_id": 169166,
@@ -10893,18 +12888,6 @@
         }
       },
       {
-        "item_id": 120504,
-        "name": "Treant Refuse",
-        "stats": {
-          "ac": 32,
-          "hp": 50,
-          "mana": 50,
-          "endurance": 50,
-          "hstr": 1,
-          "hsta": 6
-        }
-      },
-      {
         "item_id": 171373,
         "name": "Trinket of Fen's Return",
         "stats": {}
@@ -10929,11 +12912,6 @@
           "mana": 115,
           "endurance": 115
         }
-      },
-      {
-        "item_id": 121309,
-        "name": "Unbreakable Sandstone",
-        "stats": {}
       },
       {
         "item_id": 46707,
@@ -10962,11 +12940,6 @@
           "hdex": 51,
           "hcha": 35
         }
-      },
-      {
-        "item_id": 120507,
-        "name": "Unidentifiable Shard of Bone",
-        "stats": {}
       },
       {
         "item_id": 151431,
@@ -11162,11 +13135,6 @@
         "stats": {}
       },
       {
-        "item_id": 121307,
-        "name": "Venomous Shards of the Damned",
-        "stats": {}
-      },
-      {
         "item_id": 141005,
         "name": "Venomous Tear",
         "stats": {}
@@ -11220,11 +13188,6 @@
           "hsta": 34,
           "hcha": 35
         }
-      },
-      {
-        "item_id": 120911,
-        "name": "Vile Tormentor Skin",
-        "stats": {}
       },
       {
         "item_id": 171369,
@@ -11402,16 +13365,11 @@
           "hint": 9,
           "hwis": 9
         }
-      },
-      {
-        "item_id": 120908,
-        "name": "Zykean's Iris",
-        "stats": {}
       }
     ]
   },
   "int": {
-    "fetched_at": "2026-12-27T21:53:12.054557+00:00",
+    "fetched_at": "2026-12-27T22:34:42.883390+00:00",
     "url": "https://items.eqresource.com/dosearch.php",
     "rows": [
       {
@@ -12360,14 +14318,6 @@
         }
       },
       {
-        "item_id": 120105,
-        "name": "Acorn of Spite",
-        "stats": {
-          "hint": 2,
-          "hwis": 2
-        }
-      },
-      {
         "item_id": 128071,
         "name": "Afton's August Amethyst",
         "stats": {
@@ -12524,11 +14474,6 @@
         }
       },
       {
-        "item_id": 121305,
-        "name": "Bark of the Wilting Grove",
-        "stats": {}
-      },
-      {
         "item_id": 128472,
         "name": "Barrier of Coalesced Clouds",
         "stats": {
@@ -12650,11 +14595,6 @@
         "stats": {}
       },
       {
-        "item_id": 121308,
-        "name": "Blessing of Might",
-        "stats": {}
-      },
-      {
         "item_id": 46970,
         "name": "Blightstone",
         "stats": {
@@ -12672,34 +14612,9 @@
         "stats": {}
       },
       {
-        "item_id": 121304,
-        "name": "Blood-Soaked Spellstone",
-        "stats": {
-          "ac": 28,
-          "hp": 130,
-          "mana": 130,
-          "endurance": 130,
-          "atk": 12,
-          "heal_amount": 8,
-          "spell_damage": 8,
-          "hdex": 8
-        }
-      },
-      {
         "item_id": 128488,
         "name": "Blood-Spattered Stone of the Digger",
         "stats": {}
-      },
-      {
-        "item_id": 120903,
-        "name": "Bloodfeather's Eye",
-        "stats": {
-          "ac": 37,
-          "mana": 90,
-          "endurance": 90,
-          "hint": 7,
-          "hwis": 7
-        }
       },
       {
         "item_id": 46534,
@@ -12802,11 +14717,6 @@
           "hwis": 3,
           "hagi": 2
         }
-      },
-      {
-        "item_id": 120508,
-        "name": "Chipped Shard of Appeasement",
-        "stats": {}
       },
       {
         "item_id": 148421,
@@ -12986,11 +14896,6 @@
           "hsta": 12,
           "hcha": 8
         }
-      },
-      {
-        "item_id": 121306,
-        "name": "Conjurer's Orb",
-        "stats": {}
       },
       {
         "item_id": 132926,
@@ -13447,19 +15352,6 @@
         }
       },
       {
-        "item_id": 120505,
-        "name": "Emascianite Firegem",
-        "stats": {
-          "ac": 26,
-          "hp": 105,
-          "mana": 105,
-          "endurance": 105,
-          "hint": 2,
-          "hwis": 2,
-          "hcha": 6
-        }
-      },
-      {
         "item_id": 147238,
         "name": "Embalmer's Catalyst",
         "stats": {
@@ -13534,16 +15426,6 @@
         "item_id": 128487,
         "name": "Envenomed Geode",
         "stats": {}
-      },
-      {
-        "item_id": 120900,
-        "name": "Essence of Fright",
-        "stats": {
-          "hp": 170,
-          "mana": 125,
-          "endurance": 125,
-          "hdex": 7
-        }
       },
       {
         "item_id": 46631,
@@ -13652,19 +15534,6 @@
         }
       },
       {
-        "item_id": 120101,
-        "name": "Eye of Rot",
-        "stats": {
-          "hp": 100,
-          "mana": 135,
-          "endurance": 135,
-          "heal_amount": 5,
-          "spell_damage": 5,
-          "hint": 5,
-          "hwis": 5
-        }
-      },
-      {
         "item_id": 98597,
         "name": "Faceted Gem of the Sun",
         "stats": {
@@ -13738,11 +15607,6 @@
           "hwis": 1,
           "hagi": 8
         }
-      },
-      {
-        "item_id": 120107,
-        "name": "Feartouched Fang of Ferociousness",
-        "stats": {}
       },
       {
         "item_id": 51924,
@@ -14108,18 +15972,6 @@
         }
       },
       {
-        "item_id": 120103,
-        "name": "Gem of Unwavering Tenacity",
-        "stats": {
-          "ac": 24,
-          "hp": 50,
-          "mana": 50,
-          "endurance": 50,
-          "clairvoyance": 11,
-          "hagi": 5
-        }
-      },
-      {
         "item_id": 46486,
         "name": "Gemstone of Scale",
         "stats": {
@@ -14319,16 +16171,6 @@
         }
       },
       {
-        "item_id": 120500,
-        "name": "Handful of the Patch Guardian's Straw",
-        "stats": {
-          "hp": 160,
-          "mana": 115,
-          "endurance": 115,
-          "hstr": 6
-        }
-      },
-      {
         "item_id": 173372,
         "name": "Handworked Gem",
         "stats": {}
@@ -14359,11 +16201,6 @@
           "hint": 5,
           "hwis": 5
         }
-      },
-      {
-        "item_id": 120106,
-        "name": "Hardened Dragon's Tear",
-        "stats": {}
       },
       {
         "item_id": 98600,
@@ -14458,6 +16295,1334 @@
         "item_id": 46625,
         "name": "Hero's Promise",
         "stats": {}
+      },
+      {
+        "item_id": 90932,
+        "name": "Heroic Algid Ice Cube",
+        "stats": {
+          "ac": 30,
+          "hp": 40,
+          "hdex": 3
+        }
+      },
+      {
+        "item_id": 90934,
+        "name": "Heroic Algid Ice Cube",
+        "stats": {
+          "ac": 20,
+          "hp": 80,
+          "mana": 70,
+          "endurance": 70,
+          "hdex": 3
+        }
+      },
+      {
+        "item_id": 90936,
+        "name": "Heroic Algid Ice Cube",
+        "stats": {
+          "hp": 80,
+          "mana": 70,
+          "endurance": 70,
+          "hint": 3,
+          "hwis": 3
+        }
+      },
+      {
+        "item_id": 90869,
+        "name": "Heroic Bleakburn Goo",
+        "stats": {
+          "ac": 30,
+          "hp": 40,
+          "hagi": 3
+        }
+      },
+      {
+        "item_id": 90871,
+        "name": "Heroic Bleakburn Goo",
+        "stats": {
+          "ac": 20,
+          "hp": 80,
+          "mana": 70,
+          "endurance": 70,
+          "hstr": 3
+        }
+      },
+      {
+        "item_id": 90873,
+        "name": "Heroic Bleakburn Goo",
+        "stats": {
+          "hp": 80,
+          "mana": 70,
+          "endurance": 70,
+          "hsta": 3
+        }
+      },
+      {
+        "item_id": 90874,
+        "name": "Heroic Bleakburn Goo",
+        "stats": {
+          "hp": 80,
+          "mana": 70,
+          "endurance": 70,
+          "heal_amount": 3
+        }
+      },
+      {
+        "item_id": 90875,
+        "name": "Heroic Bleakburn Goo",
+        "stats": {
+          "hp": 80,
+          "mana": 70,
+          "endurance": 70,
+          "spell_damage": 3
+        }
+      },
+      {
+        "item_id": 90909,
+        "name": "Heroic Bloodbound Ruby",
+        "stats": {
+          "ac": 30,
+          "hp": 40,
+          "hagi": 3
+        }
+      },
+      {
+        "item_id": 90911,
+        "name": "Heroic Bloodbound Ruby",
+        "stats": {
+          "ac": 20,
+          "hp": 80,
+          "mana": 70,
+          "endurance": 70,
+          "hstr": 3
+        }
+      },
+      {
+        "item_id": 90913,
+        "name": "Heroic Bloodbound Ruby",
+        "stats": {
+          "hp": 80,
+          "mana": 70,
+          "endurance": 70,
+          "hsta": 3
+        }
+      },
+      {
+        "item_id": 90914,
+        "name": "Heroic Bloodbound Ruby",
+        "stats": {
+          "hp": 80,
+          "mana": 70,
+          "endurance": 70,
+          "heal_amount": 3
+        }
+      },
+      {
+        "item_id": 90915,
+        "name": "Heroic Bloodbound Ruby",
+        "stats": {
+          "hp": 80,
+          "mana": 70,
+          "endurance": 70,
+          "spell_damage": 3
+        }
+      },
+      {
+        "item_id": 90965,
+        "name": "Heroic Chip of Hardened Clay",
+        "stats": {
+          "ac": 30,
+          "hp": 40,
+          "hagi": 3
+        }
+      },
+      {
+        "item_id": 90967,
+        "name": "Heroic Chip of Hardened Clay",
+        "stats": {
+          "ac": 20,
+          "hp": 80,
+          "mana": 70,
+          "endurance": 70,
+          "hstr": 3
+        }
+      },
+      {
+        "item_id": 90969,
+        "name": "Heroic Chip of Hardened Clay",
+        "stats": {
+          "hp": 80,
+          "mana": 70,
+          "endurance": 70,
+          "hsta": 3
+        }
+      },
+      {
+        "item_id": 90970,
+        "name": "Heroic Chip of Hardened Clay",
+        "stats": {
+          "hp": 80,
+          "mana": 70,
+          "endurance": 70,
+          "heal_amount": 3
+        }
+      },
+      {
+        "item_id": 90971,
+        "name": "Heroic Chip of Hardened Clay",
+        "stats": {
+          "hp": 80,
+          "mana": 70,
+          "endurance": 70,
+          "spell_damage": 3
+        }
+      },
+      {
+        "item_id": 90925,
+        "name": "Heroic Cliknar Eye",
+        "stats": {
+          "ac": 30,
+          "hp": 40,
+          "hagi": 3
+        }
+      },
+      {
+        "item_id": 90927,
+        "name": "Heroic Cliknar Eye",
+        "stats": {
+          "ac": 20,
+          "hp": 80,
+          "mana": 70,
+          "endurance": 70,
+          "hstr": 3
+        }
+      },
+      {
+        "item_id": 90929,
+        "name": "Heroic Cliknar Eye",
+        "stats": {
+          "hp": 80,
+          "mana": 70,
+          "endurance": 70,
+          "hsta": 3
+        }
+      },
+      {
+        "item_id": 90930,
+        "name": "Heroic Cliknar Eye",
+        "stats": {
+          "hp": 80,
+          "mana": 70,
+          "endurance": 70,
+          "heal_amount": 3
+        }
+      },
+      {
+        "item_id": 90931,
+        "name": "Heroic Cliknar Eye",
+        "stats": {
+          "hp": 80,
+          "mana": 70,
+          "endurance": 70,
+          "spell_damage": 3
+        }
+      },
+      {
+        "item_id": 90973,
+        "name": "Heroic Crystalline Tear",
+        "stats": {
+          "ac": 30,
+          "hp": 40,
+          "hagi": 3
+        }
+      },
+      {
+        "item_id": 90975,
+        "name": "Heroic Crystalline Tear",
+        "stats": {
+          "ac": 20,
+          "hp": 80,
+          "mana": 70,
+          "endurance": 70,
+          "hstr": 3
+        }
+      },
+      {
+        "item_id": 90977,
+        "name": "Heroic Crystalline Tear",
+        "stats": {
+          "hp": 80,
+          "mana": 70,
+          "endurance": 70,
+          "hsta": 3
+        }
+      },
+      {
+        "item_id": 90978,
+        "name": "Heroic Crystalline Tear",
+        "stats": {
+          "hp": 80,
+          "mana": 70,
+          "endurance": 70,
+          "heal_amount": 3
+        }
+      },
+      {
+        "item_id": 90979,
+        "name": "Heroic Crystalline Tear",
+        "stats": {
+          "hp": 80,
+          "mana": 70,
+          "endurance": 70,
+          "spell_damage": 3
+        }
+      },
+      {
+        "item_id": 90893,
+        "name": "Heroic Echoing Shriek",
+        "stats": {
+          "ac": 30,
+          "hp": 40,
+          "hagi": 3
+        }
+      },
+      {
+        "item_id": 90895,
+        "name": "Heroic Echoing Shriek",
+        "stats": {
+          "ac": 20,
+          "hp": 80,
+          "mana": 70,
+          "endurance": 70,
+          "hstr": 3
+        }
+      },
+      {
+        "item_id": 90897,
+        "name": "Heroic Echoing Shriek",
+        "stats": {
+          "hp": 80,
+          "mana": 70,
+          "endurance": 70,
+          "hsta": 3
+        }
+      },
+      {
+        "item_id": 90898,
+        "name": "Heroic Echoing Shriek",
+        "stats": {
+          "hp": 80,
+          "mana": 70,
+          "endurance": 70,
+          "heal_amount": 3
+        }
+      },
+      {
+        "item_id": 90899,
+        "name": "Heroic Echoing Shriek",
+        "stats": {
+          "hp": 80,
+          "mana": 70,
+          "endurance": 70,
+          "spell_damage": 3
+        }
+      },
+      {
+        "item_id": 90892,
+        "name": "Heroic Empowered Boneshards",
+        "stats": {
+          "ac": 30,
+          "hp": 40,
+          "hdex": 3
+        }
+      },
+      {
+        "item_id": 90894,
+        "name": "Heroic Empowered Boneshards",
+        "stats": {
+          "ac": 20,
+          "hp": 80,
+          "mana": 70,
+          "endurance": 70,
+          "hdex": 3
+        }
+      },
+      {
+        "item_id": 90896,
+        "name": "Heroic Empowered Boneshards",
+        "stats": {
+          "hp": 80,
+          "mana": 70,
+          "endurance": 70,
+          "hint": 3,
+          "hwis": 3
+        }
+      },
+      {
+        "item_id": 90900,
+        "name": "Heroic Essence Scour",
+        "stats": {
+          "ac": 30,
+          "hp": 40,
+          "hdex": 3
+        }
+      },
+      {
+        "item_id": 90902,
+        "name": "Heroic Essence Scour",
+        "stats": {
+          "ac": 20,
+          "hp": 80,
+          "mana": 70,
+          "endurance": 70,
+          "hdex": 3
+        }
+      },
+      {
+        "item_id": 90904,
+        "name": "Heroic Essence Scour",
+        "stats": {
+          "hp": 80,
+          "mana": 70,
+          "endurance": 70,
+          "hint": 3,
+          "hwis": 3
+        }
+      },
+      {
+        "item_id": 90862,
+        "name": "Heroic Everburning Jewel",
+        "stats": {}
+      },
+      {
+        "item_id": 90908,
+        "name": "Heroic Eye of Conquest",
+        "stats": {
+          "ac": 30,
+          "hp": 40,
+          "hdex": 3
+        }
+      },
+      {
+        "item_id": 90910,
+        "name": "Heroic Eye of Conquest",
+        "stats": {
+          "ac": 20,
+          "hp": 80,
+          "mana": 70,
+          "endurance": 70,
+          "hdex": 3
+        }
+      },
+      {
+        "item_id": 90912,
+        "name": "Heroic Eye of Conquest",
+        "stats": {
+          "hp": 80,
+          "mana": 70,
+          "endurance": 70,
+          "hint": 3,
+          "hwis": 3
+        }
+      },
+      {
+        "item_id": 90980,
+        "name": "Heroic Eye of the Firebug",
+        "stats": {
+          "ac": 30,
+          "hp": 40,
+          "hdex": 3
+        }
+      },
+      {
+        "item_id": 90982,
+        "name": "Heroic Eye of the Firebug",
+        "stats": {
+          "ac": 20,
+          "hp": 80,
+          "mana": 70,
+          "endurance": 70,
+          "hdex": 3
+        }
+      },
+      {
+        "item_id": 90984,
+        "name": "Heroic Eye of the Firebug",
+        "stats": {
+          "hp": 80,
+          "mana": 70,
+          "endurance": 70,
+          "hint": 3,
+          "hwis": 3
+        }
+      },
+      {
+        "item_id": 90933,
+        "name": "Heroic Eye of the Serpent",
+        "stats": {
+          "ac": 30,
+          "hp": 40,
+          "hagi": 3
+        }
+      },
+      {
+        "item_id": 90935,
+        "name": "Heroic Eye of the Serpent",
+        "stats": {
+          "ac": 20,
+          "hp": 80,
+          "mana": 70,
+          "endurance": 70,
+          "hstr": 3
+        }
+      },
+      {
+        "item_id": 90937,
+        "name": "Heroic Eye of the Serpent",
+        "stats": {
+          "hp": 80,
+          "mana": 70,
+          "endurance": 70,
+          "hsta": 3
+        }
+      },
+      {
+        "item_id": 90938,
+        "name": "Heroic Eye of the Serpent",
+        "stats": {
+          "hp": 80,
+          "mana": 70,
+          "endurance": 70,
+          "heal_amount": 3
+        }
+      },
+      {
+        "item_id": 90939,
+        "name": "Heroic Eye of the Serpent",
+        "stats": {
+          "hp": 80,
+          "mana": 70,
+          "endurance": 70,
+          "spell_damage": 3
+        }
+      },
+      {
+        "item_id": 90972,
+        "name": "Heroic Facet of the Siren",
+        "stats": {
+          "ac": 30,
+          "hp": 40,
+          "hdex": 3
+        }
+      },
+      {
+        "item_id": 90974,
+        "name": "Heroic Facet of the Siren",
+        "stats": {
+          "ac": 20,
+          "hp": 80,
+          "mana": 70,
+          "endurance": 70,
+          "hdex": 3
+        }
+      },
+      {
+        "item_id": 90976,
+        "name": "Heroic Facet of the Siren",
+        "stats": {
+          "hp": 80,
+          "mana": 70,
+          "endurance": 70,
+          "hint": 3,
+          "hwis": 3
+        }
+      },
+      {
+        "item_id": 90941,
+        "name": "Heroic Flame Alchemist's Jewel",
+        "stats": {
+          "ac": 30,
+          "hp": 40,
+          "hagi": 3
+        }
+      },
+      {
+        "item_id": 90943,
+        "name": "Heroic Flame Alchemist's Jewel",
+        "stats": {
+          "ac": 20,
+          "hp": 80,
+          "mana": 70,
+          "endurance": 70,
+          "hstr": 3
+        }
+      },
+      {
+        "item_id": 90945,
+        "name": "Heroic Flame Alchemist's Jewel",
+        "stats": {
+          "hp": 80,
+          "mana": 70,
+          "endurance": 70,
+          "hsta": 3
+        }
+      },
+      {
+        "item_id": 90946,
+        "name": "Heroic Flame Alchemist's Jewel",
+        "stats": {
+          "hp": 80,
+          "mana": 70,
+          "endurance": 70,
+          "heal_amount": 3
+        }
+      },
+      {
+        "item_id": 90947,
+        "name": "Heroic Flame Alchemist's Jewel",
+        "stats": {
+          "hp": 80,
+          "mana": 70,
+          "endurance": 70,
+          "spell_damage": 3
+        }
+      },
+      {
+        "item_id": 90866,
+        "name": "Heroic Gem of the Leviathan",
+        "stats": {}
+      },
+      {
+        "item_id": 90917,
+        "name": "Heroic Golden Ore",
+        "stats": {
+          "ac": 30,
+          "hp": 40,
+          "hagi": 3
+        }
+      },
+      {
+        "item_id": 90919,
+        "name": "Heroic Golden Ore",
+        "stats": {
+          "ac": 20,
+          "hp": 80,
+          "mana": 70,
+          "endurance": 70,
+          "hstr": 3
+        }
+      },
+      {
+        "item_id": 90921,
+        "name": "Heroic Golden Ore",
+        "stats": {
+          "hp": 80,
+          "mana": 70,
+          "endurance": 70,
+          "hsta": 3
+        }
+      },
+      {
+        "item_id": 90922,
+        "name": "Heroic Golden Ore",
+        "stats": {
+          "hp": 80,
+          "mana": 70,
+          "endurance": 70,
+          "heal_amount": 3
+        }
+      },
+      {
+        "item_id": 90923,
+        "name": "Heroic Golden Ore",
+        "stats": {
+          "hp": 80,
+          "mana": 70,
+          "endurance": 70,
+          "spell_damage": 3
+        }
+      },
+      {
+        "item_id": 90865,
+        "name": "Heroic Golem Heart",
+        "stats": {}
+      },
+      {
+        "item_id": 90924,
+        "name": "Heroic Icy Heart",
+        "stats": {
+          "ac": 30,
+          "hp": 40,
+          "hdex": 3
+        }
+      },
+      {
+        "item_id": 90926,
+        "name": "Heroic Icy Heart",
+        "stats": {
+          "ac": 20,
+          "hp": 80,
+          "mana": 70,
+          "endurance": 70,
+          "hdex": 3
+        }
+      },
+      {
+        "item_id": 90928,
+        "name": "Heroic Icy Heart",
+        "stats": {
+          "hp": 80,
+          "mana": 70,
+          "endurance": 70,
+          "hint": 3,
+          "hwis": 3
+        }
+      },
+      {
+        "item_id": 90981,
+        "name": "Heroic Incarnadine Gemstone",
+        "stats": {
+          "ac": 30,
+          "hp": 40,
+          "hagi": 3
+        }
+      },
+      {
+        "item_id": 90983,
+        "name": "Heroic Incarnadine Gemstone",
+        "stats": {
+          "ac": 20,
+          "hp": 80,
+          "mana": 70,
+          "endurance": 70,
+          "hstr": 3
+        }
+      },
+      {
+        "item_id": 90985,
+        "name": "Heroic Incarnadine Gemstone",
+        "stats": {
+          "hp": 80,
+          "mana": 70,
+          "endurance": 70,
+          "hsta": 3
+        }
+      },
+      {
+        "item_id": 90986,
+        "name": "Heroic Incarnadine Gemstone",
+        "stats": {
+          "hp": 80,
+          "mana": 70,
+          "endurance": 70,
+          "heal_amount": 3
+        }
+      },
+      {
+        "item_id": 90987,
+        "name": "Heroic Incarnadine Gemstone",
+        "stats": {
+          "hp": 80,
+          "mana": 70,
+          "endurance": 70,
+          "spell_damage": 3
+        }
+      },
+      {
+        "item_id": 90988,
+        "name": "Heroic Jewel of the Self",
+        "stats": {
+          "ac": 30,
+          "hp": 40,
+          "hdex": 3
+        }
+      },
+      {
+        "item_id": 90990,
+        "name": "Heroic Jewel of the Self",
+        "stats": {
+          "ac": 20,
+          "hp": 80,
+          "mana": 70,
+          "endurance": 70,
+          "hdex": 3
+        }
+      },
+      {
+        "item_id": 90992,
+        "name": "Heroic Jewel of the Self",
+        "stats": {
+          "hp": 80,
+          "mana": 70,
+          "endurance": 70,
+          "hint": 3,
+          "hwis": 3
+        }
+      },
+      {
+        "item_id": 90864,
+        "name": "Heroic Lavasource",
+        "stats": {}
+      },
+      {
+        "item_id": 90957,
+        "name": "Heroic Lump of Felsic Lava",
+        "stats": {
+          "ac": 30,
+          "hp": 40,
+          "hagi": 3
+        }
+      },
+      {
+        "item_id": 90959,
+        "name": "Heroic Lump of Felsic Lava",
+        "stats": {
+          "ac": 20,
+          "hp": 80,
+          "mana": 70,
+          "endurance": 70,
+          "hstr": 3
+        }
+      },
+      {
+        "item_id": 90961,
+        "name": "Heroic Lump of Felsic Lava",
+        "stats": {
+          "hp": 80,
+          "mana": 70,
+          "endurance": 70,
+          "hsta": 3
+        }
+      },
+      {
+        "item_id": 90962,
+        "name": "Heroic Lump of Felsic Lava",
+        "stats": {
+          "hp": 80,
+          "mana": 70,
+          "endurance": 70,
+          "heal_amount": 3
+        }
+      },
+      {
+        "item_id": 90963,
+        "name": "Heroic Lump of Felsic Lava",
+        "stats": {
+          "hp": 80,
+          "mana": 70,
+          "endurance": 70,
+          "spell_damage": 3
+        }
+      },
+      {
+        "item_id": 90876,
+        "name": "Heroic Mold-Covered Stone",
+        "stats": {
+          "ac": 30,
+          "hp": 40,
+          "hdex": 3
+        }
+      },
+      {
+        "item_id": 90878,
+        "name": "Heroic Mold-Covered Stone",
+        "stats": {
+          "ac": 20,
+          "hp": 80,
+          "mana": 70,
+          "endurance": 70,
+          "hdex": 3
+        }
+      },
+      {
+        "item_id": 90880,
+        "name": "Heroic Mold-covered Stone",
+        "stats": {
+          "hp": 80,
+          "mana": 70,
+          "endurance": 70,
+          "hint": 3,
+          "hwis": 3
+        }
+      },
+      {
+        "item_id": 90901,
+        "name": "Heroic Obsidianite Spar",
+        "stats": {
+          "ac": 30,
+          "hp": 40,
+          "hagi": 3
+        }
+      },
+      {
+        "item_id": 90903,
+        "name": "Heroic Obsidianite Spar",
+        "stats": {
+          "ac": 20,
+          "hp": 80,
+          "mana": 70,
+          "endurance": 70,
+          "hstr": 3
+        }
+      },
+      {
+        "item_id": 90905,
+        "name": "Heroic Obsidianite Spar",
+        "stats": {
+          "hp": 80,
+          "mana": 70,
+          "endurance": 70,
+          "hsta": 3
+        }
+      },
+      {
+        "item_id": 90906,
+        "name": "Heroic Obsidianite Spar",
+        "stats": {
+          "hp": 80,
+          "mana": 70,
+          "endurance": 70,
+          "heal_amount": 3
+        }
+      },
+      {
+        "item_id": 90907,
+        "name": "Heroic Obsidianite Spar",
+        "stats": {
+          "hp": 80,
+          "mana": 70,
+          "endurance": 70,
+          "spell_damage": 3
+        }
+      },
+      {
+        "item_id": 90863,
+        "name": "Heroic Pewter Teardrop",
+        "stats": {}
+      },
+      {
+        "item_id": 90867,
+        "name": "Heroic Prismatic Gemstone",
+        "stats": {
+          "ac": 35
+        }
+      },
+      {
+        "item_id": 90989,
+        "name": "Heroic Protective Scales",
+        "stats": {
+          "ac": 30,
+          "hp": 40,
+          "hagi": 3
+        }
+      },
+      {
+        "item_id": 90991,
+        "name": "Heroic Protective Scales",
+        "stats": {
+          "ac": 20,
+          "hp": 80,
+          "mana": 70,
+          "endurance": 70,
+          "hstr": 3
+        }
+      },
+      {
+        "item_id": 90993,
+        "name": "Heroic Protective Scales",
+        "stats": {
+          "hp": 80,
+          "mana": 70,
+          "endurance": 70,
+          "hsta": 3
+        }
+      },
+      {
+        "item_id": 90994,
+        "name": "Heroic Protective Scales",
+        "stats": {
+          "hp": 80,
+          "mana": 70,
+          "endurance": 70,
+          "heal_amount": 3
+        }
+      },
+      {
+        "item_id": 90995,
+        "name": "Heroic Protective Scales",
+        "stats": {
+          "hp": 80,
+          "mana": 70,
+          "endurance": 70,
+          "spell_damage": 3
+        }
+      },
+      {
+        "item_id": 90877,
+        "name": "Heroic Rock Guardian Shard",
+        "stats": {
+          "ac": 30,
+          "hp": 40,
+          "hagi": 3
+        }
+      },
+      {
+        "item_id": 90879,
+        "name": "Heroic Rock Guardian Shard",
+        "stats": {
+          "ac": 20,
+          "hp": 80,
+          "mana": 70,
+          "endurance": 70,
+          "hstr": 3
+        }
+      },
+      {
+        "item_id": 90881,
+        "name": "Heroic Rock Guardian Shard",
+        "stats": {
+          "hp": 80,
+          "mana": 70,
+          "endurance": 70,
+          "hsta": 3
+        }
+      },
+      {
+        "item_id": 90882,
+        "name": "Heroic Rock Guardian Shard",
+        "stats": {
+          "hp": 80,
+          "mana": 70,
+          "endurance": 70,
+          "heal_amount": 3
+        }
+      },
+      {
+        "item_id": 90883,
+        "name": "Heroic Rock Guardian Shard",
+        "stats": {
+          "hp": 80,
+          "mana": 70,
+          "endurance": 70,
+          "spell_damage": 3
+        }
+      },
+      {
+        "item_id": 90949,
+        "name": "Heroic Rockomancy Diamond",
+        "stats": {
+          "ac": 30,
+          "hp": 40,
+          "hagi": 3
+        }
+      },
+      {
+        "item_id": 90951,
+        "name": "Heroic Rockomancy Diamond",
+        "stats": {
+          "ac": 20,
+          "hp": 80,
+          "mana": 70,
+          "endurance": 70,
+          "hstr": 3
+        }
+      },
+      {
+        "item_id": 90953,
+        "name": "Heroic Rockomancy Diamond",
+        "stats": {
+          "hp": 80,
+          "mana": 70,
+          "endurance": 70,
+          "hsta": 3
+        }
+      },
+      {
+        "item_id": 90954,
+        "name": "Heroic Rockomancy Diamond",
+        "stats": {
+          "hp": 80,
+          "mana": 70,
+          "endurance": 70,
+          "heal_amount": 3
+        }
+      },
+      {
+        "item_id": 90955,
+        "name": "Heroic Rockomancy Diamond",
+        "stats": {
+          "hp": 80,
+          "mana": 70,
+          "endurance": 70,
+          "spell_damage": 3
+        }
+      },
+      {
+        "item_id": 90884,
+        "name": "Heroic Shard of Pain",
+        "stats": {
+          "ac": 30,
+          "hp": 40,
+          "hdex": 3
+        }
+      },
+      {
+        "item_id": 90886,
+        "name": "Heroic Shard of Pain",
+        "stats": {
+          "ac": 20,
+          "hp": 80,
+          "mana": 70,
+          "endurance": 70,
+          "hdex": 3
+        }
+      },
+      {
+        "item_id": 90888,
+        "name": "Heroic Shard of Pain",
+        "stats": {
+          "hp": 80,
+          "mana": 70,
+          "endurance": 70,
+          "hint": 3,
+          "hwis": 3
+        }
+      },
+      {
+        "item_id": 90868,
+        "name": "Heroic Signet of Devotion",
+        "stats": {
+          "ac": 30,
+          "hp": 40,
+          "hdex": 3
+        }
+      },
+      {
+        "item_id": 90870,
+        "name": "Heroic Signet of Devotion",
+        "stats": {
+          "ac": 20,
+          "hp": 80,
+          "mana": 70,
+          "endurance": 70,
+          "hdex": 3
+        }
+      },
+      {
+        "item_id": 90872,
+        "name": "Heroic Signet of Devotion",
+        "stats": {
+          "hp": 80,
+          "mana": 70,
+          "endurance": 70,
+          "hint": 3,
+          "hwis": 3
+        }
+      },
+      {
+        "item_id": 90885,
+        "name": "Heroic Soothsayer's Eye",
+        "stats": {
+          "ac": 30,
+          "hp": 40,
+          "hagi": 3
+        }
+      },
+      {
+        "item_id": 90887,
+        "name": "Heroic Soothsayer's Eye",
+        "stats": {
+          "ac": 20,
+          "hp": 80,
+          "mana": 70,
+          "endurance": 70,
+          "hstr": 3
+        }
+      },
+      {
+        "item_id": 90889,
+        "name": "Heroic Soothsayer's Eye",
+        "stats": {
+          "hp": 80,
+          "mana": 70,
+          "endurance": 70,
+          "hsta": 3
+        }
+      },
+      {
+        "item_id": 90890,
+        "name": "Heroic Soothsayer's Eye",
+        "stats": {
+          "hp": 80,
+          "mana": 70,
+          "endurance": 70,
+          "heal_amount": 3
+        }
+      },
+      {
+        "item_id": 90891,
+        "name": "Heroic Soothsayer's Eye",
+        "stats": {
+          "hp": 80,
+          "mana": 70,
+          "endurance": 70,
+          "spell_damage": 3
+        }
+      },
+      {
+        "item_id": 90916,
+        "name": "Heroic Sporali Skin",
+        "stats": {
+          "ac": 30,
+          "hp": 40,
+          "hdex": 3
+        }
+      },
+      {
+        "item_id": 90918,
+        "name": "Heroic Sporali Skin",
+        "stats": {
+          "ac": 20,
+          "hp": 80,
+          "mana": 70,
+          "endurance": 70,
+          "hdex": 3
+        }
+      },
+      {
+        "item_id": 90920,
+        "name": "Heroic Sporali Skin",
+        "stats": {
+          "hp": 80,
+          "mana": 70,
+          "endurance": 70,
+          "hint": 3,
+          "hwis": 3
+        }
+      },
+      {
+        "item_id": 90948,
+        "name": "Heroic Stone of the Sovereign",
+        "stats": {
+          "ac": 30,
+          "hp": 40,
+          "hdex": 3
+        }
+      },
+      {
+        "item_id": 90950,
+        "name": "Heroic Stone of the Sovereign",
+        "stats": {
+          "ac": 20,
+          "hp": 80,
+          "mana": 70,
+          "endurance": 70,
+          "hdex": 3
+        }
+      },
+      {
+        "item_id": 90952,
+        "name": "Heroic Stone of the Sovereign",
+        "stats": {
+          "hp": 80,
+          "mana": 70,
+          "endurance": 70,
+          "hint": 3,
+          "hwis": 3
+        }
+      },
+      {
+        "item_id": 90956,
+        "name": "Heroic Tarnished Stone",
+        "stats": {
+          "ac": 30,
+          "hp": 40,
+          "hdex": 3
+        }
+      },
+      {
+        "item_id": 90958,
+        "name": "Heroic Tarnished Stone",
+        "stats": {
+          "ac": 20,
+          "hp": 80,
+          "mana": 70,
+          "endurance": 70,
+          "hdex": 3
+        }
+      },
+      {
+        "item_id": 90960,
+        "name": "Heroic Tarnished Stone",
+        "stats": {
+          "hp": 80,
+          "mana": 70,
+          "endurance": 70,
+          "hint": 3,
+          "hwis": 3
+        }
+      },
+      {
+        "item_id": 90964,
+        "name": "Heroic Timeless Stone",
+        "stats": {
+          "ac": 30,
+          "hp": 40,
+          "hdex": 3
+        }
+      },
+      {
+        "item_id": 90966,
+        "name": "Heroic Timeless Stone",
+        "stats": {
+          "ac": 20,
+          "hp": 80,
+          "mana": 70,
+          "endurance": 70,
+          "hdex": 3
+        }
+      },
+      {
+        "item_id": 90968,
+        "name": "Heroic Timeless Stone",
+        "stats": {
+          "hp": 80,
+          "mana": 70,
+          "endurance": 70,
+          "hint": 3,
+          "hwis": 3
+        }
+      },
+      {
+        "item_id": 90940,
+        "name": "Heroic Workmaster's Horn",
+        "stats": {
+          "ac": 30,
+          "hp": 40,
+          "hdex": 3
+        }
+      },
+      {
+        "item_id": 90942,
+        "name": "Heroic Workmaster's Horn",
+        "stats": {
+          "ac": 20,
+          "hp": 80,
+          "mana": 70,
+          "endurance": 70,
+          "hdex": 3
+        }
+      },
+      {
+        "item_id": 90944,
+        "name": "Heroic Workmaster's Horn",
+        "stats": {
+          "hp": 80,
+          "mana": 70,
+          "endurance": 70,
+          "hint": 3,
+          "hwis": 3
+        }
       },
       {
         "item_id": 46310,
@@ -14574,11 +17739,6 @@
         }
       },
       {
-        "item_id": 120906,
-        "name": "Insania Stone",
-        "stats": {}
-      },
-      {
         "item_id": 141006,
         "name": "Insigni Saevus",
         "stats": {}
@@ -14587,17 +17747,6 @@
         "item_id": 132571,
         "name": "Ire of Reivaj",
         "stats": {}
-      },
-      {
-        "item_id": 120904,
-        "name": "Ireblind Imp Heart",
-        "stats": {
-          "ac": 33,
-          "hp": 60,
-          "mana": 60,
-          "endurance": 60,
-          "hsta": 7
-        }
       },
       {
         "item_id": 46765,
@@ -14629,17 +17778,6 @@
         "name": "Jewel of the Stalwart",
         "stats": {
           "ac": 30
-        }
-      },
-      {
-        "item_id": 120901,
-        "name": "Jyleel's Seal",
-        "stats": {
-          "hp": 125,
-          "mana": 170,
-          "endurance": 170,
-          "hint": 7,
-          "hwis": 7
         }
       },
       {
@@ -14773,15 +17911,6 @@
         "stats": {}
       },
       {
-        "item_id": 121301,
-        "name": "Lifeweaver's Symbol",
-        "stats": {
-          "ac": 38,
-          "hp": 115,
-          "hstr": 7
-        }
-      },
-      {
         "item_id": 139094,
         "name": "Limestone Oddity",
         "stats": {
@@ -14871,17 +18000,6 @@
         "item_id": 178373,
         "name": "Magnetic Stone Shards",
         "stats": {}
-      },
-      {
-        "item_id": 121300,
-        "name": "Malleable Core of the Guardian",
-        "stats": {
-          "hp": 185,
-          "mana": 185,
-          "endurance": 185,
-          "hsta": 8,
-          "hagi": 2
-        }
       },
       {
         "item_id": 110396,
@@ -14983,15 +18101,6 @@
         }
       },
       {
-        "item_id": 120902,
-        "name": "Mooto's Stone",
-        "stats": {
-          "ac": 37,
-          "hp": 90,
-          "hagi": 7
-        }
-      },
-      {
         "item_id": 160174,
         "name": "Mortal Corporeal Gusting Zephyr",
         "stats": {}
@@ -15052,23 +18161,6 @@
           "endurance": 155,
           "hdex": 8
         }
-      },
-      {
-        "item_id": 121303,
-        "name": "Nesalie's Spell Gem",
-        "stats": {
-          "ac": 34,
-          "hp": 75,
-          "mana": 75,
-          "endurance": 75,
-          "hsta": 2,
-          "hagi": 8
-        }
-      },
-      {
-        "item_id": 120511,
-        "name": "Nightmarish Page of Empowerment",
-        "stats": {}
       },
       {
         "item_id": 140595,
@@ -15145,17 +18237,6 @@
         }
       },
       {
-        "item_id": 120104,
-        "name": "Patches' Gnarled Bone",
-        "stats": {
-          "ac": 23,
-          "hp": 95,
-          "mana": 95,
-          "endurance": 95,
-          "hagi": 2
-        }
-      },
-      {
         "item_id": 127676,
         "name": "Perak's Charm",
         "stats": {}
@@ -15180,15 +18261,6 @@
           "hsta": 24,
           "hdex": 25,
           "hcha": 26
-        }
-      },
-      {
-        "item_id": 120502,
-        "name": "Petrified Skull of the Unworthy",
-        "stats": {
-          "ac": 36,
-          "hp": 80,
-          "hagi": 6
         }
       },
       {
@@ -15228,11 +18300,6 @@
           "endurance": 190,
           "hdex": 8
         }
-      },
-      {
-        "item_id": 120910,
-        "name": "Plaguebone's Sigil",
-        "stats": {}
       },
       {
         "item_id": 148170,
@@ -15430,18 +18497,6 @@
         }
       },
       {
-        "item_id": 120501,
-        "name": "Raze's Brainstem",
-        "stats": {
-          "hp": 115,
-          "mana": 160,
-          "endurance": 160,
-          "clairvoyance": 14,
-          "hint": 6,
-          "hwis": 6
-        }
-      },
-      {
         "item_id": 178171,
         "name": "Razor-Parchment",
         "stats": {}
@@ -15622,24 +18677,9 @@
         }
       },
       {
-        "item_id": 120506,
-        "name": "Sap of Rejuvenation",
-        "stats": {}
-      },
-      {
         "item_id": 132922,
         "name": "Sapping Sliver",
         "stats": {}
-      },
-      {
-        "item_id": 120100,
-        "name": "Scale of the Dark Serpent",
-        "stats": {
-          "hp": 135,
-          "mana": 100,
-          "endurance": 100,
-          "hstr": 5
-        }
       },
       {
         "item_id": 173170,
@@ -15817,11 +18857,6 @@
         }
       },
       {
-        "item_id": 120909,
-        "name": "Shard of the Deep Blue Sea",
-        "stats": {}
-      },
-      {
         "item_id": 178576,
         "name": "Sharpened Gem of Mirrored Coins",
         "stats": {}
@@ -15872,18 +18907,6 @@
         }
       },
       {
-        "item_id": 121302,
-        "name": "Shimmering Heart of the Phantasm",
-        "stats": {
-          "ac": 38,
-          "mana": 115,
-          "endurance": 115,
-          "hsta": 1,
-          "hint": 8,
-          "hwis": 8
-        }
-      },
-      {
         "item_id": 147233,
         "name": "Sickly Distended Horseshoe",
         "stats": {
@@ -15928,11 +18951,6 @@
       {
         "item_id": 86159,
         "name": "Sigil of Thokk",
-        "stats": {}
-      },
-      {
-        "item_id": 120509,
-        "name": "Sigiled Synochleon",
         "stats": {}
       },
       {
@@ -15982,21 +19000,6 @@
           "endurance": 160,
           "hsta": 8,
           "hdex": 1
-        }
-      },
-      {
-        "item_id": 120510,
-        "name": "Slime Coated Pebble of the Deep",
-        "stats": {}
-      },
-      {
-        "item_id": 120102,
-        "name": "Slippery Slimerock",
-        "stats": {
-          "ac": 35,
-          "hp": 68,
-          "hstr": 2,
-          "hsta": 5
         }
       },
       {
@@ -16167,11 +19170,6 @@
         }
       },
       {
-        "item_id": 120907,
-        "name": "Spirit of the Gorgon",
-        "stats": {}
-      },
-      {
         "item_id": 94397,
         "name": "Spirit of the Wind",
         "stats": {
@@ -16285,17 +19283,6 @@
           "atk": 31,
           "hstr": 14,
           "hsta": 10
-        }
-      },
-      {
-        "item_id": 120905,
-        "name": "Stone of Insanity",
-        "stats": {
-          "ac": 27,
-          "hp": 115,
-          "mana": 115,
-          "endurance": 115,
-          "hstr": 7
         }
       },
       {
@@ -16419,19 +19406,6 @@
         "item_id": 128078,
         "name": "Tangledeath's Core",
         "stats": {}
-      },
-      {
-        "item_id": 120503,
-        "name": "Tantarene Gem of Heretical Power",
-        "stats": {
-          "ac": 36,
-          "mana": 80,
-          "endurance": 80,
-          "heal_amount": 7,
-          "spell_damage": 7,
-          "hint": 6,
-          "hwis": 6
-        }
       },
       {
         "item_id": 139096,
@@ -16565,18 +19539,6 @@
         }
       },
       {
-        "item_id": 120504,
-        "name": "Treant Refuse",
-        "stats": {
-          "ac": 32,
-          "hp": 50,
-          "mana": 50,
-          "endurance": 50,
-          "hstr": 1,
-          "hsta": 6
-        }
-      },
-      {
         "item_id": 171373,
         "name": "Trinket of Fen's Return",
         "stats": {}
@@ -16603,11 +19565,6 @@
         }
       },
       {
-        "item_id": 121309,
-        "name": "Unbreakable Sandstone",
-        "stats": {}
-      },
-      {
         "item_id": 46707,
         "name": "Uncut Ruby of Purity",
         "stats": {
@@ -16617,11 +19574,6 @@
           "hint": 5,
           "hwis": 5
         }
-      },
-      {
-        "item_id": 120507,
-        "name": "Unidentifiable Shard of Bone",
-        "stats": {}
       },
       {
         "item_id": 151431,
@@ -16782,11 +19734,6 @@
         "stats": {}
       },
       {
-        "item_id": 121307,
-        "name": "Venomous Shards of the Damned",
-        "stats": {}
-      },
-      {
         "item_id": 141005,
         "name": "Venomous Tear",
         "stats": {}
@@ -16822,11 +19769,6 @@
       {
         "item_id": 98613,
         "name": "Vicar's Flame",
-        "stats": {}
-      },
-      {
-        "item_id": 120911,
-        "name": "Vile Tormentor Skin",
         "stats": {}
       },
       {
@@ -16985,11 +19927,6 @@
           "hint": 9,
           "hwis": 9
         }
-      },
-      {
-        "item_id": 120908,
-        "name": "Zykean's Iris",
-        "stats": {}
       }
     ]
   }
