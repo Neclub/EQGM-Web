@@ -89288,5 +89288,390 @@
     "ok": true,
     "fetched_at": "2026-12-28T22:01:51.236525+00:00",
     "expansion": "Favors of Fortune"
+  },
+  "86157": {
+    "ok": false,
+    "fetched_at": "2026-12-28T22:04:52.518503+00:00",
+    "expansion": null
+  },
+  "101377": {
+    "ok": false,
+    "fetched_at": "2026-12-28T22:04:52.809745+00:00",
+    "expansion": null
+  },
+  "110067": {
+    "ok": false,
+    "fetched_at": "2026-12-28T22:04:53.091660+00:00",
+    "expansion": null
+  },
+  "110068": {
+    "ok": false,
+    "fetched_at": "2026-12-28T22:04:53.360493+00:00",
+    "expansion": null
+  },
+  "110069": {
+    "ok": false,
+    "fetched_at": "2026-12-28T22:04:53.632976+00:00",
+    "expansion": null
+  },
+  "110070": {
+    "ok": false,
+    "fetched_at": "2026-12-28T22:04:53.870931+00:00",
+    "expansion": null
+  },
+  "110071": {
+    "ok": false,
+    "fetched_at": "2026-12-28T22:04:54.089835+00:00",
+    "expansion": null
+  },
+  "110394": {
+    "ok": false,
+    "fetched_at": "2026-12-28T22:04:54.353750+00:00",
+    "expansion": null
+  },
+  "153972": {
+    "ok": false,
+    "fetched_at": "2027-01-01T00:40:17.171835+00:00",
+    "expansion": null
+  },
+  "13106": {
+    "ok": false,
+    "fetched_at": "2027-01-01T23:00:44.243742+00:00",
+    "expansion": null
+  },
+  "94098": {
+    "ok": false,
+    "fetched_at": "2027-01-01T23:00:44.243742+00:00",
+    "expansion": null
+  },
+  "95042": {
+    "ok": false,
+    "fetched_at": "2027-01-01T23:00:44.243742+00:00",
+    "expansion": null
+  },
+  "111665": {
+    "ok": false,
+    "fetched_at": "2027-01-01T23:00:44.243742+00:00",
+    "expansion": null
+  },
+  "111673": {
+    "ok": false,
+    "fetched_at": "2027-01-01T23:00:44.243742+00:00",
+    "expansion": null
+  },
+  "138694": {
+    "ok": false,
+    "fetched_at": "2027-01-01T23:00:44.243742+00:00",
+    "expansion": null
+  },
+  "139369": {
+    "ok": false,
+    "fetched_at": "2027-01-01T23:00:44.243742+00:00",
+    "expansion": null
+  },
+  "139379": {
+    "ok": false,
+    "fetched_at": "2027-01-01T23:00:44.243742+00:00",
+    "expansion": null
+  },
+  "151475": {
+    "ok": false,
+    "fetched_at": "2027-01-01T23:00:44.243742+00:00",
+    "expansion": null
+  },
+  "151481": {
+    "ok": false,
+    "fetched_at": "2027-01-01T23:00:44.243742+00:00",
+    "expansion": null
+  },
+  "151792": {
+    "ok": false,
+    "fetched_at": "2027-01-01T23:00:44.243742+00:00",
+    "expansion": null
+  },
+  "153971": {
+    "ok": false,
+    "fetched_at": "2027-01-01T23:00:44.243742+00:00",
+    "expansion": null
+  },
+  "159073": {
+    "ok": false,
+    "fetched_at": "2027-01-01T23:00:44.243742+00:00",
+    "expansion": null
+  },
+  "159565": {
+    "ok": false,
+    "fetched_at": "2027-01-01T23:00:44.243742+00:00",
+    "expansion": null
+  },
+  "159579": {
+    "ok": false,
+    "fetched_at": "2027-01-01T23:00:44.243742+00:00",
+    "expansion": null
+  },
+  "159580": {
+    "ok": false,
+    "fetched_at": "2027-01-01T23:00:44.243742+00:00",
+    "expansion": null
+  },
+  "159581": {
+    "ok": false,
+    "fetched_at": "2027-01-01T23:00:44.243742+00:00",
+    "expansion": null
+  },
+  "159582": {
+    "ok": false,
+    "fetched_at": "2027-01-01T23:00:44.243742+00:00",
+    "expansion": null
+  },
+  "159667": {
+    "ok": false,
+    "fetched_at": "2027-01-01T23:00:44.243742+00:00",
+    "expansion": null
+  },
+  "159672": {
+    "ok": false,
+    "fetched_at": "2027-01-01T23:00:44.243742+00:00",
+    "expansion": null
+  },
+  "168066": {
+    "ok": false,
+    "fetched_at": "2027-01-01T23:00:44.243742+00:00",
+    "expansion": null
+  },
+  "168068": {
+    "ok": false,
+    "fetched_at": "2027-01-01T23:00:44.243742+00:00",
+    "expansion": null
+  },
+  "168076": {
+    "ok": false,
+    "fetched_at": "2027-01-01T23:00:44.243742+00:00",
+    "expansion": null
+  },
+  "168079": {
+    "ok": false,
+    "fetched_at": "2027-01-01T23:00:44.243742+00:00",
+    "expansion": null
+  },
+  "171189": {
+    "ok": false,
+    "fetched_at": "2027-01-01T23:00:44.243742+00:00",
+    "expansion": null
+  },
+  "172541": {
+    "ok": false,
+    "fetched_at": "2027-01-01T23:00:44.243742+00:00",
+    "expansion": null
+  },
+  "175183": {
+    "ok": false,
+    "fetched_at": "2027-01-01T23:00:44.243742+00:00",
+    "expansion": null
+  },
+  "177663": {
+    "ok": false,
+    "fetched_at": "2027-01-01T23:00:44.243742+00:00",
+    "expansion": null
+  },
+  "42073": {
+    "ok": false,
+    "fetched_at": "2027-01-01T23:00:54.611887+00:00",
+    "expansion": null
+  },
+  "89298": {
+    "ok": false,
+    "fetched_at": "2027-01-01T23:00:54.778251+00:00",
+    "expansion": null
+  },
+  "110399": {
+    "ok": true,
+    "fetched_at": "2027-01-01T23:00:54.930214+00:00",
+    "expansion": "The Outer Brood"
+  },
+  "111796": {
+    "ok": false,
+    "fetched_at": "2027-01-01T23:00:55.090169+00:00",
+    "expansion": null
+  },
+  "111797": {
+    "ok": false,
+    "fetched_at": "2027-01-01T23:00:55.260104+00:00",
+    "expansion": null
+  },
+  "111798": {
+    "ok": false,
+    "fetched_at": "2027-01-01T23:00:55.417534+00:00",
+    "expansion": null
+  },
+  "111799": {
+    "ok": false,
+    "fetched_at": "2027-01-01T23:00:55.578684+00:00",
+    "expansion": null
+  },
+  "111800": {
+    "ok": false,
+    "fetched_at": "2027-01-01T23:00:55.746897+00:00",
+    "expansion": null
+  },
+  "111801": {
+    "ok": false,
+    "fetched_at": "2027-01-01T23:00:55.919883+00:00",
+    "expansion": null
+  },
+  "111802": {
+    "ok": false,
+    "fetched_at": "2027-01-01T23:00:56.094247+00:00",
+    "expansion": null
+  },
+  "129883": {
+    "ok": false,
+    "fetched_at": "2027-01-01T23:00:56.262715+00:00",
+    "expansion": null
+  },
+  "138695": {
+    "ok": false,
+    "fetched_at": "2027-01-01T23:00:56.420548+00:00",
+    "expansion": null
+  },
+  "138696": {
+    "ok": false,
+    "fetched_at": "2027-01-01T23:00:56.893955+00:00",
+    "expansion": null
+  },
+  "138700": {
+    "ok": false,
+    "fetched_at": "2027-01-01T23:00:57.048123+00:00",
+    "expansion": null
+  },
+  "148442": {
+    "ok": true,
+    "fetched_at": "2027-01-01T23:00:57.245311+00:00",
+    "expansion": "Empires of Kunark"
+  },
+  "148967": {
+    "ok": false,
+    "fetched_at": "2027-01-01T23:00:57.429431+00:00",
+    "expansion": null
+  },
+  "148968": {
+    "ok": false,
+    "fetched_at": "2027-01-01T23:00:57.580273+00:00",
+    "expansion": null
+  },
+  "148969": {
+    "ok": false,
+    "fetched_at": "2027-01-01T23:00:57.772209+00:00",
+    "expansion": null
+  },
+  "148970": {
+    "ok": false,
+    "fetched_at": "2027-01-01T23:00:57.961231+00:00",
+    "expansion": null
+  },
+  "148971": {
+    "ok": false,
+    "fetched_at": "2027-01-01T23:00:58.110894+00:00",
+    "expansion": null
+  },
+  "148972": {
+    "ok": false,
+    "fetched_at": "2027-01-01T23:00:58.262903+00:00",
+    "expansion": null
+  },
+  "151785": {
+    "ok": false,
+    "fetched_at": "2027-01-01T23:00:58.414724+00:00",
+    "expansion": null
+  },
+  "151786": {
+    "ok": false,
+    "fetched_at": "2027-01-01T23:00:58.577527+00:00",
+    "expansion": null
+  },
+  "151789": {
+    "ok": false,
+    "fetched_at": "2027-01-01T23:00:58.766287+00:00",
+    "expansion": null
+  },
+  "153964": {
+    "ok": false,
+    "fetched_at": "2027-01-01T23:00:58.951175+00:00",
+    "expansion": null
+  },
+  "153968": {
+    "ok": false,
+    "fetched_at": "2027-01-01T23:00:59.107090+00:00",
+    "expansion": null
+  },
+  "154556": {
+    "ok": false,
+    "fetched_at": "2027-01-01T23:00:59.275958+00:00",
+    "expansion": null
+  },
+  "154557": {
+    "ok": false,
+    "fetched_at": "2027-01-01T23:00:59.424443+00:00",
+    "expansion": null
+  },
+  "154558": {
+    "ok": false,
+    "fetched_at": "2027-01-01T23:00:59.588048+00:00",
+    "expansion": null
+  },
+  "154560": {
+    "ok": false,
+    "fetched_at": "2027-01-01T23:00:59.750634+00:00",
+    "expansion": null
+  },
+  "154561": {
+    "ok": false,
+    "fetched_at": "2027-01-01T23:00:59.904154+00:00",
+    "expansion": null
+  },
+  "154565": {
+    "ok": false,
+    "fetched_at": "2027-01-01T23:01:00.053244+00:00",
+    "expansion": null
+  },
+  "154566": {
+    "ok": false,
+    "fetched_at": "2027-01-01T23:01:00.219777+00:00",
+    "expansion": null
+  },
+  "164604": {
+    "ok": false,
+    "fetched_at": "2027-01-01T23:01:00.389632+00:00",
+    "expansion": null
+  },
+  "165984": {
+    "ok": false,
+    "fetched_at": "2027-01-01T23:01:00.557333+00:00",
+    "expansion": null
+  },
+  "165985": {
+    "ok": false,
+    "fetched_at": "2027-01-01T23:01:00.726450+00:00",
+    "expansion": null
+  },
+  "174342": {
+    "ok": false,
+    "fetched_at": "2027-01-01T23:01:00.885109+00:00",
+    "expansion": null
+  },
+  "174344": {
+    "ok": false,
+    "fetched_at": "2027-01-01T23:01:01.035234+00:00",
+    "expansion": null
+  },
+  "174345": {
+    "ok": false,
+    "fetched_at": "2027-01-01T23:01:01.185876+00:00",
+    "expansion": null
+  },
+  "174346": {
+    "ok": false,
+    "fetched_at": "2027-01-01T23:01:01.379939+00:00",
+    "expansion": null
   }
 }
